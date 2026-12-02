@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 45,
+  "side": "traitor",
+  "title_en": "Tick, Tick, Tick",
+  "title_zh": "勾选，勾选，勾选",
+  "source_path": "rules/奸徒规则书.pdf",
+  "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
+  "source_content_sha256": "c1d70f160761470067174131c6fda9e2aa8dd5b5538ff28e41e2e9ae1b2a1a19",
+  "pdf_pages": [
+    48
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:31:08.239537+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "You giggle uncontrollably as you consider your handiwork. You have strapped a bomb to each of the explorers. Now they can’t help but respect and serve you.",
+      "pdf_page": 48,
+      "zh": "当你想到自己的杰作时，你情不自禁地咯咯笑起来。你已经在每个探索者上绑了一枚炸弹。现在他们情不自禁地尊重你并为你服务。"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 48,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Your explorer is still in the game but has turned traitor.",
+      "pdf_page": 48,
+      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If you don’t have the Dynamite card, either take it from the explorer who has it or search through the item stack, take that card, and shuffl e that stack.",
+      "pdf_page": 48,
+      "zh": "如果你没有 炸药 卡，可以从拥有它的 探索者 处拿走它，或者搜索物品堆栈，拿走那张卡，然后洗牌该堆栈。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Set up the Turn/Damage track with a plastic clip at 0. You’ll use it to keep track of time.",
+      "pdf_page": 48,
+      "zh": "使用塑料夹将转动/损坏轨迹设置为 0。您将用它来记录时间。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Heroes",
+      "pdf_page": 48,
+      "zh": "对英雄的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You’ve strapped a time bomb to each of them. They’re trying to defuse the bombs.",
+      "pdf_page": 48,
+      "zh": "你给他们每个人都绑了一颗定时炸弹。他们正试图拆除炸弹。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 48,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . either all the heroes are dead or you complete the Big Bomb.",
+      "pdf_page": 48,
+      "zh": "。 。 。要么所有的英雄都死了，要么你完成了大炸弹。"
+    },
+    {
+      "kind": "heading",
+      "source": "The Big Bomb",
+      "pdf_page": 48,
+      "zh": "大炸弹"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You complete the Big Bomb on Turn 12. Then the Big Bomb explodes, and everyone dies.",
+      "pdf_page": 48,
+      "zh": "你在第 12 回合完成了大炸弹。然后大炸弹爆炸，所有人都死了。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Must Do This . . .",
+      "pdf_page": 48,
+      "zh": "你必须这样做。 。 。"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . at the end of your turn. Advance the Turn/ Damage track to the next number, beginning with 1. Then add that number to the total number of heroes still alive. Roll that many dice (maximum of 8). If the result is 8+, the closest living hero to your left with an active time bomb explodes. That hero is killed, along with every other hero in the same room. Any items and omens carried by those heroes are destroyed (those cards are discarded).",
+      "pdf_page": 48,
+      "zh": "。 。 。在你的回合结束时。将回合/伤害轨道前进到下一个数字，从 1 开始。然后将该数字添加到仍存活的英雄 总数中。掷那么多骰子（最多 8 个）。如果结果是 8+，则距离您左边最近的活体 英雄 会爆炸，并带有活跃的定时炸弹。那个英雄和同一个房间里的所有其他英雄一起被杀了。那些英雄携带的所有物品和预兆都会被销毁（这些卡牌会被丢弃）。"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Attack Rules",
+      "pdf_page": 48,
+      "zh": "特殊攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You cannot move; you must stay in whatever room you are in at the beginning of the haunt. (You’re working contentedly on your Big Bomb.) If you are in the Mystic Elevator, it will no longer move.",
+      "pdf_page": 48,
+      "zh": "你不能动；你必须呆在作祟开始时所在的房间里。 （你正在心满意足地制作你的大炸弹。）如果你在神秘电梯中，它就不会再移动。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You have a proximity trigger to activate the time bombs. After the end of your fi rst turn, any explorer wearing a time bomb who enters your room or a room adjacent to you immediately explodes, along with all of that character’s items and omens. The rooms don’t need to have connecting doors. All heroes in the same room with them (and their items and omens) also explode. You are not affected by these explosions.",
+      "pdf_page": 48,
+      "zh": "你有一个接近触发器来激活定时炸弹。在你的第一回合结束后，任何戴着定时炸弹的探索者进入你的房间或与你相邻的房间都会立即爆炸，连同该角色的所有物品和预兆。房间不需要有连通门。与他们同处一个房间的所有英雄（以及他们的物品和预兆）也会爆炸。你不会受到这些爆炸的影响。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Once a hero’s bomb is deactivated, he or she cannot explode from your die roll or from moving adjacent to you. You will need to either wait until the Big Bomb goes off or attack that hero if he or she enters your room.",
+      "pdf_page": 48,
+      "zh": "一旦英雄的炸弹被停用，他或她就无法从你的掷骰子或靠近你的移动中爆炸。你需要等待大炸弹爆炸，或者在“英雄”进入你的房间时攻击他或她。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You can use the Dynamite in the room you’re in (instead of using it to attack an adjacent room with a connecting door), but you aren’t affected by it.",
+      "pdf_page": 48,
+      "zh": "你可以在你所在的房间中使用炸药（而不是用它来攻击有连通门的相邻房间），但你不会受到它的影响。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 48,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The bomb is beautiful. A true work of art. The culmination of all your skill and mad desire. It is time to show the world its glory!",
+      "pdf_page": 48,
+      "zh": "炸弹很漂亮。一件真正的艺术品。你所有技能和疯狂欲望的顶峰。是时候向世界展示它的辉煌了！"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

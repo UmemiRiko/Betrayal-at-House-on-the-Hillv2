@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 9,
+  "side": "survivor",
+  "title_en": "The Dance of Death",
+  "title_zh": "死亡之舞",
+  "source_path": "rules/好人规则书.pdf",
+  "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
+  "source_content_sha256": "7278765cbe59bcdc62d44e8d339065de047dbe12c2419d70adcf67dd4eda8b2f",
+  "pdf_pages": [
+    11
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:27:32.194222+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "Every clock in the house strikes midnight—even though you’re sure it isn’t that late. As the clocks quiet, a lone fi ddler plays a haunting melody that fl oats through the air, calling you to dance. The music makes your soul shrivel, but it also makes your lips curl up into a smile. How can something be so awful and so wonderful at the same time?",
+      "pdf_page": 11,
+      "zh": "房子里的每个时钟都会在午夜敲响——尽管你确信现在还没有那么晚。当时钟安静下来时，一个孤独的小提琴手会演奏出一段萦绕在空气中的令人难忘的旋律，召唤你跳舞。音乐让你的灵魂枯萎，但也让你的嘴角扬起微笑。怎么会有如此可怕的事情同时又如此美好呢？"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 11,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "This haunt doesn’t begin with a traitor—only heroes. Each hero has a chance to become a traitor during his or her turn. If the Pentagram Chamber and Stairs from Basement aren’t in the house, the haunt revealer searches the room stack for them and places them in the basement. You can connect these rooms as you choose, but the Pentagram Chamber must be placed as far from the haunt revealer as possible. Do the same for the Ballroom, connecting it to the ground-fl oor room of your choice. Then shuffl e the room stack. Set aside a number of triangular Sanity Roll tokens equal to the number of players.",
+      "pdf_page": 11,
+      "zh": "这个作祟不是以奸徒开头，而是以英雄开头。每个英雄都有机会在他或她的回合中成为奸徒。如果五芒星密室和地下室楼梯不在房子里，作祟揭示者会在房间的堆栈中搜索它们并将它们放在地下室。您可以根据需要连接这些房间，但五芒星密室必须放置在距离作祟尽可能远的地方。对舞厅执行相同的操作，将其连接到您选择的底层房间。然后洗牌房间堆栈。留出与玩家人数相等的三角形理智检定标记。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Bad Guys",
+      "pdf_page": 11,
+      "zh": "对敌方的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Somewhere in the house, a Dark Fiddler is playing music that bites into your brain. A dance of death has begun in the Ballroom.",
+      "pdf_page": 11,
+      "zh": "在房子的某个地方，黑暗小提琴手正在演奏的音乐会刺痛你的大脑。一场死亡之舞在舞厅中开始了。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 11,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . you banish the Dark Fiddler.",
+      "pdf_page": 11,
+      "zh": "。 。 。你驱逐了黑暗提琴手。"
+    },
+    {
+      "kind": "heading",
+      "source": "How to Banish the Fiddler",
+      "pdf_page": 11,
+      "zh": "如何驱逐提琴手"
+    },
+    {
+      "kind": "paragraph",
+      "source": "To banish the Dark Fiddler, the heroes must complete the following steps, in order. You can attempt only one step during your turn.",
+      "pdf_page": 11,
+      "zh": "要驱逐黑暗提琴手，英雄必须按顺序完成以下步骤。在你的回合中你只能尝试一步。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "1. The hero carrying the Holy Symbol moves to the Pentagram Chamber. That hero can’t voluntarily give the Holy Symbol to anyone else.",
+      "pdf_page": 11,
+      "zh": "1. 携带圣徽的英雄移动到五芒星密室。那个英雄不能自愿将圣徽交给其他任何人。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "2. A hero in the Pentagram Chamber with the Holy Symbol can attempt a Sanity roll of 5+ to defy the Dark Fiddler. You don’t need to be carrying the Holy Symbol to attempt this roll, as long as you are in the same room with it. If you succeed at this roll, put a Sanity Roll token in that room.",
+      "pdf_page": 11,
+      "zh": "2. 五芒星密室中的英雄与圣徽可以尝试5+的理智检定来反抗黑暗提琴手。你不需要携带圣徽来尝试这个掷骰，只要你和它在同一个房间里。如果您成功完成此骰子，请在该房间中放置一个理智骰子标记。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "3. When the Pentagram Chamber has a number of Sanity Roll tokens equal to the number of explorers at the start of the haunt, the heroes have successfully banished the Dark Fiddler.",
+      "pdf_page": 11,
+      "zh": "3. 当五芒星密室的理智检定标记的数量等于作祟开始处的探索者的数量时，英雄已成功驱逐黑暗提琴手。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Must Do This . . .",
+      "pdf_page": 11,
+      "zh": "你必须这样做。 。 。"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . at the start of your turn. You must attempt a Sanity roll of 4+ to resist the Dark Fiddler’s lure, unless you are carrying the Holy Symbol.",
+      "pdf_page": 11,
+      "zh": "。 。 。在你的回合开始时。你必须尝试使用​​ 4+ 的 理智检定 来抵抗黑暗提琴手的诱惑，除非你携带着 圣徽。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If you fail the Sanity roll, and you’re in the Ballroom, you become insane. You are now a traitor. (Read this haunt in the Traitor’s Tome.)",
+      "pdf_page": 11,
+      "zh": "如果你没通过理智检定，而你又进入了舞厅，你就会发疯。您现在是奸徒。 （阅读奸徒规则书中的作祟。）"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If you fail this roll in another room, you take 1 Sanity damage instead. If your Sanity is reduced to the skull symbol, you don’t die; instead, you become a traitor (and must read this haunt in the Traitor’s Tome). Otherwise, you must move toward the Ballroom by the shortest route through discovered rooms. You may perform other actions normally along the way if you wish. If your Sanity drops to the skull symbol for any other reason in this scenario, you also become insane and turn traitor.",
+      "pdf_page": 11,
+      "zh": "如果你在另一个房间失败了，你会受到 1 点理智伤害。如果你的理智减少到骷髅符号，你就不会死；相反，你成为了一名奸徒（并且必须阅读《奸徒规则书》中的“作祟”）。否则，您必须通过发现的房间以最短路线前往舞厅。如果您愿意，您可以在此过程中正常执行其他操作。如果在这种情况下你的理智因任何其他原因下降到骷髅符号，你也会变得疯狂并变成奸徒。"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Attack Rules",
+      "pdf_page": 11,
+      "zh": "特殊攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The Dark Fiddler can’t be attacked.",
+      "pdf_page": 11,
+      "zh": "黑暗提琴手无法被攻击。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 11,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The fi ddler plays faster and faster as you defi antly chant the words to banish him. Rain falls from the ceiling, pelting down upon the pentagram and the fi ddler within. As he plays on, you notice his face beginning to melt like wax in fi re. The terribly beautiful music continues as the fi ddler melts, fading only when the last remnant of his body disappears in the driving rain.",
+      "pdf_page": 11,
+      "zh": "当你挑衅地喊着驱逐他的词时，小提琴手演奏得越来越快。雨从天花板上落下，落在五角星和里面的小提琴手上。当他继续演奏时，你注意到他的脸开始像火中的蜡一样融化。当小提琴手融化时，美妙的音乐仍在继续，直到他身体的最后残余消失在倾盆大雨中时才逐渐消失。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

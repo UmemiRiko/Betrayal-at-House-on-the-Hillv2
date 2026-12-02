@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 47,
+  "side": "traitor",
+  "title_en": "Worm Ouroboros",
+  "title_zh": "蠕虫衔尾蛇",
+  "source_path": "rules/奸徒规则书.pdf",
+  "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
+  "source_content_sha256": "189feaa5855af2eab1263937b9fbda172be0135325a31fdadbfeed105b8f7e72",
+  "pdf_pages": [
+    50
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:31:23.144259+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "You feel your body stretch. Your skull splits into two halves, and your torso separates down the middle, becoming an incredibly long snake. Your arms and legs merge into the serpentine body. You feel huge, and you want to grow even larger. You feel a need stronger than anything you have ever felt—a need so strong you feel you could crush the world. Maybe you’ll start by crushing this house.",
+      "pdf_page": 50,
+      "zh": "你感觉你的身体在伸展。你的头骨分裂成两半，你的躯干从中间分开，变成一条令人难以置信的长蛇。你的手臂和腿融入蛇形身体。你感觉自己很伟大，并且想要变得更大。你感受到一种比你曾经感受到的任何东西都强烈的需求——这种需求如此强烈，以至于你觉得你可以摧毁世界。也许你会从摧毁这座房子开始。"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 50,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Remove your fi gure from the game. You are now a giant, two-headed snake monster: the Worm Ouroboros.",
+      "pdf_page": 50,
+      "zh": "从游戏中删除你的人物。你现在是一条巨大的双头蛇怪物：衔尾蛇蠕虫。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You drop all your items in the room where the haunt was revealed. If you had custody of the Girl, Dog, or Madman, you devour them, and they are discarded.",
+      "pdf_page": 50,
+      "zh": "你将所有物品扔进了作祟被发现的房间。如果你拥有女孩、狗或疯汉，你会吞噬它们，然后它们就会被丢弃。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Put the two large circular Ouroboros Head tokens in the room where the haunt was revealed.",
+      "pdf_page": 50,
+      "zh": "将两个巨大的圆形衔尾蛇头颅标记放入作祟露出的房间。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Set aside 16 small green monster tokens (Ouroboros Body).",
+      "pdf_page": 50,
+      "zh": "留出16个小绿色怪物标记（衔尾蛇身体）。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Heroes",
+      "pdf_page": 50,
+      "zh": "对英雄的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "They’re trying to kill you.",
+      "pdf_page": 50,
+      "zh": "他们想杀了你。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 50,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . you put all 16 Ouroboros Body tokens inside the house. Then you’ll be large enough to destroy the house and escape.",
+      "pdf_page": 50,
+      "zh": "。 。 。你将所有 16 个衔尾蛇身体标记 放入屋内。然后你就会变得足够大，可以摧毁房子并逃跑。"
+    },
+    {
+      "kind": "heading",
+      "source": "Ouroboros",
+      "pdf_page": 50,
+      "zh": "衔尾蛇"
+    },
+    {
+      "kind": "heading",
+      "source": "Head",
+      "pdf_page": 50,
+      "zh": "头"
+    },
+    {
+      "kind": "stats",
+      "source": "Speed 1 Might 6",
+      "pdf_page": 50,
+      "zh": "速度 1 力量 6"
+    },
+    {
+      "kind": "paragraph",
+      "source": "During your turn, roll separately for each Ouroboros Head to see how many spaces it can move. Put one Ouroboros Body token in each room an Ouroboros Head vacates if there were none in those rooms. Each room can have only one Ouroboros Body token.",
+      "pdf_page": 50,
+      "zh": "在你的回合中，分别滚动每个衔尾蛇头，看看它可以移动多少空间。在每个房间里放置一个衔尾蛇身体标记，如果这些房间里没有衔尾蛇头，那么衔尾蛇头就会空出。每个房间只能拥有一个衔尾蛇本体标记。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Ouroboros Heads can move through rooms that already have Ouroboros Body tokens; you just don’t add more Ouroboros Body tokens to those rooms.",
+      "pdf_page": 50,
+      "zh": "衔尾蛇头可以穿过已经有衔尾蛇身体标记的房间；您只需不要向这些房间添加更多衔尾蛇尸体标记即可。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Ouroboros Heads can’t move through the Secret Stairs or Secret Passage, or into the Mystic Elevator.",
+      "pdf_page": 50,
+      "zh": "衔尾蛇头无法穿过秘密楼梯或秘密通道，或进入神秘电梯。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Each Ouroboros Head can discover new rooms. Ignore any symbols on those room tiles. Discovering a room with a symbol does not end a Head’s movement (if it can move farther).",
+      "pdf_page": 50,
+      "zh": "每个衔尾蛇头都可以发现新房间。忽略那些房间瓷砖上的任何符号。发现带有符号的房间并不会结束头部的移动（如果它可以移动得更远）。"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Attack Rules",
+      "pdf_page": 50,
+      "zh": "特殊攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Once the heroes manage to complete a special ritual, they will be able to attack Ouroboros Heads. Each Head must be hit a number of times equal to half the number of players (rounded up). When this happens, the head is destroyed. You can keep track of hits with the Turn/Damage track or write them on a piece of paper.",
+      "pdf_page": 50,
+      "zh": "一旦英雄设法完成特殊仪式，他们将能够攻击衔尾蛇头。每个头被击中的次数必须等于玩家人数的一半（向上取整）。当这种情况发生时，头部就会被摧毁。您可以使用“转弯/伤害”轨迹来跟踪命中情况或将其写在一张纸上。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Only the Ouroboros Heads can attack, but both Ouroboros Head and Body tokens slow heroes’ movement. Heroes do not slow Ouroboros Heads.",
+      "pdf_page": 50,
+      "zh": "只有衔尾蛇头可以攻击，但衔尾蛇头和身体标记的移动速度都慢于英雄。 英雄 不要减缓衔尾蛇头部的速度。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Ouroboros Heads can’t be stunned.",
+      "pdf_page": 50,
+      "zh": "衔尾蛇头不可能是眩晕。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Ouroboros Heads aren’t affected by Speed attacks (such as those using the Revolver or Dynamite).",
+      "pdf_page": 50,
+      "zh": "衔尾蛇头不受速度攻击的影响（例如使用左轮手枪或炸药的攻击）。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 50,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You have encircled the house. Your massive coils loop around it, crushing the timbers and preparing them for your supper. You grow larger and more powerful with the energies released. Soon, you will grow great enough to circle the world and capture it within your coils. And after the world is yours, the stars must surely follow.",
+      "pdf_page": 50,
+      "zh": "你已经包围了房子。你巨大的线圈围绕着它，压碎木材并为你的晚餐做准备。随着能量的释放，你会变得更大、更强大。很快，你就会成长到足以环绕世界并将其捕获在你的线圈中。当世界属于你之后，星星也一定会随之而来。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

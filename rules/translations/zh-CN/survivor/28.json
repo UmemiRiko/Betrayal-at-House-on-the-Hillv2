@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 28,
+  "side": "survivor",
+  "title_en": "Ring of King Solomon",
+  "title_zh": "所罗门王的指环",
+  "source_path": "rules/好人规则书.pdf",
+  "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
+  "source_content_sha256": "f33281154b58cf9a13549eb2000475de6b71b27435df3e9f7e4217eabd8bc72b",
+  "pdf_pages": [
+    30
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:30:28.287525+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "As you idly study the ring, your eyes suddenly catch inscriptions you’d missed earlier. Did they just appear? The strange marks look almost like pictograms, but even as you stare at them, they rearrange themselves into a language you can read: “King Solomon’s Ring.” The letters morph once more: “Demons Bow to You.” And, then, one last shift: “The Hellgate is Open.” The house quakes. A hot, sickly sweet wind blows through the house. A scream, promising an eon of pain, sounds from another room. You’ve never heard anything so terrible, nor can you imagine what sort of creature could give voice to something so purely malicious. Except, perhaps, a demon from Hell.",
+      "pdf_page": 30,
+      "zh": "当你懒洋洋地研究戒指时，你的眼睛突然看到了你之前错过的铭文。他们是刚刚出现的吗？这些奇怪的标记看起来几乎像象形文字，但即使你盯着它们看，它们也会重新排列成一种你可以读到的语言：“所罗门王的戒指”。字母再次变形：“恶魔向你鞠躬。”然后，最后一个转变：“地狱之门已打开。”房子在震动。一阵炎热、令人恶心的甜风吹过房子。另一个房间里传来一声尖叫，预示着永恒的痛苦。你从未听过如此可怕的事情，也无法想象什么样的生物能够发出如此纯粹恶意的声音。也许除了来自地狱的恶魔。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Bad Guys",
+      "pdf_page": 30,
+      "zh": "对敌方的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Demons are entering the house through a portal from Hell. They want to kill everyone. Different Demons have different physical and mental traits.",
+      "pdf_page": 30,
+      "zh": "恶魔正通过地狱之门进入房子。他们想杀死所有人。不同的恶魔有不同的身体和精神特征。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 30,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . you destroy the Demon Lord. To do this, you must defeat the Demon Lord twice while you are carrying the Ring. Each attack can use Might or Sanity.",
+      "pdf_page": 30,
+      "zh": "。 。 。你消灭了魔王。为此，必须在携带戒指的状态下打倒魔王两次。每次攻击都可以使用力量或理智。"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Attack Rules",
+      "pdf_page": 30,
+      "zh": "特殊攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If you make a Sanity attack against the Demon Lord using the Ring, add 2 to the result of your roll. Defeating the Demon Lord the fi rst time stuns it. Defeating it a second time destroys it. (If the Demon Lord attacks the hero carrying the Ring and loses, that also counts as one of the two defeats needed.) If you make a successful Sanity attack against any other Demon using the Ring, you gain control of that Demon. (You can control more than one Demon.) You can move it and attack other Demons or the traitor with it during your subsequent turns. If another hero takes the Ring, he or she controls any conquered Demons as well. If the Ring is dropped or stolen by the traitor, all controlled Demons become uncontrolled. If you defeat a Demon or Demon Lord but don’t have the Ring, you stun the monster as usual.",
+      "pdf_page": 30,
+      "zh": "如果使用戒指对魔王进行了理智攻击，则掷骰结果加2。第一次打败魔王就让它震惊了。第二次击败它就会摧毁它。 （如果魔王攻击携带着戒指的英雄并且失败，这也算作所需的两次失败之一。）如果你使用戒指对任何其他恶魔进行了成功的理智攻击，你就获得了该恶魔的控制权。 （你可以控制多个恶魔。）你可以移动它并在随后的回合中用它攻击其他恶魔或奸徒。如果另一个英雄占领了戒指，他或她也控制了所有被征服的恶魔。如果戒指被奸徒掉落或偷走，所有受控制的恶魔都会变得不受控制。如果你打败了恶魔或魔王但没有戒指，你会像往常一样击晕怪物。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 30,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "King Solomon’s Ring blazes upon your fi nger as the demon lord fi nally succumbs. Again the house quakes. The hot, sickly sweet wind wavers, slows, then reverses. The Hellgate becomes a Helldrain—the stench, the heat, and the reddish fl ames are sucked back. Tendrils of fi re snake forth from the portal, each brutally grabbing hold of a demon. Screaming again, now like souls tortured beyond the breaking point, the struggling demons are pulled into the maw. As the last shrieking demon disappears through the portal, the Helldrain collapses like an eye closing. Silence descends. Hell is done with you. But, you wonder, idly studying the ring . . . are you done with Hell?",
+      "pdf_page": 30,
+      "zh": "所罗门王的戒指在你的手指上燃烧，恶魔领主最终屈服。房子又震动了。炎热、令人作呕的甜风摇曳、减慢，然后逆转。地狱之门变成了地狱排水沟——恶臭、炎热和微红色的火焰都被吸了回来。火卷须从传送门中蜿蜒而出，每一条都残酷地抓住了一个恶魔。再次尖叫，就像灵魂被折磨到了崩溃的边缘，挣扎的恶魔被拉进了胃里。当最后一个尖叫的恶魔从传送门中消失时，地狱沟就像闭上了眼睛一样崩溃了。 寂静下降。地狱已经结束了。但是，你想知道，懒洋洋地研究着戒指。 。 。你受够地狱了吗？"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 12,
+  "side": "survivor",
+  "title_en": "Fleshwalkers",
+  "title_zh": "血肉行者",
+  "source_path": "rules/好人规则书.pdf",
+  "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
+  "source_content_sha256": "3d7230bbb1f8fc26e4b26bceda0a6b69b4cb52afee20cf7e497ca05e99a49a46",
+  "pdf_pages": [
+    14
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:27:46.734157+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "The crystal ball pulses with an image of the room you stand in, complete with a crystal ball that shows the image of the room you stand in, containing a crystal ball that shows the image of the room you stand in, and so on, as if you’re falling into a well of identical images. Then a new image forms within, this time of the entrance hall, where people are arriving through the front door. They look familiar . . . One of the newcomers glances up, locking eyes with you through the crystal ball. You blanch in recognition. They are your eyes. It is your doppelgänger—your evil twin.",
+      "pdf_page": 14,
+      "zh": "水晶球随着你所站立的房间的图像而跳动，完成一个水晶球，显示你所站立的房间的图像，包含一个显示你所站立的房间的图像的水晶球，等等，就好像你掉进了一个相同图像的井里一样。然后，一个新的图像在入口大厅内形成，人们从前门到达那里。他们看起来很熟悉。 。 。一位新人抬起头，透过水晶球与你目光对视。你认出了，脸色煞白。他们是你的眼睛。这是你的分身——你邪恶的双胞胎。"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 14,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Put a number of small monster tokens (representing Evil Twins) in the Entrance Hall equal to the number of players. Use tokens of different colors, each corresponding to a specifi c hero. The player to the left of the haunt revealer goes fi rst.",
+      "pdf_page": 14,
+      "zh": "在入口大厅中放入与玩家数量相等的小怪物标记（代表邪恶双胞胎）。使用不同颜色的标记，每种颜色对应于特定的英雄。 作祟 揭秘者左侧的玩家先行。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Bad Guys",
+      "pdf_page": 14,
+      "zh": "对敌方的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "This haunt has no traitor—just heroes. The Evil Twins are just like you, but they want to kill you.",
+      "pdf_page": 14,
+      "zh": "这个作祟没有奸徒——只有英雄。邪恶双胞胎就像你一样，但他们想杀死你。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 14,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . your hero is alive and all of the Evil Twins are dead.",
+      "pdf_page": 14,
+      "zh": "。 。 。你的英雄还活着，所有邪恶双胞胎都死了。"
+    },
+    {
+      "kind": "heading",
+      "source": "The Evil Twins Must Do This . . .",
+      "pdf_page": 14,
+      "zh": "邪恶双胞胎必须这样做。 。 。"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . after the haunt revealer’s turn. They act on the monster turn.",
+      "pdf_page": 14,
+      "zh": "。 。 。在轮到作祟揭晓者之后。他们在怪物回合行动。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "An Evil Twin always rolls for movement as a monster and moves toward its matching hero by the shortest possible route. If an Evil Twin ends its turn in a room with any hero, it attacks. If it is in a room with more than one hero, it will always attack its counterpart if possible. Otherwise, determine which one it attacks randomly.",
+      "pdf_page": 14,
+      "zh": "邪恶双生子总是以怪物的方式滚动移动，并以最短路线向其匹配的英雄移动。如果邪恶双胞胎在有任何英雄的房间中结束回合，它就会发起攻击。如果它在一个有多个英雄的房间里，如果可能的话，它总是会攻击对方。否则，确定它随机攻击哪一个。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If a player’s hero is killed, that player takes control of that hero’s Evil Twin and uses it to attack other explorers.",
+      "pdf_page": 14,
+      "zh": "如果玩家的英雄被杀死，该玩家就会控制该英雄的邪恶双胞胎并用它来攻击其他探索者。"
+    },
+    {
+      "kind": "heading",
+      "source": "Evil Twins",
+      "pdf_page": 14,
+      "zh": "邪恶双胞胎"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Each Evil Twin has trait values equal to its counterpart’s trait values at the start of the haunt. Those traits don’t change. Evil Twins can’t carry items or take custody of companions.",
+      "pdf_page": 14,
+      "zh": "每个邪恶双胞胎的特质值都等于作祟开头处对应角色的特质值。这些特征不会改变。邪恶双胞胎无法携带物品或保管同伴。"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Attack Rules",
+      "pdf_page": 14,
+      "zh": "特殊攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If you don’t possess the Crystal Ball when you attack or defend against your Evil Twin, you lose 1 additional point in each of your traits, regardless of who defeats whom. If your Evil Twin defeats you, you also take damage normally. If you defeat your Evil Twin, you stun it as normal. If you fi ght someone else’s Evil Twin, you do not lose the additional point. If you possess the Crystal Ball, you kill your Evil Twin if you defeat it. If you defeat another hero’s Evil Twin, you stun it unless you possess the Crystal Ball and that hero is dead. In that case, you kill the Evil Twin when you defeat it. The Crystal Ball holder can attack stunned Evil Twins. A stunned monster defends itself with its regular number of dice but infl icts no damage if it rolls higher than its attacker. You may take the Crystal Ball from another hero in the same room on your turn if the hero is willing to let you have it.",
+      "pdf_page": 14,
+      "zh": "如果你在攻击或防御邪恶双生时不具备水晶球，那么无论谁击败了谁，你的每个特质都会额外失去 1 点。如果你的邪恶双生击败了你，你也会正常受到伤害。如果你击败了你的邪恶双胞胎，你会像平常一样击晕它。如果你与别人的邪恶双胞胎战斗，你不会失去额外的分数。如果你拥有水晶球，那么如果你击败了它，你就会杀死你的邪恶双胞胎。如果你击败另一个英雄的邪恶双胞胎，你会击晕它，除非你拥有水晶球并且英雄已经死了。在这种情况下，当你击败邪恶双胞胎时，你就会杀死它。 水晶球持有者可以攻击眩晕邪恶双胞胎。 眩晕怪物用其正常数量的骰子来保护自己，但如果它滚得比攻击者高，则不会造成任何伤害。如果英雄愿意让你拥有，你可以在轮到你的时候从同一个房间的另一个英雄那里拿走水晶球。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 14,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Shuddering, you back away. Your body lies dead on the fl oor. Not your body, you tell yourself. Your doppelgänger. You had to kill it. It meant to replace you, right? It was you or it, right? Right?",
+      "pdf_page": 14,
+      "zh": "你瑟瑟发抖，退后一步。你的尸体死在地板上。不是你的身体，你告诉自己。你的分身。你必须杀掉它。意思是要取代你，对吗？是你还是它，对吧？正确的？"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

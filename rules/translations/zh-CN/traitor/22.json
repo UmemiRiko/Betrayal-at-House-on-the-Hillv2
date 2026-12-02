@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 22,
+  "side": "traitor",
+  "title_en": "The Abyss Gazes Back",
+  "title_zh": "深渊回望",
+  "source_path": "rules/奸徒规则书.pdf",
+  "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
+  "source_content_sha256": "5794c9893ca5c0db6b06d366a7e47ee64eecbe5b6a9ca599299d10b24014ba59",
+  "pdf_pages": [
+    25
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:28:41.385681+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "You knock another hole in the fl oor with a savage kick. This time, instead of dust and rotting supports, you discover what you sought. The Abyss. Flames. A portal to Hell. Cackling, you rub your hands together. Just in case the groaning fl oor of the widening pit doesn’t alert everyone else in the house, you scream, “Hang on, everyone! We’re all goin’ to HELL!” A fl ickering glow paints the walls, and gray mist rushes into the room. A portion of the house crumbles and falls, down, down into a burning lake of fi re.",
+      "pdf_page": 25,
+      "zh": "你用力一踢，在地板上又踢出了一个洞。这一次，你发现的不是灰尘和腐烂的支撑物，而是你想要的东西。深渊。火焰。通往地狱的门户。咯咯地笑，你搓着手。为了防止不断扩大的坑的呻吟声没有惊动房子里的其他人，你会尖叫：“大家坚持住！我们都要下地狱了！”墙壁上闪烁着闪烁的光芒，灰色的雾气冲进了房间。房子的一部分倒塌了，坠落到燃烧的火湖中。"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 25,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Your explorer is still in the game but has turned traitor.",
+      "pdf_page": 25,
+      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Choose any unoccupied room in the basement that has an omen or event symbol. If there is no such room in the house, draw cards from the room stack until you draw the fi rst legal basement room, then place it in the basement. This room is where the Abyss starts. Tell everyone. Shuffl e the room stack.",
+      "pdf_page": 25,
+      "zh": "选择地下室任何带有“预兆”或事件符号的空闲房间。如果房子里没有这样的房间，则从房间堆栈中抽牌，直到抽到第一个合法的地下室房间，然后将其放入地下室。这个房间是深渊开始的地方。告诉大家。洗牌房间堆栈。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Set up the Turn/Damage track with a plastic clip at 0. You’ll need it to keep track of time.",
+      "pdf_page": 25,
+      "zh": "使用塑料夹将转动/损坏轨迹设置为 0。您需要它来记录时间。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Heroes",
+      "pdf_page": 25,
+      "zh": "对英雄的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "They’re trying to perform an exorcism to stop the house from being sucked into the Abyss.",
+      "pdf_page": 25,
+      "zh": "他们试图进行驱魔，以阻止房子被吸进深渊。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 25,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . all the heroes are dead.",
+      "pdf_page": 25,
+      "zh": "。 。 。所有的英雄都死了。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Must Do This On Your Turn",
+      "pdf_page": 25,
+      "zh": "轮到你时必须这样做"
+    },
+    {
+      "kind": "paragraph",
+      "source": "At the end of your fi rst turn, the house begins collapsing into the Abyss. The fi rst room to collapse must be the basement room tile where the Abyss starts. To collapse a room, turn the room tile over so its back is showing.",
+      "pdf_page": 25,
+      "zh": "在你的第一个回合结束时，房子开始塌陷到深渊中。第一个倒塌的房间一定是深渊开始的地下室房间瓷砖。要折叠房间，请将房间瓷砖翻过来，使其背面露出来。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You still collapse rooms on your turn (and can eventually win) even if you are killed.",
+      "pdf_page": 25,
+      "zh": "即使你被杀了，你仍然会在轮到你的时候摧毁房间（并且最终可以获胜）。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "At the end of each of your turns, advance the Turn/Damage track to the next number, beginning with 1.",
+      "pdf_page": 25,
+      "zh": "在每个回合结束时，将回合/伤害轨迹前进到下一个数字，从 1 开始。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If you draw an event card while you are in the basement, you can look through the event card stack and draw the Secret Stairs or Secret Passage cards if they are available, instead of drawing normally. Then shuffl e the event stack.",
+      "pdf_page": 25,
+      "zh": "如果您在地下室抽一张事件卡，您可以查看事件卡堆并抽出秘密楼梯或秘密通道卡（如果可用），而不是正常抽奖。然后打乱事件堆栈。"
+    },
+    {
+      "kind": "heading",
+      "source": "Each Player Must Do This",
+      "pdf_page": 25,
+      "zh": "每个玩家都必须这样做"
+    },
+    {
+      "kind": "heading",
+      "source": "Every Turn",
+      "pdf_page": 25,
+      "zh": "每个回合"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Starting on Turn 2, at the end of each living hero’s turn, that hero’s player must collapse part of the house. A room can’t collapse unless it is adjacent to another collapsed room. The adjacent rooms don’t need to have connecting doors.",
+      "pdf_page": 25,
+      "zh": "从第 2 回合开始，在每个活着的 英雄 回合结束时，英雄 的玩家必须倒塌房屋的一部分。一个房间不能倒塌，除非它与另一个倒塌的房间相邻。相邻的房间不需要有连通门。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The Abyss consumes rooms at the following rate:",
+      "pdf_page": 25,
+      "zh": "深渊按以下速率消耗房间："
+    },
+    {
+      "kind": "paragraph",
+      "source": "Turn 2: Each player collapses one room.",
+      "pdf_page": 25,
+      "zh": "第 2 回合：每位玩家拆毁一个房间。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Turn 3: Each player rolls 2 dice and collapses that many rooms.",
+      "pdf_page": 25,
+      "zh": "第 3 回合：每位玩家掷 2 个骰子并倒塌相应数量的房间。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Turn 4: Each player rolls 3 dice and collapses that many rooms.",
+      "pdf_page": 25,
+      "zh": "第 4 回合：每位玩家掷 3 个骰子并倒塌相应数量的房间。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Turn 5 On: Each player rolls 4 dice and collapses that many rooms.",
+      "pdf_page": 25,
+      "zh": "开启第 5 轮：每位玩家掷 4 个骰子并倒塌相应数量的房间。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Once an entire fl oor has collapsed, start collapsing the next fl oor up, beginning with an unoccupied room of your choosing with an unexplored door.",
+      "pdf_page": 25,
+      "zh": "一旦整层楼倒塌，就开始倒塌下一层楼，从您选择的一个无人居住的房间开始，门未经过探索。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The Entrance Hall, Foyer, and Grand Staircase each count as a separate room. Use a pentagonal item token to mark when each is sucked into the Abyss.",
+      "pdf_page": 25,
+      "zh": "入口大厅、门厅和大楼梯各算作一个单独的房间。使用五边形物品标记来标记每个人何时被吸入深渊。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If any explorer (including you) is in a room when the Abyss engulfs it, that character must attempt a Speed roll of 4+. If the roll succeeds, the explorer escapes by jumping into an adjacent discovered room with a connecting door (if there is one) that is not collapsing. If the roll fails, or if there isn’t a room that fi ts this description, the explorer is sucked into the Abyss and killed.",
+      "pdf_page": 25,
+      "zh": "当深渊吞没房间时，如果任何探索者（包括你）在房间中，则该角色必须尝试 4+ 的速度检定。如果掷骰成功，探索者会跳进相邻的已发现房间，该房间有一扇未倒塌的连接门（如果有的话），从而逃脱。如果检定失败，或者没有符合该描述的房间，探索者就会被吸进深渊并被杀死。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If an event or the Mystic Elevator sends an explorer to a room or fl oor that has collapsed, then that explorer plummets into the Abyss and is killed.",
+      "pdf_page": 25,
+      "zh": "如果一个事件或“神秘电梯”将“探索者”发送到一个已经倒塌的房间或地板，那么“探索者”就会坠入深渊并被杀死。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 25,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Hell welcomes you. As the fl esh sears and smokes away from your friends’ bones, you can’t help but try to smile. But your skin also sloughs away in the all-consuming fi re. See what impulsiveness gets you?",
+      "pdf_page": 25,
+      "zh": "地狱欢迎你。当肉从你朋友的骨头上烧焦并冒烟时，你会情不自禁地微笑。但你的皮肤也会在吞噬一切的火焰中脱落。看看冲动会给你带来什么？"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

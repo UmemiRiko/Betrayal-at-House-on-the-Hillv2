@@ -1,0 +1,1680 @@
+{
+  "schema_version": "1.0.0",
+  "game": "Betrayal at House on the Hill",
+  "edition": 2,
+  "scope": "base",
+  "language": "zh-CN",
+  "record_count": 50,
+  "haunts": [
+    {
+      "id": "haunt_01",
+      "number": 1,
+      "title_en": "The Mummy Walks",
+      "traitor_selector": {
+        "kind": "revealer"
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            3
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            4
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_02",
+      "number": 2,
+      "title_en": "The Séance",
+      "traitor_selector": {
+        "kind": "revealer"
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            4
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            5
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_03",
+      "number": 3,
+      "title_en": "Frog-Leg Stew",
+      "traitor_selector": {
+        "kind": "trait_extreme",
+        "trait": "knowledge",
+        "direction": "min",
+        "exclude_revealer": true
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            5
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            6
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_04",
+      "number": 4,
+      "title_en": "The Web of Destiny",
+      "traitor_selector": {
+        "kind": "trait_extreme",
+        "trait": "might",
+        "direction": "max",
+        "exclude_revealer": true
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            6
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            7
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_05",
+      "number": 5,
+      "title_en": "I Was a Teenage Lycanthrope",
+      "traitor_selector": {
+        "kind": "revealer"
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            7
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            8
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_06",
+      "number": 6,
+      "title_en": "The Floating Eye",
+      "traitor_selector": {
+        "kind": "trait_extreme",
+        "trait": "sanity",
+        "direction": "min",
+        "exclude_revealer": false
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            8
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            9
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_07",
+      "number": 7,
+      "title_en": "Carnivorous Ivy",
+      "traitor_selector": {
+        "kind": "character_or_fallback",
+        "character_id": "father_rhinehardt",
+        "fallback": {
+          "kind": "trait_extreme",
+          "trait": "sanity",
+          "direction": "max",
+          "exclude_revealer": false
+        }
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            9
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            10
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_08",
+      "number": 8,
+      "title_en": "Wail of the Banshee",
+      "traitor_selector": {
+        "kind": "revealer"
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            10
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            11
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_09",
+      "number": 9,
+      "title_en": "The Dance of Death",
+      "traitor_selector": {
+        "kind": "none_initially",
+        "later_conversion": "haunt_9_sanity_or_ballroom"
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            11
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            12
+          ]
+        }
+      },
+      "initial_document_policy": "shared_survivor",
+      "initial_turn_anchor": "group_confirm_left_of_revealer_default",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual",
+      "notes_zh": "开始时全员读好人章节；之后可有多名玩家转为奸徒，转变者解锁本号奸徒章节。"
+    },
+    {
+      "id": "haunt_10",
+      "number": 10,
+      "title_en": "Family Gathering",
+      "traitor_selector": {
+        "kind": "revealer"
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            12
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            13
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_11",
+      "number": 11,
+      "title_en": "Let Them In",
+      "traitor_selector": {
+        "kind": "revealer"
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            13
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            14
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_12",
+      "number": 12,
+      "title_en": "Fleshwalkers",
+      "traitor_selector": {
+        "kind": "none"
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            14
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            15
+          ]
+        }
+      },
+      "initial_document_policy": "shared_survivor",
+      "initial_turn_anchor": "left_of_revealer",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual",
+      "notes_zh": "无奸徒；邪恶双胞胎按规则移动，玩家角色死亡后由该玩家控制对应双胞胎。怪物回合在揭示者之后。"
+    },
+    {
+      "id": "haunt_13",
+      "number": 13,
+      "title_en": "Perchance to Dream",
+      "traitor_selector": {
+        "kind": "trait_extreme",
+        "trait": "sanity",
+        "direction": "min",
+        "exclude_revealer": true
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            15
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            16
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual",
+      "window_policy_overrides": [
+        "false_windows_count_for_specified_escape_or_bat_entry_effect_only"
+      ]
+    },
+    {
+      "id": "haunt_14",
+      "number": 14,
+      "title_en": "The Stars Are Right",
+      "traitor_selector": {
+        "kind": "revealer"
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            16
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            17
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_15",
+      "number": 15,
+      "title_en": "Here There Be Dragons",
+      "traitor_selector": {
+        "kind": "trait_extreme",
+        "trait": "speed",
+        "direction": "min",
+        "exclude_revealer": true
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            17
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            18
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_16",
+      "number": 16,
+      "title_en": "The Phantom’s Embrace",
+      "traitor_selector": {
+        "kind": "left_of_revealer"
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            18
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            19
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_17",
+      "number": 17,
+      "title_en": "A Breath of Wind",
+      "traitor_selector": {
+        "kind": "left_of_revealer"
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            19
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            20
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_18",
+      "number": 18,
+      "title_en": "United We Stand",
+      "traitor_selector": {
+        "kind": "revealer"
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            20
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            21
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_19",
+      "number": 19,
+      "title_en": "A Friend for the Ages",
+      "traitor_selector": {
+        "kind": "left_of_revealer"
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            21
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            22
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_20",
+      "number": 20,
+      "title_en": "Ghost Bride",
+      "traitor_selector": {
+        "kind": "character_or_fallback",
+        "character_id": "vivian_lopez",
+        "fallback": {
+          "kind": "left_of_revealer"
+        }
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            22
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            23
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_21",
+      "number": 21,
+      "title_en": "House of the Living Dead",
+      "traitor_selector": {
+        "kind": "age_extreme",
+        "direction": "max",
+        "exclude_revealer": true
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            23
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            24
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_22",
+      "number": 22,
+      "title_en": "The Abyss Gazes Back",
+      "traitor_selector": {
+        "kind": "left_of_revealer"
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            24
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            25
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_23",
+      "number": 23,
+      "title_en": "Tentacled Horror",
+      "traitor_selector": {
+        "kind": "left_of_revealer"
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            25
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            26
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_24",
+      "number": 24,
+      "title_en": "Fly Away Home",
+      "traitor_selector": {
+        "kind": "character_or_fallback",
+        "character_id": "brandon_jaspers",
+        "fallback": {
+          "kind": "trait_extreme",
+          "trait": "speed",
+          "direction": "min",
+          "exclude_revealer": false
+        }
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            26
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            27
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual",
+      "window_policy_overrides": [
+        "false_windows_count_for_specified_escape_or_bat_entry_effect_only"
+      ]
+    },
+    {
+      "id": "haunt_25",
+      "number": 25,
+      "title_en": "Voodoo",
+      "traitor_selector": {
+        "kind": "character_or_fallback",
+        "character_id": "zoe_ingstrom",
+        "fallback": {
+          "kind": "trait_extreme",
+          "trait": "knowledge",
+          "direction": "max",
+          "exclude_revealer": false
+        }
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            27
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            28
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_26",
+      "number": 26,
+      "title_en": "Pay the Piper",
+      "traitor_selector": {
+        "kind": "left_of_revealer"
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            28
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            29
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_27",
+      "number": 27,
+      "title_en": "Amok Flesh",
+      "traitor_selector": {
+        "kind": "trait_extreme",
+        "trait": "knowledge",
+        "direction": "max",
+        "exclude_revealer": true
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            29
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            30
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_28",
+      "number": 28,
+      "title_en": "Ring of King Solomon",
+      "traitor_selector": {
+        "kind": "trait_extreme",
+        "trait": "knowledge",
+        "direction": "max",
+        "exclude_revealer": true
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            30
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            31
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_29",
+      "number": 29,
+      "title_en": "Frankenstein’s Legacy",
+      "traitor_selector": {
+        "kind": "revealer"
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            31
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            32
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_30",
+      "number": 30,
+      "title_en": "Tomb of Dracula",
+      "traitor_selector": {
+        "kind": "revealer"
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            32
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            33
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_31",
+      "number": 31,
+      "title_en": "Airborne",
+      "traitor_selector": {
+        "kind": "none"
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            33
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            34
+          ]
+        }
+      },
+      "initial_document_policy": "shared_survivor",
+      "initial_turn_anchor": "group_confirm_left_of_revealer_default",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_32",
+      "number": 32,
+      "title_en": "Lost",
+      "traitor_selector": {
+        "kind": "trait_extreme",
+        "trait": "sanity",
+        "direction": "max",
+        "exclude_revealer": false
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            34
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            35
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_33",
+      "number": 33,
+      "title_en": "An Invocation of Darkness",
+      "traitor_selector": {
+        "kind": "revealer"
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            35
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            36
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_34",
+      "number": 34,
+      "title_en": "Guillotines",
+      "traitor_selector": {
+        "kind": "hidden_token_deal",
+        "tokens_per_player": 1,
+        "pool_size_multiplier": 1,
+        "traitor_token": 1
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            36,
+            37
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            37
+          ]
+        }
+      },
+      "initial_document_policy": "shared_survivor",
+      "initial_turn_anchor": "left_of_revealer",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual",
+      "notes_zh": "隐藏身份数字与公开座次编号是两套独立编号；全员阅读本号好人章节（共两页）。"
+    },
+    {
+      "id": "haunt_35",
+      "number": 35,
+      "title_en": "Small Change",
+      "traitor_selector": {
+        "kind": "trait_extreme",
+        "trait": "knowledge",
+        "direction": "max",
+        "exclude_revealer": false
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            38
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            38
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_36",
+      "number": 36,
+      "title_en": "Better with Friends",
+      "traitor_selector": {
+        "kind": "character_or_fallback",
+        "character_id": "missy_dubourde",
+        "fallback": {
+          "kind": "trait_extreme",
+          "trait": "speed",
+          "direction": "max",
+          "exclude_revealer": false
+        }
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            39
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            39
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_37",
+      "number": 37,
+      "title_en": "Checkmate",
+      "traitor_selector": {
+        "kind": "trait_extreme",
+        "trait": "might",
+        "direction": "min",
+        "exclude_revealer": false
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            40
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            40
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_38",
+      "number": 38,
+      "title_en": "Hellbeasts",
+      "traitor_selector": {
+        "kind": "trait_extreme",
+        "trait": "knowledge",
+        "direction": "min",
+        "exclude_revealer": true
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            41
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            41
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_39",
+      "number": 39,
+      "title_en": "The Heir",
+      "traitor_selector": {
+        "kind": "trait_extreme",
+        "trait": "speed",
+        "direction": "max",
+        "exclude_revealer": true
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            42
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            42
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_40",
+      "number": 40,
+      "title_en": "Buried Alive",
+      "traitor_selector": {
+        "kind": "left_of_revealer"
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            43
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            43
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_41",
+      "number": 41,
+      "title_en": "Invisible Traitor",
+      "traitor_selector": {
+        "kind": "revealer"
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            44
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            44
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_42",
+      "number": 42,
+      "title_en": "Comes the Hero",
+      "traitor_selector": {
+        "kind": "trait_extreme",
+        "trait": "might",
+        "direction": "max",
+        "exclude_revealer": false
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            45
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            45
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_43",
+      "number": 43,
+      "title_en": "The Star-Sickness",
+      "traitor_selector": {
+        "kind": "hidden_token_deal",
+        "tokens_per_player": 2,
+        "pool_size_multiplier": 2,
+        "traitor_token": 1,
+        "permanent_conversion_on_receive": true,
+        "reveal_token_voluntarily": false
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            46,
+            47
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            46
+          ]
+        }
+      },
+      "initial_document_policy": "shared_survivor",
+      "initial_turn_anchor": "left_of_revealer",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual",
+      "notes_zh": "每人暗持两枚数字标记，收到1号者永久转变；不能因转交1号而恢复好人，也不能自愿公开该标记。全员读好人章节两页。"
+    },
+    {
+      "id": "haunt_44",
+      "number": 44,
+      "title_en": "Death Doth Find Us All",
+      "traitor_selector": {
+        "kind": "age_extreme",
+        "direction": "min",
+        "exclude_revealer": true
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            48
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            47
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_45",
+      "number": 45,
+      "title_en": "Tick, Tick, Tick",
+      "traitor_selector": {
+        "kind": "trait_extreme",
+        "trait": "knowledge",
+        "direction": "max",
+        "exclude_revealer": true
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            49
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            48
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_46",
+      "number": 46,
+      "title_en": "The Feast",
+      "traitor_selector": {
+        "kind": "character_or_fallback",
+        "character_id": "madame_zostra",
+        "fallback": {
+          "kind": "trait_extreme",
+          "trait": "speed",
+          "direction": "min",
+          "exclude_revealer": false
+        }
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            50
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            49
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_47",
+      "number": 47,
+      "title_en": "Worm Ouroboros",
+      "traitor_selector": {
+        "kind": "revealer"
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            51
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            50
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_48",
+      "number": 48,
+      "title_en": "Stacked Like Cordwood",
+      "traitor_selector": {
+        "kind": "left_of_revealer"
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            52
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            51
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_49",
+      "number": 49,
+      "title_en": "You Wear It Well",
+      "traitor_selector": {
+        "kind": "character_or_fallback",
+        "character_id": "heather_granville",
+        "fallback": {
+          "kind": "trait_extreme",
+          "trait": "knowledge",
+          "direction": "max",
+          "exclude_revealer": false
+        }
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            53
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            52
+          ]
+        }
+      },
+      "initial_document_policy": "by_faction",
+      "initial_turn_anchor": "left_of_traitor",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    },
+    {
+      "id": "haunt_50",
+      "number": 50,
+      "title_en": "Treasure Hunt",
+      "traitor_selector": {
+        "kind": "none"
+      },
+      "source_refs": [
+        "official_traitor_tome",
+        "official_survival"
+      ],
+      "documents": {
+        "survivor": {
+          "path": "rules/好人规则书.pdf",
+          "pdf_pages": [
+            54,
+            55
+          ]
+        },
+        "traitor": {
+          "path": "rules/奸徒规则书.pdf",
+          "pdf_pages": [
+            53
+          ]
+        }
+      },
+      "initial_document_policy": "shared_survivor",
+      "initial_turn_anchor": "group_confirm_left_of_revealer_default",
+      "monster_setup_mode": "manual_from_current_chapter",
+      "entity_control_policy": "explicit_controller_ids_with_haunt_overrides",
+      "effect_resolution": "manual"
+    }
+  ],
+  "page_numbering": "1-based physical PDF pages; not printed page numbers",
+  "tie_break_zh": "先剔除被规则排除的揭示者；属性并列时，揭示者若在候选中则优先，否则从揭示者左侧沿固定座次环选首位候选。",
+  "limitations_zh": [
+    "这是剧本选择、身份选择与章节定位数据；不是50个剧本的自动行动或胜负引擎。",
+    "怪物种类、数量、数值及特殊行动从当前章节按规则建立；不能只从“有奸徒”推断怪物存在。"
+  ]
+}

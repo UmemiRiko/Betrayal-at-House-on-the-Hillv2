@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 11,
+  "side": "traitor",
+  "title_en": "Let Them In",
+  "title_zh": "让他们进来",
+  "source_path": "rules/奸徒规则书.pdf",
+  "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
+  "source_content_sha256": "ff3bbb307346ebd4ae0f2e6e5ddc2ed398c039e1e35d3d899364f6010d7ae7ae",
+  "pdf_pages": [
+    14
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:27:41.806462+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "The others called your new friend mad. You thought so too, at fi rst. But his slurred words and garbled instructions have suddenly fallen into place, and you understand. The mist! The mist you’ve seen outside the windows. Things live there—you know that now. And they want in. A thrill of anticipation rushes through you as you wonder what they’ll do once inside. The madman yells, “At last! Throw wide the windows!” You obey.",
+      "pdf_page": 14,
+      "zh": "其他人都说你的新朋友疯了。一开始你也是这么想的。但他含糊不清的话语和混乱的指示突然就明白了，你就明白了。雾气！你在窗外看到的雾气。万物都生活在那里——你现在知道了。他们想要进去。当你想知道他们进去后会做什么时，你会感到一阵兴奋。疯子喊道：“终于！把窗户打开！”你服从。"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 14,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Your explorer is still in the game but has turned traitor.",
+      "pdf_page": 14,
+      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You lose any bonuses from the Madman card. Set the card aside. Put a small yellow monster token (representing the Madman) in the room with you.",
+      "pdf_page": 14,
+      "zh": "您丢失了 疯汉 卡中的所有 加成。将卡放在一边。在房间里放一个小黄色怪物标记（代表疯汉）。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Put a small purple monster token face down in the Entrance Hall and in each room with an outside-facing window. These tokens represent Specters outside the house, waiting for you and the Madman to let them in. If a room is set up so that the window is false (faces another wall), do not place a Specter token there.",
+      "pdf_page": 14,
+      "zh": "将一个小紫色怪物标记面朝下放入入口大厅以及每个有朝外窗户的房间中。这些标记代表房子外面的幽灵，等待着你和疯汉让他们进来。如果房间的窗户是假的（面向另一面墙），不要在那里放置幽灵标记。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Heroes",
+      "pdf_page": 14,
+      "zh": "对英雄的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If they succeed with an exorcism, they’ll banish the Specters.",
+      "pdf_page": 14,
+      "zh": "如果他们驱魔成功，他们就会驱逐幽灵。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 14,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . all the heroes are dead.",
+      "pdf_page": 14,
+      "zh": "。 。 。所有的英雄都死了。"
+    },
+    {
+      "kind": "heading",
+      "source": "How To Let the Specters In",
+      "pdf_page": 14,
+      "zh": "如何让幽灵进来"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You must open windows and the front door (in the Entrance Hall) to let the Specters in. Both you and the Madman can do this. Opening a window or the front door counts as 1 space of movement.",
+      "pdf_page": 14,
+      "zh": "你必须打开窗户和前门（在入口大厅）才能让幽灵进来。你和疯汉都可以做到这一点。打开窗户或前门算作 1 个移动空间。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Once the front door or a window has been opened, turn over the face-down Specter token in that room. Specters can move and attack the same turn they are turned face up.",
+      "pdf_page": 14,
+      "zh": "打开前门或窗户后，将房间内面朝下的幽灵标记翻过来。幽灵可以在面朝上的同一回合移动和攻击。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If a room with an outside-facing window is discovered later, put a face-down Specter token in it. If a window becomes false (blocked by another room) before its Specter is released, remove that face-down Specter.",
+      "pdf_page": 14,
+      "zh": "如果稍后发现有朝外窗户的房间，请将面朝下的幽灵标记放入其中。如果在其幽灵被释放之前，窗户变成假的（被另一个房间挡住），则移除该面朝下的幽灵。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Face-down Specters do not affect heroes moving through their rooms, and they are not affected by the Bell or Spirit Board.",
+      "pdf_page": 14,
+      "zh": "面朝下的幽灵不会影响英雄在其房间内移动，也不会受到铃铛或通灵板的影响。"
+    },
+    {
+      "kind": "heading",
+      "source": "Specters",
+      "pdf_page": 14,
+      "zh": "幽灵"
+    },
+    {
+      "kind": "stats",
+      "source": "Speed 4 Sanity 6",
+      "pdf_page": 14,
+      "zh": "速度 4 理智 6"
+    },
+    {
+      "kind": "heading",
+      "source": "The Madman",
+      "pdf_page": 14,
+      "zh": "疯汉"
+    },
+    {
+      "kind": "stats",
+      "source": "Speed 7 Might 7 Sanity 7",
+      "pdf_page": 14,
+      "zh": "速度 7 力量 7 理智 7"
+    },
+    {
+      "kind": "heading",
+      "source": "The Madman Must Do This . . .",
+      "pdf_page": 14,
+      "zh": "疯汉 必须这样做。 。 。"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . on the monster turn. The Madman moves by the shortest route possible to the closest face-down Specter token and then opens the window in that room (or the front door). Once all the face-down Specters have been turned over, the Madman continues exploring the house, looking for rooms with outside-facing windows.",
+      "pdf_page": 14,
+      "zh": "。 。 。在怪物回合。 疯汉以尽可能短的路线移动到最近的面朝下的幽灵标记，然后打开该房间的窗户（或前门）。一旦所有面朝下的幽灵都被翻过来，疯汉就会继续探索房子，寻找有朝外窗户的房间。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The Madman can discover new rooms, but he still ignores all room features and does not stop and draw cards when he enters an unexplored room with a symbol. These rooms count as having been explored for other explorers.",
+      "pdf_page": 14,
+      "zh": "疯汉可以发现新的房间，但他仍然会忽略所有房间功能，并且在进入带有符号的未探索房间时不会停下来抽牌。这些房间被视为已探索过其他探索者。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Once all the room tiles listed above are in the house and all available Specters have been activated, the Madman can attack.",
+      "pdf_page": 14,
+      "zh": "一旦上面列出的所有房间瓷砖都在房子里并且所有可用的幽灵都被激活，疯汉就可以攻击。"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Attack Rules",
+      "pdf_page": 14,
+      "zh": "特殊攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Specters can attack and be attacked only with Sanity attacks.",
+      "pdf_page": 14,
+      "zh": "幽灵只能通过理智攻击来攻击和被攻击。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If a hero carrying the Ring makes a Sanity attack against a Specter and defeats it, the Specter is banished.",
+      "pdf_page": 14,
+      "zh": "如果携带“戒指”的“英雄”对幽灵进行“理智”攻击并击败它，幽灵就会被驱逐。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The Madman can’t attack heroes before all the Specters are inside the house, but he can defend himself if attacked.",
+      "pdf_page": 14,
+      "zh": "在所有幽灵都进入房子之前，疯汉无法攻击英雄，但如果受到攻击，他可以自卫。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 14,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "It isn’t until later, when you’re washing the blood off your hands and rubbing the screams out of your ears, that you realize what it was, exactly, the things in the mist wanted.",
+      "pdf_page": 14,
+      "zh": "直到后来，当你洗去手上的血迹，擦去耳中的尖叫声时，你才意识到那到底是什么，雾中的东西到底想要什么。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Good thing you let them in.",
+      "pdf_page": 14,
+      "zh": "还好你让他们进来了。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

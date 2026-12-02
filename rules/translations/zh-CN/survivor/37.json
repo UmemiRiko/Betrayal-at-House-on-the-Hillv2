@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 37,
+  "side": "survivor",
+  "title_en": "Checkmate",
+  "title_zh": "将死",
+  "source_path": "rules/好人规则书.pdf",
+  "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
+  "source_content_sha256": "5005ff15b91206d03eaedff6d0d2aa41655a46161eb5cf5671dbc9a2563e12cf",
+  "pdf_pages": [
+    40
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:30:46.846558+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "You’ve fi nally fi gured out what the cramped handwriting in that old journal stated: “I, Ebenezer Slocum, have found the means to force Death itself to appear before me. I have prepared to challenge Death, and I will defeat it! Through study, I have enhanced my mind to its keenest. Oh, Death will not be proud this night!” Looking around, you notice a body slumped at a chessboard. As you touch the body, it crumbles to dust. Seems Ebenezer wasn’t quite as prepared as he thought. Across the table, you see a dark, shadowy fi gure appear. The fi gure beckons toward one of you and points to the table. An ebony and ivory chess set sits between the two of you. You hope you’re better than Ebenezer was.",
+      "pdf_page": 40,
+      "zh": "你终于明白了那本旧日记中潦草的字迹是怎么写的：“我，埃比尼泽·斯洛库姆，已经找到了迫使死亡本身出现在我面前的方法。我已经准备好挑战死亡，我会打败它！通过学习，我已经将我的头脑增强到了最敏锐的程度。噢，死亡今晚不会骄傲！”环顾四周，你发现一个人倒在棋盘上。当你触摸身体时，它就会碎成灰尘。埃比尼泽似乎并没有他想象的那么准备好。桌子对面，你看到一个黑暗的影子出现。这个人影向你们中的一个人招手，并指着桌子。一套乌木和象牙国际象棋放在你们两人之间。你希望自己比埃比尼泽更好。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Bad Guys",
+      "pdf_page": 40,
+      "zh": "对敌方的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Death has challenged you to a chess game. If there is no one in the room to play against Death at the beginning of the monster turn, the heroes forfeit the chess game and lose.",
+      "pdf_page": 40,
+      "zh": "死亡向你挑战了一场国际象棋比赛。如果在怪物回合开始时房间里没有人与死神对弈，则英雄放弃棋局并输掉比赛。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 40,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . you checkmate Death by getting a higher result than it does on a Knowledge roll. Once during each of Death’s turns, one of the heroes can attempt this roll while in the same room.",
+      "pdf_page": 40,
+      "zh": "。 。 。你可以通过获得比知识检定更高的结果来将死。在死亡的每个回合中，其中一个英雄可以在同一个房间内尝试进行此掷骰。"
+    },
+    {
+      "kind": "heading",
+      "source": "How to Beat Death",
+      "pdf_page": 40,
+      "zh": "如何战胜死亡"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Some items in the house can help you get a higher result on a Knowledge roll than Death can. Heroes can pick up Holy Seal tokens. If you pick up a Holy Seal, you can attempt a Sanity roll of 4+ to break it. You can break only one Holy Seal during your turn. Each time a hero breaks a Holy Seal, Death rolls 1 fewer dice on its subsequent Knowledge rolls. If there are only three or four players, it rolls 2 fewer dice instead. The Book contains chess strategies. If the hero who is playing chess against Death is carrying it, he or she can add 1 die (to a maximum of 8 dice) to the Knowledge rolls.",
+      "pdf_page": 40,
+      "zh": "房子里的一些物品可以帮助你在知识检定上获得比死亡更高的结果。 英雄可以拾取圣印标记。如果你拿起圣印，你可以尝试 4+ 的理智检定来打破它。在你的回合中你只能打破一个圣印。每次英雄打破神圣封印，死亡在随后的知识掷骰子上就会少掷1个骰子。如果只有三到四名玩家，则会少掷 2 个骰子。 书包含国际象棋策略。如果与死神下棋的英雄携带着它，他或她可以在知识骰子上添加1个骰子（最多8个骰子）。"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Attack Rules",
+      "pdf_page": 40,
+      "zh": "特殊攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Death can’t attack or be affected in any way other than by being beaten at chess. Death does not slow hero movement.",
+      "pdf_page": 40,
+      "zh": "除了在国际象棋中被击败之外，死亡不能以任何方式攻击或受到影响。死亡不会减缓英雄的运动。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 40,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "“Checkmate.” Death stares fi xedly at its King, then starts crumbling into dust. Death smiles, and you feel your hair turn white. “Until next time,” Death responds.",
+      "pdf_page": 40,
+      "zh": "“将死。”死亡盯着它的王，然后开始碎成尘埃。死亡微笑，你感觉头发变白了。 “下次见。”死神回答道。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

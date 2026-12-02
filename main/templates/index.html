@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#161b1a">
+  <title>山屋惊魂 · 共享桌面</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+  <script type="module" src="{{ url_for('static', filename='js/ui.js') }}"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">⌂</span><div><h1>山屋惊魂</h1><span class="subtitle">BETRAYAL AT HOUSE ON THE HILL · 第二版基础游戏</span></div></div>
+    <div class="header-status">
+      <button id="toggle-left" class="quiet layout-toggle" aria-pressed="false" title="折叠或展开左侧玩家栏">⟨ 左栏</button>
+      <button id="toggle-right" class="quiet layout-toggle" aria-pressed="false" title="折叠或展开右侧详情栏">右栏 ⟩</button>
+      <a href="{{ url_for('game_guide') }}" target="_blank" rel="noopener">游戏须知 ↗</a><span id="phase" class="badge">大厅</span><span id="sync" role="status">连接中…</span><button id="reconnect" class="quiet">重新连接</button>
+    </div>
+  </header>
+  <div id="notice" class="notice" hidden></div>
+  <div id="toast" role="status" hidden></div>
+  <main>
+    <section id="lobby" class="lobby">
+      <div class="intro"><span class="eyebrow">THE HOUSE IS WAITING</span><h2>门已打开。<br>谁先走进去？</h2><p>3–8 人共享同一座山屋。选择探索者，推开未知的门。<br>卡牌与剧本效果由你们阅读并结算。</p></div>
+      <div class="lobby-controls panel">
+        <h3 id="join-title">坐到桌边</h3>
+        <form id="join-form"><label>你的昵称<input id="nickname" name="nickname" maxlength="20" required placeholder="朋友们怎么称呼你"></label><button type="submit" class="primary">加入这局游戏</button></form>
+        <div id="my-seat" hidden></div>
+        <details id="recovery"><summary>换设备，恢复原座位</summary><form id="recover-form"><label>原座位<select id="restore-player" required></select></label><label>座位恢复码<input id="restore-code" required autocomplete="off" placeholder="加入时保存的恢复码"></label><button type="submit">恢复座位</button></form></details>
+        <div id="lobby-players"></div>
+        <label id="expanded-setting" class="check-label room-setting" hidden><input id="expanded-players" type="checkbox"> 允许 7–8 人（同一角色面板的正反面可同时选用）</label>
+        <button id="start" class="primary" hidden>开始探索 · 随机固定座次</button>
+        <p class="hint">同色角色为同一面板的两面；6 人及以下时两面互斥，超过 6 人后可各选一面。恢复码可找主机从本地座位工具协助重置。</p>
+      </div>
+      <section class="character-section"><h3>选择你的探索者 <span class="muted">十二个人，六种命运</span></h3><div id="character-grid"></div></section>
+    </section>
+    <section id="rejoin" class="lobby" hidden>
+      <div class="intro"><span class="eyebrow">THE HOUSE IS ALREADY OPEN</span><h2>这局已经开始。<br>找回你的座位。</h2><p>为保护每个人的隐藏身份，已开始的对局不会直接把人送进桌面。<br>请输入加入时保存的恢复码，接回原来的人物与视野。</p></div>
+      <div class="lobby-controls panel">
+        <h3>回到你的座位</h3>
+        <form id="rejoin-form">
+          <label>原座位<select id="rejoin-player" required></select></label>
+          <label>座位恢复码<input id="rejoin-code" required autocomplete="off" placeholder="加入时保存的恢复码"></label>
+          <button type="submit" class="primary">用恢复码进入我的角色</button>
+        </form>
+        <button id="watch-table">先以旁观者身份查看公共桌面</button>
+        <p class="hint">恢复码只在本机浏览器保存，不会显示给其他玩家。丢失时请让主机用本地座位工具重置。</p>
+        <p id="rejoin-error" class="form-error" hidden></p>
+      </div>
+    </section>
+    <section id="table" class="table" hidden>
+      <section id="my-identity" class="identity-banner" role="status" aria-live="polite" aria-label="我的作祟身份，仅本人可见" hidden></section>
+      <div class="left-column">
+        <aside class="players-panel panel">
+          <div id="turn-counter" class="turn-counter" aria-live="polite"></div>
+          <div id="omen-counter" class="omen-counter"></div>
+          <div class="section-title"><h3>桌边的人</h3><span title="座号顺时针递增；左邻 +1，右邻 −1；回合向左推进">顺时针 · 左邻 +1 ↻</span></div>
+          <div id="players"></div>
+          <div id="seat-ring" class="seat-ring" aria-label="圆桌座次示意"></div>
+          <div id="haunt-panel"></div>
+        </aside>
+      </div>
+      <section class="map-panel">
+        <nav class="map-toolbar"><div class="floors" aria-label="楼层"><button data-floor="upper">楼上</button><button data-floor="ground" class="active">一层</button><button data-floor="basement">地下室</button></div><div class="map-tools"><button id="zoom-out" aria-label="缩小">−</button><button id="center-map">居中</button><button id="zoom-in" aria-label="放大">＋</button></div></nav>
+        <div class="map-caption"><span id="map-floor">一层</span><span id="map-count"></span></div>
+        <div id="deck-board" class="deck-board" aria-live="polite"></div>
+        <div id="map-wrap">
+          <svg id="board" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="山屋地图"></svg>
+          <div id="map-empty" hidden>这一层还没有房间</div>
+          <div id="placement-overlay" class="placement-overlay" hidden></div>
+        </div>
+        <div id="mode-bar" class="mode-bar"><span id="mode-text">选择房间查看详情，或选择棋子后移动</span><button id="cancel-mode" hidden>取消选择</button></div>
+        <section class="activity panel">
+          <div class="section-title"><h3>桌面记录</h3><span id="version"></span></div>
+          <div id="dice-history" class="dice-history"></div>
+          <ol id="log"></ol>
+        </section>
+      </section>
+      <div class="right-column">
+        <aside class="details-panel panel"><button id="detail-collapse" class="quiet detail-collapse" title="折叠右侧详情栏">收起右栏 ⟩</button><div id="detail"><span class="eyebrow">HOUSE NOTES</span><h2>探索山屋</h2><p class="muted">点击房间查看门窗、发现牌、地面物品与特殊规则。点击空门开始探索。</p><p class="hint">移动距离、路径、检定结果与复杂效果由玩家按规则结算。</p></div></aside>
+        <section id="action-panel" class="action-panel panel" aria-label="行动">
+          <div class="section-title"><h3>行动</h3><span id="action-hint">选中对象后使用</span></div>
+          <div class="action-grid">
+            <button data-action="draw-item">抽物品</button>
+            <button data-action="draw-omen">抽预兆</button>
+            <button data-action="draw-event">抽事件</button>
+            <button data-action="move">移动</button>
+            <button data-action="dice">掷骰</button>
+            <button data-action="haunt-check" class="danger">作祟检定</button>
+            <button data-action="retrieve">定向检索</button>
+            <button data-action="card-effect">卡牌效果</button>
+            <button data-action="cards">卡牌与持续效果 <span id="pending-count" class="badge" aria-hidden="true">0</span></button>
+            <button data-action="next-turn">结束回合</button>
+            <button data-action="tools">桌面工具</button>
+          </div>
+          <p class="hint">任何玩家在任何时候都可以移动、抽牌和交易，抽到的牌由自己处理；掷骰、属性调整和伤害也可在回合外进行。结束回合仍由当前角色操作。</p>
+        </section>
+      </div>
+    </section>
+  </main>
+  <div id="event-popup" class="event-popup" role="dialog" aria-label="抽到事件牌" hidden></div>
+  <dialog id="modal"><div class="modal-header"><h2 id="modal-title"></h2><button id="modal-close" aria-label="关闭">×</button></div><div id="modal-body"></div></dialog>
+  <footer class="page-footer">
+    <span>一座山屋 · 一个共享桌面</span><a href="{{ url_for('game_guide') }}" target="_blank" rel="noopener">游戏须知 ↗</a><a href="/api/rules/common" target="_blank" rel="noopener">阅读基础通则 ↗</a>
+    <button id="recovery-info" class="quiet">我的恢复码</button>
+    <button id="save-confirm" hidden>房主确认存档</button>
+    <button id="close-room" class="danger" hidden>退出房间并清除存档</button>
+    <button id="retry" hidden>重试未确认的操作</button>
+    <span id="save-state"></span>
+  </footer>
+  <noscript>此共享桌面需要浏览器启用 JavaScript。</noscript>
+</body>
+</html>

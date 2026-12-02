@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 45,
+  "side": "survivor",
+  "title_en": "Tick, Tick, Tick",
+  "title_zh": "勾选，勾选，勾选",
+  "source_path": "rules/好人规则书.pdf",
+  "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
+  "source_content_sha256": "25c6170407ef3ba2a4e091d7d53b39048d8915a7c5cef36862390c49c0ffde2c",
+  "pdf_pages": [
+    49
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:31:05.375986+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "At fi rst you didn’t notice the ticking. Then, in a fl eeting moment of silence, you heard it clearly: tick, tick, tick, like a macabre, mechanical heartbeat. Hearing the madman giggle, you realize that the ticking is coming from you. The traitor has planted a bomb on you!",
+      "pdf_page": 49,
+      "zh": "起初你没有注意到滴答声。然后，在短暂的沉默中，你清楚地听到了：滴答、滴答、滴答，就像令人毛骨悚然的机械心跳。听到疯子咯咯的笑声，你意识到滴答声是从你身上发出的。 奸徒已经在你身上安放了炸弹！"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 49,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Each hero takes a pentagonal item token (representing a Time Bomb).",
+      "pdf_page": 49,
+      "zh": "每个英雄都有一个五边形物品标记（代表定时炸弹）。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Bad Guys",
+      "pdf_page": 49,
+      "zh": "对敌方的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The traitor is a demolitionist who has rigged each of you with a Time Bomb. You don’t know how much time you have left. The traitor also holds a trigger capable of detonating the bombs, but only when in your room or a room adjacent to yours. (The adjacent room does not need to have a connecting door.) The bombs you are wearing are also ticking, though, so they might blow up if enough time goes by.",
+      "pdf_page": 49,
+      "zh": "奸徒是一名爆破专家，他给你们每个人都安装了定时炸弹。你不知道你还剩下多少时间。 奸徒还拥有一个能够引爆炸弹的扳机，但仅限于在您的房间或与您相​​邻的房间中时。 （相邻的房间不需要有连通门。）不过，你佩戴的炸弹也会滴答作响，所以如果时间足够长，它们可能会爆炸。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "As if that’s not bad enough, the traitor is working on the Big Bomb. You must stop the demolitionist before he or she kills you all.",
+      "pdf_page": 49,
+      "zh": "好像这还不够糟糕，奸徒正在研究大炸弹。你必须在强拆者杀死你们所有人之前阻止他或她。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 49,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . the traitor is dead and at least one hero survives.",
+      "pdf_page": 49,
+      "zh": "。 。 。 奸徒已死，至少有一个英雄幸存。"
+    },
+    {
+      "kind": "heading",
+      "source": "How to Stop the Traitor",
+      "pdf_page": 49,
+      "zh": "如何停止奸徒"
+    },
+    {
+      "kind": "paragraph",
+      "source": "At least one of you needs to have your Time Bomb defused so you can kill the traitor before the Big Bomb explodes.",
+      "pdf_page": 49,
+      "zh": "你们中至少有一个人需要拆除定时炸弹，这样才能在大炸弹爆炸之前杀死奸徒。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Once during your turn, you can attempt a Knowledge roll of 7+ to deactivate the Time Bomb strapped to you. If you have the Madman card, you need only a 5+ on this roll. (He recognizes the mad genius in the design.) If your bomb is deactivated, discard your Time Bomb token. If the result of the roll is 2 or less, you activate the bomb, and all explorers in the same room explode and are killed. All of their item and omen cards are discarded. Instead of attempting to deactivate your own bomb, you can attempt to defuse someone else’s, if you are in the same room and you have that hero’s permission. The Knowledge roll of 7+ (5+ with the Madman) still applies, as does the penalty for rolling a 2 or less. The traitor will continue to work on the Big Bomb until killed.",
+      "pdf_page": 49,
+      "zh": "一旦在你的回合中，你可以尝试 7+ 的知识检定来停用绑在你身上的定时炸弹。如果您有疯汉卡，则此卷上您只需要 5+ 即可。 （他认识到设计中的疯狂天才。）如果你的炸弹被停用，弃掉你的定时炸弹标记。如果掷骰结果为 2 或更少，则激活炸弹，同一个房间中的所有 探索者 都会爆炸并被杀死。他们的所有物品和预兆卡都被丢弃。如果你们在同一个房间并且获得了英雄的许可，您可以尝试拆除别人的炸弹，而不是尝试拆除自己的炸弹。 7+ 的 知识检定（5+ 与 疯汉）仍然适用，掷出 2 或更少的惩罚也同样适用。 奸徒将继续研究大炸弹直到被杀死。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 49,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The components of the demolitionist’s massive bomb lie scattered and inert. Without the maniacal brain of the traitor to unify them, they are merely innocuous widgets of no great importance.",
+      "pdf_page": 49,
+      "zh": "爆破者的巨型炸弹的部件散落在各处且没有活性。如果没有“奸徒”的疯狂大脑来统一它们，它们只是无害的小部件，并不重要。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

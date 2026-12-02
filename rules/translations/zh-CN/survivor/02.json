@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 2,
+  "side": "survivor",
+  "title_en": "The Séance",
+  "title_zh": "降神会",
+  "source_path": "rules/好人规则书.pdf",
+  "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
+  "source_content_sha256": "7066dbbe25d110681845616453e3635bd92c346322bf1a5ac297e124ab2b0077",
+  "pdf_pages": [
+    4
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:27:07.940001+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "Adread chill descends upon the house, and mist rises in lazy coils from the fl oor. A voice clatters through the air. “I must rest . . . put my soul to rest . . . or die . . .”",
+      "pdf_page": 4,
+      "zh": "可怕的寒意降临到房子上，薄雾从地板上懒洋洋地升起。一个声音在空中响起。 “我必须休息……让我的灵魂休息……否则就死掉……”"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 4,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Set aside a number of triangular Knowledge Roll tokens equal to the number of players. Set aside an equal number of triangular Sanity Roll tokens and a pentagonal item token (representing the Corpse).",
+      "pdf_page": 4,
+      "zh": "留出与玩家人数相等的三角形知识检定标记。留出同等数量的三角形理智检定标记和五边形物品标记（代表尸体）。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Bad Guys",
+      "pdf_page": 4,
+      "zh": "对敌方的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The traitor is trying to summon a Ghost before you do.",
+      "pdf_page": 4,
+      "zh": "奸徒正试图在你之前召唤幽灵。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 4,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . you either defeat the Ghost after the traitor takes control of it, or you bury the Ghost’s bones after you summon it.",
+      "pdf_page": 4,
+      "zh": "。 。 。你要么在奸徒控制了幽灵后击败它，要么在召唤它后埋葬幽灵的骨头。"
+    },
+    {
+      "kind": "heading",
+      "source": "How to Summon the Ghost",
+      "pdf_page": 4,
+      "zh": "如何召唤鬼魂"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You are racing against the traitor to summon the Ghost. To summon it, you must conduct a séance. Each hero can attempt a Knowledge roll or Sanity roll of 5+, but only while he or she is in the Pentagram Chamber. During your turn, you can attempt only one of these rolls. Each time one of these rolls succeeds, put a Knowledge Roll or Sanity Roll token (depending on the trait used) in the room where the haunt was revealed. When the heroes have placed a number of those tokens equal to half the number of players (round down), they’ve summoned the Ghost. If the heroes succeed with their summoning before the traitor does, they control the Ghost (follow the instructions in the next section). If the traitor completes the séance fi rst, he or she gains control of the Ghost.",
+      "pdf_page": 4,
+      "zh": "你正在与奸徒赛跑，召唤幽灵。要召唤它，你必须举行降神会。每个英雄都可以尝试5+的知识检定或理智检定，但仅限于他或她在五芒星密室内时。在你的回合中，你只能尝试其中一次掷骰。每次成功掷骰子一次，就在作祟出现的房间里放置一个知识检定或理智检定标记（取决于所使用的特质）。当英雄放置的标记数量等于玩家数量的一半（向下取整）时，他们就召唤了幽灵。如果英雄在奸徒之前成功召唤，他们就会控制幽灵（按照下一节中的说明进行操作）。如果奸徒首先完成了降神会，他或她就获得了对幽灵的控制。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Summon the Ghost First . . .",
+      "pdf_page": 4,
+      "zh": "如果你先召唤鬼魂。 。 。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Ghost’s declaration (read aloud): “Bury my bones!” Put the Ghost token in the room where the last séance roll succeeded. It stays there until you lose control of it. Set up the Turn/Damage track with a plastic clip on 1. At the end of each subsequent turn of the player who completed the séance, advance the clip to the next number on the track. You have until the start of Turn 5 to bury the Ghost’s bones. Once during each hero’s turn, if he or she is in the Attic, Bedroom, or Master Bedroom, the hero can attempt a Knowledge roll of 5+ to fi nd the bones. If you succeed, put the Corpse token on your explorer’s character card. Carry the Corpse token to the Crypt or the Graveyard. While you are in one of those rooms, you can attempt a Knowledge roll of 5+ once during your turn to fi nd the right gravestone and bury the bones. While you’re doing this, the Ghost can’t attack anyone. If you fail to bury the bones by the start of Turn 5, the traitor gains control of the Ghost, following the instructions in theTraitor’s Tome. If this happens, burying the bones is no longer enough to placate the Ghost; now you must destroy it.",
+      "pdf_page": 4,
+      "zh": "鬼魂的宣言（大声朗读）：“埋葬我的骨头！”将幽灵标记放入最后一次降神会成功的房间中。它会一直留在那里，直到你失去对它的控制。在 1 上设置带有塑料夹的回合/伤害轨道。在完成降神会的玩家的每个后续回合结束时，将剪辑推进到轨道上的下一个数字。你必须在第 5 回合开始之前埋葬幽灵的骨头。在每个英雄的回合中，如果他或她位于阁楼、卧室或主卧室，则英雄可以尝试5+的知识检定来寻找骨头。如果成功，请将尸体标记放在你的探索者的角色卡上。将尸体标记带到地穴或墓园。当你在其中一个房间时，你可以在轮到你的时候尝试一次知识检定 5+，以找到正确的墓碑并埋葬骨头。当你这样做时，幽灵无法攻击任何人。如果您未能在第 5 回合开始时埋葬骨头，则奸徒将按照叛徒之书中的说明获得幽灵的控制权。如果发生这种情况，埋葬骨头就不足以安抚鬼魂了。现在你必须摧毁它。"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Attack Rules",
+      "pdf_page": 4,
+      "zh": "特殊攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "No one can attack until after the séance has been completed. While the traitor controls the Ghost, you can make only Sanity attacks against it, and only if you possess the Ring or you are in the Pentagram Chamber. A successful Sanity attack destroys the Ghost. If the Ghost attacks a hero and is defeated, it is not harmed.",
+      "pdf_page": 4,
+      "zh": "在降神会结束之前，任何人都不能攻击。当奸徒控制幽灵时，你只能对它进行理智攻击，并且只有当你拥有戒指或你在五芒星密室时。成功的理智攻击摧毁了幽灵。如果幽灵攻击英雄并被击败，它不会受到伤害。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 4,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The mists recede, and the terrible cold clutching at your heart slowly fades. A feeling of calm and contentment rises up in its place. A soul is at peace.",
+      "pdf_page": 4,
+      "zh": "雾气渐渐散去，揪心的严寒也慢慢消退。取而代之的是一种平静和满足的感觉。一个灵魂是平静的。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

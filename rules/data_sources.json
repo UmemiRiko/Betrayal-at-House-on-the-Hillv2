@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0.0",
+  "game": "Betrayal at House on the Hill",
+  "edition": 2,
+  "scope": "base",
+  "language": "zh-CN",
+  "record_count": 9,
+  "checked_on": "2026-11-30",
+  "notes_zh": "以用户提供的官方基础规则书为规则锚点，社区数值及组件参考图补足未包含的组件事实；不收录扩展、故事性引文、原版美术或自动规则引擎。",
+  "sources": [
+    {
+      "id": "official_rulebook",
+      "kind": "official_user_supplied_pdf",
+      "path": "rules/规则书.pdf",
+      "title": "Betrayal at House on the Hill, Second Edition (F3148)",
+      "used_for": [
+        "component_counts",
+        "room_clarifications",
+        "character_age_birthday_height_weight_hobbies"
+      ],
+      "locator_zh": "PDF 第 2 页组件清单；第 4–7 页房间与卡牌通则；第 40 页（印刷页 54–55）人物附录。",
+      "sha256": "94afbab9b3fc51c7a4a0098f9d583c64aaee398b84093be58c12a5523b3af596"
+    },
+    {
+      "id": "character_tracks",
+      "kind": "community_structured_reference",
+      "url": "https://github.com/thejoshwolfe/betrayal-character-cards/blob/master/data.js",
+      "title": "betrayal-character-cards/data.js",
+      "used_for": [
+        "character_tracks",
+        "start_indices",
+        "colors",
+        "base_card_inventory"
+      ],
+      "notes_zh": "只使用十二名基础角色及基础卡牌名单。没有使用 Monster 通用模板；房间门数和健身房楼层等错误另行校正。"
+    },
+    {
+      "id": "room_summary",
+      "kind": "community_component_summary",
+      "url": "https://de.scribd.com/document/816678735/Room-Tile-Summary-Sheet",
+      "title": "Room Tile Summary Sheet",
+      "used_for": [
+        "door_edges",
+        "allowed_floors",
+        "outside_and_window_flags"
+      ],
+      "notes_zh": "仅提取 SET 标为 2nd Ed 的事实字段，并对照板块图；排除 WW 行。"
+    },
+    {
+      "id": "atlas_rooms",
+      "kind": "community_reference_image",
+      "url": "https://i0.hdslb.com/bfs/note/29fe8c23951c1f5c3138841a079763a5eaec4fa8.jpg",
+      "page_url": "https://www.bilibili.com/opus/764463243587485776",
+      "title": "基础版房间总览",
+      "used_for": [
+        "room_geometry",
+        "printed_symbols",
+        "room_mechanics"
+      ],
+      "grid": {
+        "columns": 7,
+        "rows": 7,
+        "last_row_count": 5
+      }
+    },
+    {
+      "id": "atlas_omen",
+      "kind": "community_reference_image",
+      "url": "https://i0.hdslb.com/bfs/note/dc177ac90084f6ae0cb7865aea382fb48735c14f.jpg",
+      "page_url": "https://www.bilibili.com/opus/764463243587485776",
+      "title": "预兆总览（含扩展，已筛选基础十三张）",
+      "used_for": [
+        "omen_mechanics"
+      ],
+      "grid": {
+        "columns": 7,
+        "rows": 3
+      }
+    },
+    {
+      "id": "atlas_event",
+      "kind": "community_reference_image",
+      "url": "https://i0.hdslb.com/bfs/note/286a3029bc51c9ee3eea8b3428828de73d39e02c.jpg",
+      "page_url": "https://www.bilibili.com/opus/764463243587485776",
+      "title": "事件总览（含扩展，已筛选基础四十五张）",
+      "used_for": [
+        "event_mechanics"
+      ],
+      "grid": {
+        "columns": 8,
+        "rows": 7
+      }
+    },
+    {
+      "id": "atlas_item",
+      "kind": "community_reference_image",
+      "url": "https://i0.hdslb.com/bfs/note/f77ad7365d6a5fb8bf4ec888de405aa3ce6aff83.jpg",
+      "page_url": "https://www.bilibili.com/opus/764463243587485776",
+      "title": "物品总览（含扩展，已筛选基础二十二张）",
+      "used_for": [
+        "item_mechanics"
+      ],
+      "grid": {
+        "columns": 7,
+        "rows": 5,
+        "last_row_count": 5
+      }
+    },
+    {
+      "id": "official_traitor_tome",
+      "kind": "official_user_supplied_pdf",
+      "path": "rules/奸徒规则书.pdf",
+      "title": "Traitor’s Tome, Second Edition",
+      "sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
+      "used_for": [
+        "haunt_chart",
+        "traitor_selection",
+        "chapter_page_mapping"
+      ]
+    },
+    {
+      "id": "official_survival",
+      "kind": "official_user_supplied_pdf",
+      "path": "rules/好人规则书.pdf",
+      "title": "Secrets of Survival, Second Edition",
+      "sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
+      "used_for": [
+        "haunt_chart",
+        "traitor_selection",
+        "chapter_page_mapping"
+      ]
+    }
+  ]
+}

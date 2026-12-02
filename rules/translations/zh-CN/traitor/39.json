@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 39,
+  "side": "traitor",
+  "title_en": "The Heir",
+  "title_zh": "继承人",
+  "source_path": "rules/奸徒规则书.pdf",
+  "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
+  "source_content_sha256": "ed06d17ae0d9f21d0456a188a76661893f7840d03f5452f87ae87573479a5e93",
+  "pdf_pages": [
+    42
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:30:51.416600+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "They have come at last, as you knew they would—the only possible heirs to the ancient Romanescu fortune and power. Your family currently controls the fortune, but if the true heir sits on the throne in this house while holding the Romanescu ring and spear, he or she will take it from you. That must not happen. Tonight your hidden assassins will kill the heir and keep your family in power.",
+      "pdf_page": 42,
+      "zh": "他们终于来了，正如你所知道的那样——他们是古代罗曼内斯库财富和权力的唯一可能的继承人。你的家族目前控制着财富，但如果真正的继承人坐在这所房子的王位上，同时持有罗马内斯库戒指和长矛，他或她就会从你手中夺走它。这种事绝对不能发生。今晚，你隐藏的刺客将杀死继承人并让你的家族继续掌权。"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 42,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Your explorer is still in the game but has turned traitor.",
+      "pdf_page": 42,
+      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If the Statuary Corridor is not yet in play, search through the room stack until you fi nd it and place it in the house. You should place it so that it is as hard as possible for the heroes to reach. Then shuffl e that stack.",
+      "pdf_page": 42,
+      "zh": "如果雕像走廊还不是在场，请在房间堆栈中搜索，直到找到它并将其放置在房子里。您应该将其放置在英雄 尽可能难以触及的位置。然后洗牌该堆栈。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Set up the Turn/Damage track with a plastic clip at 0. You’ll use it to keep track of time.",
+      "pdf_page": 42,
+      "zh": "使用塑料夹将转动/损坏轨迹设置为 0。您将用它来记录时间。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You have a number of Assassins hidden in the house equal to the number of players. Secretly write down the rooms they’re hiding in, with the following restrictions.",
+      "pdf_page": 42,
+      "zh": "房子里隐藏的刺客数量等于玩家数量。秘密记下他们藏身的房间，并有以下限制。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Each Assassin must be hidden in a room currently in play.",
+      "pdf_page": 42,
+      "zh": "每个刺客必须隐藏在当前在场的房间中。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You can’t put more than one Assassin in a room.",
+      "pdf_page": 42,
+      "zh": "你不能在一个房间里放置超过一名刺客。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You can’t put an Assassin in an occupied room or the Statuary Corridor.",
+      "pdf_page": 42,
+      "zh": "你不能把刺客放在有人占用的房间或雕像走廊中。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Heroes",
+      "pdf_page": 42,
+      "zh": "对英雄的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "One of them is the heir, but you don’t know which one.",
+      "pdf_page": 42,
+      "zh": "其中一位是继承人，但你不知道是哪一位。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 42,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . the heir is dead.",
+      "pdf_page": 42,
+      "zh": "。 。 。继承人死了。"
+    },
+    {
+      "kind": "heading",
+      "source": "Assassins",
+      "pdf_page": 42,
+      "zh": "刺客"
+    },
+    {
+      "kind": "heading",
+      "source": "Might 2",
+      "pdf_page": 42,
+      "zh": "力量2"
+    },
+    {
+      "kind": "heading",
+      "source": "Using Your Assassins",
+      "pdf_page": 42,
+      "zh": "使用你的刺客"
+    },
+    {
+      "kind": "paragraph",
+      "source": "When a hero moves into a room with an Assassin, you can choose to reveal the Assassin. If you do, make an attack immediately with the Assassin against the hero (even if it isn’t the monster turn). The Assassin makes a sneak attack, rolling 2 dice, and deals that much physical damage: The hero doesn’t get to defend against it.",
+      "pdf_page": 42,
+      "zh": "当英雄进入有刺客的房间时，你可以选择揭露刺客。如果这样做，请立即使用刺客对英雄进行攻击（即使不是怪物回合）。刺客发动偷袭，掷 2 个骰子，并造成如此多的 身体伤害：英雄 无法防御。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "After attacking once, an Assassin takes poison and is killed. Mark off the Assassin on your sheet of paper.",
+      "pdf_page": 42,
+      "zh": "刺客攻击一次后就会服毒而死。在你的纸上标出刺客。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Whenever a hero dies, you can ask whether he or she was the heir. The player must answer truthfully.",
+      "pdf_page": 42,
+      "zh": "每当一个英雄去世时，你可以询问他或她是否是继承人。玩家必须如实回答。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Must Do This . . .",
+      "pdf_page": 42,
+      "zh": "你必须这样做。 。 。"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . at the end of your turn. Advance the Turn/ Damage track to the next number, beginning with 1.",
+      "pdf_page": 42,
+      "zh": "。 。 。在你的回合结束时。将转弯/伤害轨道前进到下一个数字，从 1 开始。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "At the end of Turn 3, new Assassins equal to the original number of players enter the house. Secretly write down where they’re hiding. You can put an Assassin in any unoccupied room that doesn’t already have an Assassin.",
+      "pdf_page": 42,
+      "zh": "在第 3 回合结束时，与原始玩家人数相同的新刺客进入房屋。偷偷地写下他们藏身的地方。您可以将刺客放置在任何还没有刺客的空闲房间中。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "At the end of Turn 6, place more Assassins just as you did on Turn 3.",
+      "pdf_page": 42,
+      "zh": "在第 6 回合结束时，像在第 3 回合中那样放置更多刺客。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 42,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The heir is dead. Your family’s stolen wealth is safe. Walking past the crumpled body, you drop a paper crown beside it. As the crown reddens with the heir’s blood, you quietly shut the door.",
+      "pdf_page": 42,
+      "zh": "继承人死了。你家人被盗的财富是安全的。走过那具皱巴巴的尸体时，你在它旁边扔下了一个纸王冠。当王冠被继承人的鲜血染红时，你悄悄地关上了门。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

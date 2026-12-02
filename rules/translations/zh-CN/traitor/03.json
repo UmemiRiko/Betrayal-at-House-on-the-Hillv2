@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 3,
+  "side": "traitor",
+  "title_en": "Frog-Leg Stew",
+  "title_zh": "炖田鸡腿",
+  "source_path": "rules/奸徒规则书.pdf",
+  "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
+  "source_content_sha256": "b2ba6073a38a559ab4ed0d36bee26d5536d016fb816852ee4ff443d8eccd835d",
+  "pdf_pages": [
+    6
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:27:05.598516+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "From the shadows, a voice entices you. “You’ll help me, won’t you, my plump little goose? Nasty people all over my house, and they’ve stolen my darling book, too! Help me punish them, my sweetling! There’s a good little poppet!”",
+      "pdf_page": 6,
+      "zh": "从阴影中，有一个声音诱惑着你。 “你会帮助我的，不是吗，我的胖乎乎的小鹅？我家里到处都是讨厌的人，他们还偷了我亲爱的书！帮助我惩罚他们，我的宝贝！有一个好小娃娃！”"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 6,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Your explorer is still in the game but has turned traitor.",
+      "pdf_page": 6,
+      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Set aside a small red monster token to represent the Cat. Also set aside 4 small orange monster tokens (representing Frogs)",
+      "pdf_page": 6,
+      "zh": "留出一个小红色怪物标记代表猫。还留出4个小橙子怪物标记（代表青蛙）"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Put the large circular Witch token in the Entrance Hall.",
+      "pdf_page": 6,
+      "zh": "将大圆形女巫标记放入入口大厅中。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Put one pentagonal item token (representing a Root) in each of the Conservatory, the Larder, and the Kitchen, either now or when each room is discovered. (Don’t announce which undiscovered rooms will get Root tokens.) You can’t pick up Root tokens.",
+      "pdf_page": 6,
+      "zh": "现在或发现每个房间时，在每个温室、食品储藏室和厨房中放置一个五边形物品标记（代表根）。 （不要宣布哪些未发现的房间将获得Root标记。）你无法获得Root标记。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Heroes",
+      "pdf_page": 6,
+      "zh": "对英雄的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "They have the Witch’s spellbook (the Book card). You should get it from them, especially since the heroes might use it to overcome the Witch’s invulnerability.",
+      "pdf_page": 6,
+      "zh": "他们有女巫的咒语书（书卡）。你应该从他们那里得到它，特别是因为“英雄”可能会用它来克服女巫的刀枪不入。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 6,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . all the heroes are either dead or turned into Frogs.",
+      "pdf_page": 6,
+      "zh": "。 。 。所有的英雄要么死了，要么变成了青蛙。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Must Do This During Your Turn",
+      "pdf_page": 6,
+      "zh": "轮到你时必须这样做"
+    },
+    {
+      "kind": "paragraph",
+      "source": "When the fi rst explorer is turned into a Frog, put the Cat token in the room where the haunt was revealed. It moves on the next monster turn toward the nearest Frog.",
+      "pdf_page": 6,
+      "zh": "当第一个探索者变成青蛙时，将猫标记放入作祟出现的房间。它在下一个怪物转弯时向最近的青蛙移动。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If the Cat is in the same room with a Frog and defeats it with a Might attack, it eats the Frog (killing that hero). The Cat ignores Frogs that are being carried.",
+      "pdf_page": 6,
+      "zh": "如果猫与青蛙在同一个房间并通过力量攻击击败它，它会吃掉青蛙（杀死英雄）。猫忽略了被携带的青蛙。"
+    },
+    {
+      "kind": "heading",
+      "source": "The Cat",
+      "pdf_page": 6,
+      "zh": "猫"
+    },
+    {
+      "kind": "stats",
+      "source": "Speed 3 Might 3 Sanity 2",
+      "pdf_page": 6,
+      "zh": "速度 3 力量 3 理智 2"
+    },
+    {
+      "kind": "heading",
+      "source": "The Witch",
+      "pdf_page": 6,
+      "zh": "女巫"
+    },
+    {
+      "kind": "stats",
+      "source": "Speed 4 Might 3 Sanity 6",
+      "pdf_page": 6,
+      "zh": "速度 4 力量 3 理智 6"
+    },
+    {
+      "kind": "heading",
+      "source": "The Witch’s Spells",
+      "pdf_page": 6,
+      "zh": "女巫的咒语"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The Witch can cast one of these spells on each monster turn. If you manage to take the Book from the heroes, you may also cast either of the fi rst two spells on each of your turns.",
+      "pdf_page": 6,
+      "zh": "女巫可以在每怪物回合施展其中一个法术。如果你设法从英雄中取出书，你也可以在每个回合施放前两个咒语中的任何一个。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Skin of Frog: The Witch can cast this spell on any hero in the same room. The Witch and that hero both make Sanity rolls. If the Witch gets a higher result than the hero, that hero turns into a Frog; he or she drops all items. Remove the hero’s fi gure from the room and replace it with a Frog token. The hero’s Might and Knowledge are reduced to their lowest numbers above the skull symbol. A Frog can’t attack, draw cards, or discover rooms. Another explorer who isn’t a Frog can pick up and carry a Frog like an item. (Frogs can’t do anything while being carried.) Neither you nor the Witch can attack a Frog— she wants her pet to have a nice snack.",
+      "pdf_page": 6,
+      "zh": "青蛙之皮：女巫可以对同一房间内的任何英雄施展此法术。女巫和英雄都做出了明智的选择。如果女巫的成绩比英雄高，则英雄变成青蛙；他或她丢弃所有物品。将英雄的人物从房间中移走，并用青蛙标记代替。英雄的力量和知识在骷髅符号上方减少到最低值。青蛙无法攻击、抽牌或发现房间。另一位不是青蛙的探索者可以像拿起物品一样拿起并携带青蛙。 （青蛙在被携带时不能做任何事情。）你和女巫都不能攻击青蛙——她想让她的宠物吃一顿美味的零食。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Breath of Dragon: The Witch can cast this spell on any explorer within her line of sight (an uninterrupted straight line of doors) or in the same room. It infl icts 2 dice of physical damage, which cannot be resisted or reduced.",
+      "pdf_page": 6,
+      "zh": "龙息：女巫可以对她视线范围内（不间断的直线门）或同一房间内的任何探索者施展此法术。它会造成2个身体伤害骰子，无法抵抗或减少。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Wings of Raven: The Witch can cast this spell to move herself to any room in the house. (Choose a room and put the Witch token there.) She can cast this spell on you instead, if she’s in the same room.",
+      "pdf_page": 6,
+      "zh": "乌鸦之翼：女巫可以施展这个法术将自己移动到房子里的任何房间。 （选择一个房间并将女巫标记放在那里。）如果她在同一个房间里，她可以对你施放这个咒语。"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Attack Rules",
+      "pdf_page": 6,
+      "zh": "特殊攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The Witch is currently invulnerable: She can’t be attacked. She can’t attack normally, either, but she can cast one spell each turn. She cannot pick up any items.",
+      "pdf_page": 6,
+      "zh": "女巫目前是无敌的：她不能被攻击。她也无法正常攻击，但每回合可以施展一个法术。她无法拾取任何物品。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 6,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "“One little froggy, two little froggies . . . go on, my poppet, feed your bad froggy friends to the nice kitty-witty. There’s my precious gosling!”",
+      "pdf_page": 6,
+      "zh": "“一只小青蛙，两只小青蛙……继续吧，我的宝贝，把你的坏青蛙朋友喂给可爱的小猫。这是我珍贵的小鹅！”"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

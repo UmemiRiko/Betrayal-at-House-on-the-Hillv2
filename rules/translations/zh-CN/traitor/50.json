@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 50,
+  "side": "traitor",
+  "title_en": "Treasure Hunt",
+  "title_zh": "寻宝",
+  "source_path": "rules/奸徒规则书.pdf",
+  "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
+  "source_content_sha256": "25ed1766eb0ebbd61801b3bc2f7de0476eacf61241c897e3ff53816782c7c637",
+  "pdf_pages": [
+    53
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:33:30.250872+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "This haunt has no traitor—just heroes. All the heroes are competing to fi nd the hidden treasure. The rest of the rules for this haunt are in Secrets of Survival.",
+      "pdf_page": 53,
+      "zh": "这个作祟没有奸徒——只有英雄。所有的英雄都在竞相寻找隐藏的宝藏。 作祟的其余规则在好人规则书中。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

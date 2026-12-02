@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 43,
+  "side": "traitor",
+  "title_en": "The Star-Sickness",
+  "title_zh": "星空病",
+  "source_path": "rules/奸徒规则书.pdf",
+  "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
+  "source_content_sha256": "c15d5d9af334c29fceebb6005e38ecfc90e8792e7f9c8f4ffe1afdcc9f4d4e25",
+  "pdf_pages": [
+    46
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:30:59.782825+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "This haunt uses the hidden traitor rules described on page 17 of the rulebook. All players read this haunt in the Secrets of Survival booklet.",
+      "pdf_page": 46,
+      "zh": "此作祟使用规则手册第17页中描述的隐藏的奸徒规则。所有玩家都阅读好人规则书小册子中的作祟。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

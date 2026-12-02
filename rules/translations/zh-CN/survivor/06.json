@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 6,
+  "side": "survivor",
+  "title_en": "The Floating Eye",
+  "title_zh": "漂浮之眼",
+  "source_path": "rules/好人规则书.pdf",
+  "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
+  "source_content_sha256": "a77fd522698ad7fca4b8ab36869bf7e34803c2d3ee209625a43b9aa4f4cba713",
+  "pdf_pages": [
+    8
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:27:17.316087+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "You’re not certain if what you sense is a whine almost too high to hear or a thrumming almost too deep to feel. Maybe it’s both. Cool blue lights pulse once, then again. Someone screams, “The masters have come for us! The great Eyes will consume our brains!”",
+      "pdf_page": 8,
+      "zh": "你不确定你感觉到的是一种几乎高得难以听见的呜呜声，还是一种几乎太深而难以感觉到的嗡嗡声。也许两者都是。冷蓝色灯光闪烁一次，然后再次闪烁。有人尖叫道：“主人来抓我们了！巨眼会吞噬我们的大脑！”"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 8,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Set aside a number of triangular Might Roll tokens equal to the number of players.",
+      "pdf_page": 8,
+      "zh": "留出与玩家人数相等的三角形力量检定标记。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Bad Guys",
+      "pdf_page": 8,
+      "zh": "对敌方的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Aliens can use a mind-control ability to manipulate heroes. They can do this to all the heroes in a room, so stay spread out if you can.",
+      "pdf_page": 8,
+      "zh": "外星人可以使用精神控制能力来操纵英雄。他们可以对房间里的所有英雄执行此操作，所以如果可以的话，请保持分散。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 8,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . you disable the Spaceship so it can’t take off with your friends.",
+      "pdf_page": 8,
+      "zh": "。 。 。您禁用宇宙飞船，使其无法与您的朋友一起起飞。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Must Do This on Your Turn . . .",
+      "pdf_page": 8,
+      "zh": "轮到你时必须这样做。 。 。"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . if you are under an Alien’s control. The traitor will move you toward the room with the Spaceship. At the beginning of your next turn after you enter that room, you board the Spaceship and are out of the game. You cannot attack or take other actions while an Alien is controlling you.",
+      "pdf_page": 8,
+      "zh": "。 。 。如果您处于外星人的控制之下。 奸徒 会将您移向有宇宙飞船的房间。在进入该房间后的下一个回合开始时，您登上宇宙飞船并退出游戏。当外星人控制你时，你不能攻击或采取其他行动。"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Attack Rules",
+      "pdf_page": 8,
+      "zh": "特殊攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You can free a hero from an Alien’s mind control by attacking and defeating that hero (with normal combat or Sanity combat using the Ring). If you defeat that hero, he or she takes only half damage (rounded down). You take damage normally when that hero defeats you. Once freed, a hero can’t be controlled again. You can attempt a Might roll of 5+ to damage the Spaceship. Each time you succeed, put a Might Roll token next to the Spaceship token. When the Spaceship has a number of Might Roll tokens next to it equal to the number of players, the Spaceship is disabled and the heroes win. Aliens are immune to Speed attacks (such as those using the Revolver or Dynamite).",
+      "pdf_page": 8,
+      "zh": "您可以通过攻击并击败英雄（通过正常战斗或使用戒指进行理智战斗）来将英雄从外星人的精神控制中解放出来。如果你击败了那个英雄，他或她只会受到一半的伤害（向下取整）。当该英雄击败你时，你通常会受到伤害。一旦获得自由，英雄就无法再被控制。您可以尝试使用 5+ 的力量检定来损坏飞船。每次成功时，在宇宙飞船标记旁边放置一个力量检定标记。当飞船旁边的力量检定标记数量等于玩家数量时，飞船被禁用，英雄获胜。外星人对速度攻击免疫（例如使用左轮手枪或炸药的攻击）。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 8,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "With the help of your so-called friend, those alien things almost captured you. Even now, as you crouch in the bushes, you can see the eyes searching, ever searching. You can feel them calling to you. For a second, your body edges back toward the house. Then you turn and run, stumbling for the road and safety.",
+      "pdf_page": 8,
+      "zh": "在你所谓的朋友的帮助下，那些外星事物几乎俘获了你。即使是现在，当你蹲在灌木丛中时，你仍然可以看到人们的眼睛在寻找，永远在寻找。你可以感觉到他们在呼唤你。有那么一瞬间，你的身体向后退向房子。然后你转身逃跑，跌跌撞撞地寻找道路和安全。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

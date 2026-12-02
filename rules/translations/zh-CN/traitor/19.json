@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 19,
+  "side": "traitor",
+  "title_en": "A Friend for the Ages",
+  "title_zh": "千古之友",
+  "source_path": "rules/奸徒规则书.pdf",
+  "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
+  "source_content_sha256": "9cc0f895f70a4308db6c2e207ba0953aa58c401b9a73c958ceba2a4c71090c23",
+  "pdf_pages": [
+    22
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:28:25.650451+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "It has now been three centuries since you were given the portrait by a dear, dear friend. In it, you have stored your ills and infi rmities, your age and your injuries— and also your morality, for you are now supremely evil. It has been your ward against all harm, and with it, you have had many happy opportunities to harm all those around you. But it is no longer safe. You’re certain they’re after it. They want it for themselves. You must protect it . . . at any cost.",
+      "pdf_page": 22,
+      "zh": "自从一位亲爱的朋友送给你这幅肖像以来，已经过去三个世纪了。在里面，你储存了你的疾病和虚弱，你的年龄和你的伤害——还有你的道德，因为你现在是极其邪恶的。它一直是你抵御一切伤害的屏障，有了它，你就有了很多伤害周围人的快乐机会。但它不再安全了。你确信他们在追寻它。他们自己想要它。你必须保护它。 。 。不惜任何代价。"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 22,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Your explorer is still in the game but has turned traitor.",
+      "pdf_page": 22,
+      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If any of your traits are below their starting values, raise them to their starting values.",
+      "pdf_page": 22,
+      "zh": "如果您的任何特征低于其起始值，请将其提高至起始值。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Then, do the following a number of times equal to the number of heroes in the game: Determine which of your traits above its starting value is the least above that value. (A trait at its starting value counts as 0 above that value.) You may choose from among tied traits. Increase that trait by 1.",
+      "pdf_page": 22,
+      "zh": "然后，执行以下操作，次数等于游戏中英雄的数量：确定高于起始值的特征中哪一个至少高于该值。 （起始值的特征在该值之上算作 0。）您可以从绑定特征中进行选择。将该特质增加 1。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Heroes",
+      "pdf_page": 22,
+      "zh": "对英雄的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "They are trying to kill you by repainting your portrait.",
+      "pdf_page": 22,
+      "zh": "他们想通过重新画你的肖像来杀死你。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 22,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . you destroy at least three Paint tokens, or all the heroes are dead.",
+      "pdf_page": 22,
+      "zh": "。 。 。你摧毁了至少三个油漆标记，或者所有的英雄都死了。"
+    },
+    {
+      "kind": "heading",
+      "source": "Destroying Paint Tokens",
+      "pdf_page": 22,
+      "zh": "销毁油漆标记"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The heroes will place Paint tokens in the House at appropriate times. These can be picked up, dropped, traded, and stolen like regular items, but they cannot be carried by the Dog. Each explorer can carry only one Paint token at a time.",
+      "pdf_page": 22,
+      "zh": "英雄会在适当的时候将油漆标记放置在房子里。它们可以像普通物品一样拾取、掉落、交易和偷窃，但不能由狗携带。每个探索者一次只能携带一个油漆标记。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If you are carrying a Paint token on your turn, you can destroy it instead of making an attack.",
+      "pdf_page": 22,
+      "zh": "如果你的回合中携带了油漆标记，你可以摧毁它而不是进行攻击。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Can Do This . . .",
+      "pdf_page": 22,
+      "zh": "你可以做到这一点。 。 。"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . after you have fi nished moving on your turn. Since it is your house, you can search through the stack of room tiles, choose one, and put it in any legal place. Then shuffl e that stack.",
+      "pdf_page": 22,
+      "zh": "。 。 。当你完成轮到你的移动后。由于这是你的房子，你可以在一堆房间瓷砖中搜索，选择一张，然后将其放在任何合法的地方。然后洗牌该堆栈。"
+    },
+    {
+      "kind": "heading",
+      "source": "Your Portrait",
+      "pdf_page": 22,
+      "zh": "你的肖像"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You must not look upon your portrait. Whenever you enter or start your turn in the Gallery, you must attempt a Sanity roll of 4+. If you fail, you take 1 die of mental damage (this damage ignores your general immunity, as described below).",
+      "pdf_page": 22,
+      "zh": "你不可以直视你的肖像。每当您进入或开始轮到画廊时，您必须尝试理智检定 4+。如果失败，您将承受 1 个精神伤害 骰子（此伤害忽略您的一般免疫力，如下所述）。"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Attack Rules",
+      "pdf_page": 22,
+      "zh": "特殊攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You cannot be harmed by normal means. Your traits cannot be reduced by events, room features, or damage, except where the haunt rules state otherwise. You can still take damage from entering the Gallery, as described above.",
+      "pdf_page": 22,
+      "zh": "正常手段不会伤害您。你的特质不会因事件、房间功能或损坏而减少，除非作祟规则另有规定。如上所述，您仍然可能因进入画廊而受到伤害。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "When you acquire or lose an item, you increase or decrease your traits normally, as described on the card. (Exception: You take no damage if the Blood Dagger is stolen from you.)",
+      "pdf_page": 22,
+      "zh": "当你获得或失去一件物品时，你的特质通常会增加或减少，如卡片上所述。 （例外：如果鲜血匕首被盗，你不会受到任何伤害。）"
+    },
+    {
+      "kind": "paragraph",
+      "source": "An opponent can steal an item from you during physical combat. (See “Special Attacks” on page 13 of the rulebook.)",
+      "pdf_page": 22,
+      "zh": "对手可以在物理战斗中偷走你的物品。 （参见规则手册第 13 页的“特殊攻击”。）"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 22,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The last of them struggle in desperation, but you know they cannot harm you. Your portrait still protects you, as you have protected it. Eventually, they all break against your limitless vitality. You shall endure . . . forever.",
+      "pdf_page": 22,
+      "zh": "最后的他们在绝望中挣扎，但你知道他们无法伤害你。你的肖像仍然保护着你，就像你保护了它一样。最终，它们都会破坏你无限的活力。你要忍耐。 。 。永远。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

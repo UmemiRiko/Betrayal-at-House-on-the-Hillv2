@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 28,
+  "side": "traitor",
+  "title_en": "Ring of King Solomon",
+  "title_zh": "所罗门王的指环",
+  "source_path": "rules/奸徒规则书.pdf",
+  "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
+  "source_content_sha256": "851b4bafd268d5e06e9c6d793b5708a355bfa0a33938e3d435a6c5bd4ea4bcb9",
+  "pdf_pages": [
+    31
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:30:30.505919+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "When you found pentagrams under the fl oor in your bedroom as a child, you also found the source of the nightly, blood-soaked dreams of pain, screams, and sickly sweet terror. Then the voices told you how to prepare for the Arrival. At fi rst, you promised to make preparations only if the dreams would stop. Later, when you were awake and alone, night after night with only the drab comfort of your own pale imagination for company, you promised to fi nish the preparations only if the dreams returned. Now the Arrival is at hand. You’re done with dreaming. Hell has come.",
+      "pdf_page": 31,
+      "zh": "当你小时候在卧室的地板下发现五角星时，你也找到了每晚充满血腥的疼痛、尖叫和令人作呕的甜蜜恐怖的梦的根源。然后声音告诉你如何为到来做好准备。起初，你答应只有在梦停止时才会做好准备。后来，当你醒着，独自一人，一夜又一夜，只有你自己苍白的想象的单调安慰作伴时，你答应只有在梦境恢复时才会完成准备工作。现在，到来即将来临。你已经完成了梦想。地狱来了。"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 31,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Your explorer is still in the game but has turned traitor.",
+      "pdf_page": 31,
+      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Choose which room has the portal from Hell. It must be an unoccupied room with an event symbol at least 4 rooms away from the closest explorer. If there isn’t an eligible room more than 4 rooms away, choose one as far away as possible.",
+      "pdf_page": 31,
+      "zh": "选择哪个房间有地狱之门。它必须是一个未占用的房间，且其事件符号距离最近的探索者至少有 4 个房间。如果距离超过 4 个房间没有符合条件的房间，请尽可能选择距离较远的一间。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Put the large circular Demon Lord token in the chosen room. In the same room, place a number of small yellow monster tokens (representing Demons) numbered from 1 up to the number of heroes when the haunt was revealed (maximum 4).",
+      "pdf_page": 31,
+      "zh": "将圆形大魔王标记放入所选房间。在同一个房间里，放置一些小黄色怪物标记（代表恶魔），编号从1到作祟显露时的英雄（最多4个）。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Heroes",
+      "pdf_page": 31,
+      "zh": "对英雄的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "They’re trying to kill the Demons.",
+      "pdf_page": 31,
+      "zh": "他们正试图杀死恶魔。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 31,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . all the heroes are dead.",
+      "pdf_page": 31,
+      "zh": "。 。 。所有的英雄都死了。"
+    },
+    {
+      "kind": "heading",
+      "source": "Each Demon Must Do This. . .",
+      "pdf_page": 31,
+      "zh": "每个恶魔都必须这样做。 。 。"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . on the monster turn. Demons hate all living creatures. Each Demon must always move full speed toward the closest hero it can attack, using the best route possible. It makes an attack during its turn, if it can. If several heroes are the same distance away, you decide which one the Demon moves toward and attacks.",
+      "pdf_page": 31,
+      "zh": "。 。 。在怪物回合。恶魔憎恨一切生物。每个恶魔必须始终全速朝它可以攻击的最近的英雄移动，使用尽可能最好的路线。如果可以的话，它会在自己的回合中进行攻击。如果几个英雄的距离相同，你就可以决定恶魔向哪一个移动并攻击。"
+    },
+    {
+      "kind": "heading",
+      "source": "Demons",
+      "pdf_page": 31,
+      "zh": "恶魔"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Demon 1",
+      "pdf_page": 31,
+      "zh": "恶魔1"
+    },
+    {
+      "kind": "stats",
+      "source": "Speed 3 Might 5 Sanity 5",
+      "pdf_page": 31,
+      "zh": "速度 3 力量 5 理智 5"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Demon 2",
+      "pdf_page": 31,
+      "zh": "恶魔2"
+    },
+    {
+      "kind": "stats",
+      "source": "Speed 4 Might 4 Sanity 4",
+      "pdf_page": 31,
+      "zh": "速度 4 力量 4 理智 4"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Demon 3",
+      "pdf_page": 31,
+      "zh": "恶魔3"
+    },
+    {
+      "kind": "stats",
+      "source": "Speed 5 Might 3 Sanity 3",
+      "pdf_page": 31,
+      "zh": "速度 5 力量 3 理智 3"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Demon 4",
+      "pdf_page": 31,
+      "zh": "恶魔4"
+    },
+    {
+      "kind": "stats",
+      "source": "Speed 6 Might 2 Sanity 2",
+      "pdf_page": 31,
+      "zh": "速度 6 力量 2 理智 2"
+    },
+    {
+      "kind": "heading",
+      "source": "Demon Lord",
+      "pdf_page": 31,
+      "zh": "魔王"
+    },
+    {
+      "kind": "stats",
+      "source": "Speed 2 Might 7 Sanity 7",
+      "pdf_page": 31,
+      "zh": "速度 2 力量 7 理智 7"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Attack Rules",
+      "pdf_page": 31,
+      "zh": "特殊攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "A Demon can steal the Ring from the explorer carrying it instead of infl icting damage. (See “Special Attacks” on page 13 of the rulebook.) A Demon carrying the Ring can’t use it, trade it to another Demon, or drop it, but an explorer who defeats that Demon in physical combat by 2 or more can steal the Ring back.",
+      "pdf_page": 31,
+      "zh": "恶魔可以从携带的探索者处偷走戒指，而不是造成伤害。 （参见规则手册第13页的“特殊攻击”。）携带戒指的恶魔不能使用它，将其交易给另一个恶魔，也不能丢弃它，但是在物理战斗中以2或更多击败该恶魔的探索者可以偷回戒指。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Speed attacks (such as those using the Revolver or Dynamite) can’t be used against the Demon Lord.",
+      "pdf_page": 31,
+      "zh": "速度攻击（例如使用左轮手枪或炸药的攻击）无法对抗魔王。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 31,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The Hellgate is open. You scrub the blood from your eyes with the heel of your palm. The sickly sweet tang in the air is just like that in your dream. The tangled bodies of your fellow explorers form a throne of fl esh for the demon lord. The screaming has only just begun. Just as you’ve always dreamed.",
+      "pdf_page": 31,
+      "zh": "地狱之门已打开。你用手掌根擦去眼睛上的血迹。空气中弥漫着令人作呕的甜味，就像你梦中的味道一样。你的同胞‘探索者’纠缠在一起的身体形成了恶魔领主的血肉王座。尖叫声才刚刚开始。正如您一直梦想的那样。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

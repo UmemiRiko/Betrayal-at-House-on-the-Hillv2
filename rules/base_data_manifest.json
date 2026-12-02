@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0.0",
+  "game": "Betrayal at House on the Hill",
+  "edition": 2,
+  "scope": "base",
+  "language": "zh-CN",
+  "created_on": "2026-11-30",
+  "sources_file": "rules/data_sources.json",
+  "catalogs": [
+    {
+      "path": "character/characters.json",
+      "records_key": "characters",
+      "record_count": 12,
+      "sha256": "ea14f14a7a3ca30fe79e6e1015aea5f688094826922d08b581550b0bea3ff503"
+    },
+    {
+      "path": "rooms/rooms.json",
+      "records_key": "rooms",
+      "record_count": 47,
+      "sha256": "5d60e066dad99c590b4267383105f42c543cce8c133ddc5f44ff942b855a9bdc"
+    },
+    {
+      "path": "rooms/tiles.json",
+      "records_key": "tiles",
+      "record_count": 45,
+      "sha256": "fbc64354ac5e9ce766ae52845f564e14b33b5531edbe31a01aef646312401911"
+    },
+    {
+      "path": "cards/items.json",
+      "records_key": "cards",
+      "record_count": 22,
+      "sha256": "9d9797ba04dce7f8980f3b0d527841defb6da54684f2dd8f01ed68c8e74f0abe"
+    },
+    {
+      "path": "cards/omens.json",
+      "records_key": "cards",
+      "record_count": 13,
+      "sha256": "6e11c3397e3be77f647099bb2ce99e23f55a22e0f048295acd400b388862b09f"
+    },
+    {
+      "path": "cards/events.json",
+      "records_key": "cards",
+      "record_count": 45,
+      "sha256": "c782833222364602ab124fd8fce2b868a13501d735b9685551dc0130835d2ba1"
+    },
+    {
+      "path": "rules/haunt_chart.json",
+      "records_key": "rows",
+      "record_count": 13,
+      "sha256": "0c45242d3a59f6b50771c68f922165f9b0e8e373026d8768d7f4c7de24a2b53e"
+    },
+    {
+      "path": "rules/haunts.json",
+      "records_key": "haunts",
+      "record_count": 50,
+      "sha256": "ecface30e9eaf80482d24d07b9cb4ef620e2f5f44db6bcaf78d03a209eed3ce6"
+    }
+  ],
+  "counts": {
+    "characters": 12,
+    "logical_rooms": 47,
+    "physical_tiles": 45,
+    "exploration_tiles": 42,
+    "starting_physical_tiles": 3,
+    "starting_logical_rooms": 5,
+    "items": 22,
+    "omens": 13,
+    "events": 45,
+    "cards_total": 80,
+    "haunt_chart_rows": 13,
+    "haunt_chart_cells": 169,
+    "haunts": 50
+  },
+  "known_source_corrections": [
+    {
+      "record_id": "balcony",
+      "field": "doors",
+      "value": [
+        "north",
+        "south"
+      ],
+      "reason_zh": "社区 data.js 写成一扇门；板块图和汇总表显示南北两门。"
+    },
+    {
+      "record_id": "game_room",
+      "field": "doors",
+      "value": [
+        "north",
+        "east",
+        "south"
+      ],
+      "reason_zh": "社区 data.js 写成四门；板块图和汇总表显示三门。"
+    },
+    {
+      "record_id": "stairs_from_basement",
+      "field": "doors",
+      "value": [
+        "north",
+        "south"
+      ],
+      "reason_zh": "社区 data.js 写成一扇门；板块图和汇总表显示南北两门。"
+    },
+    {
+      "record_id": "gymnasium",
+      "field": "allowed_floors",
+      "value": [
+        "upper",
+        "basement"
+      ],
+      "reason_zh": "社区 data.js 标为楼上/一层；其他组件资料标为楼上/地下室。"
+    },
+    {
+      "record_id": "vault",
+      "field": "discovery_draw",
+      "value": {
+        "deck": "event",
+        "count": 1
+      },
+      "reason_zh": "两个物品符号是开库奖励，不能把它们当作发现时抽牌。"
+    },
+    {
+      "record_id": "peter_akimoto",
+      "field": "birthday",
+      "value": {
+        "month": 9,
+        "day": 3
+      },
+      "reason_zh": "某社区 Gist 写为 9 月 2 日；采用官方人物附录的 9 月 3 日。"
+    },
+    {
+      "record_id": "ox_bellows",
+      "field": "age",
+      "value": 23,
+      "reason_zh": "某社区复刻文本写为 20；采用官方人物附录的 23 岁。"
+    }
+  ],
+  "limitations_zh": [
+    "中文名为本项目统一显示名，不宣称为官方译名；英文名与稳定 ID 用于对应原版。",
+    "人物属性轨道来自社区结构化资料，并未与十二张官方角色面板原件逐张复核；官方人物附录已用于校对个人资料。",
+    "卡牌与房间保存供玩家阅读和人工执行的机械效果；数据文件不会自动处理剧本对通则的覆盖。",
+    "窗户已记录所在墙边，不记录同一墙面的装饰窗框数量；朝外状态按当前布局计算，13/24号作祟的特定效果可覆盖假窗限制。",
+    "作祟表、身份规则和双方章节页码已结构化；怪物设置、特殊行动与胜负结算仍按当前章节人工执行。"
+  ]
+}

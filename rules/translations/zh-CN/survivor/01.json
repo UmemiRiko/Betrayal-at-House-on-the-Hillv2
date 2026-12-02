@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 1,
+  "side": "survivor",
+  "title_en": "The Mummy Walks",
+  "title_zh": "木乃伊行走",
+  "source_path": "rules/好人规则书.pdf",
+  "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
+  "source_content_sha256": "f2454bd3a7ca90287e1e26cbed59d184e2c87ee2ac596773c17566a2af8f1fa8",
+  "pdf_pages": [
+    3
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:26:53.055315+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "Dust billows into the room and a shadow passes over your heart. You hear one of your friends scream, a sound of delight and horror. A cold, damp voice shivers in your mind. “I lost my bride more years ago than you could possibly comprehend. My tears are dust, but my love is still as strong as the sun. Now my love is reborn to me. There is nothing you can do to keep us apart—and if you turn against me, I will rip your soul from your body and swallow it whole.”",
+      "pdf_page": 3,
+      "zh": "灰尘滚滚进入房间，阴影掠过你的心。你听到你的一个朋友尖叫，一种喜悦和恐惧的声音。冰冷潮湿的声音在你脑海中颤抖。 “我在你无法理解的几年前就失去了我的新娘。我的眼泪已成尘土，但我的爱仍然像太阳一样强烈。现在我的爱对我来说重生了。你无法做任何事情来让我们分开——如果你背叛我，我会把你的灵魂从你的身体里撕下来，然后把它整个吞掉。”"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 3,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Set aside 2 triangular Knowledge Roll tokens. The traitor loses the Girl card and any bonuses from it. Instead, he or she puts a small magenta monster token (representing the Girl) in any room on the same fl oor as the room where the haunt was revealed and at least 5 tiles away from the Mummy. If no rooms are at least 5 tiles away, he or she places the token as far away as possible on that fl oor. When an explorer enters the same room as the Girl token, that player takes the Girl card.",
+      "pdf_page": 3,
+      "zh": "留出2个三角形知识检定标记。 奸徒失去了女孩卡以及其中的任何加成。相反，他或她将一个小洋红色怪物标记（代表女孩）放在与显示作祟的房间位于同一楼层的任何房间中，并且距离木乃伊至少5格。如果没有房间距离至少 5 格，他或她会将标记放置在该楼层上尽可能远的地方。当探索者进入与女孩标记相同的房间时，该玩家拿走女孩卡。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Bad Guys",
+      "pdf_page": 3,
+      "zh": "对敌方的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The traitor is trying to get the Mummy married to the Girl.",
+      "pdf_page": 3,
+      "zh": "奸徒正试图让木乃伊与女孩结婚。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 3,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . you banish the Mummy back to the land of the dead before it marries the Girl.",
+      "pdf_page": 3,
+      "zh": "。 。 。在它与女孩结婚之前，你将木乃伊放逐回死亡之地。"
+    },
+    {
+      "kind": "heading",
+      "source": "How to Banish the Mummy",
+      "pdf_page": 3,
+      "zh": "如何驱逐木乃伊"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If the Book is not yet in play, the next hero to discover a room with an omen symbol searches through the omen stack and takes the Book card instead of drawing normally. Then shuffl e that stack. A hero must speak the Mummy’s true name from the Book to banish it. You must follow these steps, in order, to do this. Each hero can attempt only one step each turn.",
+      "pdf_page": 3,
+      "zh": "如果书还不是在场，则下一个发现带有预兆符号的房间的英雄会搜索预兆堆栈并获取书卡而不是正常抽取。然后洗牌该堆栈。 英雄必须说出书中的木乃伊的真名才能将其驱逐。您必须按顺序执行以下步骤才能执行此操作。每个英雄每回合只能尝试一步。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "1. Attempt a Knowledge roll of 6+ to discover the Mummy’s true name in one of the following rooms: the room with the Sarcophagus (studying hieroglyphics); the Research Laboratory (scanning the archaeological team’s notes); or the Library (researching the Mummy’s history).",
+      "pdf_page": 3,
+      "zh": "1.尝试6+的知识检定在以下房间之一发现木乃伊的真名：有石棺的房间（学习象形文字）； 研究实验室（扫描考古队的笔记）；或图书馆（研究木乃伊的历史）。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If you succeed, take a Knowledge Roll token.",
+      "pdf_page": 3,
+      "zh": "如果成功，请获得知识检定标记。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "2. On a turn after any hero discovers the name, if you possess the Book, you can attempt a Knowledge roll of 6+ to look up the Mummy’s name and learn the spell that will banish it. If you succeed, take a Knowledge Roll token.",
+      "pdf_page": 3,
+      "zh": "2. 在任何英雄发现名字后的回合，如果你拥有书，你可以尝试6+的知识检定来查找木乃伊的名字并学习将其驱逐的咒语。如果成功，请获得知识检定标记。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "3. Once the heroes have two of these tokens, a hero must Carry the Book to the same room as the Mummy. Any hero in the same room as both the Book and the Mummy can try to defeat the Mummy in Sanity combat to complete a spell that banishes it forever. The Mummy is immune to Speed attacks (such as those using the Revolver and Dynamite)",
+      "pdf_page": 3,
+      "zh": "3. 一旦英雄拥有其中两个标记，英雄必须将书带到与木乃伊相同的房间。与书和木乃伊位于同一房间的任何英雄都可以尝试在理智战斗中击败木乃伊，以完成将其永远驱逐的咒语。 木乃伊免疫速度攻击（例如使用左轮手枪和炸药的攻击）"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 3,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "A hot, dry wind whispers through the room as you slam the ancient tome shut. The mummy shuffl es toward you, its eyes dead holes of despair. As its hands close around your throat, their wrappings disintegrate. The creature moans as more and more of its body crumbles and blows away in the hot wind. “My bride . . . my only love . . . no . . . more . . .” As the last of the mummy disappears, the wind stops. You are alone.",
+      "pdf_page": 3,
+      "zh": "当你猛地关上这本古书时，一股炎热干燥的风在房间里低语。木乃伊拖着脚步向你走来，它的眼睛里充满了绝望。当它的手靠近你的喉咙时，它们的包裹物就会解体。随着越来越多的身体崩溃并被热风吹走，该生物发出呻吟声。 “我的新娘……我唯一的爱……不……更多……”随着最后一具木乃伊消失，风也停了。你孤身一人。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

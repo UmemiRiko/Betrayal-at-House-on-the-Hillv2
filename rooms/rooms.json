@@ -1,0 +1,2402 @@
+{
+  "schema_version": "1.0.0",
+  "game": "Betrayal at House on the Hill",
+  "edition": 2,
+  "scope": "base",
+  "language": "zh-CN",
+  "record_count": 47,
+  "geometry_convention": {
+    "north": "图中文字正向时的上方",
+    "x_positive": "east",
+    "y_positive": "south",
+    "rotation_degrees": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "notes_zh": "doors 含组合板块内部通道；external_door_edges 仅指可拼接新板块的门。window_edges 为参考图零度朝向下有窗的墙边，随板块一起旋转，不记录装饰性窗框数量。通常窗外相邻格有房间则为假窗；剧本可覆盖该判定。"
+  },
+  "rooms": [
+    {
+      "id": "abandoned_room",
+      "name_en": "Abandoned Room",
+      "name_zh": "废弃房间",
+      "tile_id": "abandoned_room",
+      "allowed_floors": [
+        "ground",
+        "basement"
+      ],
+      "doors": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "omen",
+        "count": 1
+      },
+      "printed_symbols": {
+        "omen": 1
+      },
+      "rules": [],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ],
+      "source_locator": {
+        "row": 1,
+        "column": 1
+      },
+      "window_edges": []
+    },
+    {
+      "id": "attic",
+      "name_en": "Attic",
+      "name_zh": "阁楼",
+      "tile_id": "attic",
+      "allowed_floors": [
+        "upper"
+      ],
+      "doors": [
+        "south"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "event",
+        "count": 1
+      },
+      "printed_symbols": {
+        "event": 1
+      },
+      "rules": [
+        {
+          "timing": "on_exit",
+          "summary_zh": "离开时做速度检定；失败仍可离开。",
+          "roll": {
+            "kind": "trait",
+            "trait": "speed"
+          },
+          "outcomes": [
+            {
+              "min": 3,
+              "max": null,
+              "effect_zh": "没有惩罚。"
+            },
+            {
+              "min": 0,
+              "max": 2,
+              "effect_zh": "力量下降 1 格。"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "south"
+      ],
+      "source_locator": {
+        "row": 1,
+        "column": 2
+      },
+      "window_edges": []
+    },
+    {
+      "id": "balcony",
+      "name_en": "Balcony",
+      "name_zh": "阳台",
+      "tile_id": "balcony",
+      "allowed_floors": [
+        "upper"
+      ],
+      "doors": [
+        "north",
+        "south"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": true,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "omen",
+        "count": 1
+      },
+      "printed_symbols": {
+        "omen": 1
+      },
+      "rules": [],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north",
+        "south"
+      ],
+      "source_locator": {
+        "row": 1,
+        "column": 3
+      },
+      "window_edges": []
+    },
+    {
+      "id": "ballroom",
+      "name_en": "Ballroom",
+      "name_zh": "舞厅",
+      "tile_id": "ballroom",
+      "allowed_floors": [
+        "ground"
+      ],
+      "doors": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "event",
+        "count": 1
+      },
+      "printed_symbols": {
+        "event": 1
+      },
+      "rules": [],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ],
+      "source_locator": {
+        "row": 1,
+        "column": 4
+      },
+      "window_edges": []
+    },
+    {
+      "id": "basement_landing",
+      "name_en": "Basement Landing",
+      "name_zh": "地下室平台",
+      "tile_id": "basement_landing",
+      "allowed_floors": [
+        "basement"
+      ],
+      "doors": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ],
+      "is_starting_room": true,
+      "in_exploration_deck": false,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": null,
+      "printed_symbols": {},
+      "rules": [],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ],
+      "source_locator": {
+        "row": 7,
+        "column": 2
+      },
+      "window_edges": []
+    },
+    {
+      "id": "bedroom",
+      "name_en": "Bedroom",
+      "name_zh": "卧室",
+      "tile_id": "bedroom",
+      "allowed_floors": [
+        "upper"
+      ],
+      "doors": [
+        "east",
+        "west"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": true,
+      "discovery_draw": {
+        "deck": "event",
+        "count": 1
+      },
+      "printed_symbols": {
+        "event": 1
+      },
+      "rules": [],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "east",
+        "west"
+      ],
+      "source_locator": {
+        "row": 1,
+        "column": 5
+      },
+      "window_edges": [
+        "south"
+      ],
+      "window_verification": "wall_edges_checked_against_atlas_rooms"
+    },
+    {
+      "id": "bloody_room",
+      "name_en": "Bloody Room",
+      "name_zh": "染血房间",
+      "tile_id": "bloody_room",
+      "allowed_floors": [
+        "upper",
+        "ground"
+      ],
+      "doors": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "item",
+        "count": 1
+      },
+      "printed_symbols": {
+        "item": 1
+      },
+      "rules": [],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ],
+      "source_locator": {
+        "row": 1,
+        "column": 6
+      },
+      "window_edges": []
+    },
+    {
+      "id": "catacombs",
+      "name_en": "Catacombs",
+      "name_zh": "地下墓穴",
+      "tile_id": "catacombs",
+      "allowed_floors": [
+        "basement"
+      ],
+      "doors": [
+        "north",
+        "south"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "omen",
+        "count": 1
+      },
+      "printed_symbols": {
+        "omen": 1
+      },
+      "rules": [
+        {
+          "timing": "cross_barrier",
+          "summary_zh": "每回合可尝试一次跨越房间障碍，跨越本身不消耗移动格数。",
+          "roll": {
+            "kind": "trait",
+            "trait": "sanity"
+          },
+          "outcomes": [
+            {
+              "min": 6,
+              "max": null,
+              "effect_zh": "跨到另一侧。"
+            },
+            {
+              "min": 0,
+              "max": 5,
+              "effect_zh": "停留原侧，本回合不能再移动。"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "zones": [
+        {
+          "id": "north_side",
+          "door_edges": [
+            "north"
+          ]
+        },
+        {
+          "id": "south_side",
+          "door_edges": [
+            "south"
+          ]
+        }
+      ],
+      "notes_zh": "房间两侧由障碍分隔；未到同一侧不能直接互动或近战。怪物按基础规则忽略障碍。",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north",
+        "south"
+      ],
+      "source_locator": {
+        "row": 1,
+        "column": 7
+      },
+      "window_edges": []
+    },
+    {
+      "id": "chapel",
+      "name_en": "Chapel",
+      "name_zh": "礼拜堂",
+      "tile_id": "chapel",
+      "allowed_floors": [
+        "upper",
+        "ground"
+      ],
+      "doors": [
+        "north"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": true,
+      "discovery_draw": {
+        "deck": "event",
+        "count": 1
+      },
+      "printed_symbols": {
+        "event": 1
+      },
+      "rules": [
+        {
+          "timing": "end_own_turn",
+          "summary_zh": "每位探索者每局只能在此获得一次理智上升 1 格。",
+          "trait_steps": {
+            "sanity": 1
+          },
+          "limit": "once_per_explorer_per_game"
+        }
+      ],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "initial_state": {
+        "benefited_explorer_ids": []
+      },
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north"
+      ],
+      "source_locator": {
+        "row": 2,
+        "column": 1
+      },
+      "window_edges": [
+        "south"
+      ],
+      "window_verification": "wall_edges_checked_against_atlas_rooms"
+    },
+    {
+      "id": "charred_room",
+      "name_en": "Charred Room",
+      "name_zh": "烧焦房间",
+      "tile_id": "charred_room",
+      "allowed_floors": [
+        "upper",
+        "ground"
+      ],
+      "doors": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "omen",
+        "count": 1
+      },
+      "printed_symbols": {
+        "omen": 1
+      },
+      "rules": [],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ],
+      "source_locator": {
+        "row": 2,
+        "column": 2
+      },
+      "window_edges": []
+    },
+    {
+      "id": "chasm",
+      "name_en": "Chasm",
+      "name_zh": "深渊",
+      "tile_id": "chasm",
+      "allowed_floors": [
+        "basement"
+      ],
+      "doors": [
+        "east",
+        "west"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": null,
+      "printed_symbols": {},
+      "rules": [
+        {
+          "timing": "cross_barrier",
+          "summary_zh": "每回合可尝试一次跨越房间障碍，跨越本身不消耗移动格数。",
+          "roll": {
+            "kind": "trait",
+            "trait": "speed"
+          },
+          "outcomes": [
+            {
+              "min": 3,
+              "max": null,
+              "effect_zh": "跨到另一侧。"
+            },
+            {
+              "min": 0,
+              "max": 2,
+              "effect_zh": "停留原侧，本回合不能再移动。"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "zones": [
+        {
+          "id": "east_side",
+          "door_edges": [
+            "east"
+          ]
+        },
+        {
+          "id": "west_side",
+          "door_edges": [
+            "west"
+          ]
+        }
+      ],
+      "notes_zh": "房间两侧由障碍分隔；未到同一侧不能直接互动或近战。怪物按基础规则忽略障碍。",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "east",
+        "west"
+      ],
+      "source_locator": {
+        "row": 2,
+        "column": 3
+      },
+      "window_edges": []
+    },
+    {
+      "id": "coal_chute",
+      "name_en": "Coal Chute",
+      "name_zh": "煤槽",
+      "tile_id": "coal_chute",
+      "allowed_floors": [
+        "ground"
+      ],
+      "doors": [
+        "north"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": null,
+      "printed_symbols": {},
+      "rules": [
+        {
+          "timing": "on_enter",
+          "summary_zh": "立即滑到地下室平台；进入煤槽并滑下总共消耗一格移动力，不能在煤槽结束回合。通常只能单向下滑。"
+        }
+      ],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [
+        "basement_landing"
+      ],
+      "external_door_edges": [
+        "north"
+      ],
+      "source_locator": {
+        "row": 2,
+        "column": 4
+      },
+      "window_edges": []
+    },
+    {
+      "id": "collapsed_room",
+      "name_en": "Collapsed Room",
+      "name_zh": "坍塌房间",
+      "tile_id": "collapsed_room",
+      "allowed_floors": [
+        "upper",
+        "ground"
+      ],
+      "doors": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": null,
+      "printed_symbols": {},
+      "rules": [
+        {
+          "timing": "first_discovery",
+          "summary_zh": "第一位发现此房间的探索者必须做速度检定。",
+          "roll": {
+            "kind": "trait",
+            "trait": "speed"
+          },
+          "outcomes": [
+            {
+              "min": 5,
+              "max": null,
+              "effect_zh": "不坠落。"
+            },
+            {
+              "min": 0,
+              "max": 4,
+              "effect_zh": "坠入地下室，并受到 1 枚骰子的身体伤害；第一次坠落时新增地下室房间，放置“坍塌房间下方”标记作为后续落点。"
+            }
+          ]
+        },
+        {
+          "timing": "subsequent_entry",
+          "summary_zh": "后续进入者可忽略此效果，或自愿坠入对应地下室落点并承受伤害；坠落本身不额外消耗移动格数。若地下室板块用尽，首次落点改选已有地下室房间。"
+        },
+        {
+          "timing": "monster_first_entry",
+          "summary_zh": "怪物首次进入时选择已发现地下室房间作为落点，不因此抽取新板块。"
+        }
+      ],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "initial_state": {
+        "first_discovery_resolved": false,
+        "below_room_id": null,
+        "below_zone_id": null
+      },
+      "related_room_ids": [
+        "basement_landing"
+      ],
+      "external_door_edges": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ],
+      "source_locator": {
+        "row": 2,
+        "column": 5
+      },
+      "window_edges": []
+    },
+    {
+      "id": "conservatory",
+      "name_en": "Conservatory",
+      "name_zh": "温室",
+      "tile_id": "conservatory",
+      "allowed_floors": [
+        "upper",
+        "ground"
+      ],
+      "doors": [
+        "north"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": true,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "event",
+        "count": 1
+      },
+      "printed_symbols": {
+        "event": 1
+      },
+      "rules": [],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north"
+      ],
+      "source_locator": {
+        "row": 2,
+        "column": 6
+      },
+      "window_edges": []
+    },
+    {
+      "id": "creaky_hallway",
+      "name_en": "Creaky Hallway",
+      "name_zh": "吱嘎走廊",
+      "tile_id": "creaky_hallway",
+      "allowed_floors": [
+        "upper",
+        "ground",
+        "basement"
+      ],
+      "doors": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": null,
+      "printed_symbols": {},
+      "rules": [],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ],
+      "source_locator": {
+        "row": 2,
+        "column": 7
+      },
+      "window_edges": []
+    },
+    {
+      "id": "crypt",
+      "name_en": "Crypt",
+      "name_zh": "地穴",
+      "tile_id": "crypt",
+      "allowed_floors": [
+        "basement"
+      ],
+      "doors": [
+        "north"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "event",
+        "count": 1
+      },
+      "printed_symbols": {
+        "event": 1
+      },
+      "rules": [
+        {
+          "timing": "end_own_turn",
+          "summary_zh": "受到 1 点精神伤害。",
+          "damage": {
+            "kind": "mental",
+            "points": 1
+          }
+        }
+      ],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north"
+      ],
+      "source_locator": {
+        "row": 3,
+        "column": 1
+      },
+      "window_edges": []
+    },
+    {
+      "id": "dining_room",
+      "name_en": "Dining Room",
+      "name_zh": "餐厅",
+      "tile_id": "dining_room",
+      "allowed_floors": [
+        "ground"
+      ],
+      "doors": [
+        "north",
+        "east"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": true,
+      "discovery_draw": {
+        "deck": "omen",
+        "count": 1
+      },
+      "printed_symbols": {
+        "omen": 1
+      },
+      "rules": [],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north",
+        "east"
+      ],
+      "source_locator": {
+        "row": 3,
+        "column": 2
+      },
+      "window_edges": [
+        "west"
+      ],
+      "window_verification": "wall_edges_checked_against_atlas_rooms"
+    },
+    {
+      "id": "dusty_hallway",
+      "name_en": "Dusty Hallway",
+      "name_zh": "积尘走廊",
+      "tile_id": "dusty_hallway",
+      "allowed_floors": [
+        "upper",
+        "ground",
+        "basement"
+      ],
+      "doors": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": null,
+      "printed_symbols": {},
+      "rules": [],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ],
+      "source_locator": {
+        "row": 3,
+        "column": 3
+      },
+      "window_edges": []
+    },
+    {
+      "id": "furnace_room",
+      "name_en": "Furnace Room",
+      "name_zh": "熔炉房",
+      "tile_id": "furnace_room",
+      "allowed_floors": [
+        "basement"
+      ],
+      "doors": [
+        "north",
+        "south",
+        "west"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "omen",
+        "count": 1
+      },
+      "printed_symbols": {
+        "omen": 1
+      },
+      "rules": [
+        {
+          "timing": "end_own_turn",
+          "summary_zh": "受到 1 点身体伤害。",
+          "damage": {
+            "kind": "physical",
+            "points": 1
+          }
+        }
+      ],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north",
+        "south",
+        "west"
+      ],
+      "source_locator": {
+        "row": 3,
+        "column": 4
+      },
+      "window_edges": []
+    },
+    {
+      "id": "gallery",
+      "name_en": "Gallery",
+      "name_zh": "画廊",
+      "tile_id": "gallery",
+      "allowed_floors": [
+        "upper"
+      ],
+      "doors": [
+        "north",
+        "south"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "omen",
+        "count": 1
+      },
+      "printed_symbols": {
+        "omen": 1
+      },
+      "rules": [
+        {
+          "timing": "optional_move",
+          "summary_zh": "舞厅已经发现时，可选择落到舞厅并受到 1 枚骰子的身体伤害；把该跳落作为移动选项处理。"
+        }
+      ],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [
+        "ballroom"
+      ],
+      "external_door_edges": [
+        "north",
+        "south"
+      ],
+      "source_locator": {
+        "row": 3,
+        "column": 5
+      },
+      "window_edges": []
+    },
+    {
+      "id": "game_room",
+      "name_en": "Game Room",
+      "name_zh": "游戏室",
+      "tile_id": "game_room",
+      "allowed_floors": [
+        "upper",
+        "ground",
+        "basement"
+      ],
+      "doors": [
+        "north",
+        "south",
+        "east"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "event",
+        "count": 1
+      },
+      "printed_symbols": {
+        "event": 1
+      },
+      "rules": [],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north",
+        "south",
+        "east"
+      ],
+      "source_locator": {
+        "row": 3,
+        "column": 6
+      },
+      "window_edges": []
+    },
+    {
+      "id": "gardens",
+      "name_en": "Gardens",
+      "name_zh": "花园",
+      "tile_id": "gardens",
+      "allowed_floors": [
+        "ground"
+      ],
+      "doors": [
+        "north",
+        "south"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": true,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "event",
+        "count": 1
+      },
+      "printed_symbols": {
+        "event": 1
+      },
+      "rules": [],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north",
+        "south"
+      ],
+      "source_locator": {
+        "row": 3,
+        "column": 7
+      },
+      "window_edges": []
+    },
+    {
+      "id": "graveyard",
+      "name_en": "Graveyard",
+      "name_zh": "墓园",
+      "tile_id": "graveyard",
+      "allowed_floors": [
+        "ground"
+      ],
+      "doors": [
+        "south"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": true,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "event",
+        "count": 1
+      },
+      "printed_symbols": {
+        "event": 1
+      },
+      "rules": [
+        {
+          "timing": "on_exit",
+          "summary_zh": "离开时做理智检定；失败仍可离开。",
+          "roll": {
+            "kind": "trait",
+            "trait": "sanity"
+          },
+          "outcomes": [
+            {
+              "min": 4,
+              "max": null,
+              "effect_zh": "没有惩罚。"
+            },
+            {
+              "min": 0,
+              "max": 3,
+              "effect_zh": "知识下降 1 格。"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "south"
+      ],
+      "source_locator": {
+        "row": 4,
+        "column": 1
+      },
+      "window_edges": []
+    },
+    {
+      "id": "gymnasium",
+      "name_en": "Gymnasium",
+      "name_zh": "健身房",
+      "tile_id": "gymnasium",
+      "allowed_floors": [
+        "upper",
+        "basement"
+      ],
+      "doors": [
+        "south",
+        "east"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "omen",
+        "count": 1
+      },
+      "printed_symbols": {
+        "omen": 1
+      },
+      "rules": [
+        {
+          "timing": "end_own_turn",
+          "summary_zh": "每位探索者每局只能在此获得一次速度上升 1 格。",
+          "trait_steps": {
+            "speed": 1
+          },
+          "limit": "once_per_explorer_per_game"
+        }
+      ],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "initial_state": {
+        "benefited_explorer_ids": []
+      },
+      "related_room_ids": [],
+      "external_door_edges": [
+        "south",
+        "east"
+      ],
+      "source_locator": {
+        "row": 4,
+        "column": 2
+      },
+      "window_edges": []
+    },
+    {
+      "id": "junk_room",
+      "name_en": "Junk Room",
+      "name_zh": "杂物房",
+      "tile_id": "junk_room",
+      "allowed_floors": [
+        "upper",
+        "ground",
+        "basement"
+      ],
+      "doors": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "omen",
+        "count": 1
+      },
+      "printed_symbols": {
+        "omen": 1
+      },
+      "rules": [
+        {
+          "timing": "on_exit",
+          "summary_zh": "离开时做力量检定；失败仍可离开。若速度降低导致剩余移动力不足，仍离开到相邻房间，然后停止移动。",
+          "roll": {
+            "kind": "trait",
+            "trait": "might"
+          },
+          "outcomes": [
+            {
+              "min": 3,
+              "max": null,
+              "effect_zh": "没有惩罚。"
+            },
+            {
+              "min": 0,
+              "max": 2,
+              "effect_zh": "速度下降 1 格。"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ],
+      "source_locator": {
+        "row": 4,
+        "column": 3
+      },
+      "window_edges": []
+    },
+    {
+      "id": "kitchen",
+      "name_en": "Kitchen",
+      "name_zh": "厨房",
+      "tile_id": "kitchen",
+      "allowed_floors": [
+        "ground",
+        "basement"
+      ],
+      "doors": [
+        "north",
+        "east"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "omen",
+        "count": 1
+      },
+      "printed_symbols": {
+        "omen": 1
+      },
+      "rules": [],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north",
+        "east"
+      ],
+      "source_locator": {
+        "row": 4,
+        "column": 4
+      },
+      "window_edges": []
+    },
+    {
+      "id": "larder",
+      "name_en": "Larder",
+      "name_zh": "食品储藏室",
+      "tile_id": "larder",
+      "allowed_floors": [
+        "basement"
+      ],
+      "doors": [
+        "north",
+        "south"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "item",
+        "count": 1
+      },
+      "printed_symbols": {
+        "item": 1
+      },
+      "rules": [
+        {
+          "timing": "end_own_turn",
+          "summary_zh": "每位探索者每局只能在此获得一次力量上升 1 格。",
+          "trait_steps": {
+            "might": 1
+          },
+          "limit": "once_per_explorer_per_game"
+        }
+      ],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "initial_state": {
+        "benefited_explorer_ids": []
+      },
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north",
+        "south"
+      ],
+      "source_locator": {
+        "row": 4,
+        "column": 5
+      },
+      "window_edges": []
+    },
+    {
+      "id": "library",
+      "name_en": "Library",
+      "name_zh": "图书馆",
+      "tile_id": "library",
+      "allowed_floors": [
+        "upper",
+        "ground"
+      ],
+      "doors": [
+        "south",
+        "west"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "event",
+        "count": 1
+      },
+      "printed_symbols": {
+        "event": 1
+      },
+      "rules": [
+        {
+          "timing": "end_own_turn",
+          "summary_zh": "每位探索者每局只能在此获得一次知识上升 1 格。",
+          "trait_steps": {
+            "knowledge": 1
+          },
+          "limit": "once_per_explorer_per_game"
+        }
+      ],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "initial_state": {
+        "benefited_explorer_ids": []
+      },
+      "related_room_ids": [],
+      "external_door_edges": [
+        "south",
+        "west"
+      ],
+      "source_locator": {
+        "row": 4,
+        "column": 6
+      },
+      "window_edges": []
+    },
+    {
+      "id": "master_bedroom",
+      "name_en": "Master Bedroom",
+      "name_zh": "主卧室",
+      "tile_id": "master_bedroom",
+      "allowed_floors": [
+        "upper"
+      ],
+      "doors": [
+        "north",
+        "west"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": true,
+      "discovery_draw": {
+        "deck": "omen",
+        "count": 1
+      },
+      "printed_symbols": {
+        "omen": 1
+      },
+      "rules": [],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north",
+        "west"
+      ],
+      "source_locator": {
+        "row": 4,
+        "column": 7
+      },
+      "window_edges": [
+        "south"
+      ],
+      "window_verification": "wall_edges_checked_against_atlas_rooms"
+    },
+    {
+      "id": "mystic_elevator",
+      "name_en": "Mystic Elevator",
+      "name_zh": "神秘电梯",
+      "tile_id": "mystic_elevator",
+      "allowed_floors": [
+        "upper",
+        "ground",
+        "basement"
+      ],
+      "doors": [
+        "north"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": null,
+      "printed_symbols": {},
+      "rules": [
+        {
+          "timing": "on_enter_or_end_entire_turn_without_moving",
+          "summary_zh": "每个英雄回合使用一次；进入时，或整个回合留在电梯中未移动而结束时，掷 2 枚骰子。把整个板块及板块内内容移动到目标楼层任一可连接门口。",
+          "roll": {
+            "kind": "fixed",
+            "dice_count": 2
+          },
+          "outcomes": [
+            {
+              "min": 4,
+              "max": 4,
+              "effect_zh": "任意楼层。"
+            },
+            {
+              "min": 3,
+              "max": 3,
+              "effect_zh": "楼上。"
+            },
+            {
+              "min": 2,
+              "max": 2,
+              "effect_zh": "一层。"
+            },
+            {
+              "min": 1,
+              "max": 1,
+              "effect_zh": "地下室。"
+            },
+            {
+              "min": 0,
+              "max": 0,
+              "effect_zh": "地下室；电梯内所有探索者各受 1 枚骰子的身体伤害。"
+            }
+          ]
+        },
+        {
+          "timing": "placement_failure",
+          "summary_zh": "目标楼层无合法门口，或移动会封闭楼层时，电梯留在原处；若仍在同楼层，可换到另一合法门口。"
+        },
+        {
+          "timing": "traitor_and_monster_turns",
+          "summary_zh": "奸徒和怪物可直接选楼层而不掷骰；同一整套奸徒回合和怪物回合共用一次电梯移动机会。"
+        },
+        {
+          "timing": "attached_effects",
+          "summary_zh": "坍塌房间落点、秘密通道等标记随电梯板块移动。"
+        }
+      ],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "initial_state": {
+        "last_used_turn_id": null,
+        "last_used_traitor_monster_round_id": null
+      },
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north"
+      ],
+      "source_locator": {
+        "row": 5,
+        "column": 1
+      },
+      "window_edges": []
+    },
+    {
+      "id": "operating_laboratory",
+      "name_en": "Operating Laboratory",
+      "name_zh": "手术实验室",
+      "tile_id": "operating_laboratory",
+      "allowed_floors": [
+        "upper",
+        "basement"
+      ],
+      "doors": [
+        "south",
+        "east"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "event",
+        "count": 1
+      },
+      "printed_symbols": {
+        "event": 1
+      },
+      "rules": [],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "south",
+        "east"
+      ],
+      "source_locator": {
+        "row": 5,
+        "column": 2
+      },
+      "window_edges": []
+    },
+    {
+      "id": "organ_room",
+      "name_en": "Organ Room",
+      "name_zh": "管风琴室",
+      "tile_id": "organ_room",
+      "allowed_floors": [
+        "upper",
+        "ground",
+        "basement"
+      ],
+      "doors": [
+        "south",
+        "west"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "event",
+        "count": 1
+      },
+      "printed_symbols": {
+        "event": 1
+      },
+      "rules": [],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "south",
+        "west"
+      ],
+      "source_locator": {
+        "row": 5,
+        "column": 3
+      },
+      "window_edges": []
+    },
+    {
+      "id": "patio",
+      "name_en": "Patio",
+      "name_zh": "露台",
+      "tile_id": "patio",
+      "allowed_floors": [
+        "ground"
+      ],
+      "doors": [
+        "north",
+        "south",
+        "west"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": true,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "event",
+        "count": 1
+      },
+      "printed_symbols": {
+        "event": 1
+      },
+      "rules": [],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north",
+        "south",
+        "west"
+      ],
+      "source_locator": {
+        "row": 5,
+        "column": 4
+      },
+      "window_edges": []
+    },
+    {
+      "id": "pentagram_chamber",
+      "name_en": "Pentagram Chamber",
+      "name_zh": "五芒星密室",
+      "tile_id": "pentagram_chamber",
+      "allowed_floors": [
+        "basement"
+      ],
+      "doors": [
+        "east"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "omen",
+        "count": 1
+      },
+      "printed_symbols": {
+        "omen": 1
+      },
+      "rules": [
+        {
+          "timing": "on_exit",
+          "summary_zh": "离开时做知识检定；失败仍可离开。",
+          "roll": {
+            "kind": "trait",
+            "trait": "knowledge"
+          },
+          "outcomes": [
+            {
+              "min": 4,
+              "max": null,
+              "effect_zh": "没有惩罚。"
+            },
+            {
+              "min": 0,
+              "max": 3,
+              "effect_zh": "理智下降 1 格。"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "east"
+      ],
+      "source_locator": {
+        "row": 5,
+        "column": 5
+      },
+      "window_edges": []
+    },
+    {
+      "id": "research_laboratory",
+      "name_en": "Research Laboratory",
+      "name_zh": "研究实验室",
+      "tile_id": "research_laboratory",
+      "allowed_floors": [
+        "upper",
+        "basement"
+      ],
+      "doors": [
+        "north",
+        "south"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "event",
+        "count": 1
+      },
+      "printed_symbols": {
+        "event": 1
+      },
+      "rules": [],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north",
+        "south"
+      ],
+      "source_locator": {
+        "row": 5,
+        "column": 6
+      },
+      "window_edges": []
+    },
+    {
+      "id": "servants_quarters",
+      "name_en": "Servants' Quarters",
+      "name_zh": "仆人房",
+      "tile_id": "servants_quarters",
+      "allowed_floors": [
+        "upper",
+        "basement"
+      ],
+      "doors": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "omen",
+        "count": 1
+      },
+      "printed_symbols": {
+        "omen": 1
+      },
+      "rules": [],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ],
+      "source_locator": {
+        "row": 5,
+        "column": 7
+      },
+      "window_edges": []
+    },
+    {
+      "id": "stairs_from_basement",
+      "name_en": "Stairs from Basement",
+      "name_zh": "地下室楼梯",
+      "tile_id": "stairs_from_basement",
+      "allowed_floors": [
+        "basement"
+      ],
+      "doors": [
+        "north",
+        "south"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": null,
+      "printed_symbols": {},
+      "rules": [
+        {
+          "timing": "connection",
+          "summary_zh": "发现后与一层门厅双向相连，两个房间之间按移动一格计算。"
+        }
+      ],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [
+        "foyer"
+      ],
+      "external_door_edges": [
+        "north",
+        "south"
+      ],
+      "source_locator": {
+        "row": 6,
+        "column": 1
+      },
+      "window_edges": []
+    },
+    {
+      "id": "statuary_corridor",
+      "name_en": "Statuary Corridor",
+      "name_zh": "雕像走廊",
+      "tile_id": "statuary_corridor",
+      "allowed_floors": [
+        "upper",
+        "ground",
+        "basement"
+      ],
+      "doors": [
+        "north",
+        "south"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "event",
+        "count": 1
+      },
+      "printed_symbols": {
+        "event": 1
+      },
+      "rules": [],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north",
+        "south"
+      ],
+      "source_locator": {
+        "row": 6,
+        "column": 2
+      },
+      "window_edges": []
+    },
+    {
+      "id": "storeroom",
+      "name_en": "Storeroom",
+      "name_zh": "储物室",
+      "tile_id": "storeroom",
+      "allowed_floors": [
+        "upper",
+        "basement"
+      ],
+      "doors": [
+        "north"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "item",
+        "count": 1
+      },
+      "printed_symbols": {
+        "item": 1
+      },
+      "rules": [],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north"
+      ],
+      "source_locator": {
+        "row": 6,
+        "column": 3
+      },
+      "window_edges": []
+    },
+    {
+      "id": "tower",
+      "name_en": "Tower",
+      "name_zh": "塔楼",
+      "tile_id": "tower",
+      "allowed_floors": [
+        "upper"
+      ],
+      "doors": [
+        "east",
+        "west"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": true,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "event",
+        "count": 1
+      },
+      "printed_symbols": {
+        "event": 1
+      },
+      "rules": [
+        {
+          "timing": "cross_barrier",
+          "summary_zh": "每回合可尝试一次跨越房间障碍，跨越本身不消耗移动格数。",
+          "roll": {
+            "kind": "trait",
+            "trait": "might"
+          },
+          "outcomes": [
+            {
+              "min": 3,
+              "max": null,
+              "effect_zh": "跨到另一侧。"
+            },
+            {
+              "min": 0,
+              "max": 2,
+              "effect_zh": "停留原侧，本回合不能再移动。"
+            }
+          ]
+        }
+      ],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "zones": [
+        {
+          "id": "east_side",
+          "door_edges": [
+            "east"
+          ]
+        },
+        {
+          "id": "west_side",
+          "door_edges": [
+            "west"
+          ]
+        }
+      ],
+      "notes_zh": "房间两侧由障碍分隔；未到同一侧不能直接互动或近战。怪物按基础规则忽略障碍。",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "east",
+        "west"
+      ],
+      "source_locator": {
+        "row": 6,
+        "column": 4
+      },
+      "window_edges": []
+    },
+    {
+      "id": "underground_lake",
+      "name_en": "Underground Lake",
+      "name_zh": "地下湖",
+      "tile_id": "underground_lake",
+      "allowed_floors": [
+        "basement"
+      ],
+      "doors": [
+        "north",
+        "west"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "event",
+        "count": 1
+      },
+      "printed_symbols": {
+        "event": 1
+      },
+      "rules": [],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north",
+        "west"
+      ],
+      "source_locator": {
+        "row": 6,
+        "column": 5
+      },
+      "window_edges": []
+    },
+    {
+      "id": "upper_landing",
+      "name_en": "Upper Landing",
+      "name_zh": "楼上平台",
+      "tile_id": "upper_landing",
+      "allowed_floors": [
+        "upper"
+      ],
+      "doors": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ],
+      "is_starting_room": true,
+      "in_exploration_deck": false,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": null,
+      "printed_symbols": {},
+      "rules": [
+        {
+          "timing": "connection",
+          "summary_zh": "始终与大楼梯双向相连。"
+        }
+      ],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [
+        "grand_staircase"
+      ],
+      "external_door_edges": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ],
+      "source_locator": {
+        "row": 7,
+        "column": 1
+      },
+      "window_edges": []
+    },
+    {
+      "id": "vault",
+      "name_en": "Vault",
+      "name_zh": "金库",
+      "tile_id": "vault",
+      "allowed_floors": [
+        "upper",
+        "basement"
+      ],
+      "doors": [
+        "north"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "event",
+        "count": 1
+      },
+      "printed_symbols": {
+        "event": 1,
+        "item": 2
+      },
+      "rules": [
+        {
+          "timing": "once_per_own_turn",
+          "summary_zh": "进入时位于金库门外，每个自己的回合可做一次知识检定。",
+          "roll": {
+            "kind": "trait",
+            "trait": "knowledge"
+          },
+          "outcomes": [
+            {
+              "min": 6,
+              "max": null,
+              "effect_zh": "打开金库并抽两张物品牌，放置金库已空标记。"
+            },
+            {
+              "min": 0,
+              "max": 5,
+              "effect_zh": "金库保持关闭。"
+            }
+          ]
+        },
+        {
+          "timing": "after_opened",
+          "summary_zh": "金库只能被搜空一次；之后不再获得物品牌。奸徒也必须通过开门检定。"
+        }
+      ],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "notes_zh": "发现时只抽事件牌；两个物品符号表示成功打开金库后的奖励，不能在发现时直接抽两张物品牌。",
+      "zones": [
+        {
+          "id": "outside",
+          "door_edges": [
+            "north"
+          ]
+        },
+        {
+          "id": "inside",
+          "door_edges": []
+        }
+      ],
+      "initial_state": {
+        "is_open": false,
+        "is_empty": false
+      },
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north"
+      ],
+      "source_locator": {
+        "row": 6,
+        "column": 6
+      },
+      "window_edges": []
+    },
+    {
+      "id": "wine_cellar",
+      "name_en": "Wine Cellar",
+      "name_zh": "酒窖",
+      "tile_id": "wine_cellar",
+      "allowed_floors": [
+        "basement"
+      ],
+      "doors": [
+        "north",
+        "south"
+      ],
+      "is_starting_room": false,
+      "in_exploration_deck": true,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": {
+        "deck": "item",
+        "count": 1
+      },
+      "printed_symbols": {
+        "item": 1
+      },
+      "rules": [],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [],
+      "external_door_edges": [
+        "north",
+        "south"
+      ],
+      "source_locator": {
+        "row": 6,
+        "column": 7
+      },
+      "window_edges": []
+    },
+    {
+      "id": "entrance_hall",
+      "name_en": "Entrance Hall",
+      "name_zh": "入口大厅",
+      "tile_id": "entrance_hall_foyer_grand_staircase",
+      "allowed_floors": [
+        "ground"
+      ],
+      "doors": [
+        "north",
+        "south",
+        "west"
+      ],
+      "is_starting_room": true,
+      "in_exploration_deck": false,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": null,
+      "printed_symbols": {},
+      "rules": [
+        {
+          "timing": "front_door",
+          "summary_zh": "大门通常锁闭；只有剧本允许时才能离开房屋。"
+        }
+      ],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [
+        "foyer"
+      ],
+      "external_door_edges": [
+        "north",
+        "south"
+      ],
+      "source_locator": {
+        "row": 7,
+        "column": 5
+      },
+      "window_edges": []
+    },
+    {
+      "id": "foyer",
+      "name_en": "Foyer",
+      "name_zh": "门厅",
+      "tile_id": "entrance_hall_foyer_grand_staircase",
+      "allowed_floors": [
+        "ground"
+      ],
+      "doors": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ],
+      "is_starting_room": true,
+      "in_exploration_deck": false,
+      "is_outdoor": false,
+      "has_windows": false,
+      "discovery_draw": null,
+      "printed_symbols": {},
+      "rules": [
+        {
+          "timing": "connection",
+          "summary_zh": "地下室楼梯发现后，门厅与其双向相连。"
+        }
+      ],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [
+        "stairs_from_basement",
+        "entrance_hall",
+        "grand_staircase"
+      ],
+      "external_door_edges": [
+        "north",
+        "south"
+      ],
+      "source_locator": {
+        "row": 7,
+        "column": 4
+      },
+      "window_edges": []
+    },
+    {
+      "id": "grand_staircase",
+      "name_en": "Grand Staircase",
+      "name_zh": "大楼梯",
+      "tile_id": "entrance_hall_foyer_grand_staircase",
+      "allowed_floors": [
+        "ground"
+      ],
+      "doors": [
+        "east"
+      ],
+      "is_starting_room": true,
+      "in_exploration_deck": false,
+      "is_outdoor": false,
+      "has_windows": true,
+      "discovery_draw": null,
+      "printed_symbols": {},
+      "rules": [
+        {
+          "timing": "connection",
+          "summary_zh": "始终与楼上平台双向相连，跨楼层移动按一格计算。"
+        }
+      ],
+      "source_refs": [
+        "atlas_rooms",
+        "room_summary",
+        "official_rulebook"
+      ],
+      "verification": "room_geometry_checked_against_reference_image_and_summary",
+      "related_room_ids": [
+        "upper_landing",
+        "foyer"
+      ],
+      "external_door_edges": [],
+      "source_locator": {
+        "row": 7,
+        "column": 3
+      },
+      "window_edges": [
+        "south"
+      ],
+      "window_verification": "wall_edges_checked_against_atlas_rooms"
+    }
+  ]
+}

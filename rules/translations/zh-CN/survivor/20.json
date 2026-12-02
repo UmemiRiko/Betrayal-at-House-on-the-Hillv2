@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 20,
+  "side": "survivor",
+  "title_en": "Ghost Bride",
+  "title_zh": "幽灵新娘",
+  "source_path": "rules/好人规则书.pdf",
+  "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
+  "source_content_sha256": "2ace8851316ea855e3117dd5df1e79278d8c1e3aacddae515c3f774c128f60e4",
+  "pdf_pages": [
+    22
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:28:30.979863+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "An apparition in white lace shimmers into view. “You’ve left me alone these long years,” speaks a feminine voice, “but I waited. For you. For our wedding.” The ghost glides toward one of your fellow explorers and says, “Once you are dead like me, we will be together . . . forever.” The ghost fades, but the faint sound of an organ playing a wedding march sighs gently through the house.",
+      "pdf_page": 22,
+      "zh": "一个穿着白色蕾丝的幽灵闪入视野。 “这些年来你一直让我独自一人，”一个女性的声音说道，“但我一直在等待。为了你。为了我们的婚礼。”鬼魂滑向你的同伴“探索者”并说道：“一旦你像我一样死了，我们就会永远在一起。”鬼魂渐渐消散，但风琴演奏婚礼进行曲的微弱声音却在屋子里轻轻地叹息着。"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 22,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If the Crypt isn’t in the house, search the room stack for it and put it in the basement. Then shuffl e the room stack Put a pentagonal item token in the Crypt to represent the Corpse.",
+      "pdf_page": 22,
+      "zh": "如果地穴不在房子里，请在房间的书架中搜索它并将其放入地下室。然后打乱房间的堆栈，在地穴中放入一个五边形物品标记来代表尸体。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Bad Guys",
+      "pdf_page": 22,
+      "zh": "对敌方的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The Ghost Bride thinks one of the explorers is her new groom.",
+      "pdf_page": 22,
+      "zh": "幽灵新娘认为其中一位探索者是她的新郎。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 22,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . you fi nd the wedding ring (the Ring card) and the body of the real groom (the Corpse token), then present them to the Ghost Bride in the Chapel before she marries your friend.",
+      "pdf_page": 22,
+      "zh": "。 。 。你找到结婚戒指（戒指卡）和真正新郎的尸体（尸体标记），然后在她与你的朋友结婚之前将它们交给礼拜堂中的幽灵新娘。"
+    },
+    {
+      "kind": "heading",
+      "source": "How to Stop the Wedding",
+      "pdf_page": 22,
+      "zh": "如何阻止婚礼"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You must discover the groom’s name and his buried body. Then you must take the Corpse and the Ring to the Chapel so you can put the Ghost Bride’s soul to rest.",
+      "pdf_page": 22,
+      "zh": "你必须找到新郎的名字和他埋葬的尸体。然后你必须把尸体和戒指带到礼拜堂，这样你才能让幽灵新娘的灵魂得到安息。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "To do all this, you must follow these steps, in order. Each hero can attempt only one step each turn.",
+      "pdf_page": 22,
+      "zh": "要完成这一切，您必须按顺序执行以下步骤。每个英雄每回合只能尝试一步。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "1. You can attempt a Knowledge roll of 5+ while in the Bedroom, Dining Room, or Library, or while carrying the Book (her old diary), to fi gure out the real groom’s name.",
+      "pdf_page": 22,
+      "zh": "1. 你可以在卧室、餐厅或图书馆中，或者拿着书（她的旧日记）时，尝试使用5+的知识检定来找出真正的新郎的名字。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "2. You can then attempt a Knowledge roll of 4+ in the Crypt to locate the body of the real groom.",
+      "pdf_page": 22,
+      "zh": "2. 然后，您可以在地穴中尝试4+的知识检定来定位真正的新郎的身体。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "3. Once the body is discovered, you can attempt a Might roll of 4+ in the Crypt to disinter it.",
+      "pdf_page": 22,
+      "zh": "3.一旦发现尸体，您可以尝试在地穴中尝试4+的力量检定来挖掘它。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "4. Once the body is disinterred, take the Corpse token and carry it to the Chapel. The body is heavy: While you’re carrying it, entering a room counts as 2 spaces of movement. You can trade the Corpse token to another explorer as you would pass an item.",
+      "pdf_page": 22,
+      "zh": "4. 尸体挖出后，将尸体标记带到礼拜堂。身体很重：当您携带它时，进入一个房间算作 2 个移动空间。您可以将尸体标记交易到另一个探索者，就像传递物品一样。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "5. Carry the Ring to the Chapel. It doesn’t matter whether the body or the Ring reaches the Chapel fi rst.",
+      "pdf_page": 22,
+      "zh": "5. 将戒指带到礼拜堂。无论是身体还是戒指先到达礼拜堂都没有关系。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Once you have the Corpse and the Ring in the Chapel, the Ghost Bride will appear there and fi nally rest in peace.",
+      "pdf_page": 22,
+      "zh": "一旦你拥有了尸体和礼拜堂中的戒指，幽灵新娘就会出现在那里并最终安息。"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Attack Rules",
+      "pdf_page": 22,
+      "zh": "特殊攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The Ghost Bride makes Sanity attacks. She cannot be damaged or stunned by any means, except for Sanity attacks from the Ring.",
+      "pdf_page": 22,
+      "zh": "幽灵新娘发动理智攻击。除了来自戒指的理智攻击之外，她不能以任何方式被损坏或眩晕。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 22,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Crypt dirt cakes your neck and grits your eyes, but you found what you sought: the shriveled, mummifi ed corpse of a long-buried groom. You force the ring onto its fragile fi nger. Finally, you heave your burden across the threshold of the chapel, where it falls with a sickening crunch, scattering bones and hair. The apparition in white lace appears and hovers over the corpse. From the broken form rises an apparition in black. Linking hands, the two fade slowly, lovingly, from existence.",
+      "pdf_page": 22,
+      "zh": "地穴 泥土堵塞了你的脖子，刺痛了你的眼睛，但你找到了你想要的东西：一具被埋葬已久的干瘪木乃伊尸体。你将戒指强行套在它脆弱的手指上。最后，你把担子举过教堂的门槛，重担掉落在那里，发出令人作呕的嘎吱声，骨头和头发散落一地。身穿白色蕾丝的幽灵出现并盘旋在尸体上方。从破碎的躯体中升起一个黑色的幽灵。两人手挽手，慢慢地、充满爱意地从存在中消失。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

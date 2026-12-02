@@ -1,0 +1,987 @@
+{
+  "schema_version": "1.0.0",
+  "game": "Betrayal at House on the Hill",
+  "edition": 2,
+  "scope": "base",
+  "language": "zh-CN",
+  "record_count": 22,
+  "deck_type": "item",
+  "notes_zh": "机械效果为中文整理，非官方中文逐字翻译。初始状态每局应深拷贝。结果表 min/max 含端点，max=null 表示无上限。",
+  "cards": [
+    {
+      "id": "adrenaline_shot",
+      "type": "item",
+      "name_en": "Adrenaline Shot",
+      "name_zh": "肾上腺素注射剂",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": true,
+        "drop": true,
+        "steal": true
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "before_trait_roll",
+          "summary_zh": "属性检定掷骰前可消耗此牌，使最终点数增加 4；使用后弃牌。",
+          "result_bonus": 4,
+          "discard_after_use": true
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_item"
+      ],
+      "source_locator": {
+        "row": 1,
+        "column": 1
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "amulet_of_the_ages",
+      "type": "item",
+      "name_en": "Amulet of the Ages",
+      "name_zh": "远古护符",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": true,
+        "drop": true,
+        "steal": true
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_gain",
+          "summary_zh": "力量、速度、知识、理智各上升 1 格。",
+          "trait_steps": {
+            "might": 1,
+            "speed": 1,
+            "knowledge": 1,
+            "sanity": 1
+          }
+        },
+        {
+          "timing": "on_loss",
+          "summary_zh": "力量、速度、知识、理智各下降 3 格。",
+          "trait_steps": {
+            "might": -3,
+            "speed": -3,
+            "knowledge": -3,
+            "sanity": -3
+          }
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_item"
+      ],
+      "source_locator": {
+        "row": 1,
+        "column": 2
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "angel_feather",
+      "type": "item",
+      "name_en": "Angel Feather",
+      "name_zh": "天使羽毛",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": true,
+        "drop": true,
+        "steal": true
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "instead_of_any_roll",
+          "summary_zh": "进行任意类型掷骰时，可直接选择 0 至 8 中的一个整数作为结果；使用后弃牌。",
+          "replacement_result_range": [
+            0,
+            8
+          ],
+          "discard_after_use": true
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_item"
+      ],
+      "source_locator": {
+        "row": 1,
+        "column": 3
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "armor",
+      "type": "item",
+      "name_en": "Armor",
+      "name_zh": "护甲",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": true,
+        "drop": true,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_physical_damage",
+          "summary_zh": "每次受到身体伤害时减少 1 点，最低为 0；不限每回合一次。",
+          "damage_reduction": 1
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_item"
+      ],
+      "source_locator": {
+        "row": 1,
+        "column": 4
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "axe",
+      "type": "item",
+      "name_en": "Axe",
+      "name_zh": "斧头",
+      "quantity": 1,
+      "tags": [
+        "weapon"
+      ],
+      "transfer": {
+        "trade": true,
+        "drop": true,
+        "steal": true
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "might_attack",
+          "summary_zh": "用此武器主动进行力量攻击时增加 1 枚骰子，总数最多 8；同次攻击不能使用其他武器。",
+          "bonus_dice": 1,
+          "max_dice": 8
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_item"
+      ],
+      "source_locator": {
+        "row": 1,
+        "column": 5
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "bell",
+      "type": "item",
+      "name_en": "Bell",
+      "name_zh": "铃铛",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": true,
+        "drop": true,
+        "steal": true
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_gain",
+          "summary_zh": "理智上升 1 格。",
+          "trait_steps": {
+            "sanity": 1
+          }
+        },
+        {
+          "timing": "on_loss",
+          "summary_zh": "理智下降 1 格。",
+          "trait_steps": {
+            "sanity": -1
+          }
+        },
+        {
+          "timing": "once_per_own_turn_after_haunt",
+          "summary_zh": "作祟后每个自己的回合可尝试一次理智检定。",
+          "roll": {
+            "kind": "trait",
+            "trait": "sanity"
+          },
+          "outcomes": [
+            {
+              "min": 5,
+              "max": null,
+              "effect_zh": "可使任意数量未受阻碍的英雄，各向自己靠近一个房间。"
+            },
+            {
+              "min": 0,
+              "max": 4,
+              "effect_zh": "奸徒可使任意数量怪物，各向自己靠近一个房间；持牌者本人是奸徒时无效果；没有奸徒时所有怪物均向自己靠近一个房间。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_item"
+      ],
+      "source_locator": {
+        "row": 1,
+        "column": 6
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "blood_dagger",
+      "type": "item",
+      "name_en": "Blood Dagger",
+      "name_zh": "鲜血匕首",
+      "quantity": 1,
+      "tags": [
+        "weapon"
+      ],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": true
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "might_attack",
+          "summary_zh": "用此武器主动进行力量攻击时增加 3 枚骰子，总数最多 8，同时速度下降 1 格；同次攻击不能使用其他武器。",
+          "bonus_dice": 3,
+          "max_dice": 8,
+          "trait_steps": {
+            "speed": -1
+          }
+        },
+        {
+          "timing": "on_stolen_from_you",
+          "summary_zh": "此牌被偷走时，原持有者承受 2 枚骰子的身体伤害。",
+          "damage": {
+            "kind": "physical",
+            "dice_count": 2
+          }
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_item"
+      ],
+      "source_locator": {
+        "row": 1,
+        "column": 7
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "bottle",
+      "type": "item",
+      "name_en": "Bottle",
+      "name_zh": "瓶子",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": true,
+        "drop": true,
+        "steal": true
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "once_per_own_turn_after_haunt",
+          "summary_zh": "仅作祟后可在自己的回合饮用，掷 3 枚骰子并结算；饮用后弃牌。",
+          "discard_after_use": true,
+          "roll": {
+            "kind": "fixed",
+            "dice_count": 3
+          },
+          "outcomes": [
+            {
+              "min": 6,
+              "max": 6,
+              "effect_zh": "选择任意一个已发现房间，将自己的角色移到那里。"
+            },
+            {
+              "min": 5,
+              "max": 5,
+              "effect_zh": "力量和速度各上升 2 格。"
+            },
+            {
+              "min": 4,
+              "max": 4,
+              "effect_zh": "知识和理智各上升 2 格。"
+            },
+            {
+              "min": 3,
+              "max": 3,
+              "effect_zh": "知识上升 1 格，力量下降 1 格。"
+            },
+            {
+              "min": 2,
+              "max": 2,
+              "effect_zh": "知识和理智各下降 2 格。"
+            },
+            {
+              "min": 1,
+              "max": 1,
+              "effect_zh": "力量和速度各下降 2 格。"
+            },
+            {
+              "min": 0,
+              "max": 0,
+              "effect_zh": "四项属性各下降 2 格。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_item"
+      ],
+      "source_locator": {
+        "row": 2,
+        "column": 3
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "candle",
+      "type": "item",
+      "name_en": "Candle",
+      "name_zh": "蜡烛",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": true,
+        "drop": true,
+        "steal": true
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "event_card_trait_roll",
+          "summary_zh": "自己抽到的事件牌所要求的属性检定增加 1 枚骰子，总数最多 8。",
+          "bonus_dice": 1,
+          "max_dice": 8
+        },
+        {
+          "timing": "on_complete_bell_book_candle_set",
+          "summary_zh": "同时持有铃铛、书和蜡烛时，四项属性各上升 2 格；之后本局第一次失去这三件中的任意一件时，四项属性各下降 2 格。",
+          "set_card_ids": [
+            "bell",
+            "book",
+            "candle"
+          ],
+          "gain_steps": 2,
+          "first_loss_steps": -2
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [
+        "bell",
+        "book"
+      ],
+      "source_refs": [
+        "atlas_item"
+      ],
+      "source_locator": {
+        "row": 2,
+        "column": 5
+      },
+      "verification": "reference_image_checked",
+      "initial_state": {
+        "set_bonus_active": false,
+        "set_first_loss_applied": false
+      }
+    },
+    {
+      "id": "dark_dice",
+      "type": "item",
+      "name_en": "Dark Dice",
+      "name_zh": "黑暗骰子",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": true,
+        "drop": true,
+        "steal": true
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "once_per_own_turn",
+          "summary_zh": "每个自己的回合可掷 3 枚骰子一次。",
+          "roll": {
+            "kind": "fixed",
+            "dice_count": 3
+          },
+          "outcomes": [
+            {
+              "min": 6,
+              "max": 6,
+              "effect_zh": "移动到任意一位尚未公开为奸徒的探索者所在位置。"
+            },
+            {
+              "min": 5,
+              "max": 5,
+              "effect_zh": "把同房间的另一位探索者移到一个相邻房间。"
+            },
+            {
+              "min": 4,
+              "max": 4,
+              "effect_zh": "选择力量或速度上升 1 格。"
+            },
+            {
+              "min": 3,
+              "max": 3,
+              "effect_zh": "立刻移动到一个相邻房间，不消耗移动力。"
+            },
+            {
+              "min": 2,
+              "max": 2,
+              "effect_zh": "选择知识或理智上升 1 格。"
+            },
+            {
+              "min": 1,
+              "max": 1,
+              "effect_zh": "抽一张事件牌。"
+            },
+            {
+              "min": 0,
+              "max": 0,
+              "effect_zh": "四项属性全部降到骷髅上方的最低一格，然后弃掉黑暗骰子。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_item"
+      ],
+      "source_locator": {
+        "row": 3,
+        "column": 2
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "dynamite",
+      "type": "item",
+      "name_en": "Dynamite",
+      "name_zh": "炸药",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": true,
+        "drop": true,
+        "steal": true
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "instead_of_attack",
+          "summary_zh": "代替攻击，把炸药通过相连的门投到一个相邻房间；目标房间内同时具有力量和速度属性的每名探索者或怪物分别做速度检定。使用后弃牌。",
+          "discard_after_use": true,
+          "roll": {
+            "kind": "trait",
+            "trait": "speed"
+          },
+          "outcomes": [
+            {
+              "min": 5,
+              "max": null,
+              "effect_zh": "不受炸药伤害。"
+            },
+            {
+              "min": 0,
+              "max": 4,
+              "effect_zh": "受到 4 点身体伤害。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_item"
+      ],
+      "source_locator": {
+        "row": 3,
+        "column": 4
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "healing_salve",
+      "type": "item",
+      "name_en": "Healing Salve",
+      "name_zh": "疗伤药膏",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": true,
+        "drop": true,
+        "steal": true
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "use_on_living_explorer_same_room",
+          "summary_zh": "可用于自己或同房间的另一位活着的探索者；把其低于初始位置的力量和/或速度恢复到各自初始位置，不降低已经高于初始位置的属性；使用后弃牌。",
+          "restore_traits": [
+            "might",
+            "speed"
+          ],
+          "discard_after_use": true
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_item"
+      ],
+      "source_locator": {
+        "row": 3,
+        "column": 6
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "idol",
+      "type": "item",
+      "name_en": "Idol",
+      "name_zh": "神像",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": true,
+        "drop": true,
+        "steal": true
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "once_per_turn_before_roll",
+          "summary_zh": "每回合一次，在属性检定、战斗掷骰或事件掷骰前，可增加 2 枚骰子，总数最多 8；每次使用理智下降 1 格。",
+          "bonus_dice": 2,
+          "max_dice": 8,
+          "trait_steps": {
+            "sanity": -1
+          }
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_item"
+      ],
+      "source_locator": {
+        "row": 3,
+        "column": 7
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "lucky_stone",
+      "type": "item",
+      "name_en": "Lucky Stone",
+      "name_zh": "幸运石",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": true,
+        "drop": true,
+        "steal": true
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "after_any_roll",
+          "summary_zh": "完成任意掷骰后，可选择其中任意数量的骰子重掷一次；使用后弃牌。",
+          "discard_after_use": true
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_item"
+      ],
+      "source_locator": {
+        "row": 4,
+        "column": 2
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "medical_kit",
+      "type": "item",
+      "name_en": "Medical Kit",
+      "name_zh": "医疗包",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": true,
+        "drop": true,
+        "steal": true
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "once_per_own_turn",
+          "summary_zh": "每个自己的回合可做一次知识检定，治疗自己或同房间另一位探索者；收益只能分配到力量和速度，且不能超过对应的初始位置。",
+          "roll": {
+            "kind": "trait",
+            "trait": "knowledge"
+          },
+          "outcomes": [
+            {
+              "min": 8,
+              "max": null,
+              "effect_zh": "总共恢复最多 3 格身体属性。"
+            },
+            {
+              "min": 6,
+              "max": 7,
+              "effect_zh": "总共恢复最多 2 格身体属性。"
+            },
+            {
+              "min": 4,
+              "max": 5,
+              "effect_zh": "恢复 1 格身体属性。"
+            },
+            {
+              "min": 0,
+              "max": 3,
+              "effect_zh": "不恢复。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_item"
+      ],
+      "source_locator": {
+        "row": 4,
+        "column": 3
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "music_box",
+      "type": "item",
+      "name_en": "Music Box",
+      "name_zh": "音乐盒",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": true,
+        "drop": true,
+        "steal": true
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "once_per_turn",
+          "summary_zh": "每回合可以打开或关闭音乐盒一次。"
+        },
+        {
+          "timing": "enter_or_start_turn_in_room_while_open",
+          "summary_zh": "音乐盒打开时，进入该房间或在此开始回合、且具有理智属性的探索者和怪物必须做理智检定；包括持有者本人。",
+          "roll": {
+            "kind": "trait",
+            "trait": "sanity"
+          },
+          "outcomes": [
+            {
+              "min": 4,
+              "max": null,
+              "effect_zh": "继续行动。"
+            },
+            {
+              "min": 0,
+              "max": 3,
+              "effect_zh": "立即结束该角色的回合；若该角色持有音乐盒，则将音乐盒掉在本房间。"
+            }
+          ]
+        },
+        {
+          "timing": "on_drop",
+          "summary_zh": "若掉落时音乐盒处于打开状态，它仍保持打开。"
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_item"
+      ],
+      "source_locator": {
+        "row": 4,
+        "column": 4
+      },
+      "verification": "reference_image_checked",
+      "initial_state": {
+        "is_open": false
+      }
+    },
+    {
+      "id": "pickpockets_gloves",
+      "type": "item",
+      "name_en": "Pickpocket's Gloves",
+      "name_zh": "扒手手套",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": true,
+        "drop": true,
+        "steal": true
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "use_with_other_explorer_same_room",
+          "summary_zh": "与另一位探索者同房时，可消耗此牌取得对方携带的一件物品；按牌面处理该取得行为。",
+          "discard_after_use": true
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_item"
+      ],
+      "source_locator": {
+        "row": 4,
+        "column": 5
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "puzzle_box",
+      "type": "item",
+      "name_en": "Puzzle Box",
+      "name_zh": "谜题盒",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": true,
+        "drop": true,
+        "steal": true
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "once_per_own_turn",
+          "summary_zh": "每个自己的回合可尝试一次知识检定。",
+          "roll": {
+            "kind": "trait",
+            "trait": "knowledge"
+          },
+          "outcomes": [
+            {
+              "min": 6,
+              "max": null,
+              "effect_zh": "抽两张物品牌，并弃掉谜题盒。"
+            },
+            {
+              "min": 0,
+              "max": 5,
+              "effect_zh": "没有效果，保留谜题盒。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_item"
+      ],
+      "source_locator": {
+        "row": 4,
+        "column": 6
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "rabbits_foot",
+      "type": "item",
+      "name_en": "Rabbit's Foot",
+      "name_zh": "兔脚",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": true,
+        "drop": true,
+        "steal": true
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "once_per_own_turn",
+          "summary_zh": "每个自己的回合可重掷一枚骰子一次，必须采用第二次结果。",
+          "reroll_dice_count": 1,
+          "must_keep_reroll": true
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_item"
+      ],
+      "source_locator": {
+        "row": 4,
+        "column": 7
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "revolver",
+      "type": "item",
+      "name_en": "Revolver",
+      "name_zh": "左轮手枪",
+      "quantity": 1,
+      "tags": [
+        "weapon",
+        "ranged"
+      ],
+      "transfer": {
+        "trade": true,
+        "drop": true,
+        "steal": true
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "speed_attack",
+          "summary_zh": "用速度代替力量主动攻击，对方也用速度防御，造成身体伤害；攻击增加 1 枚骰子，总数最多 8；同次攻击不能使用其他武器。",
+          "attack_trait": "speed",
+          "bonus_dice": 1,
+          "max_dice": 8
+        },
+        {
+          "timing": "target_selection",
+          "summary_zh": "可攻击同房间或沿不间断直线门洞具有视线的其他房间内的目标；跨房间射击落败时，射手不受反击伤害。"
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_item"
+      ],
+      "source_locator": {
+        "row": 5,
+        "column": 1
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "sacrificial_dagger",
+      "type": "item",
+      "name_en": "Sacrificial Dagger",
+      "name_zh": "献祭匕首",
+      "quantity": 1,
+      "tags": [
+        "weapon"
+      ],
+      "transfer": {
+        "trade": true,
+        "drop": true,
+        "steal": true
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "before_might_attack",
+          "summary_zh": "计划用此武器主动进行力量攻击时，先做知识检定。若可以攻击，增加 3 枚骰子，总数最多 8；同次攻击不能使用其他武器。",
+          "bonus_dice": 3,
+          "max_dice": 8,
+          "roll": {
+            "kind": "trait",
+            "trait": "knowledge"
+          },
+          "outcomes": [
+            {
+              "min": 6,
+              "max": null,
+              "effect_zh": "没有副作用，可以攻击。"
+            },
+            {
+              "min": 3,
+              "max": 5,
+              "effect_zh": "选择知识或理智下降 1 格，可以攻击。"
+            },
+            {
+              "min": 0,
+              "max": 2,
+              "effect_zh": "受到 2 枚骰子的身体伤害，本回合不能攻击。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_item"
+      ],
+      "source_locator": {
+        "row": 5,
+        "column": 2
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "smelling_salts",
+      "type": "item",
+      "name_en": "Smelling Salts",
+      "name_zh": "嗅盐",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": true,
+        "drop": true,
+        "steal": true
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "use_on_living_explorer_same_room",
+          "summary_zh": "自己或同房间另一位活着的探索者的知识低于初始位置时，可恢复到其初始位置；使用后弃牌。",
+          "restore_traits": [
+            "knowledge"
+          ],
+          "discard_after_use": true
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_item"
+      ],
+      "source_locator": {
+        "row": 5,
+        "column": 3
+      },
+      "verification": "reference_image_checked"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 11,
+  "side": "survivor",
+  "title_en": "Let Them In",
+  "title_zh": "让他们进来",
+  "source_path": "rules/好人规则书.pdf",
+  "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
+  "source_content_sha256": "4be549cfe7a3ccca85daf68ad16e69c3054a566f51b3226533f6ea1ab8781047",
+  "pdf_pages": [
+    13
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:27:51.719402+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "Outside the window, the mist roils. Are those shapes taking form in the vapors? From elsewhere in the house, you hear the madman scream, “At last! Throw wide the windows!” The sound of windows opening, one after another, follows. A cold wind plays through the house, stirring your hair and whispering seductive threats in your ear.",
+      "pdf_page": 13,
+      "zh": "窗外，雾气翻腾。这些形状是在蒸气中形成的吗？从房子的其他地方，你可以听到疯子尖叫：“终于！把窗户打开！”一阵阵窗户打开的声音随之而来。冷风吹过屋子，吹动你的头发，在你耳边低语着诱人的威胁。"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 13,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Set aside a number of triangular Sanity Roll tokens equal to the number of players. Set aside an equal number of triangular Knowledge Roll tokens.",
+      "pdf_page": 13,
+      "zh": "留出与玩家人数相等的三角形理智检定标记。留出相同数量的三角形知识检定标记。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Bad Guys",
+      "pdf_page": 13,
+      "zh": "对敌方的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The traitor and the Madman are trying to let in the Specters. The Specters are going to try to kill you. They can’t be attacked physically.",
+      "pdf_page": 13,
+      "zh": "奸徒和疯汉正试图让幽灵进来。幽灵会试图杀死你。他们不能受到身体攻击。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 13,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . you banish all the Specters, either through an exorcism or by defeating each of them individually with Sanity attacks (using the Ring card).",
+      "pdf_page": 13,
+      "zh": "。 。 。你可以通过驱魔或通过理智攻击（使用戒指卡）单独击败每个幽灵来驱逐所有幽灵。"
+    },
+    {
+      "kind": "heading",
+      "source": "How To Perform An Exorcism",
+      "pdf_page": 13,
+      "zh": "如何进行驱魔"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You can perform an exorcism to banish all of the Specters. This requires a number of successful exorcism rolls equal to the number of players. Each roll requires a specifi c room or item, and each one requires a Sanity roll or a Knowledge roll. Each hero can attempt only one exorcism roll during his or her turn. You can attempt a Sanity roll of 5+ to perform an exorcism while in the Chapel, Crypt, or Pentagram Chamber, or while carrying the Holy Symbol or Ring. You can attempt a Knowledge roll of 5+ to perform an exorcism while in the Library or Research Laboratory, or while carrying the Book or Crystal Ball.",
+      "pdf_page": 13,
+      "zh": "您可以进行驱魔来驱逐所有幽灵。这需要成功的驱魔掷骰次数等于玩家的数量。每卷都需要特定的房间或物品，并且每卷都需要理智检定或知识检定。每个英雄在他或她的回合中只能尝试一次驱魔检定。当你在礼拜堂、地穴或五芒星密室，或携带圣徽或戒指时，你可以尝试理智检定达到 5+ 来进行驱魔。您可以在图书馆或研究实验室中，或者携带书或水晶球时，尝试知识检定达到 5+ 来执行驱魔。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Each time you succeed at an exorcism roll, put a Sanity Roll or Knowledge Roll token (depending on the trait used) on the room tile or item card you used for that part of the exorcism.",
+      "pdf_page": 13,
+      "zh": "每次你成功完成驱魔检定后，在你用于该驱魔部分的房间瓷砖或物品卡上放置一个理智检定标记（取决于所使用的特质）。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If the heroes successfully use an item or room as part of an exorcism roll, no hero can use that item or room in an exorcism again. (For example, if you successfully perform a Sanity roll in the Chapel, then no one can use the Chapel again.)",
+      "pdf_page": 13,
+      "zh": "如果英雄成功使用某个物品或房间作为驱魔检定的一部分，则任何英雄都不能在驱魔中再次使用该物品或房间。 （例如，如果您在礼拜堂中成功执行了理智检定，则任何人都无法再次使用礼拜堂。）"
+    },
+    {
+      "kind": "paragraph",
+      "source": "When the heroes have placed a number of these tokens equal to the number of players, the Specters are banished.",
+      "pdf_page": 13,
+      "zh": "当英雄放置的标记数量等于玩家数量时，幽灵就会被驱逐。"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Attack Rules",
+      "pdf_page": 13,
+      "zh": "特殊攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You can make Sanity attacks against a Specter if you have the Ring. If you defeat it, it’s banished. If you defeat a Specter when it attacks you, the Specter is stunned. While the Madman is focused on letting in the Specters, he won’t attack explorers. He can still defend himself if attacked.",
+      "pdf_page": 13,
+      "zh": "如果你有戒指，你就可以对幽灵进行理智攻击。如果你打败了它，它就会被驱逐。如果你在幽灵攻击你时击败它，幽灵就是眩晕。虽然疯汉专注于让幽灵进入，但他不会攻击探索者。如果受到攻击，他仍然可以保护自己。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 13,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The rites have been observed. The exorcism succeeded. The windows are shut. The specters have been banished. But . . . what’s that fl icker of motion outside the window? Best not to let them in again.",
+      "pdf_page": 13,
+      "zh": "仪式已被遵守。驱魔成功了。窗户都关着。幽灵已被驱逐。但 。 。 。窗外闪烁的动静是什么？最好不要再让他们进来了。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

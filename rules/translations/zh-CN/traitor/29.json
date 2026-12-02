@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 29,
+  "side": "traitor",
+  "title_en": "Frankenstein’s Legacy",
+  "title_zh": "弗兰肯斯坦的遗产",
+  "source_path": "rules/奸徒规则书.pdf",
+  "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
+  "source_content_sha256": "d84077790c843e1c1162a48b2d2043bb44f455a09ab81d5a8cafa3d02f7ab58a",
+  "pdf_pages": [
+    32
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:30:32.243369+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "You fl ip through the book, reading random passages: “. . . To examine the causes of life, we must fi rst have recourse to death. A churchyard is merely the receptacle of bodies deprived of life, now food for the worm. I alone have discovered this astonishing secret: That which was once dead may be reanimated!” And then: “The bones are collected from the charnelhouse. The skin is harvested from men no more than three days dead. The parts, great and small, are stitched into the semblance of a human frame. It awaits only the proper voltage to walk, once more, ALIVE!” You realize, with a growing sense of excitement, that you have stumbled upon a lab notebook detailing the reanimation of dead tissue. And you can fi nish this experiment. You must. In the name of science.",
+      "pdf_page": 32,
+      "zh": "你翻阅这本书，随意地读到一些段落：“……要探究生命的原因，我们必须首先求助于死亡。墓地只不过是被剥夺生命的尸体的容器，现在是蠕虫的食物。我一个人发现了这个惊人的秘密：曾经死去的东西可以复活！”然后：“骨头是从停尸房收集来的。皮肤是从死去不到三天的人身上获取的。大大小小的部件被缝合成人体骨架的样子。它只需要适当的电压就可以行走，再次活着！”随着越来越兴奋的感觉，你意识到你偶然发现了一本详细描述死亡组织复活的实验室笔记本。你就可以完成这个实验了。你必须。以科学的名义。"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 32,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Your explorer is still in the game but has turned traitor.",
+      "pdf_page": 32,
+      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Put the large circular Frankenstein’s Monster token in either the Research Laboratory or the Operating Laboratory. If neither room is in the house, search the room stack for either tile and put it on the upper level with the Frankenstein’s Monster token on it. Then shuffl e that stack.",
+      "pdf_page": 32,
+      "zh": "将大圆形弗兰肯斯坦的怪物标记放入研究实验室或手术实验室中。如果房子里没有两个房间，请在房间堆栈中搜索任何一块瓷砖，并将其放在上层，上面有弗兰肯斯坦的怪物标记。然后洗牌该堆栈。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Heroes",
+      "pdf_page": 32,
+      "zh": "对英雄的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "They think your Monster is an abomination and will try to kill it. They also know that the Monster is vulnerable to fi re.",
+      "pdf_page": 32,
+      "zh": "他们认为你的怪物是一个可憎之物，并会试图杀死它。他们还知道“怪物”很容易着火。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 32,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . all the heroes are dead.",
+      "pdf_page": 32,
+      "zh": "。 。 。所有的英雄都死了。"
+    },
+    {
+      "kind": "heading",
+      "source": "Frankenstein’s",
+      "pdf_page": 32,
+      "zh": "弗兰肯斯坦的"
+    },
+    {
+      "kind": "heading",
+      "source": "Monster",
+      "pdf_page": 32,
+      "zh": "怪物"
+    },
+    {
+      "kind": "stats",
+      "source": "Speed 3 Might 8",
+      "pdf_page": 32,
+      "zh": "速度 3 力量 8"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Frankenstein’s Monster must always move at full speed toward the closest hero. If more than one hero is the same distance away from the Monster, you decide which one it moves toward. It must make an attack during its turn, if it can.",
+      "pdf_page": 32,
+      "zh": "弗兰肯斯坦的怪物必须始终全速移向最近的英雄。如果多个 英雄 与 怪物 的距离相同，则由您决定它向哪一个移动。如果可以的话，它必须在自己的回合中进行攻击。"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Attack Rules",
+      "pdf_page": 32,
+      "zh": "特殊攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "When making an attack roll, Frankenstein’s Monster adds 2 to the result. There is no addition to the roll when the Monster is defending.",
+      "pdf_page": 32,
+      "zh": "当进行攻击检定时，弗兰肯斯坦的怪物会在结果上加 2。当怪物防守时，骰子不会增加。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Frankenstein’s Monster is immune to Speed attacks (such as those using the Revolver and Dynamite).",
+      "pdf_page": 32,
+      "zh": "弗兰肯斯坦的怪物不受速度攻击（例如使用左轮手枪和炸药的攻击）。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If you beat a hero by 2 or more with a Might attack, you can steal a Torch token from that hero instead of infl icting damage. (See “Special Attacks” on page 13 of the rulebook.) If you succeed, you automatically destroy the Torch.",
+      "pdf_page": 32,
+      "zh": "如果你用力量攻击将英雄击败2或更多，你可以从英雄偷走火炬标记，而不是造成伤害。 （参见规则手册第 13 页的“特殊攻击”。）如果成功，您将自动摧毁火炬。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 32,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "As you harvest the skin from your former friends, you’re careful not to tear too much, cutting in straight lines. You refl ect on your good fortune. By reanimating the body you found in the lab (and benefi ting from its subsequent actions) you fi nd yourself with a surplus of skin, organs, teeth, and bone. With what you have now, you can recreate the experiment described in the book from scratch. Isn’t science wonderful?",
+      "pdf_page": 32,
+      "zh": "当你从以前的朋友那里收获皮肤时，你会小心地不要撕得太多，要切成直线。你反思自己的好运。通过复活你在实验室中发现的身体（并从其后续行动中受益），你会发现自己拥有多余的皮肤、器官、牙齿和骨骼。利用你现在所拥有的，你可以从头开始重新创建书中描述的实验。科学不是很奇妙吗？"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

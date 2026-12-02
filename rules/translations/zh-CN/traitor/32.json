@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 32,
+  "side": "traitor",
+  "title_en": "Lost",
+  "title_zh": "丢失的",
+  "source_path": "rules/奸徒规则书.pdf",
+  "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
+  "source_content_sha256": "302d240c62622c6369ee31197b2adc9a74e5f2e3c80a0b84066503e3d44b83ba",
+  "pdf_pages": [
+    35
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:30:38.120662+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "The crystal ball fl ashes, and a thundering chord bursts out of the pipe organ. The house shakes, shifts, and changes. The air thickens into a cloying, green, corrosive mist. Outside, the sky is mauve, the trees are pulsing tubular nightmares, and the pedestrians have rather more teeth than any on Earth. Sighing in relief, you slip the mask from your face, revealing your true features. You’re home! All that’s left is to collect the specimens. If you can keep them from fl eeing back to their own dimension, the atmosphere itself should kill and pickle them nicely.",
+      "pdf_page": 35,
+      "zh": "水晶球闪烁，管风琴中爆发出雷鸣般的和弦。房子摇晃、移动、变化。空气变得浓稠，变成一种令人厌恶的、绿色的、具有腐蚀性的雾气。外面，天空是淡紫色的，树木是脉动的管状噩梦，行人的牙齿比地球上任何人都多。松了口气，摘下脸上的面具，露出了自己的真面目。你到家了！剩下的就是收集标本了。如果你能阻止它们逃回自己的维度，大气本身就会很好地杀死和腌制它们。"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 35,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Your explorer is still in the game but has turned traitor.",
+      "pdf_page": 35,
+      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Set aside all the room tiles that have been played in the house so far, except for the starting tiles and any occupied rooms. Remove any Secret Passage, Secret Stairs, or Wall Switch tokens connecting to rooms that have been set aside.",
+      "pdf_page": 35,
+      "zh": "将迄今为止在房屋中玩过的所有房间瓷砖放在一边，除了起始瓷砖和任何已占用的房间之外。移除连接到已预留房间的所有秘密通道、秘密楼梯或墙壁开关标记。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If the Organ Room isn’t in the house, search the room stack for that tile and put it into the house attached to a starting tile of your choice.",
+      "pdf_page": 35,
+      "zh": "如果管风琴室不在房子里，请在房间堆栈中搜索该图块并将其放入与您选择的起始图块相连的房子中。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Shuffl e together all the tiles you set aside and all the undrawn tiles from the room stack and discard stack.",
+      "pdf_page": 35,
+      "zh": "将您放在一边的所有瓷砖以及房间堆栈和弃掉堆栈中所有未抽取的瓷砖混在一起。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The occupied room tiles are still in the house. Move them next to the starting tiles of their appropriate fl oors.",
+      "pdf_page": 35,
+      "zh": "被占用的房间瓷砖仍然在房子里。将它们移到相应楼层的起始瓷砖旁边。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Set aside 5 triangular Knowledge Roll tokens.",
+      "pdf_page": 35,
+      "zh": "留出5个三角形知识检定标记。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Heroes",
+      "pdf_page": 35,
+      "zh": "对英雄的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "They’re trying to fi nd a way to reactivate your dimensional transporter in the Organ Room and return the house to their home. They are also taking damage every turn from the poisonous atmosphere of your planet.",
+      "pdf_page": 35,
+      "zh": "他们正试图找到一种方法来重新激活你在管风琴室中的维度传送器，并将房子送回他们的家。他们每回合也会因你们星球的有毒大气而受到伤害。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 35,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . all the heroes are dead.",
+      "pdf_page": 35,
+      "zh": "。 。 。所有的英雄都死了。"
+    },
+    {
+      "kind": "heading",
+      "source": "How to Prevent the Heroes’",
+      "pdf_page": 35,
+      "zh": "如何预防英雄’"
+    },
+    {
+      "kind": "heading",
+      "source": "Escape",
+      "pdf_page": 35,
+      "zh": "逃亡"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You can alter the transporter controls to make them human-proof. You can attempt to make a Knowledge roll of 4+ in the Chapel, the Game Room, either Laboratory, and the Pentagram Chamber. If you succeed, put a Knowledge Roll token in that room. You can put only one of these tokens in each of these rooms. Tell the heroes that each Knowledge Roll token you have placed subtracts 3 from Knowledge rolls to activate the transporter.",
+      "pdf_page": 35,
+      "zh": "您可以改变运输装置的控制装置，使其具有防人性。您可以尝试在礼拜堂、游戏室、实验室和五芒星密室中使知识检定达到4+。如果你成功了，在那个房间里放一个知识检定标记。每个房间中只能放置一个标记。告诉英雄，你放置的每一个知识检定标记都会从知识中减去3来激活传送器。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 35,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You trundle your specimens down to the laboratory. You know just which bell jars you’ll use for storage. Oh! You might have to saw a few of the specimens down to size before you stuff them into their jars. But that’s OK. They’re already dead.",
+      "pdf_page": 35,
+      "zh": "您将样本推到实验室。您知道将使用哪些钟罩来存储。哦！在将它们放入罐子之前，您可能需要先将一些标本缩小尺寸。但没关系。他们已经死了。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

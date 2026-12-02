@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 31,
+  "side": "traitor",
+  "title_en": "Airborne",
+  "title_zh": "空降兵",
+  "source_path": "rules/奸徒规则书.pdf",
+  "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
+  "source_content_sha256": "de98912b8e93089869250ac4f235270b37ffbbaa46e6da1b3c3bcf5ca4f048fc",
+  "pdf_pages": [
+    34
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:30:36.055568+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "This scenario has no traitor—only heroes. You are all trying to escape the house. Refer to the Secrets of Survival booklet.",
+      "pdf_page": 34,
+      "zh": "该场景没有奸徒，只有英雄。你们都想逃离这所房子。请参阅手册好人规则书。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

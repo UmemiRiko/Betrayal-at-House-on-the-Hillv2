@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 1,
+  "side": "traitor",
+  "title_en": "The Mummy Walks",
+  "title_zh": "木乃伊行走",
+  "source_path": "rules/奸徒规则书.pdf",
+  "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
+  "source_content_sha256": "58765102922207a33c43be5e390573e1e9a63e9d077fe7e0ac4f1833050a1a51",
+  "pdf_pages": [
+    4
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:26:56.374588+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "The wall in front of you shivers and slides away to reveal an ancient sarcophagus, its curved lid dusty and covered with hieroglyphs. The hieroglyphs glow softly, drawing you to them. A raspy voice slides into your mind, saying, “I lost my bride more years ago than you could possibly comprehend. My tears are dust, but my love is still as strong as the sun. Now my love is reborn to me. Mortal hands shall not keep me from reuniting with her.” As the voice fades, you smile. It’s so clear. Your friends must die so the lovers can be reunited. As the lid slides off the sarcophagus, you turn to meet your new friend . . . your new god.",
+      "pdf_page": 4,
+      "zh": "你面前的墙壁颤抖着滑开，露出一个古老的石棺，它的弧形盖子布满灰尘，上面写满了象形文字。象形文字发出柔和的光芒，将您吸引到它们面前。一个沙哑的声音滑入你的脑海，说：“我在你无法理解的几年前就失去了我的新娘。我的眼泪已成尘埃，但我的爱仍然像太阳一样强烈。现在我的爱在我身上重生。凡人的手不会阻止我与她团聚。”当声音消失时，你微笑着。太清楚了。你的朋友必须死去，恋人才能团聚。当盖子从石棺上滑落时，你转身去见你的新朋友。 。 。你的新神。"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 4,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Your explorer is still in the game but has turned traitor.",
+      "pdf_page": 4,
+      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Put the large circular Mummy token and a pentagonal item token (representing the Sarcophagus) in the room with you.",
+      "pdf_page": 4,
+      "zh": "将大圆形木乃伊标记和五边形物品标记（代表石棺）放在房间里。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You lose the Girl card and any bonuses from it. Set aside that card. Instead, put a small magenta monster token (representing the Girl) in any room on the same fl oor as the room where the haunt was revealed and at least fi ve 5 tiles away from the Mummy. If no rooms are at least fi ve 5 tiles away, place the token as far away as possible on that fl oor.",
+      "pdf_page": 4,
+      "zh": "你会失去女孩卡和其中的任何加成。将该卡放在一边。相反，应在与作祟被发现的房间位于同一楼层且距离木乃伊至少 5 5 格的任何房间内放置一个小洋红色的怪物标记（代表女孩）。如果没有房间距离至少 5 5 格，请将标记放置在该楼层上尽可能远的地方。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "When an explorer enters the same room as the Girl token, that explorer’s player takes the Girl card.",
+      "pdf_page": 4,
+      "zh": "当探索者进入与女孩标记相同的房间时，探索者的玩家拿走女孩牌。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If you get the Girl, you can give the Girl token to the Mummy while you’re in the same room. The Mummy then takes custody of the Girl.",
+      "pdf_page": 4,
+      "zh": "如果你得到了女孩，当你们在同一个房间时，你可以把女孩标记交给木乃伊。然后，木乃伊接管了女孩。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Heroes",
+      "pdf_page": 4,
+      "zh": "对英雄的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "They’re trying to banish the Mummy back to the land of the dead.",
+      "pdf_page": 4,
+      "zh": "他们正试图将木乃伊放逐回亡灵之地。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 4,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . the Mummy has custody of the Girl, is carrying the Ring or the Holy Symbol, and returns with them to the room with the Sarcophagus. You also win when all the heroes are dead. If neither the Ring nor the Holy Symbol is in play the next time you discover a room with an omen symbol , search through the omen stack and draw either card. Then shuffl e that stack.",
+      "pdf_page": 4,
+      "zh": "。 。 。木乃伊拥有女孩的监护权，带着戒指或圣徽，带着它们回到有石棺的房间。当所有英雄都死了的时候你也赢了。如果下次您发现带有预兆符号的房间时戒指和圣徽都不在场，请搜索预兆堆栈并抽出其中一张卡。然后洗牌该堆栈。"
+    },
+    {
+      "kind": "heading",
+      "source": "The Mummy",
+      "pdf_page": 4,
+      "zh": "木乃伊"
+    },
+    {
+      "kind": "stats",
+      "source": "Speed 3 Might 8 Sanity 5",
+      "pdf_page": 4,
+      "zh": "速度 3 力量 8 理智 5"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If the Mummy rolls a 0 or a 1 for its movement, it can use a secret passage to move to any space in the house.",
+      "pdf_page": 4,
+      "zh": "如果木乃伊的移动掷出0或1，它就可以使用秘密通道移动到房子里的任何空间。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The Mummy can carry items and take custody of the Girl, but the Girl and those items don’t affect its traits. You can transfer items and the Girl to the Mummy if you are in the same space.",
+      "pdf_page": 4,
+      "zh": "木乃伊可以携带物品并保管女孩，但女孩和那些物品不会影响其特性。如果您在同一空间，您可以将物品和女孩转移到木乃伊。"
+    },
+    {
+      "kind": "heading",
+      "source": "The Mummy Must Do This during",
+      "pdf_page": 4,
+      "zh": "木乃伊必须在期间这样做"
+    },
+    {
+      "kind": "heading",
+      "source": "Its Turn",
+      "pdf_page": 4,
+      "zh": "轮到了"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The Mummy must attack one explorer in the same room (if it can).",
+      "pdf_page": 4,
+      "zh": "木乃伊必须攻击同一房间中的一名探索者（如果可以的话）。"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Attack Rules",
+      "pdf_page": 4,
+      "zh": "特殊攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The Mummy makes Might attacks but infl icts Speed damage until its opponent’s Speed is at its lowest number. (This attack can’t lower that trait to the skull symbol.) After that, its opponent takes Might damage instead until he or she is dead.",
+      "pdf_page": 4,
+      "zh": "木乃伊发动力量攻击，但会造成速度伤害，直到对手的速度降至最低值。 （此攻击无法将该特征降低到骷髅符号。）之后，其对手会受到力量伤害，直到他或她死亡。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "When the Mummy defeats an opponent by 2 or more with an attack, it can steal an item from its opponent instead of infl icting damage. The Mummy can also take custody of the Girl in this way.",
+      "pdf_page": 4,
+      "zh": "当木乃伊通过攻击击败对手 2 或更多时，它可以从对手那里窃取物品而不是造成伤害。木乃伊也可以通过这种方式来抚养女孩。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The Mummy is immune to Speed attacks (such as those using the Revolver and Dynamite).",
+      "pdf_page": 4,
+      "zh": "木乃伊不受速度攻击（例如使用左轮手枪和炸药的攻击）。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 4,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The girl sits crumpled in the corner, crying out to you for help. The mummy crosses the room and picks her up in its linen-clad arms. Slowly, tenderly, it breathes into the wailing girl’s mouth. Her cries soften and her tears glow amber as her eyes turn upward. “My priest, my love . . . we are together once more,” croons the fragile girl, “and soon the world will worship us. Their fl esh will be ours to burn, their souls ours to feast upon . . . ”",
+      "pdf_page": 4,
+      "zh": "那个女孩瘫坐在角落里，向你呼救。木乃伊穿过房间，用裹着亚麻布的手臂把她抱了起来。慢慢地、温柔地，它把呼吸送进了哭泣的女孩的嘴里。当她的眼睛向上转动时，她的哭声变得柔和，泪水发出琥珀色的光芒。 “我的牧师，我的爱人……我们又在一起了，”脆弱的女孩低吟道，“很快世界就会崇拜我们。他们的肉体将被我们焚烧，他们的灵魂将被我们享用……”"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "schema_version": "1.0.0",
+  "game": "Betrayal at House on the Hill",
+  "edition": 2,
+  "scope": "base",
+  "language": "zh-CN",
+  "record_count": 13,
+  "rows": [
+    {
+      "id": "abandoned_room",
+      "room_id": "abandoned_room",
+      "haunts_by_omen": {
+        "bite": 18,
+        "book": 7,
+        "crystal_ball": 12,
+        "dog": 38,
+        "girl": 1,
+        "holy_symbol": 9,
+        "madman": 45,
+        "mask": 42,
+        "medallion": 49,
+        "ring": 28,
+        "skull": 34,
+        "spear": 43,
+        "spirit_board": 48
+      },
+      "source_refs": [
+        "official_traitor_tome"
+      ],
+      "source_pdf_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "balcony",
+      "room_id": "balcony",
+      "haunts_by_omen": {
+        "bite": 24,
+        "book": 7,
+        "crystal_ball": 32,
+        "dog": 5,
+        "girl": 16,
+        "holy_symbol": 6,
+        "madman": 11,
+        "mask": 25,
+        "medallion": 49,
+        "ring": 20,
+        "skull": 47,
+        "spear": 39,
+        "spirit_board": 2
+      },
+      "source_refs": [
+        "official_traitor_tome"
+      ],
+      "source_pdf_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "catacombs",
+      "room_id": "catacombs",
+      "haunts_by_omen": {
+        "bite": 4,
+        "book": 7,
+        "crystal_ball": 23,
+        "dog": 46,
+        "girl": 1,
+        "holy_symbol": 13,
+        "madman": 10,
+        "mask": 25,
+        "medallion": 49,
+        "ring": 41,
+        "skull": 37,
+        "spear": 43,
+        "spirit_board": 48
+      },
+      "source_refs": [
+        "official_traitor_tome"
+      ],
+      "source_pdf_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "charred_room",
+      "room_id": "charred_room",
+      "haunts_by_omen": {
+        "bite": 24,
+        "book": 33,
+        "crystal_ball": 23,
+        "dog": 38,
+        "girl": 30,
+        "holy_symbol": 13,
+        "madman": 31,
+        "mask": 48,
+        "medallion": 44,
+        "ring": 20,
+        "skull": 47,
+        "spear": 15,
+        "spirit_board": 8
+      },
+      "source_refs": [
+        "official_traitor_tome"
+      ],
+      "source_pdf_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "dining_room",
+      "room_id": "dining_room",
+      "haunts_by_omen": {
+        "bite": 24,
+        "book": 3,
+        "crystal_ball": 27,
+        "dog": 5,
+        "girl": 16,
+        "holy_symbol": 6,
+        "madman": 45,
+        "mask": 42,
+        "medallion": 21,
+        "ring": 20,
+        "skull": 37,
+        "spear": 39,
+        "spirit_board": 40
+      },
+      "source_refs": [
+        "official_traitor_tome"
+      ],
+      "source_pdf_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "furnace_room",
+      "room_id": "furnace_room",
+      "haunts_by_omen": {
+        "bite": 4,
+        "book": 33,
+        "crystal_ball": 32,
+        "dog": 38,
+        "girl": 30,
+        "holy_symbol": 13,
+        "madman": 10,
+        "mask": 42,
+        "medallion": 36,
+        "ring": 28,
+        "skull": 34,
+        "spear": 15,
+        "spirit_board": 2
+      },
+      "source_refs": [
+        "official_traitor_tome"
+      ],
+      "source_pdf_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "gallery",
+      "room_id": "gallery",
+      "haunts_by_omen": {
+        "bite": 18,
+        "book": 3,
+        "crystal_ball": 19,
+        "dog": 19,
+        "girl": 19,
+        "holy_symbol": 22,
+        "madman": 10,
+        "mask": 25,
+        "medallion": 36,
+        "ring": 41,
+        "skull": 37,
+        "spear": 15,
+        "spirit_board": 8
+      },
+      "source_refs": [
+        "official_traitor_tome"
+      ],
+      "source_pdf_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "gymnasium",
+      "room_id": "gymnasium",
+      "haunts_by_omen": {
+        "bite": 35,
+        "book": 29,
+        "crystal_ball": 12,
+        "dog": 46,
+        "girl": 1,
+        "holy_symbol": 22,
+        "madman": 11,
+        "mask": 22,
+        "medallion": 21,
+        "ring": 41,
+        "skull": 47,
+        "spear": 43,
+        "spirit_board": 48
+      },
+      "source_refs": [
+        "official_traitor_tome"
+      ],
+      "source_pdf_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "junk_room",
+      "room_id": "junk_room",
+      "haunts_by_omen": {
+        "bite": 4,
+        "book": 33,
+        "crystal_ball": 27,
+        "dog": 46,
+        "girl": 1,
+        "holy_symbol": 9,
+        "madman": 11,
+        "mask": 25,
+        "medallion": 44,
+        "ring": 17,
+        "skull": 17,
+        "spear": 17,
+        "spirit_board": 40
+      },
+      "source_refs": [
+        "official_traitor_tome"
+      ],
+      "source_pdf_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "kitchen",
+      "room_id": "kitchen",
+      "haunts_by_omen": {
+        "bite": 18,
+        "book": 3,
+        "crystal_ball": 23,
+        "dog": 46,
+        "girl": 16,
+        "holy_symbol": 22,
+        "madman": 31,
+        "mask": 32,
+        "medallion": 36,
+        "ring": 41,
+        "skull": 37,
+        "spear": 39,
+        "spirit_board": 2
+      },
+      "source_refs": [
+        "official_traitor_tome"
+      ],
+      "source_pdf_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "master_bedroom",
+      "room_id": "master_bedroom",
+      "haunts_by_omen": {
+        "bite": 35,
+        "book": 29,
+        "crystal_ball": 27,
+        "dog": 5,
+        "girl": 16,
+        "holy_symbol": 6,
+        "madman": 10,
+        "mask": 35,
+        "medallion": 44,
+        "ring": 20,
+        "skull": 47,
+        "spear": 43,
+        "spirit_board": 2
+      },
+      "source_refs": [
+        "official_traitor_tome"
+      ],
+      "source_pdf_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "pentagram_chamber",
+      "room_id": "pentagram_chamber",
+      "haunts_by_omen": {
+        "bite": 26,
+        "book": 50,
+        "crystal_ball": 32,
+        "dog": 50,
+        "girl": 26,
+        "holy_symbol": 26,
+        "madman": 45,
+        "mask": 14,
+        "medallion": 14,
+        "ring": 26,
+        "skull": 14,
+        "spear": 50,
+        "spirit_board": 40
+      },
+      "source_refs": [
+        "official_traitor_tome"
+      ],
+      "source_pdf_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "servants_quarters",
+      "room_id": "servants_quarters",
+      "haunts_by_omen": {
+        "bite": 35,
+        "book": 29,
+        "crystal_ball": 12,
+        "dog": 5,
+        "girl": 30,
+        "holy_symbol": 9,
+        "madman": 31,
+        "mask": 42,
+        "medallion": 21,
+        "ring": 28,
+        "skull": 34,
+        "spear": 15,
+        "spirit_board": 8
+      },
+      "source_refs": [
+        "official_traitor_tome"
+      ],
+      "source_pdf_pages": [
+        2,
+        3
+      ]
+    }
+  ],
+  "omen_order": [
+    "bite",
+    "book",
+    "crystal_ball",
+    "dog",
+    "girl",
+    "holy_symbol",
+    "madman",
+    "mask",
+    "medallion",
+    "ring",
+    "skull",
+    "spear",
+    "spirit_board"
+  ],
+  "notes_zh": "用触发作祟的预兆牌与发现该牌的房间查表；不能使用结算后移动到的房间，也不能对表外房间随机猜号。"
+}

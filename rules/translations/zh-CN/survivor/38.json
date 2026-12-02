@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 38,
+  "side": "survivor",
+  "title_en": "Hellbeasts",
+  "title_zh": "地狱兽",
+  "source_path": "rules/好人规则书.pdf",
+  "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
+  "source_content_sha256": "f15db2aba3f3efab877bdfba0dbafc907034282c63fbb1a4792a8e5e1d6dc8d7",
+  "pdf_pages": [
+    41
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:30:53.388483+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "Out of the corner of your eye, you see a red streak fl y by. You turn, but it is gone. Then, from your other side, you see another fi ery thing streak by. And another. And another. Turning, you see a fl apping bat, its body and wings crackling with fi re. But the bat isn’t in pain or dying. It circles around you, the heat from its wings singeing your hair. One of your friends laughs with glee while you hear the others scream in horror. This can’t be good.",
+      "pdf_page": 41,
+      "zh": "你的眼角余光看到一道红色的条纹飞过。你转身，但它已经消失了。然后，从你的另一边，你看到另一个燃烧的东西划过。还有另一个。还有另一个。转身，你看到一只扑腾的蝙蝠，它的身体和翅膀都噼啪作响。但蝙蝠并没有感到疼痛或死亡。它绕着你转，翅膀发出的热量烧焦你的头发。当你听到其他朋友惊恐地尖叫时，你的一位朋友高兴地大笑。这可不太好。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Bad Guys",
+      "pdf_page": 41,
+      "zh": "对敌方的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The traitor commands a swarm of Firebats, and he or she wants you all dead. The Firebats can’t attack you, but they’ll burn you if you stay in a room with them.",
+      "pdf_page": 41,
+      "zh": "奸徒 指挥着一大群火蝠，他或她想要你们全部死掉。火蝠无法攻击你，但如果你和它们呆在一个房间里，它们会烧伤你。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 41,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . you successfully perform an exorcism to drive the Firebats from the house.",
+      "pdf_page": 41,
+      "zh": "。 。 。你成功地进行了驱魔，将火蝠赶出了房子。"
+    },
+    {
+      "kind": "heading",
+      "source": "How to Perform the Exorcism",
+      "pdf_page": 41,
+      "zh": "如何进行驱魔"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You must perform an exorcism before the Firebats kill you all. This requires a number of successful exorcism rolls equal to the number of players. Each roll requires a specifi c room or item, and each one requires a Sanity roll or a Knowledge roll. You can make only one exorcism roll during your turn. You can attempt a Sanity roll of 5+ while in the Chapel, Crypt, or Pentagram Chamber, or while carrying the Holy Symbol or Ring. You can attempt a Knowledge roll of 5+ while in the Library or Research Laboratory, or while carrying the Book or Crystal Ball.",
+      "pdf_page": 41,
+      "zh": "你必须在火蝠杀死你们之前进行驱魔。这需要成功的驱魔掷骰次数等于玩家的数量。每卷都需要一个特定的房间或物品，并且每卷都需要一个理智检定或知识检定。在你的回合中你只能进行一次驱魔检定。您可以在使用 礼拜堂、地穴 或 五芒星密室 时，或者携带 圣徽 或 戒指 时尝试 理智检定 5+。您可以在使用 图书馆 或 研究实验室 时，或者携带 书 或 水晶球 时尝试 知识检定 5+。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Each time you succeed at an exorcism roll, put a Sanity roll or Knowledge Roll token (depending on the trait used) on the room tile or item card you used for that part of the exorcism.",
+      "pdf_page": 41,
+      "zh": "每次你在驱魔检定中取得成功时，在你用于驱魔部分的房间瓷砖或物品卡上放置一个理智检定或知识检定标记（取决于所使用的特质）。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If any hero successfully uses an item or room as part of an exorcism roll, no hero can use that item or room in an exorcism again. (For example, if you successfully perform a Sanity roll in the Chapel, then no one can use the Chapel again.)",
+      "pdf_page": 41,
+      "zh": "如果任何英雄成功地使用了某个物品或房间作为驱魔检定的一部分，则任何英雄都不能在驱魔中再次使用该物品或房间。 （例如，如果您在礼拜堂中成功执行了理智检定，则任何人都无法再次使用礼拜堂。）"
+    },
+    {
+      "kind": "paragraph",
+      "source": "When the heroes have placed a number of these tokens equal to the number of players, the Firebats are banished.",
+      "pdf_page": 41,
+      "zh": "当英雄放置的标记数量等于玩家数量时，火蝠就会被驱逐。"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Attack Rules",
+      "pdf_page": 41,
+      "zh": "特殊攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Firebats can’t attack or be attacked. Firebats don’t slow heroes moving through their room. The traitor will tell you how much damage you take for being in a room with one or more Firebat tokens.",
+      "pdf_page": 41,
+      "zh": "火蝠无法攻击或被攻击。火蝠不会减慢英雄穿过房间的速度。 奸徒 会告诉您在一个或多个 Firebat 标记 的房间里会受到多少伤害。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 41,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The bats are gone, returned to whatever hell fi rst bore them. The house still smolders in several places, and the scent of burnt fl esh twists your stomach in knots. You stumble from the manor, vowing never to return to this dread place again. If the hellbeasts fi nd a way back to this world, you don’t want to be around to see it.",
+      "pdf_page": 41,
+      "zh": "蝙蝠消失了，又回到了它们最初居住的地狱。房子里好几个地方还在冒烟，烧焦的肉的气味让你胃里一阵绞痛。你跌跌撞撞地走出庄园，发誓再也不会回到这个可怕的地方。如果地狱兽找到了回到这个世界的方法，你不会想亲眼目睹它的。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

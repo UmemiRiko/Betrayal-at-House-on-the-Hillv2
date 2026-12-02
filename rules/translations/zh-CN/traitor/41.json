@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 41,
+  "side": "traitor",
+  "title_en": "Invisible Traitor",
+  "title_zh": "隐形叛徒",
+  "source_path": "rules/奸徒规则书.pdf",
+  "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
+  "source_content_sha256": "618d4496f45b87a84bb2c4910f6c40033259c447f168d11fbe6b506401e7e173",
+  "pdf_pages": [
+    44
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:30:55.973300+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "Searching through this dusty old place, you notice a word carved into the back of the ring you’re wearing. As you say the word aloud, a terrible pain spikes through your left eye and into your skull. Pain fi lls you, agony so terrible you claw at your own skin to stop it. Then the pain is suddenly gone, and with it your conscience. You also seem to be missing your body. No, wait, you’re invisible . . . an invisible hunter, ready to kill. Yes, that’s it—kill. Something always stopped you before, but now you are free to do as you wish. You feel just like a kid at Christmas. Time to open your friends . . . er, gifts.",
+      "pdf_page": 44,
+      "zh": "在这个布满灰尘的老地方搜寻时，你注意到你戴着的戒指背面刻着一个字。当你大声说出这个词时，一阵可怕的疼痛从你的左眼传到你的头骨。痛苦充满了你，痛苦如此可怕，你抓着自己的皮肤来阻止它。然后疼痛突然消失了，你的良心也随之消失了。你似乎也想念你的身体。不，等等，你是隐形的。 。 。一个隐形的猎人，随时准备杀人。是的，就是这样——杀。以前总是有一些事情阻止你，但现在你可以自由地做你想做的事。你感觉就像圣诞节的孩子一样。是时候打开你的朋友圈了。 。 。呃，礼物。"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 44,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Your explorer is still in the game but has turned traitor.",
+      "pdf_page": 44,
+      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Get a piece of paper. Choose any room currently in the house. Write down the name of that room—it’s where you are now. Then remove your fi gure from the house.",
+      "pdf_page": 44,
+      "zh": "拿一张纸。选择房屋中当前的任何房间。写下那个房间的名称——这就是你现在所在的地方。然后把你的身影从房子里移走。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Heroes",
+      "pdf_page": 44,
+      "zh": "对英雄的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "They’re trying to fi nd and kill you.",
+      "pdf_page": 44,
+      "zh": "他们试图找到并杀死你。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 44,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . all the heroes are dead.",
+      "pdf_page": 44,
+      "zh": "。 。 。所有的英雄都死了。"
+    },
+    {
+      "kind": "heading",
+      "source": "How to Move",
+      "pdf_page": 44,
+      "zh": "如何移动"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Instead of moving your fi gure around the room tiles, write down the room where you end your movement. (Use your Speed and normal movement rules to fi gure this out.) If you exit a room with a hero in it, you don’t spend an extra space of movement (as monsters do).",
+      "pdf_page": 44,
+      "zh": "不要在房间瓷砖周围移动你的人物，而是写下你结束移动的房间。 （使用你的速度和正常的移动规则来解决这个问题。）如果你离开一个有英雄的房间，你不会花费额外的移动空间（像怪物那样）。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You can still discover new rooms, but the heroes will obviously know where you are when you place new room tiles in the house.",
+      "pdf_page": 44,
+      "zh": "你仍然可以发现新的房间，但是当你在房子里放置新的房间瓷砖时，英雄显然会知道你在哪里。"
+    },
+    {
+      "kind": "heading",
+      "source": "Stealing Items",
+      "pdf_page": 44,
+      "zh": "偷窃物品"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Once during your turn, you can attempt a Speed roll to steal an item from a hero if you end your movement in the same room. (This isn’t a Speed attack, and your opponent can’t defend against it.)",
+      "pdf_page": 44,
+      "zh": "一旦在你的回合中，如果你在同一个房间结束你的移动，你可以尝试使用速度检定从英雄窃取物品。 （这不是速度攻击，你的对手无法防御。）"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Roll Result 4+ You take the item.",
+      "pdf_page": 44,
+      "zh": "掷骰结果 4+ 您拿走该物品。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "1–3 You fail, but you don’t need to tell the players which hero you were trying to steal from.",
+      "pdf_page": 44,
+      "zh": "1-3 你失败了，但你不需要告诉玩家你试图从哪个英雄偷东西。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "0 You fail, and you must tell the players who you were trying to steal from.",
+      "pdf_page": 44,
+      "zh": "0 你失败了，你必须告诉玩家你试图从谁那里偷东西。"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Attack Rules",
+      "pdf_page": 44,
+      "zh": "特殊攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The Ring no longer allows you to make Sanity attacks.",
+      "pdf_page": 44,
+      "zh": "戒指不再允许你进行理智攻击。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Unless you are attacking with an item, all your attacks are sneak attacks. Instead of attacking normally, roll a number of dice equal to half the original number of heroes, rounded up. The hero you attack takes that much physical damage. Your opponent can’t defend against this.",
+      "pdf_page": 44,
+      "zh": "除非你使用物品进行攻击，否则你所有的攻击都是偷袭。不进行正常攻击，而是掷骰子数量等于原始数量英雄的一半，向上取整。你攻击的英雄需要那么多的身体伤害。你的对手无法防御这一点。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If a hero guesses (or knows) what room you’re in and attacks you, that attack is handled normally.",
+      "pdf_page": 44,
+      "zh": "如果英雄猜测（或知道）你在哪个房间并攻击你，那么该攻击会被正常处理。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You can both attempt to steal an item and attack on the same turn.",
+      "pdf_page": 44,
+      "zh": "你们可以在同一回合尝试偷窃物品并进行攻击。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 44,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Your friends lie scattered across the manor. You stare at your face in the mirror, visible beneath a mask of blood. As you wipe the blood away, you fade once more from view. That was fun. Maybe you’ll try arson next. You’ve always wondered what it would be like to watch someone burn.",
+      "pdf_page": 44,
+      "zh": "你的朋友们分散在庄园各处。你凝视着镜子中自己的脸，在血腥面具下清晰可见。当你擦去血迹时，你再次从视野中消失。那很有趣。也许你接下来会尝试纵火。你总是想知道看着某人被烧死会是什么感觉。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

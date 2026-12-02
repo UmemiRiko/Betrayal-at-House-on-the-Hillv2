@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 18,
+  "side": "survivor",
+  "title_en": "United We Stand",
+  "title_zh": "我们团结一致",
+  "source_path": "rules/好人规则书.pdf",
+  "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
+  "source_content_sha256": "1c0462406f048c42a343c09fc7f07e4cce81291829b614d51a55e94722a01d90",
+  "pdf_pages": [
+    20
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:28:19.874421+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "You heard your friend scream, but by the time you arrived, he was already a monster, fl esh fl owing and bubbling across bones like molten rubber. Flesh like that can’t be cut or torn with normal weapons. But fi re—fi re will melt it all away. A big enough fi re will burn away your monstrous friend and all the horror of this house forever.",
+      "pdf_page": 20,
+      "zh": "你听到你的朋友尖叫，但当你到达时，他已经是一个“怪物”，肉在骨头上流动，像融化的橡胶一样冒泡。这样的血肉是无法用普通武器切割或撕裂的。但火——火会融化这一切。一场足够大的大火将永远烧毁你的怪物朋友和这所房子里所有的恐怖。"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 20,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If the Stairs from Basement tile is not in the house, search the room stack for it and place it in the basement. Then shuffl e that stack.",
+      "pdf_page": 20,
+      "zh": "如果地下室楼梯瓷砖不在房子里，请在房间堆栈中搜索它并将其放置在地下室。然后洗牌该堆栈。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Bad Guys",
+      "pdf_page": 20,
+      "zh": "对敌方的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The traitor hungers for your fl esh, and only burning down the house will kill the monster.",
+      "pdf_page": 20,
+      "zh": "奸徒渴望你的肉，只有烧毁房子才能杀死怪物。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 20,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . the house fi re kills the traitor.",
+      "pdf_page": 20,
+      "zh": "。 。 。房子着火杀死了奸徒。"
+    },
+    {
+      "kind": "heading",
+      "source": "How to Burn Down the House",
+      "pdf_page": 20,
+      "zh": "如何烧毁房子"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You need to discover and move to the Furnace Room. Once there, make a Knowledge roll of 5+. On a success, you set the furnace to overheat. At the end of the subsequent turn of the hero who set the furnace to overheat, the Furnace Room explodes. Turn its tile over so that its back is showing. Any explorer (including the traitor) in the room is killed From then on, at the end of every explorer’s turn (including the traitor’s), a new room catches fi re, killing anyone in it. (Flip the tile over.) A room can’t catch fi re unless it is adjacent to one that has already burned. The adjacent rooms don’t need to have connecting doors. Dead heroes’ players cannot cause the fi re to spread, but the traitor must always do so.",
+      "pdf_page": 20,
+      "zh": "你需要发现并移动到熔炉房。到达那里后，将知识检定设为 5+。成功后，您将炉子设置为过热。在将熔炉设置为过热的“英雄”的后续回合结束时，“熔炉房”爆炸了。将其瓷砖翻过来，使其背面露出来。房间中的任何探索者（包括奸徒）都会被杀死。从那时起，在每个探索者（包括奸徒）的回合结束时，一个新房间会着火，杀死其中的任何人。 （将瓷砖翻转过来。）房间不会着火，除非它与已经着火的房间相邻。相邻的房间不需要有连通门。死亡的“英雄”玩家无法导致火势蔓延，但“奸徒”必须始终这样做。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "When the fi re reaches the Stairs from Basement, a subsequent explorer can choose to destroy the Foyer. The fi re then spreads from there to the Entrance Hall and Grand Staircase. (Mark these rooms with pentagonal item tokens to show they have been destroyed.) The fi re can also spread from the Basement Landing up the Coal Chute, or from a basement room up to the Collapsed Room. When the fi re destroys the Foyer, the Entrance Hall and the Grand Staircase, the house collapses, killing anyone left inside.",
+      "pdf_page": 20,
+      "zh": "当火势到达地下室楼梯时，后续的探索者可以选择摧毁门厅。然后火势从那里蔓延到入口大厅和大楼梯。 （用五边形项目标记标记这些房间，以表明它们已被摧毁。）火灾也可以从地下室平台向上蔓延到煤槽，或从地下室房间向上蔓延到坍塌房间。当大火摧毁了门厅、入口大厅和大楼梯时，房子倒塌了，所有留在里面的人都死了。"
+    },
+    {
+      "kind": "heading",
+      "source": "How to Escape the House",
+      "pdf_page": 20,
+      "zh": "如何逃离房子"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You can attempt a Knowledge roll (picking the lock) or a Might roll (breaking down the door) of 4+ to open the front door in the Entrance Hall. If you succeed, draw an event card and end your turn. On subsequent turns, all explorers can move 1 space out the front door from the Entrance Hall to escape. The traitor can’t initially move through the front door—the escaping heroes bar it behind them.",
+      "pdf_page": 20,
+      "zh": "您可以尝试 4+ 的 知识检定（撬锁）或 力量检定（破门）来打开 入口大厅 中的前门。如果你成功了，抽一张事件卡并结束你的回合。在接下来的回合中，所有探索者都可以从入口大厅移出前门1个空间来逃脱。 奸徒最初无法穿过前门——逃跑的英雄将其挡在身后。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 20,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The house collapses into a blazing inferno. A fi tting end for such an evil place, you think, and the horrible thing your friend became. Still, as you stare at the red-hot fl ames, you can’t help but admire the secret lost in them. After all, aren’t we all stronger when united?",
+      "pdf_page": 20,
+      "zh": "房子倒塌成了熊熊燃烧的地狱。你想，对于这样一个邪恶的地方来说，这是一个合适的结局，而你的朋友也变得如此可怕。尽管如此，当你凝视着炽热的火焰时，你会情不自禁地赞叹其中隐藏的秘密。毕竟，团结起来不是都更强大吗？"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 37,
+  "side": "traitor",
+  "title_en": "Checkmate",
+  "title_zh": "将死",
+  "source_path": "rules/奸徒规则书.pdf",
+  "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
+  "source_content_sha256": "3a156359cf7b031b645c83f0946990f05aacc22b7015c6bc73e6d57619811903",
+  "pdf_pages": [
+    40
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:30:53.388238+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "You know what those fools are reading in Uncle Ebenezer’s journal: “I, Ebenezer Slocum, have found the means to force Death itself to appear before me. I have prepared to challenge Death, and I will defeat it! I have studied and enhanced my mind to its keenest. Oh, Death will not be proud this night!” Well, that old geezer’s bones are still sitting by the chess set. You doubt these fools can do any better. Beat Death? Indeed! Just in case, you’ll do what you can to make sure none of them win this game. After all, you can’t stand the thought of anyone being smarter than you, and there’s no way you could beat Death at chess!",
+      "pdf_page": 40,
+      "zh": "你知道那些傻瓜在埃比尼泽叔叔的日记中读到了什么：“我，埃比尼泽·斯洛库姆，已经找到了迫使死亡本身出现在我面前的方法。我已经准备好挑战死亡，我会打败它！我已经研究并增强了我的头脑到最敏锐的程度。哦，死亡今晚不会骄傲！”好吧，那个老家伙的骨头还坐在国际象棋旁边。你怀疑这些傻瓜能做得更好。击败死亡？的确！为了以防万一，你会尽你所能确保他们没有人赢得这场比赛。毕竟，你无法忍受任何人比你聪明的想法，而且你不可能在国际象棋中击败死亡！"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 40,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Your explorer is still in the game but has turned traitor.",
+      "pdf_page": 40,
+      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Put a small purple monster token (representing Death) in the same room as a hero of your choice.",
+      "pdf_page": 40,
+      "zh": "将一个小紫色怪物标记（代表死亡）与您选择的英雄放在同一个房间。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Take 5 pentagonal item tokens to represent Holy Seals. Place a Holy Seal token in each of the following rooms, either now or when they are discovered: Vault, Crypt, Research Laboratory, Operating Laboratory, and Game Room. Tell the heroes that there are fi ve Holy Seals, but don’t tell them which undiscovered rooms have them.",
+      "pdf_page": 40,
+      "zh": "拿5个五角形物品标记代表圣印。现在或被发现时，在以下每个房间放置圣印标记：金库、地穴、研究实验室、手术实验室和游戏室。告诉英雄有五个圣印，但不要告诉他们哪些未被发现的房间有它们。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Heroes",
+      "pdf_page": 40,
+      "zh": "对英雄的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "One of them will try to beat Death in a game of chess. They’ll use the Holy Seals to help. If they beat Death even once, you will lose.",
+      "pdf_page": 40,
+      "zh": "其中一个人将尝试在国际象棋游戏中击败死亡。他们会使用圣印来提供帮助。如果他们打败了死亡，哪怕一次，你就输了。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 40,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . all the heroes are dead. You also win if there is no hero in the room with Death at the beginning of the monster turn. (If no one is there, the heroes forfeit their game of chess.)",
+      "pdf_page": 40,
+      "zh": "。 。 。所有的英雄都死了。如果在 怪物 回合开始时房间内没有 英雄 且死亡，您也获胜。 （如果没有人在场，英雄就会放弃他们的棋局。）"
+    },
+    {
+      "kind": "heading",
+      "source": "Death",
+      "pdf_page": 40,
+      "zh": "死亡"
+    },
+    {
+      "kind": "heading",
+      "source": "Knowledge 8",
+      "pdf_page": 40,
+      "zh": "知识 8"
+    },
+    {
+      "kind": "heading",
+      "source": "Death Must Do This . . .",
+      "pdf_page": 40,
+      "zh": "死亡必须这样做。 。 。"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . during the monster turn. Death plays chess against the explorer in the room with the highest Knowledge. Both attempt Knowledge rolls, but Death cheats. After its fi rst roll that turn, it rerolls any dice that come up blank. (For example, if Death rolls 8 dice, and 2 of them show blank faces, those two blank dice are rerolled, but only once.)",
+      "pdf_page": 40,
+      "zh": "。 。 。在怪物回合期间。死亡在知识最高的房间里与探索者下棋。两人都尝试知识掷骰，但死亡作弊。在该回合第一次掷骰子后，它会重新掷任何空白的骰子。 （例如，如果死亡掷出 8 个骰子，其中 2 个骰子面为空白，则这两个空白骰子会重新掷骰子，但只会掷一次。）"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Death and its opponent then compare results. If the result is a tie, nothing happens. If Death rolls a higher result, it captures a piece, as described in the following table.",
+      "pdf_page": 40,
+      "zh": "然后死亡和它的对手比较结果。如果结果是平局，则不会发生任何事情。如果死亡掷出更高的结果，它将捕获一个棋子，如下表所述。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Death Wins by Effect 1–2 Pawn: Each hero loses 1 Sanity.",
+      "pdf_page": 40,
+      "zh": "死亡通过效果 1–2 兵获胜：每个 英雄 损失 1 理智。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "3–4 Signifi cant piece: Each hero loses 1 Might.",
+      "pdf_page": 40,
+      "zh": "3–4 个重要棋子：每个英雄 失去 1 个力量。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "5+ Death grimly intones, “Check.” Each hero loses 1 Sanity and 1 Might.",
+      "pdf_page": 40,
+      "zh": "5+ 死亡阴沉地吟诵着：“检查。”每个英雄失去1个理智和1个力量。"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Attack Rules",
+      "pdf_page": 40,
+      "zh": "特殊攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Death can’t attack or be affected in any way other than by being beaten at chess.",
+      "pdf_page": 40,
+      "zh": "除了在国际象棋中被击败之外，死亡不能以任何方式攻击或受到影响。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You can’t enter the room with Death or affect a hero there in any way, such as by using the Bell, the Revolver, or the Dynamite. (Your master doesn’t like distractions from his game.) You can’t pick up Holy Seals, but you can steal them from the heroes. (See “Special Attacks” on page 13 of the rulebook.)",
+      "pdf_page": 40,
+      "zh": "你不能进入有死亡的房间，也不能以任何方式影响那里的英雄，例如使用铃铛、左轮手枪或炸药。 （你的主人不喜欢他的游戏受到干扰。）你无法拾取圣印，但你可以从英雄偷走它们。 （参见规则手册第 13 页的“特殊攻击”。）"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 40,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Ha! The fools. You knew they couldn’t beat Death at his own game. So what if you helped Death out a bit? The important thing is they’re dead and gone, and you’re still here. Checkmate.",
+      "pdf_page": 40,
+      "zh": "哈！傻瓜们。你知道他们无法在死神自己的游戏中击败他。如果你帮死神一点忙又怎么样？重要的是他们已经死了，而你还在这里。将死。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

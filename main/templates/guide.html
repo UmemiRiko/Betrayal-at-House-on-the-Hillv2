@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121716">
+  <title>游戏须知 · 山屋惊魂</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/guide.css') }}">
+</head>
+<body>
+  <header class="guide-header">
+    <a class="brand" href="{{ url_for('index') }}">山屋惊魂</a>
+    <a href="{{ url_for('common_rules') }}" target="_blank" rel="noopener">基础通则原文 ↗</a>
+  </header>
+  <main>
+    <section class="intro">
+      <span class="eyebrow">第二版基础游戏</span>
+      <h1>游戏须知</h1>
+      <p class="lead">用一页快速确认动作、效果和互斥关系。一个回合可以组合多种动作；次数限制分别作用于移动、具体物品和具体检定。</p>
+      <nav aria-label="须知目录">
+        <a href="#seating">座次左右</a><a href="#operations">操作与效果</a><a href="#conflicts">互斥与例外</a><a href="#checklist">结算顺序</a><a href="#table-help">桌面使用方式</a>
+      </nav>
+    </section>
+    <aside class="callout"><strong>先看卡面和当前章节。</strong>这里归纳通用规则，特殊卡牌、房间和本号作祟可以覆盖通则。须知只包含公共规则，不包含任何阵营秘密。</aside>
+    <section id="seating"><h2>座次与左右</h2><p>开局随机分配的座号在圆环上顺时针递增，此后保持固定。左手玩家是下一号（+1），右手玩家是上一号（−1）；最大号的左邻是 1 号，1 号的右邻是最大号。正常回合向左推进，死亡或离线不改变固定左右关系。</p><p>例如五人局：3 号左邻为 4 号、右邻为 2 号；5 号左邻为 1 号；1 号右邻为 5 号。作祟中的“揭示者左侧”、并列时向左寻找，以及普通奸徒左侧首位，均使用这同一规则。</p></section>
+    <section id="operations">
+      <div class="section-heading"><h2>操作与效果</h2><span>{{ operations|length }} 类通用操作</span></div>
+      <p>下表同时列出规则结果与当前界面的执行方式。标为手动处理的效果，需要按说明确认，点击工具不会替你完成所有后续效果。</p>
+      <table class="actions-table">
+        <caption class="sr-only">通用操作的时机、结算效果、次数限制和界面执行方式</caption>
+        <thead><tr><th scope="col">操作与时机</th><th scope="col">结算效果</th><th scope="col">次数与条件</th><th scope="col">在桌面上操作</th></tr></thead>
+        <tbody>
+        {% for action in operations %}
+          <tr id="action-{{ action.id }}">
+            <th scope="row"><a href="#action-{{ action.id }}">{{ action.name }}</a><p>{{ action.timing }}</p><small>{{ action.reference }}</small></th>
+            <td data-label="结算效果">{{ action.effect }}</td>
+            <td data-label="次数与条件">{{ action.limits }}</td>
+            <td data-label="在桌面上操作">{{ action.interface }}</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </section>
+    <section id="conflicts">
+      <div class="section-heading"><h2>互斥与例外</h2><a href="#operations">回到操作表 ↑</a></div>
+      <ol class="conflicts">
+        {% for title, explanation in conflicts %}<li><h3>{{ title }}</h3><p>{{ explanation }}</p></li>{% endfor %}
+      </ol>
+    </section>
+    <section id="checklist">
+      <h2>结算顺序</h2>
+      <ol class="checklist">{% for title, explanation in checklist %}<li><strong>{{ title }}</strong><p>{{ explanation }}</p></li>{% endfor %}</ol>
+      <div class="example"><h3>例子：发现房间后抽到事件</h3><p>放置房间并进入 → 领取事件 → 停止本回合余下移动 → 按事件掷骰、处理伤害或奖励 → 事件弃牌或保留 → 继续其他允许动作 → 结算回合结束效果。</p><p>如果本次领取的是预兆，先结算该牌；作祟尚未开始时，回合结束还要做作祟检定。</p></div>
+    </section>
+    <section id="table-help">
+      <h2>桌面使用方式</h2>
+      <div class="help-grid">
+        <article><h3>找卡牌与待办</h3><p>“卡牌与持续效果”默认打开等待结算，按钮数字是全局待结算张数。新抽卡牌的完整效果也会出现在所有玩家的桌面记录中。没有待办时数字为 0，菜单仍然保留。</p></article>
+        <article><h3>区分自动保存和人工结算</h3><p>移动、掷骰、发牌、转移和标记提交后会保存。属性变化、伤害分配、次数和大部分卡牌效果仍需玩家判断。金库奖励有独立入口；记录一次性房间收益后还要手动调整对应属性。</p></article>
+        <article><h3>为什么按钮不可点击</h3><p>普通写操作只在自己的回合开放，棋子还需处于自己控制的对应行动阶段。地图、卡牌和已授权章节可以随时查看。准备与建局者管理使用各自的权限。</p></article>
+        <article><h3>遇到回合外参与</h3><p>防御、被事件波及、右手玩家代掷等可能要求其他玩家参与。当前严格回合锁还没有这些效果的专用临时授权；先暂停推进，由建局者协助结算，完成后恢复原回合。</p></article>
+      </div>
+    </section>
+    <footer class="sources"><h2>查阅原文</h2><p>通用规则主要对应第二版规则书印刷第 5–19 页；物品、预兆、房间和当前作祟的具体说明优先。发生争议时，先一起核对对应文字。</p><a href="{{ url_for('common_rules') }}" target="_blank" rel="noopener">打开公开基础通则 PDF ↗</a><p class="muted">从游戏中另开此页不会替换游戏页面。读完可直接切回原来的游戏标签页。</p></footer>
+  </main>
+</body>
+</html>

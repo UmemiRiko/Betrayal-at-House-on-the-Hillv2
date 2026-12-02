@@ -1,0 +1,902 @@
+{
+  "schema_version": "1.0.0",
+  "game": "Betrayal at House on the Hill",
+  "edition": 2,
+  "scope": "base",
+  "language": "zh-CN",
+  "record_count": 45,
+  "notes_zh": "45 件实体板块 = 42 张探索牌堆板块 + 2 张平台起始板块 + 1 张三房间入口组合板块。47 个逻辑房间不等于 47 张实体板块。",
+  "tiles": [
+    {
+      "id": "abandoned_room",
+      "room_ids": [
+        "abandoned_room"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "ground",
+        "basement"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "attic",
+      "room_ids": [
+        "attic"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "upper"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "balcony",
+      "room_ids": [
+        "balcony"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "upper"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "ballroom",
+      "room_ids": [
+        "ballroom"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "ground"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "basement_landing",
+      "room_ids": [
+        "basement_landing"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "basement"
+      ],
+      "starting": true,
+      "in_exploration_deck": false
+    },
+    {
+      "id": "bedroom",
+      "room_ids": [
+        "bedroom"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "upper"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "bloody_room",
+      "room_ids": [
+        "bloody_room"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "upper",
+        "ground"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "catacombs",
+      "room_ids": [
+        "catacombs"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "basement"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "chapel",
+      "room_ids": [
+        "chapel"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "upper",
+        "ground"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "charred_room",
+      "room_ids": [
+        "charred_room"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "upper",
+        "ground"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "chasm",
+      "room_ids": [
+        "chasm"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "basement"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "coal_chute",
+      "room_ids": [
+        "coal_chute"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "ground"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "collapsed_room",
+      "room_ids": [
+        "collapsed_room"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "upper",
+        "ground"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "conservatory",
+      "room_ids": [
+        "conservatory"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "upper",
+        "ground"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "creaky_hallway",
+      "room_ids": [
+        "creaky_hallway"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "upper",
+        "ground",
+        "basement"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "crypt",
+      "room_ids": [
+        "crypt"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "basement"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "dining_room",
+      "room_ids": [
+        "dining_room"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "ground"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "dusty_hallway",
+      "room_ids": [
+        "dusty_hallway"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "upper",
+        "ground",
+        "basement"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "furnace_room",
+      "room_ids": [
+        "furnace_room"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "basement"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "gallery",
+      "room_ids": [
+        "gallery"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "upper"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "game_room",
+      "room_ids": [
+        "game_room"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "upper",
+        "ground",
+        "basement"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "gardens",
+      "room_ids": [
+        "gardens"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "ground"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "graveyard",
+      "room_ids": [
+        "graveyard"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "ground"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "gymnasium",
+      "room_ids": [
+        "gymnasium"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "upper",
+        "basement"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "junk_room",
+      "room_ids": [
+        "junk_room"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "upper",
+        "ground",
+        "basement"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "kitchen",
+      "room_ids": [
+        "kitchen"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "ground",
+        "basement"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "larder",
+      "room_ids": [
+        "larder"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "basement"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "library",
+      "room_ids": [
+        "library"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "upper",
+        "ground"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "master_bedroom",
+      "room_ids": [
+        "master_bedroom"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "upper"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "mystic_elevator",
+      "room_ids": [
+        "mystic_elevator"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "upper",
+        "ground",
+        "basement"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "operating_laboratory",
+      "room_ids": [
+        "operating_laboratory"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "upper",
+        "basement"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "organ_room",
+      "room_ids": [
+        "organ_room"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "upper",
+        "ground",
+        "basement"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "patio",
+      "room_ids": [
+        "patio"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "ground"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "pentagram_chamber",
+      "room_ids": [
+        "pentagram_chamber"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "basement"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "research_laboratory",
+      "room_ids": [
+        "research_laboratory"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "upper",
+        "basement"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "servants_quarters",
+      "room_ids": [
+        "servants_quarters"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "upper",
+        "basement"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "stairs_from_basement",
+      "room_ids": [
+        "stairs_from_basement"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "basement"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "statuary_corridor",
+      "room_ids": [
+        "statuary_corridor"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "upper",
+        "ground",
+        "basement"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "storeroom",
+      "room_ids": [
+        "storeroom"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "upper",
+        "basement"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "tower",
+      "room_ids": [
+        "tower"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "upper"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "underground_lake",
+      "room_ids": [
+        "underground_lake"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "basement"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "upper_landing",
+      "room_ids": [
+        "upper_landing"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "upper"
+      ],
+      "starting": true,
+      "in_exploration_deck": false
+    },
+    {
+      "id": "vault",
+      "room_ids": [
+        "vault"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "upper",
+        "basement"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "wine_cellar",
+      "room_ids": [
+        "wine_cellar"
+      ],
+      "quantity": 1,
+      "footprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "basement"
+      ],
+      "starting": false,
+      "in_exploration_deck": true
+    },
+    {
+      "id": "entrance_hall_foyer_grand_staircase",
+      "quantity": 1,
+      "room_ids": [
+        "grand_staircase",
+        "foyer",
+        "entrance_hall"
+      ],
+      "footprint": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "allowed_floors": [
+        "ground"
+      ],
+      "starting": true,
+      "in_exploration_deck": false,
+      "room_offsets": {
+        "grand_staircase": [
+          0,
+          0
+        ],
+        "foyer": [
+          1,
+          0
+        ],
+        "entrance_hall": [
+          2,
+          0
+        ]
+      },
+      "internal_connections": [
+        {
+          "a": {
+            "room_id": "grand_staircase",
+            "edge": "east"
+          },
+          "b": {
+            "room_id": "foyer",
+            "edge": "west"
+          },
+          "movement_cost": 1
+        },
+        {
+          "a": {
+            "room_id": "foyer",
+            "edge": "east"
+          },
+          "b": {
+            "room_id": "entrance_hall",
+            "edge": "west"
+          },
+          "movement_cost": 1
+        }
+      ],
+      "locked_front_door": {
+        "room_id": "entrance_hall",
+        "edge": "east",
+        "normally_usable": false
+      }
+    }
+  ]
+}

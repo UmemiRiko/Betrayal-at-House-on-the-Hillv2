@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 13,
+  "side": "traitor",
+  "title_en": "Perchance to Dream",
+  "title_zh": "或许有梦想",
+  "source_path": "rules/奸徒规则书.pdf",
+  "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
+  "source_content_sha256": "cd65c82699718e0dce9fa8049f9bd540ae5cda59d52091941b3997f1fd112963",
+  "pdf_pages": [
+    16
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:27:51.743132+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "Your body has entered a new place—a very, very bad place—but a place where, you discover with a thrill of anticipation, you have a measure of control! This is your chance to change everything. The thought seeps up from the back of your mind. Take a break; rest for a while. Why not lie down and take a little nap? It’s such a nice bed . . . The eyes of your fl eshy cage close, and for the fi rst time, your subconscious eyes open! Time to set your dreams free. Let the screaming begin.",
+      "pdf_page": 16,
+      "zh": "你的身体进入了一个新的地方——一个非常非常糟糕的地方——但你会兴奋地发现，在这个地方你有一定程度的控制力！这是你改变一切的机会。这个想法从你的脑海中渗透出来。休息一下；休息一会儿。为什么不躺下来小睡一会儿呢？这是一张多么好的床啊。 。 。你的肉笼之眼闭上了，而你的潜意识之眼第一次睁开了！是时候释放你的梦想了。让尖叫开始吧。"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 16,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Tip your explorer’s fi gure over in the room it’s in when the haunt is revealed. Your body is asleep. You can’t move or take any actions. Drop all your items. Set aside the Dog, the Girl, or the Madman cards if you possess them and adjust your traits accordingly. You cannot be killed by this adjustment; reduce the affected trait to its lowest value above the skull symbol.",
+      "pdf_page": 16,
+      "zh": "当作祟显露出来时，将你的探索者的人物翻倒在它所在的房间里。你的身体已经睡着了。您无法移动或采取任何行动。放下你的所有物品。如果你拥有狗、女孩或疯汉卡，请将它们放在一边并相应地调整你的特质。你不会被这个调整杀死；将受影响的特质降低至骷髅符号上方的最低值。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Put a number of small purple monster tokens equal to the number of players (representing Nightmares) into the room with your sleeping body.",
+      "pdf_page": 16,
+      "zh": "将与玩家人数相同数量的紫色小怪物标记（代表梦魇）放入你沉睡的身体的房间中。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Secretly count the number of escape rooms in the house. Some escape rooms have outsidefacing windows (Grand Staircase, Master Bedroom, Bedroom, Chapel, and Dining Room). As well, the Conservatory, Entrance Hall, Gardens, Graveyard, Patio, Tower, and Balcony open to the outside and count as escape rooms. If a room is set up so that the window is false (faces another wall), it still counts as an escape room. If the number of escape rooms is lower than the number of players, go through the room stack and add rooms from those listed above to any appropriate fl oor until the number of escape rooms equals the number of players. Then shuffl e that stack. Write down the number of escape rooms, keeping it secret from the other players.",
+      "pdf_page": 16,
+      "zh": "偷偷数一下屋子里的逃生室有多少个。一些逃生室有朝外的窗户（大楼梯、主卧室、卧室、礼拜堂和餐厅）。另外，温室、入口大厅、花园、墓园、露台、塔楼和阳台向外部开放，算作逃生室。如果房间的窗户是假的（面向另一堵墙），它仍然算作逃生室。如果逃生室的数量少于玩家的数量，请遍历房间堆栈并将上面列出的房间添加到任何适当的楼层，直到逃生室的数量等于玩家的数量。然后洗牌该堆栈。记下逃生室的数量，并对其他玩家保密。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Set aside a number of escape tokens equal to the number of escape rooms in the house. (Any distinctive set of tokens, such as item tokens, will do.)",
+      "pdf_page": 16,
+      "zh": "预留相当于房屋内逃生室数量的逃生室标记。 （任何独特的标记集，例如项目标记，都可以。）"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Heroes",
+      "pdf_page": 16,
+      "zh": "对英雄的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "They’re trying to wake your physical body.",
+      "pdf_page": 16,
+      "zh": "他们试图唤醒你的身体。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 16,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . a number of Nightmares escape equal to the number of escape rooms in the house when the haunt was revealed. When this happens, show the heroes the number you’ve written down.",
+      "pdf_page": 16,
+      "zh": "。 。 。噩梦逃脱的数量等于当作祟被揭露时房子里的逃生室的数量。发生这种情况时，请出示英雄您写下的数字。"
+    },
+    {
+      "kind": "heading",
+      "source": "How Nightmares Escape",
+      "pdf_page": 16,
+      "zh": "如何摆脱噩梦"
+    },
+    {
+      "kind": "paragraph",
+      "source": "A Nightmare in an escape room escapes from the house by using 1 space of movement.",
+      "pdf_page": 16,
+      "zh": "逃生室中的梦魇通过 1 个移动空间逃离房屋。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Once a Nightmare escapes from any given room, no more Nightmares can escape from that room. Put an escape token in the room to show that it has been used. If new escape rooms are discovered, Nightmares can use them to escape, but they do not add to the total number of escapes you need.",
+      "pdf_page": 16,
+      "zh": "一旦梦魇从任何给定的房间逃脱，就不再有梦魇可以从该房间逃脱。在房间里放置逃生口标记，以表明它已被使用过。如果发现新的逃生室，噩梦可以使用它们来逃生，但它们不会增加您需要的逃生总数。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Whenever a Nightmare is killed or escapes the house, you can unleash another Nightmare. Put a Nightmare token into the room with your fi gure. (Reuse tokens as needed.)",
+      "pdf_page": 16,
+      "zh": "每当梦魇被杀死或逃离房屋时，你就可以释放另一个梦魇。将梦魇标记放入有你的人物的房间。 （根据需要重复使用标记。）"
+    },
+    {
+      "kind": "heading",
+      "source": "Nightmares",
+      "pdf_page": 16,
+      "zh": "噩梦"
+    },
+    {
+      "kind": "stats",
+      "source": "Speed 5 Might 4 Sanity 4",
+      "pdf_page": 16,
+      "zh": "速度 5 力量 4 理智 4"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Attack Rules",
+      "pdf_page": 16,
+      "zh": "特殊攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Nightmares can attack explorers with Might but infl ict mental damage instead of physical damage.",
+      "pdf_page": 16,
+      "zh": "噩梦可以用力量攻击探索者，但会造成精神伤害而不是身体伤害。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If a hero attacks a Nightmare and defeats it, the Nightmare is killed instead of being stunned. If it is defeated while attacking, it is stunned as normal.",
+      "pdf_page": 16,
+      "zh": "如果英雄攻击梦魇并击败它，则梦魇会被杀死而不是成为眩晕。如果攻击时被击败，则正常为眩晕。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 16,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You look into the eyes of your body, but from the outside. With horror, that fl eshy cage recognizes its own subconscious. It tries to scream, but the sound is muffl ed by living nightmares.",
+      "pdf_page": 16,
+      "zh": "你看着自己身体的眼睛，但是是从外面。带着恐惧，那个肉笼子认识到了自己的潜意识。它试图尖叫，但声音被活生生的噩梦淹没了。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

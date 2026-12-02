@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 33,
+  "side": "traitor",
+  "title_en": "An Invocation of Darkness",
+  "title_zh": "黑暗的召唤",
+  "source_path": "rules/奸徒规则书.pdf",
+  "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
+  "source_content_sha256": "1ba7f5390ea60009c1fbb97d7e015a04c593547c3a250ffb6c9278f405fdeb62",
+  "pdf_pages": [
+    36
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:30:39.838834+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "It’s all right here: the ritual that will bring about the hideous reign of a dark god who will rule the planet for a thousand years! At fi rst you are repulsed, but the more you read, the more you are unable to resist the book’s spell. You must go to the appropriate location and open the gate that will summon the elder god.",
+      "pdf_page": 36,
+      "zh": "一切都在这里：这个仪式将带来黑暗之神的可怕统治，他将统治这个星球一千年！一开始你会感到排斥，但读得越多，你就越无法抗拒这本书的魔力。您必须前往适当的位置并打开召唤古神的大门。"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 36,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Your explorer is still in the game but has turned traitor.",
+      "pdf_page": 36,
+      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Set aside the large circular Demon Lord token to represent the Elder God.",
+      "pdf_page": 36,
+      "zh": "留出巨大的圆形魔王标记代表古神。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Set aside 5 triangular Knowledge Roll tokens.",
+      "pdf_page": 36,
+      "zh": "留出5个三角形知识检定标记。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If any of your traits are below their starting values, restore them to their starting values. Then, for each trait, roll 2 dice and increase that trait by the result.",
+      "pdf_page": 36,
+      "zh": "如果您的任何特征低于其起始值，请将其恢复至起始值。然后，对于每个特征，掷 2 个骰子，并根据结果增加该特征。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You take an extra turn immediately after the haunt is revealed. Play then proceeds clockwise from the player to your left as normal.",
+      "pdf_page": 36,
+      "zh": "在显示作祟后，您立即再进行一轮。然后，游戏将照常从您左边的玩家开始顺时针进行。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Heroes",
+      "pdf_page": 36,
+      "zh": "对英雄的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "They are trying to destroy the Book, to stop the summoning or banish the Elder God.",
+      "pdf_page": 36,
+      "zh": "他们试图摧毁书，阻止召唤或驱逐长老之神。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 36,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . all the heroes are dead.",
+      "pdf_page": 36,
+      "zh": "。 。 。所有的英雄都死了。"
+    },
+    {
+      "kind": "heading",
+      "source": "How to Summon the Elder God",
+      "pdf_page": 36,
+      "zh": "如何召唤上古之神"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Carry the Book to either the Chapel or the Pentagram Chamber.",
+      "pdf_page": 36,
+      "zh": "将书带到礼拜堂或五芒星密室。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "After taking the book to one of those rooms, you must make Knowledge rolls of 5+. Each roll uses 1 space of movement.",
+      "pdf_page": 36,
+      "zh": "将书带到其中一个房间后，您必须制作 知识 5 卷以上的卷。每卷使用 1 个移动空间。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You can still attempt the Knowledge rolls even if the Book has been stolen from you (fortunately, you have a good memory). You still have to be in the Chapel or the Pentagram Chamber.",
+      "pdf_page": 36,
+      "zh": "即使书被偷了，你仍然可以尝试知识骰子（幸运的是，你的记忆力很好）。你仍然必须在礼拜堂或五芒星密室中。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Whenever a roll succeeds, take a Knowledge Roll token. When you have accumulated 5 tokens, an extradimensional portal opens in your room and the hideous Elder God comes through. The bad news is, the Elder God kills you immediately. Remove your explorer’s fi gure from the board. Drop all items you were carrying, which remain in that room. The good news is, on your next turn you control the Elder God and can start hunting down your hapless former friends.",
+      "pdf_page": 36,
+      "zh": "每当掷骰成功时，就获得知识检定标记。当你积累了 5 个 标记 时，你的房间里就会打开一个异次元传送门，可怕的长老之神就会进来。坏消息是，上古之神会立即杀死你。从板上移除你的探索者的人物。扔掉你携带的所有留在那个房间里的物品。好消息是，在你的下一个回合中，你可以控制古神并开始追捕你不幸的前朋友。"
+    },
+    {
+      "kind": "heading",
+      "source": "Elder God",
+      "pdf_page": 36,
+      "zh": "长老神"
+    },
+    {
+      "kind": "stats",
+      "source": "Speed X Might 12 Sanity 7",
+      "pdf_page": 36,
+      "zh": "速度 X 力量 12 理智 7"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The Elder God’s Speed is equal to the number of players when the haunt was revealed.",
+      "pdf_page": 36,
+      "zh": "上古之神的速度等于作祟揭晓时的玩家人数。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 36,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Nothing can stop you! Ia, ia! Let the age of humanity come to an end!",
+      "pdf_page": 36,
+      "zh": "没有什么可以阻止你！啊，啊！让人类的时代结束吧！"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

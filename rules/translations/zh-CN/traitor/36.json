@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 36,
+  "side": "traitor",
+  "title_en": "Better with Friends",
+  "title_zh": "和朋友一起更好",
+  "source_path": "rules/奸徒规则书.pdf",
+  "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
+  "source_content_sha256": "ce2c88fcf85b445ab08a16e114c3554b54b5e7d0ad7e106b56ed3011b96dffad",
+  "pdf_pages": [
+    39
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:30:46.214103+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "Many years ago, you drowned in the underground swamp beneath this house. Since that time, you have existed as a ghost, alone and lost in your watery grave. Then you found the medallion. Its power gave you the chance to return to mortal form and fi nd others who might share your twilight existence with you. You have carefully selected and brought your new friends to the house. Now it is time for them to join you in death. Already you hear the water fi lling the basement. You must not let them escape. Death is better with friends.",
+      "pdf_page": 39,
+      "zh": "很多年前，你淹死在这所房子下面的地下沼泽里。从那时起，你就像一个幽灵一样存在，孤独地迷失在你的水坟墓里。然后你找到了奖章。它的力量让你有机会回到凡人形态，并找到其他可能与你分享暮光存在的人。您精心挑选并把新朋友带到了家里。现在是他们和你一起死去的时候了。你已经听到水充满地下室的声音了。你一定不能让他们逃跑。与朋友一起死亡更好。"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 39,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Your explorer is still in the game but has turned traitor.",
+      "pdf_page": 39,
+      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Put a pentagonal item token in the Attic to represent the Rowboat. If the Attic isn’t in play, put the Rowboat token there when the Attic is discovered.",
+      "pdf_page": 39,
+      "zh": "在阁楼中放置一个五边形物品标记来代表划艇。如果阁楼不是在场，则在发现阁楼时将划艇标记放在那里。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Set aside 4 triangular Might Roll tokens.",
+      "pdf_page": 39,
+      "zh": "留出 4 个三角形力量检定标记。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Set up the Turn/Damage track with a plastic clip at 0. You’ll use it to keep track of time.",
+      "pdf_page": 39,
+      "zh": "使用塑料夹将转动/损坏轨迹设置为 0。您将用它来记录时间。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Heroes",
+      "pdf_page": 39,
+      "zh": "对英雄的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The house and surrounding area are sinking into an underground swamp. The heroes will try to escape.",
+      "pdf_page": 39,
+      "zh": "房子和周围地区正在陷入地下沼泽。 英雄会尝试逃跑。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 39,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . either more than half of the heroes who started the haunt are dead, or the Rowboat is disabled.",
+      "pdf_page": 39,
+      "zh": "。 。 。要么超过一半发起“作祟”的“英雄”死亡，要么划艇被禁用。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Must Do This . . .",
+      "pdf_page": 39,
+      "zh": "你必须这样做。 。 。"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . at the end of your turn. Advance the Turn/ Damage track to the next number, beginning with 1.",
+      "pdf_page": 39,
+      "zh": "。 。 。在你的回合结束时。将转弯/伤害轨道前进到下一个数字，从 1 开始。"
+    },
+    {
+      "kind": "heading",
+      "source": "Flooding",
+      "pdf_page": 39,
+      "zh": "洪水"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Depending on the turn, the house will be fl ooded to different levels. When you advance the Turn/Damage track to a new number, tell the other players which levels of the house are fl ooded and whether the fl ooding is partial or full.",
+      "pdf_page": 39,
+      "zh": "根据轮次的不同，房子会被淹没到不同的程度。当您将“转弯/损坏”轨道推进到新数字时，请告诉其他玩家房屋的哪一层被淹没以及淹没是部分还是全部。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Turn Flood Level 1 Basement partially fl ooded.",
+      "pdf_page": 39,
+      "zh": "将洪水等级调至 1 级 地下室部分被淹没。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "2 Basement fully fl ooded.",
+      "pdf_page": 39,
+      "zh": "2 地下室完全被水淹没。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "3 Basement fully fl ooded and ground fl oor partially fl ooded.",
+      "pdf_page": 39,
+      "zh": "3 地下室完全被水淹没，底层部分被水淹没。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "4 Basement and ground fl oor fully fl ooded.",
+      "pdf_page": 39,
+      "zh": "4 地下室和底层完全被水淹没。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "5 Basement and ground fl oor fully fl ooded, upper fl oor partially fl ooded.",
+      "pdf_page": 39,
+      "zh": "5 地下室和底层完全被淹没，上层部分被淹没。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "6 Whole house fully fl ooded for remainder of game.",
+      "pdf_page": 39,
+      "zh": "6 比赛剩下的时间里，整个房子都被水淹没了。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Flooding affects all heroes but not you. The effects of fl ooding are defi ned in the Secrets of Survival booklet.",
+      "pdf_page": 39,
+      "zh": "洪水影响所有英雄，但不会影响你。 好人规则书手册中定义了洪水的影响。"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Attack Rules",
+      "pdf_page": 39,
+      "zh": "特殊攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You can attack the Rowboat once during your turn, but only with a Might attack. You can attempt a Might roll of 3+ to damage the Rowboat. Each time you damage the Rowboat, put a Might Roll token on your character’s card. After you have accumulated 4 tokens, the next successful Might attack disables the Rowboat.",
+      "pdf_page": 39,
+      "zh": "在你的回合中，你可以攻击划艇一次，但只能使用力量攻击。您可以尝试 3+ 的力量检定来损坏划艇。每次你损坏划艇时，在你的角色卡上放置一个力量检定标记。当您积累 4 个标记 后，下一次成功的力量 攻击将使划艇失效。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 39,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Your friends’ lifeless bodies fl oat beside your own, bumping gently into each other in the murky water. After a while, they open their eyes, and you lead them down into the cold, dark water. You lead them home.",
+      "pdf_page": 39,
+      "zh": "你朋友毫无生气的尸体漂浮在你的旁边，在浑浊的水中轻轻地碰撞。过了一会儿，他们睁开了眼睛，你把他们领到冰冷、黑暗的水中。你带他们回家。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

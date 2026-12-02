@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 12,
+  "side": "traitor",
+  "title_en": "Fleshwalkers",
+  "title_zh": "血肉行者",
+  "source_path": "rules/奸徒规则书.pdf",
+  "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
+  "source_content_sha256": "8a493ddf7902e51fcf803cfe843eea349008de93b59598435cf185fd9a716ffb",
+  "pdf_pages": [
+    15
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:27:46.742254+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "This haunt has no traitor—just heroes. All the heroes must work together to destroy their Evil Twins. If your hero is killed, you can still control your Evil Twin and kill other heroes. The rest of the rules for this haunt are in Secrets of Survival.",
+      "pdf_page": 15,
+      "zh": "这个作祟没有奸徒——只有英雄。所有英雄必须齐心协力消灭他们的邪恶双胞胎。如果你的英雄被杀，你仍然可以控制你的邪恶双胞胎并杀死其他英雄。 作祟的其余规则在好人规则书中。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

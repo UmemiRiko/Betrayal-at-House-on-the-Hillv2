@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "references": {
+    "hidden_traitor": {
+      "id": "hidden_traitor",
+      "title_zh": "隐藏奸徒通则",
+      "source_path": "rules/规则书.pdf",
+      "source_sha256": "94afbab9b3fc51c7a4a0098f9d583c64aaee398b84093be58c12a5523b3af596",
+      "printed_pages": [
+        17,
+        18
+      ],
+      "pdf_pages": [
+        9,
+        10
+      ],
+      "translation_method": "prepared_translation_checked_against_source",
+      "paragraphs": [
+        {
+          "source": "A few of the haunts feature a hidden traitor, whose identity is secret from all the other players. When a haunt calls for a hidden traitor, count out small monster tokens of one color, numbered from 1 up to the number of players. Shuffle the tokens and deal out one to each player, face down (with the “S” showing). Whoever gets the token numbered 1 is the traitor. Play continues clockwise from the person to the left of the haunt revealer.",
+          "zh": "少数作祟使用隐藏奸徒，其身份对其他玩家保密。取同色小怪物标记，编号从 1 到玩家人数，洗混后每人暗发一枚（S 面朝上）。拿到 1 号的是奸徒。从揭示者左手边玩家开始，按正常方向继续。具体剧本可以改变发标记方式。",
+          "pdf_page": 9
+        },
+        {
+          "source": "Haunts with hidden traitors do not appear in the Traitor’s Tome. Instead, the goal and abilities of the traitor are described under the haunt in Secrets of Survival, which everyone reads.",
+          "zh": "隐藏奸徒剧本的目标和能力写在《好人规则书》的对应章节中，由所有玩家共同阅读；不使用《奸徒规则书》中另一号剧本的内容。",
+          "pdf_page": 10
+        },
+        {
+          "source": "Unless the haunt says otherwise, the hidden traitor can reveal him- or herself to the others at any time by turning the token numbered 1 face up. (For example, the traitor might do this in response to a trap or a hazard in the house, to prevent the effect or damage using normal traitor rules.)",
+          "zh": "除非本章另有规定，隐藏奸徒可随时翻开自己的 1 号标记公开身份。例如，可以在面对陷阱或危险时公开身份，以使用通常的奸徒能力避免该效果或伤害。",
+          "pdf_page": 10
+        },
+        {
+          "source": "Whenever an explorer dies, that player turns over his or her token to reveal his or her identity. No other player (except the traitor) can reveal a face-down token at any time. You might say that you aren’t a traitor, but the other players have only your word for it.",
+          "zh": "探索者死亡时，该玩家翻开自己的标记公开身份。除此以外，只有奸徒可以主动翻开自己的暗标记；其他玩家不能随意公开暗标记。你可以声称自己不是奸徒，但其他人只能选择是否相信。具体剧本的公开身份例外优先。",
+          "pdf_page": 10
+        },
+        {
+          "source": "Unless the haunt says otherwise, any explorer can attack any other explorer at any time, under real or feigned suspicion of being the traitor. (Of course, the traitor benefits from sowing suspicion and mistrust among his or her fellow explorers.)",
+          "zh": "除非本章另有规定，作祟开始后，任何探索者都可因真实或假装的怀疑攻击另一名探索者；具体攻击仍遵守通常的回合与次数规则。",
+          "pdf_page": 10
+        },
+        {
+          "source": "Unless the haunt says otherwise, everyone must converse only where everyone at the table can hear them; they can’t leave and have side conversations elsewhere.",
+          "zh": "除非本章另有规定，所有讨论都必须让全桌玩家听见；不能离开桌边进行私下讨论。",
+          "pdf_page": 10
+        }
+      ]
+    },
+    "traitor_powers": {
+      "id": "traitor_powers",
+      "title_zh": "奸徒的新能力",
+      "source_path": "rules/规则书.pdf",
+      "source_sha256": "94afbab9b3fc51c7a4a0098f9d583c64aaee398b84093be58c12a5523b3af596",
+      "printed_pages": [
+        17
+      ],
+      "pdf_pages": [
+        9
+      ],
+      "translation_method": "prepared_translation_checked_against_source",
+      "paragraphs": [
+        {
+          "source": "When your explorer becomes a traitor, if you are being impeded by a previously drawn event card (such as the Debris or Webs), you are freed from that effect. In addition, you can use the following abilities (unless a haunt says otherwise).",
+          "zh": "探索者成为奸徒时，解除此前抽到的事件对自己的妨碍，例如瓦砾或蛛网。除非本章另有规定，奸徒还可使用下列能力。隐藏奸徒应同时遵守隐藏身份及本章的公开限制。",
+          "pdf_page": 9
+        },
+        {
+          "source": "• You can use any beneficial text on a room tile while ignoring any harmful text. You can pass through the Revolving Wall without rolling. You can choose where the Mystic Elevator goes when you use it. You still slide to the Basement Landing when you move onto the Coal Chute.",
+          "zh": "可以利用房间的有益文字，并忽略有害文字。通过旋转墙不必检定；使用神秘电梯时可选择它到达的楼层。进入煤槽仍须滑到地下室平台。",
+          "pdf_page": 9
+        },
+        {
+          "source": "• You can choose not to be affected by an event card or the Bite omen card. If you choose to be affected by a card, you do so after reading it but before making any rolls or doing any other action stated on the card. You then have to accept the result of any rolls or penalties.",
+          "zh": "可以选择不受事件牌或咬伤预兆的影响。若选择接受某张牌的影响，必须在读牌后、掷骰或进行牌上任何操作前决定；一旦接受，就必须承担掷骰结果和惩罚。",
+          "pdf_page": 9
+        },
+        {
+          "source": "• After you finish your turn, you move and attack with all of the monsters, if any. Even if the traitor dies, you still control the monsters. (In some haunts, the monsters are still able to complete a haunt’s goals after the traitor is dead.)",
+          "zh": "自己的回合结束后，移动并攻击所控制的所有怪物。即使奸徒死亡，仍由该玩家控制怪物；某些作祟中，怪物仍能替奸徒完成获胜目标。",
+          "pdf_page": 9
+        }
+      ]
+    },
+    "monsters": {
+      "id": "monsters",
+      "title_zh": "怪物行动通则",
+      "source_path": "rules/规则书.pdf",
+      "source_sha256": "94afbab9b3fc51c7a4a0098f9d583c64aaee398b84093be58c12a5523b3af596",
+      "printed_pages": [
+        18
+      ],
+      "pdf_pages": [
+        10
+      ],
+      "translation_method": "prepared_translation_checked_against_source",
+      "paragraphs": [
+        {
+          "source": "Monsters behave a little differently than explorers do. All of the following rules are in effect unless a haunt says otherwise. Each monster moves and takes all its actions before the next one goes.",
+          "zh": "除非本章另有规定，怪物遵守以下规则。每只怪物完成移动和全部行动后，才轮到下一只。",
+          "pdf_page": 10
+        },
+        {
+          "source": "• Monsters move differently. At the start of a monster’s turn, roll a number of dice equal to its Speed. The result is the number of spaces that monster can move that turn. For groups of the same type of monster (Bats or Zombies, for instance), just roll once for the whole group. Each monster of that type can move that many spaces that turn.",
+          "zh": "怪物回合开始时，掷与速度相等数量的骰子，总点数就是可移动格数。同类怪物成群时，例如蝙蝠或僵尸，只掷一次；该类每只怪物均可移动这个格数。",
+          "pdf_page": 10
+        },
+        {
+          "source": "• Most monsters can’t be killed. If a monster would take any damage, it is stunned and misses its next turn. When a monster is stunned, flip its token over to the side with the “S.” At the end of the monster’s next turn, flip it back. Stunned monsters can’t slow an explorer’s movement. Even if a haunt says to do something other than stun monsters when they take damage, they can still be stunned by effects that specifically stun monsters.",
+          "zh": "多数怪物不会被杀死。怪物受到任何伤害时改为眩晕，将标记翻到 S 面，并跳过其下一个回合；该回合结束时翻回。眩晕怪物不阻碍探索者移动。本章即使规定受伤时采用其他处理，明确造成眩晕的效果仍可使其眩晕。",
+          "pdf_page": 10
+        },
+        {
+          "source": "• Like explorers, a monster can attack only once during its turn. Monsters often use traits other than Might to attack. They can’t make any of the special attacks listed on page 13 (unless a haunt says otherwise).",
+          "zh": "怪物每回合也只能攻击一次，常可用力量以外的属性攻击。除非本章允许，怪物不能进行基础规则第 13 页所列的特殊攻击。",
+          "pdf_page": 10
+        },
+        {
+          "source": "• Like the tr aitor, monsters can ignore any harmful text on a room tile. A monster still slides to the Basement Landing when it moves onto the Coal Chute. It can pass through the Revolving Wall without rolling. Monsters can freely move up or down from the Coal Chute and Collapsed Room, and they can climb up to the Gallery. However, monsters cannot benefit from text on a room tile that increases a trait (such as the Larder or Gymnasium).",
+          "zh": "怪物可忽略房间板块的有害文字；进入煤槽仍须滑到地下室平台。通过旋转墙不必掷骰，可以自由沿煤槽或坍塌房间上下移动，也可攀上画廊。但不能利用食物储藏室、健身房等房间文字增加属性。",
+          "pdf_page": 10
+        },
+        {
+          "source": "• Monsters can use the special movement options described on cards (such as the Secret Stairs and Secret Passage).",
+          "zh": "怪物可使用卡牌提供的特殊移动方式，例如秘密楼梯和秘密通道。",
+          "pdf_page": 10
+        },
+        {
+          "source": "• Monsters can’t explore new rooms.",
+          "zh": "怪物不能探索新房间。",
+          "pdf_page": 10
+        },
+        {
+          "source": "• Monsters can’t carry items (unless the haunt says otherwise). If a monster that is allowed to carry items is stunned, it drops all items; place an Item Pile token in the room. The monster can’t pick up the items until it has a turn in which it is no longer stunned.",
+          "zh": "除非本章允许，怪物不能携带物品。允许携物的怪物眩晕时会掉落所有物品，在房间放置物品堆标记；必须等到某个不再眩晕的回合，才能重新拾取。",
+          "pdf_page": 10
+        },
+        {
+          "source": "• If a monster gets stuck in the basement with no way to reach the heroes, on the traitor’s turn that player may search the room tiles for the Stairs From Basement tile and place it next to any open basement doorway. (Shuffle the room stack afterward.) This rule doesn’t apply if the haunt allows monsters to explore new rooms.",
+          "zh": "若怪物被困地下室且无法到达英雄处，奸徒可在自己的回合从房间堆搜索地下室楼梯，接在任一地下室空门旁，然后洗混房间堆。若本章允许怪物探索新房间，则不适用这条解困规则。",
+          "pdf_page": 10
+        }
+      ]
+    },
+    "special_attacks": {
+      "id": "special_attacks",
+      "title_zh": "特殊攻击通则",
+      "source_path": "rules/规则书.pdf",
+      "source_sha256": "94afbab9b3fc51c7a4a0098f9d583c64aaee398b84093be58c12a5523b3af596",
+      "printed_pages": [
+        13
+      ],
+      "pdf_pages": [
+        7
+      ],
+      "translation_method": "prepared_translation_checked_against_source",
+      "paragraphs": [
+        {
+          "source": "Distance Attacks: The Revolver’s ability is an example of a distance attack. It allows you to attack someone in another room within your line of sight—a path that leads through an uninterrupted straight line of doors. You take no damage if the subject of your distance attack defeats you. Some monsters can also make distance attacks.",
+          "zh": "远程攻击：左轮手枪的能力属于远程攻击，可攻击视线内另一个房间的目标。视线必须沿连续、不中断的直线门道延伸。若远程攻击的目标击败你，你不受伤害；某些怪物也能进行远程攻击。",
+          "pdf_page": 7
+        },
+        {
+          "source": "Stealing Items: If you attack someone and inflict 2 or more points of physical damage, you can steal a tradable item or omen instead of inflicting the damage. (The item’s or omen’s card says if it can’t be traded.) You can’t steal an item or omen by making a distance attack. Some haunts have special rules for stealing items.",
+          "zh": "偷取物品：若攻击本应造成至少 2 点身体伤害，可改为偷取一件可交易的物品或预兆，不造成该次伤害。不能通过远程攻击偷取。部分作祟会修改此规则，应以本章说明为准。",
+          "pdf_page": 7
+        }
+      ]
+    }
+  }
+}

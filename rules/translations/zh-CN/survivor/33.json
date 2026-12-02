@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 33,
+  "side": "survivor",
+  "title_en": "An Invocation of Darkness",
+  "title_zh": "黑暗的召唤",
+  "source_path": "rules/好人规则书.pdf",
+  "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
+  "source_content_sha256": "feba87e891704ab67f8a7204e38c0b2e18d2a2760c0a88afbd52b446b07dc57b",
+  "pdf_pages": [
+    35
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:30:38.997541+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "Since opening the book, your friend has been cackling insanely, muttering something about a gate and the “space between the stars.” He’s clearly insane— the only way you’ll be able to get him back to his right mind will be to destroy the sinister volume he carries.",
+      "pdf_page": 35,
+      "zh": "自从打开这本书以来，你的朋友一直在疯狂地咯咯笑，嘀咕着一些关于大门和“星星之间的空间”的事情。他显然已经疯了——你能让他恢复正常的唯一方法就是毁掉他携带的邪恶书籍。"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 35,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If neither the Chapel nor the Pentagram Chamber is in play, the person to the left of the haunt revealer searches the room stack for one of those tiles, then puts it on a legal fl oor of the house. (Try to put it as far from the traitor as possible.) Then shuffl e the room stack.",
+      "pdf_page": 35,
+      "zh": "如果“礼拜堂”和“五芒星密室”都不是“在场”，则“作祟”左边的人会在房间堆栈中搜索其中一张瓷砖，然后将其放在房子的合法楼层上。 （尽量把它放在离奸徒尽可能远的地方。）然后对房间堆栈进行洗牌。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Bad Guys",
+      "pdf_page": 35,
+      "zh": "对敌方的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The traitor is using the Book to summon a hideous Elder God that will consume the world, starting with you.",
+      "pdf_page": 35,
+      "zh": "奸徒正在使用书召唤一个可怕的古神，它将从你开始吞噬世界。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 35,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . you destroy the Book. You also win if you kill the traitor before he or she fi nishes the summoning ritual.",
+      "pdf_page": 35,
+      "zh": "。 。 。你摧毁了书。如果您在“奸徒”完成召唤仪式之前杀死他或她，您也将获胜。"
+    },
+    {
+      "kind": "heading",
+      "source": "How to Destroy the Book",
+      "pdf_page": 35,
+      "zh": "如何摧毁书"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Before the Elder God has been summoned, you can steal the Book from the traitor. (See “Special Attacks” on page 13 of the rulebook.) After the summoning, the Book will be lying in the room the traitor used to perform the ritual. You can pick it up as normal Carry the Book to the Furnace or the Chasm. Then spend 1 space of movement to throw the Book in, destroying it and banishing the Elder God.",
+      "pdf_page": 35,
+      "zh": "在召唤上古之神之前，你可以从奸徒偷走书。 （参见规则手册第13页的“特殊攻击”。）召唤后，书将躺在奸徒用于执行仪式的房间里。你可以像往常一样捡起它，将书带到熔炉或深渊。然后花费1个移动距离将书扔进去，将其摧毁并放逐古神。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 35,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You aren’t sure that you’ll ever fully recover from what you’ve seen here tonight. There are some things that humans were Not Meant to Know, and surely this is one of them. Maybe you can convince yourself that it was all a dream . . .",
+      "pdf_page": 35,
+      "zh": "你不确定自己是否能从今晚所见的一切中完全恢复过来。有些事情是人类不应该知道的，这肯定是其中之一。也许你可以说服自己这一切都是一场梦。 。 。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

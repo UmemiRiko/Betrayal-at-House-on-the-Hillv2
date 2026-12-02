@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 21,
+  "side": "traitor",
+  "title_en": "House of the Living Dead",
+  "title_zh": "活死人之家",
+  "source_path": "rules/奸徒规则书.pdf",
+  "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
+  "source_content_sha256": "d2ce6b22396f2051cb4f348145c5a63209e15e6a02bfdb21ce8159898a4d64f7",
+  "pdf_pages": [
+    24
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:28:36.538458+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "Tired, you lean back against the wall. Something’s making a noise behind it. Tick. Tick-tick. Tick. What the heck? Rats, maybe, or an insect? You remember when wasps got into the wall at your house. Damn vermin! You crouch down to peer into a large crack in the wainscoting. An ashen hand emerges, grasps you around the neck, and pulls you through. You die before you can scream. Blink. Blink. Sniff. “Mmmm, hungry.” Must eat fl esh. Kill. Eat. EAT!",
+      "pdf_page": 24,
+      "zh": "累了，你靠在墙上。背后有什么东西在发出声音。打钩。滴答滴答。打钩。到底是什么？也许是老鼠，或者是昆虫？您还记得黄蜂何时进入您家的墙壁。该死的害虫！你蹲下身子，向护墙板的一条大裂缝里看去。一只苍白的手出现，抓住你的脖子，把你拉了过去。在你尖叫之前你就死了。眨。眨。闻一闻。 “嗯嗯，饿了。”一定要吃肉。杀。吃。吃！"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 24,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Your explorer is dead. Drop all your items and replace your explorer’s fi gure with the large circular Zombie Lord token.",
+      "pdf_page": 24,
+      "zh": "你的探索者死了。放下所有物品，用大圆形僵尸领主标记替换探索者的人物。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Take a number of small red monster tokens (representing Zombies) equal to the number of players. Place them in the following rooms (in order): Crypt, Graveyard, Entrance Hall, Underground Lake, Gardens, Chapel, Conservatory, and Pentagram Chamber. If there are more players than the number of these rooms that have been discovered, put one additional Zombie token in each room, in order, until all tokens are placed.",
+      "pdf_page": 24,
+      "zh": "取一些与玩家数量相等的红色小怪物标记（代表僵尸）。将它们放置在以下房间（按顺序）：地穴、墓园、入口大厅、地下湖、花园、礼拜堂、花园和五芒星密室。如果玩家数量多于已发现的这些房间的数量，则按顺序在每个房间中额外放置一个僵尸标记，直到所有标记都放置完毕。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Once you’ve placed those Zombie tokens, put another Zombie token in each room that has one (again placing them in order).",
+      "pdf_page": 24,
+      "zh": "一旦您放置了这些僵尸标记，请在每个有僵尸的房间中放置另一个僵尸标记（再次按顺序放置它们）。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Take the Turn/Damage track and a plastic clip. You’ll need it to keep track of damage.",
+      "pdf_page": 24,
+      "zh": "拿走转弯/损坏轨道和塑料夹。您需要它来跟踪损坏情况。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Heroes",
+      "pdf_page": 24,
+      "zh": "对英雄的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "They’ll fi ght you. Avoid explorers who have weapons, if possible.",
+      "pdf_page": 24,
+      "zh": "他们会和你战斗。如果可能的话，避开拥有武器的探索者。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 24,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . all the heroes are dead.",
+      "pdf_page": 24,
+      "zh": "。 。 。所有的英雄都死了。"
+    },
+    {
+      "kind": "heading",
+      "source": "Zombies",
+      "pdf_page": 24,
+      "zh": "僵尸"
+    },
+    {
+      "kind": "stats",
+      "source": "Speed 2 Might 5 Sanity 2",
+      "pdf_page": 24,
+      "zh": "速度 2 力量 5 理智 2"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Zombie Attack Rules",
+      "pdf_page": 24,
+      "zh": "特殊的僵尸攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Defeating a Zombie with a weapon that requires a Might attack kills it. Dynamite can also kill Zombies. Any other attack stuns a Zombie as normal.",
+      "pdf_page": 24,
+      "zh": "使用需要“力量”攻击的武器击败僵尸才能杀死它。 炸药也可以杀死僵尸。任何其他攻击都会像平常一样使僵尸昏迷。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If a hero dies, he or she becomes a Zombie (and then has the same traits as a Zombie). That player reads the Traitor’s Tome and continues to move that Zombie during his or her regular turn. If the traitor wins, and a player’s Zombie has killed a hero, that player also wins.",
+      "pdf_page": 24,
+      "zh": "如果英雄死亡，他或她就会成为僵尸（然后具有与僵尸相同的特征）。该玩家读取奸徒规则书，并在他或她的常规回合中继续移动该僵尸。如果奸徒获胜，并且玩家的僵尸杀死了英雄，则该玩家也获胜。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Zombies cannot operate the Mystic Elevator, but the Zombie Lord can.",
+      "pdf_page": 24,
+      "zh": "僵尸无法操作神秘电梯，但僵尸领主可以。"
+    },
+    {
+      "kind": "heading",
+      "source": "Zombie Lord",
+      "pdf_page": 24,
+      "zh": "僵尸领主"
+    },
+    {
+      "kind": "stats",
+      "source": "Speed 3 Might 7 Sanity 2",
+      "pdf_page": 24,
+      "zh": "速度 3 力量 7 理智 2"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Zombie Lord Attack Rules",
+      "pdf_page": 24,
+      "zh": "特殊的僵尸领主攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You control the Zombie Lord. It is governed by all the normal rules that govern monsters: It rolls for movement and cannot pick up items, explore new rooms, and so on.",
+      "pdf_page": 24,
+      "zh": "你控制僵尸领主。它受到控制怪物的所有正常规则的约束：它滚动移动，不能拾取物品、探索新房间等。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The Zombie Lord can be harmed only by an explorer carrying the Medallion. It takes damage instead of being stunned; 7 points of damage kills it. Use the Turn/Damage track to record damage. Damage does not reduce the Zombie Lord’s traits.",
+      "pdf_page": 24,
+      "zh": "僵尸领主只能被携带“徽章”的“探索者”伤害。它会受到伤害而不是眩晕； 7点伤害将其杀死。使用转弯/损坏轨迹记录损坏情况。伤害不会降低僵尸领主的特性。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 24,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Everyone is dead. Sniff. Still hungry. Sniff, sniff. The thought trickles into your dead, blasted consciousness, that even though not quite as juicy, the fl esh of a zombie is still fl esh. You advance. “Mmmm, hungry.” Must eat zombie fl esh. Kill. Eat. EAT!",
+      "pdf_page": 24,
+      "zh": "每个人都死了。闻一闻。还是饿了。闻一闻，闻一闻。这个想法慢慢地渗入你死去的、被诅咒的意识中，尽管僵尸的肉不再那么多汁，但它仍然是肉。你前进。 “嗯嗯，饿了。”必须吃僵尸肉。杀。吃。吃！"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

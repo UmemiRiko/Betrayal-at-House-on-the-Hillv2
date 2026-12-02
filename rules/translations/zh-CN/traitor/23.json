@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 23,
+  "side": "traitor",
+  "title_en": "Tentacled Horror",
+  "title_zh": "触手恐怖",
+  "source_path": "rules/奸徒规则书.pdf",
+  "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
+  "source_content_sha256": "8d8877c618a1dac9da90d19e46afaa7964b0eac4f87cfa07718305586f999ee7",
+  "pdf_pages": [
+    26
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:28:46.753701+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "Ropy lengths of muscled tissue fl ail into view. Jagged, suckers cover the boneless arm, pulsing and clicking like disembodied teeth. The rubbery length scuttles across your leg, then tightens convulsively. Horn-rimmed suckers saw at your limb, nearly severing it. Blood sprays everywhere. The length constricts, and you are pulled, bumping and sliding through the house, as if being reeled in. You manage one last scream as the tentacles search for more victims.",
+      "pdf_page": 26,
+      "zh": "肌肉组织的绳状长度映入眼帘。锯齿状的吸盘覆盖在无骨的手臂上，像没有实体的牙齿一样搏动着、发出咔哒声。橡胶般的长度滑过你的腿，然后突然收紧。角边吸盘锯着你的肢体，几乎把它割断。血溅得到处都是。长度收缩，你被拉扯，在房子里颠簸滑行，就像被卷进去一样。当触手寻找更多受害者时，你发出最后一声尖叫。"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 26,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Your explorer is dead. Remove his or her fi gure from the game. Drop all your items.",
+      "pdf_page": 26,
+      "zh": "你的探索者死了。从游戏中删除他或她的人物。放下你的所有物品。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Set aside numbered pairs of small orange monster tokens (representing Arms) and small green monster tokens (representing Suckers) equal to the number of players. Each pair of these tokens represents a Tentacle.",
+      "pdf_page": 26,
+      "zh": "预留与玩家人数相等的编号对的小橙色怪物标记（代表武器）和小绿色怪物标记（代表吸盘）。每对标记代表一根触手。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Put one Arm token in any of the following Tentacle rooms: Furnace Room, Conservatory, Organ Room, Underground Lake, Gardens, and Chasm. If the number of Tentacle rooms currently in play is fewer than the number of players, search through the room stack and take appropriate rooms until you have as many as there are players, then connect the new rooms on appropriate fl oors. Shuffl e the room stack. You cannot save any tokens for later.",
+      "pdf_page": 26,
+      "zh": "将一只手臂标记放入以下任意触手房间：熔炉房、温室、管风琴室、地下湖、花园和深渊。如果当前触手房间的数量在场少于玩家数量，则搜索房间堆栈并选择适当的房间，直到拥有与玩家一样多的房间，然后将新房间连接到适当的楼层。洗牌房间堆栈。您无法保存任何标记供以后使用。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Put a Sucker token in each room with an Arm token.",
+      "pdf_page": 26,
+      "zh": "在每个房间里放一个吸盘标记和一个手臂标记。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Set up the Turn/Damage track with a plastic clip at 1. You’ll use it to keep track of time.",
+      "pdf_page": 26,
+      "zh": "使用塑料夹在 1 处设置转动/损坏轨迹。您将用它来记录时间。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Heroes",
+      "pdf_page": 26,
+      "zh": "对英雄的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "They’re looking for the Head of the creature to kill it. You must stop them.",
+      "pdf_page": 26,
+      "zh": "他们正在寻找该生物的头来杀死它。你必须阻止他们。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 26,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . all the heroes are dead.",
+      "pdf_page": 26,
+      "zh": "。 。 。所有的英雄都死了。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Must Do This . . .",
+      "pdf_page": 26,
+      "zh": "你必须这样做。 。 。"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . at the end of each of your turns. Advance the Turn/Damage track to the next number.",
+      "pdf_page": 26,
+      "zh": "。 。 。在你的每个回合结束时。将转弯/伤害轨道前进到下一个数字。"
+    },
+    {
+      "kind": "heading",
+      "source": "Head",
+      "pdf_page": 26,
+      "zh": "头"
+    },
+    {
+      "kind": "heading",
+      "source": "Might 6",
+      "pdf_page": 26,
+      "zh": "力量6"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The creature’s Head can attack Heroes. It does not take damage when defeated in combat. The heroes will tell you what happens in that case.",
+      "pdf_page": 26,
+      "zh": "该生物的头部可以攻击英雄。在战斗中被击败时不会受到伤害。 英雄 会告诉您在这种情况下会发生什么。"
+    },
+    {
+      "kind": "heading",
+      "source": "Suckers",
+      "pdf_page": 26,
+      "zh": "吸盘"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Turn 1–2",
+      "pdf_page": 26,
+      "zh": "1-2 号弯"
+    },
+    {
+      "kind": "stats",
+      "source": "Speed 2 Might 4 Sanity 7",
+      "pdf_page": 26,
+      "zh": "速度 2 力量 4 理智 7"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Turn 3–4",
+      "pdf_page": 26,
+      "zh": "3-4 号弯"
+    },
+    {
+      "kind": "stats",
+      "source": "Speed 3 Might 5 Sanity 7",
+      "pdf_page": 26,
+      "zh": "速度 3 力量 5 理智 7"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Turn 5–7",
+      "pdf_page": 26,
+      "zh": "5-7 号弯"
+    },
+    {
+      "kind": "stats",
+      "source": "Speed 3 Might 7 Sanity 7",
+      "pdf_page": 26,
+      "zh": "速度 3 力量 7 理智 7"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Turn 8+",
+      "pdf_page": 26,
+      "zh": "8岁以上"
+    },
+    {
+      "kind": "stats",
+      "source": "Speed 4 Might 8 Sanity 8",
+      "pdf_page": 26,
+      "zh": "速度 4 力量 8 理智 8"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The Tentacles get stronger the longer the creature lives.",
+      "pdf_page": 26,
+      "zh": "生物寿命越长，触手就越强。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If a Sucker enters the Mystic Elevator, the Elevator won’t function until the Sucker leaves.",
+      "pdf_page": 26,
+      "zh": "如果吸盘进入神秘电梯，在吸盘离开之前电梯将无法运行。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Arms don’t slow hero movement, but Suckers do.",
+      "pdf_page": 26,
+      "zh": "手臂不会减慢英雄的移动速度，但吸盘会减慢。"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Attack Rules",
+      "pdf_page": 26,
+      "zh": "特殊攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Arms don’t move and can’t attack or be attacked, but Suckers can.",
+      "pdf_page": 26,
+      "zh": "手臂不能移动，不能攻击或被攻击，但吸盘可以。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If a Sucker defeats a hero in physical combat, the hero takes no damage. He or she is instead grabbed and drops all items, which remain in that room. The Sucker then ends its movement.",
+      "pdf_page": 26,
+      "zh": "如果吸盘在物理战斗中击败了英雄，则英雄不会受到任何伤害。相反，他或她被抓住并扔掉了留在那个房间里的所有物品。然后吸盘结束其运动。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "A grabbed hero cannot be attacked by any other Suckers.",
+      "pdf_page": 26,
+      "zh": "被抓住的英雄不能被任何其他吸盘攻击。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "When a Sucker starts a turn grabbing a hero, it moves 2 spaces that turn toward its matching Arm instead of taking its normal movement. A Sucker can take any path back to the Arm. Suckers carrying heroes can’t attack.",
+      "pdf_page": 26,
+      "zh": "当吸盘开始回合抓住英雄时，它会移动 2 个空间，转向其匹配的手臂，而不是采取正常的移动。 Sucker 可以通过任何路径回到 Arm。携带英雄的吸盘无法攻击。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If a hero grabbed by a Sucker starts a monster turn in the room with its matching Arm, that hero is eaten and killed. Remove that Tentacle (Arm and Sucker) from the game.",
+      "pdf_page": 26,
+      "zh": "如果一个被吸盘抓住的英雄用它匹配的手臂在房间里开始一个怪物转弯，那么英雄就会被吃掉并杀死。从游戏中移除触手（手臂和吸盘）。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If a Sucker is defeated by any attack during a hero’s turn, it is stunned and retreats. It drops any hero it is grabbing. Then put the Sucker token back in the same room as its matching Arm.",
+      "pdf_page": 26,
+      "zh": "如果吸盘在英雄的回合中被任何攻击击败，它就会成为眩晕并撤退。它会掉落它所抓住的任何英雄。然后将吸盘标记放回与其匹配的手臂所在的房间中。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The Bell has no effect on grabbed heroes. The Spirit Board has no effect on Suckers.",
+      "pdf_page": 26,
+      "zh": "铃铛对抓取的英雄没有影响。 通灵板对吸盘没有影响。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 26,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "That which squats at the center of the house sups, sucking the marrow from the bones of its victims. The obscene, mindnumbing entity quivers joyfully.",
+      "pdf_page": 26,
+      "zh": "那个蹲在房子中央的东西正在吸食受害者骨头中的骨髓。这个淫秽、令人麻木的实体快乐地颤抖着。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Already stronger, it sends its probing tentacles farther than ever before . . . out the front door.",
+      "pdf_page": 26,
+      "zh": "它已经变得更强了，它的探测触手比以往任何时候都更远。 。 。从前门出去。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

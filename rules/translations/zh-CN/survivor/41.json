@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 41,
+  "side": "survivor",
+  "title_en": "Invisible Traitor",
+  "title_zh": "隐形叛徒",
+  "source_path": "rules/好人规则书.pdf",
+  "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
+  "source_content_sha256": "c1ac8a808e03a26c437a629e65cb9a99f2709bdcd30b84fd76924c4bdb657f61",
+  "pdf_pages": [
+    44
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:30:55.976763+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "You hear one of your companions whisper a strange word . . . and then scream. You’ve never heard a sound that horrid from a living being before. You rush to your friend, but when you get there, you are alone. Then you hear a shuffl ing and a harsh, cold laugh. You have a terrible feeling that one of your friends has turned into a foe.",
+      "pdf_page": 44,
+      "zh": "你听到你的一个同伴低声说了一个奇怪的词。 。 。然后尖叫。你以前从未听过生物发出如此可怕的声音。你冲向你的朋友，但当你到达那里时，你却孤身一人。然后你听到一阵脚步声和一声刺耳、冰冷的笑声。你有一种可怕的感觉，你的一个朋友变成了敌人。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Bad Guys",
+      "pdf_page": 44,
+      "zh": "对敌方的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The traitor has turned invisible and has decided to kill you all.",
+      "pdf_page": 44,
+      "zh": "奸徒已经隐形并决定杀死你们所有人。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 44,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . the traitor is dead.",
+      "pdf_page": 44,
+      "zh": "。 。 。 奸徒已经死了。"
+    },
+    {
+      "kind": "heading",
+      "source": "Fighting Blind",
+      "pdf_page": 44,
+      "zh": "盲目战斗"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If a hero survives an attack by the traitor, that hero can attempt a Knowledge roll at the end of the traitor’s turn.",
+      "pdf_page": 44,
+      "zh": "如果英雄在奸徒的攻击中幸存下来，那么英雄可以在奸徒的回合结束时尝试知识检定。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Roll Result 0–2 Nothing.",
+      "pdf_page": 44,
+      "zh": "掷骰结果 0–2 无。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "3–4 The hero knows if the traitor is still in the room. If the traitor left the room, that hero knows which exit he or she used.",
+      "pdf_page": 44,
+      "zh": "3–4 英雄知道奸徒是否还在房间里。如果奸徒离开了房间，那么英雄知道他或她使用了哪个出口。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "5+ The hero detected the traitor’s movement and knows which room he or she is in now. Once during your turn, you can attempt to attack the invisible traitor. If the traitor is in the same room as you, you fi ght normally. If the traitor isn’t there, you fail and can’t make another attack that turn. If you fi re the Revolver or throw Dynamite into a room where the traitor is, resolve the attack normally.",
+      "pdf_page": 44,
+      "zh": "5+ 英雄检测到奸徒的移动并知道他或她现在在哪个房间。在你的回合中，你可以尝试攻击隐形的奸徒。如果奸徒和你在同一个房间，你就可以正常战斗。如果奸徒不存在，你就会失败并且无法在该回合进行另一次攻击。如果您发射左轮手枪或将炸药扔进奸徒所在的房间，则正常解决攻击。"
+    },
+    {
+      "kind": "heading",
+      "source": "Skull and Spirit Board",
+      "pdf_page": 44,
+      "zh": "头骨和通灵板"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If you are carrying the Skull at the beginning of your turn, you can attempt a Sanity roll of 4+ to track down the traitor. On a success, the traitor must tell you which fl oor he or she is on. If you are carrying the Spirit Board at the beginning of your turn, you can attempt a Knowledge roll of 4+ to track down the traitor. On a success, the traitor must tell you what symbol, if any, is printed on the room where he or she is.",
+      "pdf_page": 44,
+      "zh": "如果你在回合开始时携带着头骨，你可以尝试使用4+的理智检定来追踪奸徒。如果成功，“奸徒”必须告诉您他或她在哪一层。如果你在回合开始时携带着通灵板，你可以尝试使用4+的知识检定来追踪奸徒。如果成功，“奸徒”必须告诉您他或她所在的房间上印有什么符号（如果有）。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 44,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The traitor lies dead, her body visible now that the evil has left it. She doesn’t look so terrible now when you can actually see her. You don’t know why your friend turned against you. You just hope that whatever caused her transformation won’t bring her back in some other, even more hideous form . . .",
+      "pdf_page": 44,
+      "zh": "奸徒已经死了，邪恶已经离开了她，她的尸体清晰可见。当你真正看到她时，她看起来并不那么可怕。你不知道为什么你的朋友反对你。你只是希望无论是什么导致了她的转变，都不会让她以其他更可怕的形式回来。 。 。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 44,
+  "side": "survivor",
+  "title_en": "Death Doth Find Us All",
+  "title_zh": "死亡找到了我们所有人",
+  "source_path": "rules/好人规则书.pdf",
+  "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
+  "source_content_sha256": "414b837860220b99fd36876964310f7627d12e9eae32a6a38c091731b3af9348",
+  "pdf_pages": [
+    48
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:31:08.207154+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "Ever since you entered this place, you’ve felt different. At fi rst you thought it was your imagination, but now you’re not so sure. You feel tired, shaking, almost ancient. Wiping the dust from a mirror, you stare at your face. Lines carve into your skin, far deeper than any you have seen before. Your hair has faded and your shoulders sag. You’re aging worse than this awful old house. You’d better fi nd a way to stop this before you lose your youth . . . or even your life.",
+      "pdf_page": 48,
+      "zh": "自从你进入这个地方，你就感觉到了不同。起初你以为这是你的想象，但现在你不太确定了。你感到疲倦、颤抖，几乎苍老了。擦去镜子上的灰尘，你凝视着自己的脸。线条深深地刻在您的皮肤上，比您以前见过的任何线条都要深得多。你的头发已经褪色，你的肩膀下垂了。你比这栋可怕的老房子还老。你最好在失去青春之前找到办法阻止这一切。 。 。甚至你的生活。"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 48,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Set aside 5 triangular Sanity Roll tokens and 5 triangular Knowledge Roll tokens. Set aside a number of pentagonal item tokens; these become aging tokens. Each hero (including the hero with the Medallion) puts one aging token on his or her character card now. Each hero’s age is the starting age listed on his or her character card plus 10 years for each aging token on that card. The traitor will tell you the result of your aging.",
+      "pdf_page": 48,
+      "zh": "留出5个三角形理智检定标记和5个三角形知识检定标记。预留若干五边形物品标记；这些会变得老化标记。每个英雄（包括英雄和徽章）现在都在他或她的角色卡上放置一个老化的标记。每个英雄的年龄是其角色卡上列出的起始年龄加上该卡上每个年龄标记的10岁。 奸徒会告诉你衰老的结果。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Bad Guys",
+      "pdf_page": 48,
+      "zh": "对敌方的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The traitor isn’t aging. In fact, he or she seems to be younger than ever.",
+      "pdf_page": 48,
+      "zh": "奸徒并没有老化。事实上，他或她似乎比以前更年轻。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 48,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . you stop the supernatural aging process.",
+      "pdf_page": 48,
+      "zh": "。 。 。你停止了超自然的衰老过程。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Must Do This On Your Turn",
+      "pdf_page": 48,
+      "zh": "轮到你时必须这样做"
+    },
+    {
+      "kind": "paragraph",
+      "source": "For each decade you age, put an aging token on your character card. The traitor will tell you the effect of aging.",
+      "pdf_page": 48,
+      "zh": "每变老十岁，就在你的角色卡上写上一个变老的标记。 奸徒会告诉你衰老的影响。"
+    },
+    {
+      "kind": "heading",
+      "source": "How to Stop the Aging Process",
+      "pdf_page": 48,
+      "zh": "如何阻止衰老过程"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The heroes must complete the Ritual of Rejuvenation. Completing the ritual requires a number of successful ritual rolls equal to the number of players. Each roll requires a specifi c room, and each one requires a Sanity roll or a Knowledge roll. A result of 5+ succeeds. Each hero can attempt only one ritual roll during his or her turn. You can attempt a ritual roll only while you are in one of the following rooms: Catacombs, Charred Room, Crypt, Gallery, Kitchen, Pentagram Chamber, or Tower. Each time you succeed on a ritual roll, put a Sanity Roll or Knowledge Roll token (depending on the trait used) on the room tile you used for that part of the ritual. If any hero successfully uses a room as part of a ritual roll, no hero can use that room in the ritual again.",
+      "pdf_page": 48,
+      "zh": "英雄必须完成回春仪式。完成仪式需要成功的仪式检定次数等于玩家数量。每卷都需要一个特定的房间，每卷都需要一个理智检定或知识检定。 5+的结果就是成功。每个英雄在他或她的回合中只能尝试一次仪式检定。你只能在以下房间之一中尝试进行仪式检定：地下墓穴、烧焦房间、地穴、画廊、厨房、五芒星密室或塔楼。每次你成功完成仪式检定后，在你用于该仪式部分的房间瓷砖上贴上理智检定标记（取决于所使用的特质）。如果任何英雄成功使用一个房间作为仪式检定的一部分，则任何英雄都不能在仪式中再次使用该房间。"
+    },
+    {
+      "kind": "heading",
+      "source": "The Medallion",
+      "pdf_page": 48,
+      "zh": "徽章"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If you are carrying the Medallion, subtract 1 from the number of decades you aged during the traitor’s turn, to a minimum of 0. Each time a hero dies, whoever is carrying the Medallion ages 1 decade.",
+      "pdf_page": 48,
+      "zh": "若你持有徽章，将奸徒回合中本应增加的衰老量减少 1 个十年，最低减至 0。每当一名英雄死亡，徽章的当前持有者衰老 1 个十年（10 岁）。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 48,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The spell has been cast. All is quiet. For minutes, no one moves or speaks. You stare at each other, waiting to see if your bodies will continue to age and fade. Soon you are all laughing and weeping hysterically. You are alive, yes, but part of your life has been stolen forever.",
+      "pdf_page": 48,
+      "zh": "咒语已施展。一切都很安静。几分钟内，没有人动弹，也没有人说话。你们凝视着对方，等着看你们的身体是否会继续衰老和褪色。很快你们就歇斯底里地又笑又哭。是的，你还活着，但你生命的一部分已被永远偷走。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

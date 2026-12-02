@@ -1,0 +1,2311 @@
+{
+  "schema_version": "1.0.0",
+  "game": "Betrayal at House on the Hill",
+  "edition": 2,
+  "scope": "base",
+  "language": "zh-CN",
+  "record_count": 45,
+  "deck_type": "event",
+  "notes_zh": "机械效果为中文整理，非官方中文逐字翻译。初始状态每局应深拷贝。结果表 min/max 含端点，max=null 表示无上限。",
+  "cards": [
+    {
+      "id": "a_moment_of_hope",
+      "type": "event",
+      "name_en": "A Moment of Hope",
+      "name_zh": "希望时刻",
+      "quantity": 1,
+      "tags": [
+        "room_marker"
+      ],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "在当前房间放置祝福标记。"
+        },
+        {
+          "timing": "trait_roll_in_marked_room",
+          "summary_zh": "英雄在此房间进行任何属性检定时增加 1 枚骰子，总数最多 8。",
+          "bonus_dice": 1,
+          "max_dice": 8
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 1,
+        "column": 1
+      },
+      "verification": "reference_image_checked",
+      "initial_state": {
+        "marker": "blessing"
+      }
+    },
+    {
+      "id": "angry_being",
+      "type": "event",
+      "name_en": "Angry Being",
+      "name_zh": "愤怒的存在",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "进行速度检定。",
+          "roll": {
+            "kind": "trait",
+            "trait": "speed"
+          },
+          "outcomes": [
+            {
+              "min": 5,
+              "max": null,
+              "effect_zh": "速度上升 1 格。"
+            },
+            {
+              "min": 2,
+              "max": 4,
+              "effect_zh": "受到 1 枚骰子的精神伤害。"
+            },
+            {
+              "min": 0,
+              "max": 1,
+              "effect_zh": "分别受到 1 枚骰子的精神伤害和 1 枚骰子的身体伤害。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 1,
+        "column": 3
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "bloody_vision",
+      "type": "event",
+      "name_en": "Bloody Vision",
+      "name_zh": "血色幻象",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "进行理智检定。",
+          "roll": {
+            "kind": "trait",
+            "trait": "sanity"
+          },
+          "outcomes": [
+            {
+              "min": 4,
+              "max": null,
+              "effect_zh": "理智上升 1 格。"
+            },
+            {
+              "min": 2,
+              "max": 3,
+              "effect_zh": "理智下降 1 格。"
+            },
+            {
+              "min": 0,
+              "max": 1,
+              "effect_zh": "若同房间或相邻房间有探索者或怪物，必须在能够攻击时攻击其中一个；尽可能选择力量最低的探索者。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 1,
+        "column": 4
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "burning_man",
+      "type": "event",
+      "name_en": "Burning Man",
+      "name_zh": "燃烧的人",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "进行理智检定。",
+          "roll": {
+            "kind": "trait",
+            "trait": "sanity"
+          },
+          "outcomes": [
+            {
+              "min": 4,
+              "max": null,
+              "effect_zh": "理智上升 1 格。"
+            },
+            {
+              "min": 2,
+              "max": 3,
+              "effect_zh": "把自己的角色移到入口大厅。"
+            },
+            {
+              "min": 0,
+              "max": 1,
+              "effect_zh": "先受到 1 枚骰子的身体伤害，再受到 1 枚骰子的精神伤害。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [
+        "entrance_hall"
+      ],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 1,
+        "column": 6
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "closet_door",
+      "type": "event",
+      "name_en": "Closet Door",
+      "name_zh": "壁橱门",
+      "quantity": 1,
+      "tags": [
+        "room_marker"
+      ],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "在当前房间放置壁橱标记。"
+        },
+        {
+          "timing": "once_per_explorer_turn_in_marked_room",
+          "summary_zh": "探索者在此房间可在自己的回合掷 2 枚骰子尝试打开壁橱一次。",
+          "roll": {
+            "kind": "fixed",
+            "dice_count": 2
+          },
+          "outcomes": [
+            {
+              "min": 4,
+              "max": 4,
+              "effect_zh": "抽一张物品牌。"
+            },
+            {
+              "min": 2,
+              "max": 3,
+              "effect_zh": "抽一张事件牌。"
+            },
+            {
+              "min": 0,
+              "max": 1,
+              "effect_zh": "抽一张事件牌，并移除壁橱标记。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 1,
+        "column": 7
+      },
+      "verification": "reference_image_checked",
+      "initial_state": {
+        "marker": "closet"
+      }
+    },
+    {
+      "id": "creepy_crawlies",
+      "type": "event",
+      "name_en": "Creepy Crawlies",
+      "name_zh": "诡异爬虫",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "进行理智检定。",
+          "roll": {
+            "kind": "trait",
+            "trait": "sanity"
+          },
+          "outcomes": [
+            {
+              "min": 5,
+              "max": null,
+              "effect_zh": "理智上升 1 格。"
+            },
+            {
+              "min": 1,
+              "max": 4,
+              "effect_zh": "理智下降 1 格。"
+            },
+            {
+              "min": 0,
+              "max": 0,
+              "effect_zh": "理智下降 2 格。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 2,
+        "column": 1
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "creepy_puppet",
+      "type": "event",
+      "name_en": "Creepy Puppet",
+      "name_zh": "诡异木偶",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "右手边玩家替木偶掷 4 枚骰子做力量攻击，自己按力量正常防御；若受到伤害，长矛持有者力量上升 2 格，但自己持有长矛时没有该奖励。",
+          "attack_trait": "might",
+          "attacker_dice": 4
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [
+        "spear"
+      ],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 2,
+        "column": 2
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "debris",
+      "type": "event",
+      "name_en": "Debris",
+      "name_zh": "坠落碎屑",
+      "quantity": 1,
+      "tags": [
+        "persistent"
+      ],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "进行速度检定。",
+          "roll": {
+            "kind": "trait",
+            "trait": "speed"
+          },
+          "outcomes": [
+            {
+              "min": 3,
+              "max": null,
+              "effect_zh": "速度上升 1 格。"
+            },
+            {
+              "min": 1,
+              "max": 2,
+              "effect_zh": "受到 1 枚骰子的身体伤害，并被掩埋。"
+            },
+            {
+              "min": 0,
+              "max": 0,
+              "effect_zh": "受到 2 枚骰子的身体伤害，并被掩埋。"
+            }
+          ]
+        },
+        {
+          "timing": "while_buried",
+          "summary_zh": "被掩埋时保留此牌，除自救检定外不能行动。每位探索者在自己的回合可做一次力量检定帮助脱困，包括被埋者自己。",
+          "roll": {
+            "kind": "trait",
+            "trait": "might"
+          },
+          "outcomes": [
+            {
+              "min": 4,
+              "max": null,
+              "effect_zh": "被埋者脱困并弃掉此牌。"
+            },
+            {
+              "min": 0,
+              "max": 3,
+              "effect_zh": "记录一次失败；累计三次失败后，被埋者在自己的下个回合自动脱困并正常行动。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 2,
+        "column": 3
+      },
+      "verification": "reference_image_checked",
+      "initial_state": {
+        "buried": false,
+        "failed_escape_attempts": 0
+      }
+    },
+    {
+      "id": "disquieting_sounds",
+      "type": "event",
+      "name_en": "Disquieting Sounds",
+      "name_zh": "不安的声响",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "掷 6 枚骰子，与全场已经揭示的预兆牌数比较；结果大于或等于该数时理智上升 1 格，否则受到 1 枚骰子的精神伤害。",
+          "comparison": {
+            "operator": ">=",
+            "right": "omens_revealed_count"
+          },
+          "roll": {
+            "kind": "fixed",
+            "dice_count": 6
+          }
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 2,
+        "column": 4
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "drip_drip_drip",
+      "type": "event",
+      "name_en": "Drip ... Drip ... Drip ...",
+      "name_zh": "滴答……滴答……",
+      "quantity": 1,
+      "tags": [
+        "room_marker"
+      ],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "在当前房间放置滴水标记。"
+        },
+        {
+          "timing": "trait_roll_in_marked_room",
+          "summary_zh": "探索者在此房间进行任何属性检定时减少 1 枚骰子，最少仍掷 1 枚。",
+          "bonus_dice": -1,
+          "min_dice": 1
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 2,
+        "column": 5
+      },
+      "verification": "reference_image_checked",
+      "initial_state": {
+        "marker": "drip"
+      }
+    },
+    {
+      "id": "footsteps",
+      "type": "event",
+      "name_en": "Footsteps",
+      "name_zh": "脚步声",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "通常掷 1 枚骰子；在礼拜堂时掷 2 枚。",
+          "dice_override_by_room": {
+            "chapel": 2
+          },
+          "roll": {
+            "kind": "fixed",
+            "dice_count": 1
+          },
+          "outcomes": [
+            {
+              "min": 4,
+              "max": 4,
+              "effect_zh": "自己和最近的另一位探索者各增加 1 格力量。"
+            },
+            {
+              "min": 3,
+              "max": 3,
+              "effect_zh": "自己力量上升 1 格，最近的另一位探索者理智下降 1 格。"
+            },
+            {
+              "min": 2,
+              "max": 2,
+              "effect_zh": "自己理智下降 1 格。"
+            },
+            {
+              "min": 1,
+              "max": 1,
+              "effect_zh": "自己速度下降 1 格。"
+            },
+            {
+              "min": 0,
+              "max": 0,
+              "effect_zh": "每位探索者自行选择一项属性下降 1 格。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [
+        "chapel"
+      ],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 2,
+        "column": 7
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "funeral",
+      "type": "event",
+      "name_en": "Funeral",
+      "name_zh": "葬礼",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "进行理智检定。",
+          "roll": {
+            "kind": "trait",
+            "trait": "sanity"
+          },
+          "outcomes": [
+            {
+              "min": 4,
+              "max": null,
+              "effect_zh": "理智上升 1 格。"
+            },
+            {
+              "min": 2,
+              "max": 3,
+              "effect_zh": "理智下降 1 格。"
+            },
+            {
+              "min": 0,
+              "max": 1,
+              "effect_zh": "理智和力量各下降 1 格；若墓园或地穴已经发现，选择其中一个，将自己移到该房间。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [
+        "graveyard",
+        "crypt"
+      ],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 2,
+        "column": 8
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "grave_dirt",
+      "type": "event",
+      "name_en": "Grave Dirt",
+      "name_zh": "坟土",
+      "quantity": 1,
+      "tags": [
+        "persistent"
+      ],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "进行力量检定。",
+          "roll": {
+            "kind": "trait",
+            "trait": "might"
+          },
+          "outcomes": [
+            {
+              "min": 4,
+              "max": null,
+              "effect_zh": "力量上升 1 格。"
+            },
+            {
+              "min": 0,
+              "max": 3,
+              "effect_zh": "保留此牌，获得持续坟土状态。"
+            }
+          ]
+        },
+        {
+          "timing": "start_own_turn_while_affected",
+          "summary_zh": "每次自己的回合开始时受到 1 点身体伤害。"
+        },
+        {
+          "timing": "remove_condition",
+          "summary_zh": "当一张物品牌使自己的任一属性增加，或自己在阳台、花园、墓园、健身房、食品储藏室、露台或塔楼结束回合时，弃掉此牌。"
+        }
+      ],
+      "related_room_ids": [
+        "balcony",
+        "gardens",
+        "graveyard",
+        "gymnasium",
+        "larder",
+        "patio",
+        "tower"
+      ],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 3,
+        "column": 2
+      },
+      "verification": "reference_image_checked",
+      "initial_state": {
+        "is_active": false
+      }
+    },
+    {
+      "id": "groundskeeper",
+      "type": "event",
+      "name_en": "Groundskeeper",
+      "name_zh": "园丁",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "进行知识检定；在花园时少掷 2 枚骰子。",
+          "dice_modifier_by_room": {
+            "gardens": -2
+          },
+          "roll": {
+            "kind": "trait",
+            "trait": "knowledge"
+          },
+          "outcomes": [
+            {
+              "min": 4,
+              "max": null,
+              "effect_zh": "抽一张物品牌。"
+            },
+            {
+              "min": 0,
+              "max": 3,
+              "effect_zh": "右手边玩家替园丁掷 4 枚骰子做力量攻击，自己按力量正常防御。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [
+        "gardens"
+      ],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 3,
+        "column": 3
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "hanged_men",
+      "type": "event",
+      "name_en": "Hanged Men",
+      "name_zh": "绞死者",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "力量、速度、知识、理智分别各做一次属性检定；每项结果 2+ 无损失，0–1 则该项下降 1 格。若四次全部达到 2+，再任选一项属性上升 1 格。",
+          "roll": {
+            "kind": "each_trait",
+            "traits": [
+              "might",
+              "speed",
+              "knowledge",
+              "sanity"
+            ]
+          },
+          "outcomes": [
+            {
+              "min": 2,
+              "max": null,
+              "effect_zh": "该属性不变。"
+            },
+            {
+              "min": 0,
+              "max": 1,
+              "effect_zh": "本次检定的属性下降 1 格。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 3,
+        "column": 4
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "hideous_shriek",
+      "type": "event",
+      "name_en": "Hideous Shriek",
+      "name_zh": "骇人尖叫",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw_all_explorers",
+          "summary_zh": "每位探索者分别做理智检定，仅结算自己的结果。",
+          "roll": {
+            "kind": "trait",
+            "trait": "sanity"
+          },
+          "outcomes": [
+            {
+              "min": 4,
+              "max": null,
+              "effect_zh": "没有效果。"
+            },
+            {
+              "min": 1,
+              "max": 3,
+              "effect_zh": "受到 1 枚骰子的精神伤害。"
+            },
+            {
+              "min": 0,
+              "max": 0,
+              "effect_zh": "受到 2 枚骰子的精神伤害。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 3,
+        "column": 5
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "image_in_the_mirror_give",
+      "type": "event",
+      "name_en": "Image in the Mirror",
+      "name_zh": "镜中影像：交出物品",
+      "quantity": 1,
+      "tags": [
+        "duplicate_title_variant"
+      ],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "若自己没有物品牌，此事件交给沿左手方向遇到的第一位持有物品牌的探索者结算；如果无人持有物品牌则弃掉事件。结算者选一张自己的物品牌（不能是预兆牌），放回物品牌堆并洗牌，知识上升 1 格。"
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 3,
+        "column": 6
+      },
+      "verification": "reference_image_checked",
+      "notes_zh": "两张同名牌中的交出版本，必须使用独立 ID；这里的 item card 不包含 omen。"
+    },
+    {
+      "id": "image_in_the_mirror_receive",
+      "type": "event",
+      "name_en": "Image in the Mirror",
+      "name_zh": "镜中影像：获得物品",
+      "quantity": 1,
+      "tags": [
+        "duplicate_title_variant"
+      ],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "抽一张物品牌。"
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 3,
+        "column": 7
+      },
+      "verification": "reference_image_checked",
+      "notes_zh": "两张同名牌中的获得版本，必须使用独立 ID。"
+    },
+    {
+      "id": "it_is_meant_to_be",
+      "type": "event",
+      "name_en": "It is Meant to Be",
+      "name_zh": "命中注定",
+      "quantity": 1,
+      "tags": [
+        "choice",
+        "persistent"
+      ],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw_choose_one",
+          "summary_zh": "从以下两种效果中选择一种。",
+          "choices": [
+            {
+              "id": "reorder_top_three",
+              "effect_zh": "秘密查看任一牌堆或房间堆顶部三张/块，以任意顺序放回该堆顶部，不向其他人透露。"
+            },
+            {
+              "id": "store_roll",
+              "effect_zh": "掷 4 枚骰子并记下结果；以后自己选择的一次掷骰可以用该记录值替代，且不能超过被替代掷骰的最大可能结果。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 3,
+        "column": 8
+      },
+      "verification": "reference_image_checked",
+      "initial_state": {
+        "chosen_option": null,
+        "stored_roll": null,
+        "stored_roll_used": false
+      }
+    },
+    {
+      "id": "jonahs_turn",
+      "type": "event",
+      "name_en": "Jonah's Turn",
+      "name_zh": "乔纳的回合",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "若任一探索者持有谜题盒，该持有者弃掉谜题盒并抽一张物品牌作为替换，抽此事件者理智上升 1 格；若没有人持有谜题盒，抽此事件者受到 1 枚骰子的精神伤害。"
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [
+        "puzzle_box"
+      ],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 4,
+        "column": 1
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "lights_out",
+      "type": "event",
+      "name_en": "Lights Out",
+      "name_zh": "熄灯",
+      "quantity": 1,
+      "tags": [
+        "persistent"
+      ],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "保留此牌，自己的每个回合最多移动一个房间。"
+        },
+        {
+          "timing": "end_own_turn",
+          "summary_zh": "在与另一位探索者同房结束回合，或在熔炉房结束回合时弃掉此牌；持有蜡烛也可解除。解除后恢复正常移动。"
+        }
+      ],
+      "related_room_ids": [
+        "furnace_room"
+      ],
+      "related_card_ids": [
+        "candle"
+      ],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 4,
+        "column": 3
+      },
+      "verification": "reference_image_checked",
+      "initial_state": {
+        "is_active": true
+      }
+    },
+    {
+      "id": "locked_safe",
+      "type": "event",
+      "name_en": "Locked Safe",
+      "name_zh": "上锁保险箱",
+      "quantity": 1,
+      "tags": [
+        "room_marker"
+      ],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "在当前房间放置保险箱标记。"
+        },
+        {
+          "timing": "once_per_explorer_turn_in_marked_room",
+          "summary_zh": "探索者在此房间每个自己的回合可做一次知识检定打开保险箱。",
+          "roll": {
+            "kind": "trait",
+            "trait": "knowledge"
+          },
+          "outcomes": [
+            {
+              "min": 5,
+              "max": null,
+              "effect_zh": "抽两张物品牌并移除保险箱标记。"
+            },
+            {
+              "min": 2,
+              "max": 4,
+              "effect_zh": "受到 1 枚骰子的身体伤害，保险箱未打开。"
+            },
+            {
+              "min": 0,
+              "max": 1,
+              "effect_zh": "受到 2 枚骰子的身体伤害，保险箱未打开。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 4,
+        "column": 4
+      },
+      "verification": "reference_image_checked",
+      "initial_state": {
+        "marker": "safe"
+      }
+    },
+    {
+      "id": "mists_from_the_walls",
+      "type": "event",
+      "name_en": "Mists from the Walls",
+      "name_zh": "墙中迷雾",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw_explorers_in_basement",
+          "summary_zh": "地下室中的每位探索者分别做理智检定，结果只影响本人。",
+          "roll": {
+            "kind": "trait",
+            "trait": "sanity"
+          },
+          "outcomes": [
+            {
+              "min": 4,
+              "max": null,
+              "effect_zh": "没有效果。"
+            },
+            {
+              "min": 1,
+              "max": 3,
+              "effect_zh": "受到 1 枚骰子的精神伤害；若本人所在房间有事件符号，再增加 1 枚伤害骰。"
+            },
+            {
+              "min": 0,
+              "max": 0,
+              "effect_zh": "受到 1 枚骰子的精神伤害；若本人所在房间有事件符号，再增加 2 枚伤害骰。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 4,
+        "column": 6
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "mystic_slide",
+      "type": "event",
+      "name_en": "Mystic Slide",
+      "name_zh": "神秘滑道",
+      "quantity": 1,
+      "tags": [
+        "room_marker"
+      ],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "若抽牌者位于地下室，把此事件交给沿左手方向遇到的第一位不在地下室的探索者；若全员都在地下室则弃牌。结算者在所在房间放置滑道标记并做力量检定。"
+        },
+        {
+          "timing": "use_slide",
+          "summary_zh": "首次结算立即尝试，此后任何探索者可在自己的回合尝试使用滑道。",
+          "roll": {
+            "kind": "trait",
+            "trait": "might"
+          },
+          "outcomes": [
+            {
+              "min": 5,
+              "max": null,
+              "effect_zh": "将使用者移到该房间以下任一楼层的一个已发现房间。"
+            },
+            {
+              "min": 0,
+              "max": 4,
+              "effect_zh": "从房间堆中找到并摆放一个地下室房间，使用者落到该房间并受到 1 枚骰子的身体伤害；若地下室房间已用尽，则选择现有地下室房间。若不是使用者自己的回合，不为落入的房间抽牌。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 4,
+        "column": 8
+      },
+      "verification": "reference_image_checked",
+      "initial_state": {
+        "marker": "slide"
+      }
+    },
+    {
+      "id": "night_view",
+      "type": "event",
+      "name_en": "Night View",
+      "name_zh": "夜景",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "进行知识检定。",
+          "roll": {
+            "kind": "trait",
+            "trait": "knowledge"
+          },
+          "outcomes": [
+            {
+              "min": 5,
+              "max": null,
+              "effect_zh": "知识上升 1 格。"
+            },
+            {
+              "min": 0,
+              "max": 4,
+              "effect_zh": "没有效果。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 5,
+        "column": 1
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "phone_call",
+      "type": "event",
+      "name_en": "Phone Call",
+      "name_zh": "电话",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "掷 2 枚骰子。",
+          "roll": {
+            "kind": "fixed",
+            "dice_count": 2
+          },
+          "outcomes": [
+            {
+              "min": 4,
+              "max": 4,
+              "effect_zh": "理智上升 1 格。"
+            },
+            {
+              "min": 3,
+              "max": 3,
+              "effect_zh": "知识上升 1 格。"
+            },
+            {
+              "min": 1,
+              "max": 2,
+              "effect_zh": "受到 1 枚骰子的精神伤害。"
+            },
+            {
+              "min": 0,
+              "max": 0,
+              "effect_zh": "受到 2 枚骰子的身体伤害。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 5,
+        "column": 2
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "possession",
+      "type": "event",
+      "name_en": "Possession",
+      "name_zh": "附身",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "任选一项属性进行检定。",
+          "roll": {
+            "kind": "trait_choice",
+            "traits": [
+              "might",
+              "speed",
+              "knowledge",
+              "sanity"
+            ]
+          },
+          "outcomes": [
+            {
+              "min": 4,
+              "max": null,
+              "effect_zh": "任选一项属性上升 1 格。"
+            },
+            {
+              "min": 0,
+              "max": 3,
+              "effect_zh": "本次检定的属性降到骷髅上方的最低位置；若该属性本来已在最低位置，则改选另一项属性降到最低位置；此效果不会直接降到骷髅。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 5,
+        "column": 3
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "revolving_wall",
+      "type": "event",
+      "name_en": "Revolving Wall",
+      "name_zh": "旋转墙",
+      "quantity": 1,
+      "tags": [
+        "room_marker"
+      ],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "在当前房间一面没有出口的墙上或一个角落放置墙壁开关标记。若墙后没有房间，从房间堆中寻找适合当前楼层的房间并摆放；若该楼层已无剩余房间则弃掉此事件。把自己移到墙后的房间。"
+        },
+        {
+          "timing": "once_per_explorer_turn_at_switch",
+          "summary_zh": "探索者在标记所在房间的自己的回合，可尝试一次知识检定。",
+          "roll": {
+            "kind": "trait",
+            "trait": "knowledge"
+          },
+          "outcomes": [
+            {
+              "min": 3,
+              "max": null,
+              "effect_zh": "穿过旋转墙，不消耗移动格数。"
+            },
+            {
+              "min": 0,
+              "max": 2,
+              "effect_zh": "未找到开关，不能穿过。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 5,
+        "column": 4
+      },
+      "verification": "reference_image_checked",
+      "initial_state": {
+        "marker": "wall_switch",
+        "connected_room_ids": []
+      }
+    },
+    {
+      "id": "rotten",
+      "type": "event",
+      "name_en": "Rotten",
+      "name_zh": "腐臭",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "进行理智检定。",
+          "roll": {
+            "kind": "trait",
+            "trait": "sanity"
+          },
+          "outcomes": [
+            {
+              "min": 5,
+              "max": null,
+              "effect_zh": "理智上升 1 格。"
+            },
+            {
+              "min": 2,
+              "max": 4,
+              "effect_zh": "力量下降 1 格。"
+            },
+            {
+              "min": 1,
+              "max": 1,
+              "effect_zh": "力量和速度各下降 1 格。"
+            },
+            {
+              "min": 0,
+              "max": 0,
+              "effect_zh": "四项属性各下降 1 格。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 5,
+        "column": 5
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "secret_passage",
+      "type": "event",
+      "name_en": "Secret Passage",
+      "name_zh": "秘密通道",
+      "quantity": 1,
+      "tags": [
+        "room_marker",
+        "connection"
+      ],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "在当前房间放置一个秘密通道标记，掷 3 枚骰子确定另一个标记可放置的已发现房间。可以立刻使用通道，即使没有剩余移动力。",
+          "roll": {
+            "kind": "fixed",
+            "dice_count": 3
+          },
+          "outcomes": [
+            {
+              "min": 6,
+              "max": 6,
+              "effect_zh": "任意已发现房间。"
+            },
+            {
+              "min": 4,
+              "max": 5,
+              "effect_zh": "任意已发现楼上房间。"
+            },
+            {
+              "min": 2,
+              "max": 3,
+              "effect_zh": "任意已发现一层房间。"
+            },
+            {
+              "min": 0,
+              "max": 1,
+              "effect_zh": "任意已发现地下室房间。"
+            }
+          ]
+        },
+        {
+          "timing": "move_between_markers",
+          "summary_zh": "两个标记房间之间按移动一格计算，通道本身不是房间，不能停留在通道内；后续回合任何探索者都可使用。"
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 5,
+        "column": 6
+      },
+      "verification": "reference_image_checked",
+      "initial_state": {
+        "marker": "secret_passage",
+        "endpoint_room_ids": []
+      }
+    },
+    {
+      "id": "secret_stairs",
+      "type": "event",
+      "name_en": "Secret Stairs",
+      "name_zh": "秘密楼梯",
+      "quantity": 1,
+      "tags": [
+        "room_marker",
+        "connection"
+      ],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "在当前房间与另一楼层的一个已发现房间各放置一个秘密楼梯标记；两个标记房间之间移动花费一格，楼梯本身不是房间。可以立刻使用，即使没有剩余移动力；若本回合立即使用，在目的房间额外抽一张事件牌。"
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 5,
+        "column": 7
+      },
+      "verification": "reference_image_checked",
+      "initial_state": {
+        "marker": "secret_stairs",
+        "endpoint_room_ids": []
+      }
+    },
+    {
+      "id": "shrieking_wind",
+      "type": "event",
+      "name_en": "Shrieking Wind",
+      "name_zh": "尖啸狂风",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw_exposed_explorers",
+          "summary_zh": "花园、墓园、露台、塔楼、阳台，以及任何有朝外窗户的房间中的每位探索者，分别做力量检定。",
+          "roll": {
+            "kind": "trait",
+            "trait": "might"
+          },
+          "outcomes": [
+            {
+              "min": 5,
+              "max": null,
+              "effect_zh": "没有效果。"
+            },
+            {
+              "min": 3,
+              "max": 4,
+              "effect_zh": "受到 1 枚骰子的身体伤害。"
+            },
+            {
+              "min": 1,
+              "max": 2,
+              "effect_zh": "受到 1 枚骰子的精神伤害。"
+            },
+            {
+              "min": 0,
+              "max": 0,
+              "effect_zh": "受到 1 枚骰子的身体伤害；若携带物品，把自己选择的一件放到入口大厅。"
+            }
+          ],
+          "target_room_filter": {
+            "any_of": [
+              {
+                "room_ids": [
+                  "gardens",
+                  "graveyard",
+                  "patio",
+                  "tower",
+                  "balcony"
+                ]
+              },
+              {
+                "has_outside_facing_window": true
+              }
+            ],
+            "false_windows_count": false
+          }
+        }
+      ],
+      "related_room_ids": [
+        "gardens",
+        "graveyard",
+        "patio",
+        "tower",
+        "balcony",
+        "entrance_hall"
+      ],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 5,
+        "column": 8
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "silence",
+      "type": "event",
+      "name_en": "Silence",
+      "name_zh": "寂静",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw_explorers_in_basement",
+          "summary_zh": "地下室中的每位探索者分别做理智检定，结果只影响本人。",
+          "roll": {
+            "kind": "trait",
+            "trait": "sanity"
+          },
+          "outcomes": [
+            {
+              "min": 4,
+              "max": null,
+              "effect_zh": "没有效果。"
+            },
+            {
+              "min": 1,
+              "max": 3,
+              "effect_zh": "受到 1 枚骰子的精神伤害。"
+            },
+            {
+              "min": 0,
+              "max": 0,
+              "effect_zh": "受到 2 枚骰子的精神伤害。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 6,
+        "column": 1
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "skeletons",
+      "type": "event",
+      "name_en": "Skeletons",
+      "name_zh": "骸骨",
+      "quantity": 1,
+      "tags": [
+        "room_marker"
+      ],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "在当前房间放置骸骨标记；抽牌者受到 1 枚骰子的精神伤害。"
+        },
+        {
+          "timing": "once_per_explorer_turn_in_marked_room",
+          "summary_zh": "探索者在此房间每个自己的回合可做一次理智检定搜索骸骨。",
+          "roll": {
+            "kind": "trait",
+            "trait": "sanity"
+          },
+          "outcomes": [
+            {
+              "min": 5,
+              "max": null,
+              "effect_zh": "抽一张物品牌，移除骸骨标记。"
+            },
+            {
+              "min": 0,
+              "max": 4,
+              "effect_zh": "受到 1 枚骰子的精神伤害，保留标记。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 6,
+        "column": 2
+      },
+      "verification": "reference_image_checked",
+      "initial_state": {
+        "marker": "skeletons"
+      }
+    },
+    {
+      "id": "smoke",
+      "type": "event",
+      "name_en": "Smoke",
+      "name_zh": "烟雾",
+      "quantity": 1,
+      "tags": [
+        "room_marker"
+      ],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "在当前房间放置烟雾标记。"
+        },
+        {
+          "timing": "while_in_marked_room",
+          "summary_zh": "烟雾遮挡来自相邻房间的视线；探索者在烟雾房间的所有属性检定减少 2 枚骰子，最少仍掷 1 枚。",
+          "bonus_dice": -2,
+          "min_dice": 1
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 6,
+        "column": 3
+      },
+      "verification": "reference_image_checked",
+      "initial_state": {
+        "marker": "smoke"
+      }
+    },
+    {
+      "id": "something_hidden",
+      "type": "event",
+      "name_en": "Something Hidden",
+      "name_zh": "隐藏之物",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw_optional",
+          "summary_zh": "可选择不调查；若调查，进行知识检定。",
+          "optional": true,
+          "roll": {
+            "kind": "trait",
+            "trait": "knowledge"
+          },
+          "outcomes": [
+            {
+              "min": 4,
+              "max": null,
+              "effect_zh": "抽一张物品牌。"
+            },
+            {
+              "min": 0,
+              "max": 3,
+              "effect_zh": "理智下降 1 格。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 6,
+        "column": 4
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "something_slimy",
+      "type": "event",
+      "name_en": "Something Slimy",
+      "name_zh": "黏滑之物",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "进行速度检定。",
+          "roll": {
+            "kind": "trait",
+            "trait": "speed"
+          },
+          "outcomes": [
+            {
+              "min": 4,
+              "max": null,
+              "effect_zh": "速度上升 1 格。"
+            },
+            {
+              "min": 1,
+              "max": 3,
+              "effect_zh": "力量下降 1 格。"
+            },
+            {
+              "min": 0,
+              "max": 0,
+              "effect_zh": "力量和速度各下降 1 格。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 6,
+        "column": 5
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "spider",
+      "type": "event",
+      "name_en": "Spider",
+      "name_zh": "蜘蛛",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "选择用速度或理智进行检定。",
+          "roll": {
+            "kind": "trait_choice",
+            "traits": [
+              "speed",
+              "sanity"
+            ]
+          },
+          "outcomes": [
+            {
+              "min": 4,
+              "max": null,
+              "effect_zh": "本次检定使用的属性上升 1 格。"
+            },
+            {
+              "min": 1,
+              "max": 3,
+              "effect_zh": "受到 1 枚骰子的身体伤害。"
+            },
+            {
+              "min": 0,
+              "max": 0,
+              "effect_zh": "受到 2 枚骰子的身体伤害。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 6,
+        "column": 6
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "the_beckoning",
+      "type": "event",
+      "name_en": "The Beckoning",
+      "name_zh": "召唤",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw_exposed_explorers",
+          "summary_zh": "花园、墓园、塔楼、阳台，以及任何有朝外窗户的房间中的每位探索者，分别做理智检定。",
+          "roll": {
+            "kind": "trait",
+            "trait": "sanity"
+          },
+          "outcomes": [
+            {
+              "min": 3,
+              "max": null,
+              "effect_zh": "没有效果。"
+            },
+            {
+              "min": 0,
+              "max": 2,
+              "effect_zh": "将本人移到露台，受到 1 枚骰子的身体伤害；若露台未发现，则从房间堆中找到并摆放露台，再洗房间堆。"
+            }
+          ],
+          "target_room_filter": {
+            "any_of": [
+              {
+                "room_ids": [
+                  "gardens",
+                  "graveyard",
+                  "tower",
+                  "balcony"
+                ]
+              },
+              {
+                "has_outside_facing_window": true
+              }
+            ],
+            "false_windows_count": false
+          }
+        }
+      ],
+      "related_room_ids": [
+        "gardens",
+        "graveyard",
+        "tower",
+        "balcony",
+        "patio"
+      ],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 6,
+        "column": 7
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "the_lost_one",
+      "type": "event",
+      "name_en": "The Lost One",
+      "name_zh": "迷失者",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "先进行知识检定。",
+          "roll": {
+            "kind": "trait",
+            "trait": "knowledge"
+          },
+          "outcomes": [
+            {
+              "min": 5,
+              "max": null,
+              "effect_zh": "知识上升 1 格，结束该事件结算。"
+            },
+            {
+              "min": 0,
+              "max": 4,
+              "effect_zh": "继续掷 3 枚骰子，按下表移动。"
+            }
+          ]
+        },
+        {
+          "timing": "after_failed_initial_roll",
+          "summary_zh": "仅初始知识检定失败时执行。",
+          "roll": {
+            "kind": "fixed",
+            "dice_count": 3
+          },
+          "outcomes": [
+            {
+              "min": 6,
+              "max": 6,
+              "effect_zh": "移动到入口大厅。"
+            },
+            {
+              "min": 4,
+              "max": 5,
+              "effect_zh": "移动到楼上平台。"
+            },
+            {
+              "min": 2,
+              "max": 3,
+              "effect_zh": "从房间堆找到一块楼上房间并摆放，把本人移到那里。"
+            },
+            {
+              "min": 0,
+              "max": 1,
+              "effect_zh": "从房间堆找到一块地下室房间并摆放，把本人移到那里。"
+            }
+          ]
+        },
+        {
+          "timing": "target_floor_exhausted",
+          "summary_zh": "若遍历房间堆仍找不到指定楼层的房间，改为把本人移到入口大厅。"
+        }
+      ],
+      "related_room_ids": [
+        "entrance_hall",
+        "upper_landing"
+      ],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 7,
+        "column": 1
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "the_voice",
+      "type": "event",
+      "name_en": "The Voice",
+      "name_zh": "声音",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "进行知识检定。",
+          "roll": {
+            "kind": "trait",
+            "trait": "knowledge"
+          },
+          "outcomes": [
+            {
+              "min": 4,
+              "max": null,
+              "effect_zh": "抽一张物品牌。"
+            },
+            {
+              "min": 0,
+              "max": 3,
+              "effect_zh": "没有效果。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 7,
+        "column": 2
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "the_walls",
+      "type": "event",
+      "name_en": "The Walls",
+      "name_zh": "墙壁",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "从房间堆抽下一块房间并按允许楼层摆放，将本人移到该房间；继续按发现新房间的规则结算。"
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 7,
+        "column": 3
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "webs",
+      "type": "event",
+      "name_en": "Webs",
+      "name_zh": "蛛网",
+      "quantity": 1,
+      "tags": [
+        "persistent"
+      ],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "进行力量检定。",
+          "roll": {
+            "kind": "trait",
+            "trait": "might"
+          },
+          "outcomes": [
+            {
+              "min": 4,
+              "max": null,
+              "effect_zh": "力量上升 1 格并弃掉事件。"
+            },
+            {
+              "min": 0,
+              "max": 3,
+              "effect_zh": "被困，保留此牌。"
+            }
+          ]
+        },
+        {
+          "timing": "while_trapped",
+          "summary_zh": "被困时除自救检定外不能行动；每位探索者在自己的回合可尝试一次力量检定帮助脱困，包括被困者本人。",
+          "roll": {
+            "kind": "trait",
+            "trait": "might"
+          },
+          "outcomes": [
+            {
+              "min": 4,
+              "max": null,
+              "effect_zh": "脱困并弃掉事件，但不获得初次成功的力量奖励。"
+            },
+            {
+              "min": 0,
+              "max": 3,
+              "effect_zh": "尝试者本回合不能再移动；记录一次失败。累计三次失败后，被困者在自己的下个回合自动脱困并正常行动。"
+            }
+          ]
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 7,
+        "column": 5
+      },
+      "verification": "reference_image_checked",
+      "initial_state": {
+        "trapped": false,
+        "failed_escape_attempts": 0
+      }
+    },
+    {
+      "id": "what_the",
+      "type": "event",
+      "name_en": "What the...?",
+      "name_zh": "怎么回事……？",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "先把当前房间上的角色、物品和标记暂时移开，再把该房间移到同楼层另一扇尚未探索的门旁，最后把暂时移开的内容放回；若同楼层没有未探索门口，则移到另一楼层。"
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 7,
+        "column": 6
+      },
+      "verification": "reference_image_checked"
+    },
+    {
+      "id": "whoops",
+      "type": "event",
+      "name_en": "Whoops!",
+      "name_zh": "糟糕！",
+      "quantity": 1,
+      "tags": [],
+      "transfer": {
+        "trade": false,
+        "drop": false,
+        "steal": false
+      },
+      "resolution_mode": "manual",
+      "rules": [
+        {
+          "timing": "on_draw",
+          "summary_zh": "把自己的所有物品牌翻面混洗，预兆牌不参加；右手边玩家随机选一张弃掉，再把其余物品牌翻回正面。没有物品牌时无牌可弃。"
+        }
+      ],
+      "related_room_ids": [],
+      "related_card_ids": [],
+      "source_refs": [
+        "atlas_event"
+      ],
+      "source_locator": {
+        "row": 7,
+        "column": 8
+      },
+      "verification": "reference_image_checked"
+    }
+  ]
+}

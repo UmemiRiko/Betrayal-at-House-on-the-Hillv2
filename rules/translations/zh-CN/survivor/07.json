@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 7,
+  "side": "survivor",
+  "title_en": "Carnivorous Ivy",
+  "title_zh": "肉食性常春藤",
+  "source_path": "rules/好人规则书.pdf",
+  "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
+  "source_content_sha256": "9f67da134c8d8e8799165bacaa17bb9e48f77c31f87f7067f4800a2a474fca65",
+  "pdf_pages": [
+    9
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:27:21.982706+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "Adry, rasping sound echoes through the house. At fi rst you’re sure giant rattlesnakes are coming to get you, but then you see the tendrils of vines pressing against the windows. As the glass cracks and bursts, you realize the plants are coming—coming for you.",
+      "pdf_page": 9,
+      "zh": "干燥、刺耳的声音在房子里回响。起初你确信巨大的响尾蛇会来抓你，但随后你会看到藤蔓的卷须压在窗户上。当玻璃破裂并爆裂时，你意识到植物正在向你袭来。"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 9,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Set aside a pentagonal item token to represent the Plant Spray.",
+      "pdf_page": 9,
+      "zh": "留出一个五边形物品标记来代表植物喷雾。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Bad Guys",
+      "pdf_page": 9,
+      "zh": "对敌方的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Each Root/Tip pair in the house is a Creeper. Creepers will try to grab you. The carnivorous plants feed on fertilizer made from dead bodies.",
+      "pdf_page": 9,
+      "zh": "房子里的每一对根/尖都是爬行者。苦力怕会试图抓住你。这些食肉植物以尸体制成的肥料为食。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 9,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . you use the Plant Spray to kill a number of Creepers equal to the number of players.",
+      "pdf_page": 9,
+      "zh": "。 。 。您使用植物喷雾杀死与玩家数量相同的爬行者。"
+    },
+    {
+      "kind": "heading",
+      "source": "How to Create Plant Spray",
+      "pdf_page": 9,
+      "zh": "如何制作植物喷雾"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Carry the Book to the Research Laboratory or the Kitchen. Once during your turn, if you are in one of those rooms and are carrying the Book, you can attempt a Knowledge roll of 5+ to create the Plant Spray. When you succeed, take the Plant Spray token. You can create Plant Spray only once. If it’s destroyed, you can’t make more.",
+      "pdf_page": 9,
+      "zh": "将书带到研究实验室或厨房。一旦轮到你，如果你在其中一个房间并携带书，你可以尝试使用5+的知识检定来创建植物喷雾。当你成功后，服用植物喷雾标记。您只能创建一次植物喷雾。如果它被破坏了，你就无法制造更多。"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Attack Rules",
+      "pdf_page": 9,
+      "zh": "特殊攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You can automatically kill a Creeper by taking the Plant Spray into a room with a Root or Tip token and using it instead of making an attack that turn. (You have enough Plant Spray to attack all the Creepers.) Roots can’t attack and are not affected by normal attacks, only by the Plant Spray. Tips can attack and be attacked normally. If a Tip defeats a hero in physical combat, the hero takes no damage. He or she is instead grabbed by the Tip and drops all items, which remain in that room. The Tip then ends its movement. When you defeat a Tip in combat, it is stunned and drops any grabbed hero it’s carrying. Roots don’t slow hero movement, but Tips do.",
+      "pdf_page": 9,
+      "zh": "您可以通过将植物喷雾带入带有根部或尖端标记的房间并使用它来自动杀死爬行者，而不是在该回合进行攻击。 （你有足够的植物喷雾来攻击所有爬行者。）根不能攻击，也不会受到普通攻击的影响，只会受到植物喷雾的影响。提示可以正常攻击和被攻击。如果小费在物理战斗中击败了英雄，则英雄不会受到任何伤害。相反，他或她被提示抓住并掉落了留在该房间中的所有物品。然后尖端结束其运动。当你在战斗中击败小费时，它会变成眩晕，并掉落任何抓住的英雄。根部不会减慢英雄的运动，但尖端会减慢。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Must Do This on Your Turn . . .",
+      "pdf_page": 9,
+      "zh": "轮到你时必须这样做。 。 。"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . if you are grabbed. You cannot use items, but you can still make an attack against the Tip that is grabbing you. If you defeat the Tip, it is stunned and drops you. You can then move and take the rest of your turn. If the Tip defeats you, you do not take damage, but your turn is over.",
+      "pdf_page": 9,
+      "zh": "。 。 。如果你被抓住了。你不能使用物品，但你仍然可以对抓住你的提示进行攻击。如果你打败了小费，它就会变成眩晕，然后你就会掉下来。然后你可以移动并完成剩下的回合。如果提示击败了你，你不会受到伤害，但你的回合结束。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 9,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The tendrils writhe and thrash about, shattering vases, pictures, and furniture alike. For a second, it feels as if the vines will shake the house down, but then they slither away, shrinking back into the ground. The only sound you hear is sobbing. But who’s crying? Oh—it’s you.",
+      "pdf_page": 9,
+      "zh": "卷须翻滚翻滚，打碎花瓶、图画和家具。有那么一瞬间，藤蔓感觉好像要把房子摇晃下来，但随后它们就溜走了，缩回到地下。你听到的唯一声音是抽泣。但谁在哭呢？哦——是你。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

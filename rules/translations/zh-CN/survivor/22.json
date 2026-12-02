@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 22,
+  "side": "survivor",
+  "title_en": "The Abyss Gazes Back",
+  "title_zh": "深渊回望",
+  "source_path": "rules/好人规则书.pdf",
+  "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
+  "source_content_sha256": "5fcfc76ffd886dc7fc831a23e53e4f232a08e6cdde105d95885485b6eacb32b6",
+  "pdf_pages": [
+    24
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:30:39.831633+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "The house shudders and groans. A wave of heat envelops you. Another shudder, and then the sound of wood tearing and concrete collapsing. One of your fellow explorers screams, “Hang on, everyone! We’re all goin’ to HELL!” A fl ickering glow paints the walls, and gray mist rushes into the room. A portion of the house crumbles and falls down into a burning lake of fi re. You scramble to safety, desperately wondering how to prevent the house from collapsing into Hell and taking you with it.",
+      "pdf_page": 24,
+      "zh": "房子颤抖着，发出呻吟声。一股热浪将你包围。又是一阵颤抖，然后是木头撕裂和混凝土倒塌的声音。你的一位同伴探索者尖叫道，“大家坚持住！我们都要下地狱了！”墙壁上闪烁着闪烁的光芒，灰色的雾气冲进了房间。房子的一部分倒塌并掉入燃烧的火湖中。你爬向安全地带，拼命想知道如何防止房子倒塌并把你带入地狱。"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 24,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Set aside a number of triangular Sanity Roll tokens equal to the number of players. Set aside an equal number of triangular Knowledge Roll tokens.",
+      "pdf_page": 24,
+      "zh": "留出与玩家人数相等的三角形理智检定标记。留出相同数量的三角形知识检定标记。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Bad Guys",
+      "pdf_page": 24,
+      "zh": "对敌方的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The traitor welcomes the Abyss—and wants to make sure everyone else goes along for the ride.",
+      "pdf_page": 24,
+      "zh": "奸徒欢迎深渊——并希望确保其他人也能一同前往。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 24,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . you successfully perform an exorcism to keep the house from collapsing.",
+      "pdf_page": 24,
+      "zh": "。 。 。你成功驱魔，使房子免于倒塌。"
+    },
+    {
+      "kind": "heading",
+      "source": "How To Perform the Exorcism",
+      "pdf_page": 24,
+      "zh": "如何进行驱魔"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You must perform an exorcism to keep the house from being sucked into the Abyss. This requires a number of successful exorcism rolls equal to the number of players. Each roll requires a specifi c room or item, and each one requires a Sanity roll or a Knowledge roll. Each hero can make only one exorcism roll each turn.",
+      "pdf_page": 24,
+      "zh": "你必须进行驱魔，以防止房子被吸进深渊。这需要成功的驱魔掷骰次数等于玩家的数量。每卷都需要一个特定的房间或物品，并且每卷都需要一个理智检定或知识检定。每个英雄每回合只能进行一次驱魔掷骰。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "You can attempt a Sanity roll of 5+ to perform the exorcism while in the Chapel, Crypt, or Pentagram Chamber, or while carrying the Holy Symbol or Ring. You can attempt a Knowledge roll of 5+ to perform the exorcism while in the Library or Research Laboratory, or while carrying the Book or Crystal Ball.",
+      "pdf_page": 24,
+      "zh": "您可以尝试在礼拜堂、地穴或五芒星密室中或携带圣徽或戒指时使用5+的理智检定进行驱魔。您可以尝试在图书馆或研究实验室中或携带书或水晶球时使用5+的知识检定进行驱魔。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Each time you succeed at an exorcism roll, put a Sanity or Knowledge Roll token (depending on the trait used) on the room tile or item card that you used for that part of the exorcism. An token still counts toward your total even if the room or item with which it was accomplished is destroyed.",
+      "pdf_page": 24,
+      "zh": "每次你成功完成驱魔检定后，在你用于该驱魔部分的房间瓷砖或物品卡上放置一个理智或知识检定标记（取决于所使用的特质）。即使完成标记的房间或物品被摧毁，标记仍然会计入您的总数。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If you successfully use an item or room as part of an exorcism roll, no hero can use that item or room in an exorcism again. (For example, if you successfully perform a Sanity roll in the Chapel, then no one can use the Chapel again.)",
+      "pdf_page": 24,
+      "zh": "如果您成功使用某个物品或房间作为驱魔检定的一部分，则任何英雄都无法在驱魔中再次使用该物品或房间。 （例如，如果您在礼拜堂中成功执行了理智检定，则任何人都无法再次使用礼拜堂。）"
+    },
+    {
+      "kind": "paragraph",
+      "source": "When the heroes have placed a number of tokens equal to the number of players, the house stops collapsing.",
+      "pdf_page": 24,
+      "zh": "当英雄放置的标记数量等于玩家数量时，房子就会停止倒塌。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Must Do This on Your Turn",
+      "pdf_page": 24,
+      "zh": "轮到你时必须这样做"
+    },
+    {
+      "kind": "paragraph",
+      "source": "At the end of your turn, the traitor will tell you to turn over one or more room tiles in the house. These rooms have collapsed and are now part of the Abyss.",
+      "pdf_page": 24,
+      "zh": "在你的回合结束时，奸徒会告诉你翻转房子里的一个或多个房间瓷砖。这些房间已经倒塌，现在是深渊的一部分。"
+    },
+    {
+      "kind": "heading",
+      "source": "Dealing with the Abyss",
+      "pdf_page": 24,
+      "zh": "应对深渊"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The traitor is keeping track of the passage of time with the Turn/Damage track. If you’re carrying the Holy Symbol and you’re in a room adjacent to a destroyed room, you can sacrifi ce the Holy Symbol instead of turning over room tiles. (The adjacent room must have a connecting door.) When you do, discard that card; you no longer need to turn over those tiles. Doing this also prevents the house from collapsing until the end of your next turn. It does not, however, stop the Turn/Damage track from advancing. If you’re in a room when the Abyss engulfs it, you must attempt a Speed roll of 4+. If you succeed, you can escape by jumping to an adjacent discovered room with a connecting door (if there is one) that is not collapsing. If the roll fails, or if there isn’t a room you can use, you are sucked into the Abyss and killed. If an event or the Mystic Elevator sends you to a room or fl oor that has collapsed, then you plummet into the Abyss and are killed. The Entrance Hall, Foyer, and Grand Staircase each count as a separate room. Use a pentagonal item token to mark when each is sucked into the Abyss.",
+      "pdf_page": 24,
+      "zh": "奸徒 通过回合/伤害轨道记录时间的流逝。如果你携带着圣徽并且你所在的房间与被毁坏的房间相邻，你可以牺牲圣徽而不是翻转房间瓷砖。 （相邻的房间必须有连通门。）当你这样做时，弃掉那张卡；您不再需要翻转这些瓷砖。这样做还可以防止房子在下一个回合结束之前倒塌。然而，它并没有阻止转弯/伤害轨迹的前进。如果你在深渊吞没的房间里，你必须尝试 4+ 的速度检定。如果成功，您可以跳到相邻的已发现房间，该房间有一扇未倒塌的连接门（如果有的话）来逃脱。如果检定失败，或者没有可以使用的房间，你就会被吸进深渊并被杀死。如果一个事件或神秘电梯将你带到一个已经倒塌的房间或地板，那么你就会坠入深渊并被杀死。 入口大厅、门厅和大楼梯各算作一个单独的房间。使用五边形物品标记来标记每个人何时被吸入深渊。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 24,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The last incantation is over. The exorcism is fi nished. You wait, mentally pleading, praying, promising anything if only you are saved . . .",
+      "pdf_page": 24,
+      "zh": "最后的咒语结束了。驱魔完毕。你等待，在心里恳求，祈祷，许诺只要你得救就什么都可以。 。 。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The house ceases rumbling. The gray mist pulls back. The red glow is extinguished. You sigh. Hell won’t claim you today.",
+      "pdf_page": 24,
+      "zh": "房子不再隆隆作响。灰雾退去。红色光芒熄灭。你叹息。今天地狱不会认领你。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 6,
+  "side": "traitor",
+  "title_en": "The Floating Eye",
+  "title_zh": "漂浮之眼",
+  "source_path": "rules/奸徒规则书.pdf",
+  "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
+  "source_content_sha256": "6636d8245d97972e14a7c187cd456645032cfea63bd1bc844f988657302f61cc",
+  "pdf_pages": [
+    9
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:27:17.330252+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "Your masters are fi nally here. You grovel on the ground as a giant, fl oating eye descends from the ship and hovers just above you. It is time for your friends to discover the truth and bow before their new lords.",
+      "pdf_page": 9,
+      "zh": "你们的主人终于来了。你跪在地上，一只巨大的、漂浮的眼睛从船上降下来，盘旋在你的上方。是时候让你的朋友们发现真相并向他们的新领主鞠躬了。"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 9,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If there are three or four players, set aside one small orange monster token to represent the Alien. If there are fi ve or six players, set aside two tokens. Put the Alien token (or tokens) in the room where this haunt was revealed. Put a pentagonal item token (representing the Spaceship) there as well.",
+      "pdf_page": 9,
+      "zh": "如果有三到四名玩家，请留出一个小橙色怪物标记来代表外星人。如果有五六名玩家，请留出两个标记。将外星人标记（或标记）放入出现此作祟的房间中。在那里也放一个五边形物品标记（代表宇宙飞船）。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Put your explorer’s fi gure on the Spaceship token. Your explorer is now out of the game, along with all of that character’s items and omens, awaiting transport.",
+      "pdf_page": 9,
+      "zh": "将你的探索者的人物放在宇宙飞船标记上。您的探索者现已退出游戏，连同该角色的所有物品和预兆正在等待运输。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Heroes",
+      "pdf_page": 9,
+      "zh": "对英雄的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "They’re trying to keep you from abducting them. They have a way to free themselves from the Aliens’ control.",
+      "pdf_page": 9,
+      "zh": "他们试图阻止你绑架他们。他们有办法摆脱外星人的控制。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 9,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . all the heroes are either dead or on the Spaceship.",
+      "pdf_page": 9,
+      "zh": "。 。 。所有的英雄要么死了，要么在宇宙飞船上。"
+    },
+    {
+      "kind": "heading",
+      "source": "The Aliens",
+      "pdf_page": 9,
+      "zh": "外星人"
+    },
+    {
+      "kind": "stats",
+      "source": "Speed 4 Might 6 Sanity 6",
+      "pdf_page": 9,
+      "zh": "速度 4 力量 6 理智 6"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Attack Rules",
+      "pdf_page": 9,
+      "zh": "特殊攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The Aliens have a mind-control ability. Instead of making a Might attack, an Alien can make a Sanity attack against each hero in the same room as it. Resolve each attack separately. If a hero defeats the Alien during this special attack, neither takes damage. If an Alien defeats a hero, that hero doesn’t take damage but falls under the Alien’s control instead.",
+      "pdf_page": 9,
+      "zh": "外星人拥有精神控制能力。外星人可以对同一个房间中的每个“英雄”进行“理智”攻击，而不是进行“力量”攻击。分别解决每次攻击。如果英雄在此特殊攻击中击败了外星人，则双方都不会受到伤害。如果外星人击败了英雄，则该英雄不会受到伤害，而是会落入外星人的控制之下。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Once an Alien takes control of a hero, you move that hero on his or her turn toward the room with the Spaceship token. The controlled hero does not need to make die rolls or take damage required by room tiles. Controlled heroes cannot attack or take other actions. After the controlled hero gets to the room with the Spaceship, he or she boards the Spaceship at the beginning of his or her next turn. That hero is then out of the game.",
+      "pdf_page": 9,
+      "zh": "一旦外星人控制了英雄，你就可以在他或她轮到他或她时将其移动到拥有宇宙飞船标记的房间。受控制的英雄不需要掷骰子或受到房间瓷砖所需的伤害。被控制的英雄无法攻击或采取其他行动。被控制的英雄到达有飞船的房间后，他或她在下一回合开始时登上飞船。那么英雄就退出了游戏。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The heroes know a secret way to free each other from an Alien’s control. Aliens can control someone only once. When a hero is freed, he or she becomes immune to the Aliens’ mindcontrol ability.",
+      "pdf_page": 9,
+      "zh": "英雄知道一种秘密方法，可以将彼此从外星人的控制中解放出来。外星人只能控制一个人一次。当“英雄”被释放时，他或她就会对外星人的精神控制能力免疫。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Aliens are immune to Speed attacks (such as those using the Revolver or Dynamite).",
+      "pdf_page": 9,
+      "zh": "外星人对速度攻击免疫（例如使用左轮手枪或炸药的攻击）。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Aliens that are stunned can still maintain control of any heroes they have defeated in Sanity combat.",
+      "pdf_page": 9,
+      "zh": "眩晕的外星人仍然可以控制他们在理智战斗中击败的任何英雄。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 9,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Your masters are pleased with your gift to them. Your friends will make most excellent subjects for xenobiological experiments. And, of course, the masters have promised to let you keep the eyes as souvenirs.",
+      "pdf_page": 9,
+      "zh": "你的主人对你送给他们的礼物很满意。你的朋友将为异种生物学实验提供最优秀的实验对象。当然，大师们也答应让您保留眼睛作为纪念品。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

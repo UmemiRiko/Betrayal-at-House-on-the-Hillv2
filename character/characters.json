@@ -1,0 +1,1047 @@
+{
+  "schema_version": "1.0.0",
+  "game": "Betrayal at House on the Hill",
+  "edition": 2,
+  "scope": "base",
+  "language": "zh-CN",
+  "record_count": 12,
+  "track_convention": {
+    "death_index": 0,
+    "minimum_alive_index": 1,
+    "maximum_index": 8,
+    "change_unit": "track_steps",
+    "notes_zh": "track[0]=0 是程序中的骷髅占位，不是可以正常行动的属性值。增加/减少属性须移动索引，不是对 track 值做加减。"
+  },
+  "trait_labels": {
+    "might": "力量",
+    "speed": "速度",
+    "knowledge": "知识",
+    "sanity": "理智"
+  },
+  "characters": [
+    {
+      "id": "brandon_jaspers",
+      "name_en": "Brandon Jaspers",
+      "name_zh": "布兰登·贾斯珀斯",
+      "color": "green",
+      "paired_character_id": "peter_akimoto",
+      "age": 12,
+      "birthday": {
+        "month": 5,
+        "day": 21
+      },
+      "height_inches": 61,
+      "weight_lb": 109,
+      "hobbies_en": [
+        "Computers",
+        "Camping",
+        "Hockey"
+      ],
+      "traits": {
+        "speed": {
+          "track": [
+            0,
+            3,
+            4,
+            4,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "start_index": 3,
+          "start_value": 4
+        },
+        "might": {
+          "track": [
+            0,
+            2,
+            3,
+            3,
+            4,
+            5,
+            6,
+            6,
+            7
+          ],
+          "start_index": 4,
+          "start_value": 4
+        },
+        "sanity": {
+          "track": [
+            0,
+            3,
+            3,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "start_index": 4,
+          "start_value": 4
+        },
+        "knowledge": {
+          "track": [
+            0,
+            1,
+            3,
+            3,
+            5,
+            5,
+            6,
+            6,
+            7
+          ],
+          "start_index": 3,
+          "start_value": 3
+        }
+      },
+      "source_refs": [
+        "character_tracks",
+        "official_rulebook"
+      ],
+      "verification": "tracks_cross_checked_with_community_data_biographical_facts_checked_with_official_book"
+    },
+    {
+      "id": "darrin_flash_williams",
+      "name_en": "Darrin \"Flash\" Williams",
+      "name_zh": "达林“闪电”威廉姆斯",
+      "color": "red",
+      "paired_character_id": "ox_bellows",
+      "age": 20,
+      "birthday": {
+        "month": 6,
+        "day": 6
+      },
+      "height_inches": 71,
+      "weight_lb": 188,
+      "hobbies_en": [
+        "Track",
+        "Music",
+        "Shakespearean Literature"
+      ],
+      "traits": {
+        "speed": {
+          "track": [
+            0,
+            4,
+            4,
+            4,
+            5,
+            6,
+            7,
+            7,
+            8
+          ],
+          "start_index": 5,
+          "start_value": 6
+        },
+        "might": {
+          "track": [
+            0,
+            2,
+            3,
+            3,
+            4,
+            5,
+            6,
+            6,
+            7
+          ],
+          "start_index": 3,
+          "start_value": 3
+        },
+        "sanity": {
+          "track": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            5,
+            5,
+            7
+          ],
+          "start_index": 3,
+          "start_value": 3
+        },
+        "knowledge": {
+          "track": [
+            0,
+            2,
+            3,
+            3,
+            4,
+            5,
+            5,
+            5,
+            7
+          ],
+          "start_index": 3,
+          "start_value": 3
+        }
+      },
+      "source_refs": [
+        "character_tracks",
+        "official_rulebook"
+      ],
+      "verification": "tracks_cross_checked_with_community_data_biographical_facts_checked_with_official_book"
+    },
+    {
+      "id": "father_rhinehardt",
+      "name_en": "Father Rhinehardt",
+      "name_zh": "莱因哈特神父",
+      "color": "white",
+      "paired_character_id": "professor_longfellow",
+      "age": 62,
+      "birthday": {
+        "month": 4,
+        "day": 29
+      },
+      "height_inches": 69,
+      "weight_lb": 185,
+      "hobbies_en": [
+        "Fencing",
+        "Gardening"
+      ],
+      "traits": {
+        "speed": {
+          "track": [
+            0,
+            2,
+            3,
+            3,
+            4,
+            5,
+            6,
+            7,
+            7
+          ],
+          "start_index": 3,
+          "start_value": 3
+        },
+        "might": {
+          "track": [
+            0,
+            1,
+            2,
+            2,
+            4,
+            4,
+            5,
+            5,
+            7
+          ],
+          "start_index": 3,
+          "start_value": 2
+        },
+        "sanity": {
+          "track": [
+            0,
+            3,
+            4,
+            5,
+            5,
+            6,
+            7,
+            7,
+            8
+          ],
+          "start_index": 5,
+          "start_value": 6
+        },
+        "knowledge": {
+          "track": [
+            0,
+            1,
+            3,
+            3,
+            4,
+            5,
+            6,
+            6,
+            8
+          ],
+          "start_index": 4,
+          "start_value": 4
+        }
+      },
+      "source_refs": [
+        "character_tracks",
+        "official_rulebook"
+      ],
+      "verification": "tracks_cross_checked_with_community_data_biographical_facts_checked_with_official_book"
+    },
+    {
+      "id": "heather_granville",
+      "name_en": "Heather Granville",
+      "name_zh": "希瑟·格兰维尔",
+      "color": "purple",
+      "paired_character_id": "jenny_leclerc",
+      "age": 18,
+      "birthday": {
+        "month": 8,
+        "day": 2
+      },
+      "height_inches": 62,
+      "weight_lb": 120,
+      "hobbies_en": [
+        "Television",
+        "Shopping"
+      ],
+      "traits": {
+        "speed": {
+          "track": [
+            0,
+            3,
+            3,
+            4,
+            5,
+            6,
+            6,
+            7,
+            8
+          ],
+          "start_index": 3,
+          "start_value": 4
+        },
+        "might": {
+          "track": [
+            0,
+            3,
+            3,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "start_index": 3,
+          "start_value": 3
+        },
+        "sanity": {
+          "track": [
+            0,
+            3,
+            3,
+            3,
+            4,
+            5,
+            6,
+            6,
+            6
+          ],
+          "start_index": 3,
+          "start_value": 3
+        },
+        "knowledge": {
+          "track": [
+            0,
+            2,
+            3,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "start_index": 5,
+          "start_value": 5
+        }
+      },
+      "source_refs": [
+        "character_tracks",
+        "official_rulebook"
+      ],
+      "verification": "tracks_cross_checked_with_community_data_biographical_facts_checked_with_official_book"
+    },
+    {
+      "id": "jenny_leclerc",
+      "name_en": "Jenny LeClerc",
+      "name_zh": "珍妮·勒克莱尔",
+      "color": "purple",
+      "paired_character_id": "heather_granville",
+      "age": 21,
+      "birthday": {
+        "month": 3,
+        "day": 4
+      },
+      "height_inches": 67,
+      "weight_lb": 142,
+      "hobbies_en": [
+        "Reading",
+        "Soccer"
+      ],
+      "traits": {
+        "speed": {
+          "track": [
+            0,
+            2,
+            3,
+            4,
+            4,
+            4,
+            5,
+            6,
+            8
+          ],
+          "start_index": 4,
+          "start_value": 4
+        },
+        "might": {
+          "track": [
+            0,
+            3,
+            4,
+            4,
+            4,
+            4,
+            5,
+            6,
+            8
+          ],
+          "start_index": 3,
+          "start_value": 4
+        },
+        "sanity": {
+          "track": [
+            0,
+            1,
+            1,
+            2,
+            4,
+            4,
+            4,
+            5,
+            6
+          ],
+          "start_index": 5,
+          "start_value": 4
+        },
+        "knowledge": {
+          "track": [
+            0,
+            2,
+            3,
+            3,
+            4,
+            4,
+            5,
+            6,
+            8
+          ],
+          "start_index": 3,
+          "start_value": 3
+        }
+      },
+      "source_refs": [
+        "character_tracks",
+        "official_rulebook"
+      ],
+      "verification": "tracks_cross_checked_with_community_data_biographical_facts_checked_with_official_book"
+    },
+    {
+      "id": "madame_zostra",
+      "name_en": "Madame Zostra",
+      "name_zh": "佐斯特拉夫人",
+      "color": "blue",
+      "paired_character_id": "vivian_lopez",
+      "age": 37,
+      "birthday": {
+        "month": 12,
+        "day": 10
+      },
+      "height_inches": 60,
+      "weight_lb": 150,
+      "hobbies_en": [
+        "Astrology",
+        "Cooking",
+        "Baseball"
+      ],
+      "traits": {
+        "speed": {
+          "track": [
+            0,
+            2,
+            3,
+            3,
+            5,
+            5,
+            6,
+            6,
+            7
+          ],
+          "start_index": 3,
+          "start_value": 3
+        },
+        "might": {
+          "track": [
+            0,
+            2,
+            3,
+            3,
+            4,
+            5,
+            5,
+            5,
+            6
+          ],
+          "start_index": 4,
+          "start_value": 4
+        },
+        "sanity": {
+          "track": [
+            0,
+            4,
+            4,
+            4,
+            5,
+            6,
+            7,
+            8,
+            8
+          ],
+          "start_index": 3,
+          "start_value": 4
+        },
+        "knowledge": {
+          "track": [
+            0,
+            1,
+            3,
+            4,
+            4,
+            4,
+            5,
+            6,
+            6
+          ],
+          "start_index": 4,
+          "start_value": 4
+        }
+      },
+      "source_refs": [
+        "character_tracks",
+        "official_rulebook"
+      ],
+      "verification": "tracks_cross_checked_with_community_data_biographical_facts_checked_with_official_book"
+    },
+    {
+      "id": "missy_dubourde",
+      "name_en": "Missy Dubourde",
+      "name_zh": "米西·杜博德",
+      "color": "yellow",
+      "paired_character_id": "zoe_ingstrom",
+      "age": 9,
+      "birthday": {
+        "month": 2,
+        "day": 14
+      },
+      "height_inches": 50,
+      "weight_lb": 62,
+      "hobbies_en": [
+        "Swimming",
+        "Medicine"
+      ],
+      "traits": {
+        "speed": {
+          "track": [
+            0,
+            3,
+            4,
+            5,
+            6,
+            6,
+            6,
+            7,
+            7
+          ],
+          "start_index": 3,
+          "start_value": 5
+        },
+        "might": {
+          "track": [
+            0,
+            2,
+            3,
+            3,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "start_index": 4,
+          "start_value": 3
+        },
+        "sanity": {
+          "track": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            5,
+            6,
+            7
+          ],
+          "start_index": 3,
+          "start_value": 3
+        },
+        "knowledge": {
+          "track": [
+            0,
+            2,
+            3,
+            4,
+            4,
+            5,
+            6,
+            6,
+            6
+          ],
+          "start_index": 4,
+          "start_value": 4
+        }
+      },
+      "source_refs": [
+        "character_tracks",
+        "official_rulebook"
+      ],
+      "verification": "tracks_cross_checked_with_community_data_biographical_facts_checked_with_official_book"
+    },
+    {
+      "id": "ox_bellows",
+      "name_en": "Ox Bellows",
+      "name_zh": "奥克斯·贝洛斯",
+      "color": "red",
+      "paired_character_id": "darrin_flash_williams",
+      "age": 23,
+      "birthday": {
+        "month": 10,
+        "day": 18
+      },
+      "height_inches": 76,
+      "weight_lb": 288,
+      "hobbies_en": [
+        "Football",
+        "Shiny Objects"
+      ],
+      "traits": {
+        "speed": {
+          "track": [
+            0,
+            2,
+            2,
+            2,
+            3,
+            4,
+            5,
+            5,
+            6
+          ],
+          "start_index": 5,
+          "start_value": 4
+        },
+        "might": {
+          "track": [
+            0,
+            4,
+            5,
+            5,
+            6,
+            6,
+            7,
+            8,
+            8
+          ],
+          "start_index": 3,
+          "start_value": 5
+        },
+        "sanity": {
+          "track": [
+            0,
+            2,
+            2,
+            3,
+            4,
+            5,
+            5,
+            6,
+            7
+          ],
+          "start_index": 3,
+          "start_value": 3
+        },
+        "knowledge": {
+          "track": [
+            0,
+            2,
+            2,
+            3,
+            3,
+            5,
+            5,
+            6,
+            6
+          ],
+          "start_index": 3,
+          "start_value": 3
+        }
+      },
+      "source_refs": [
+        "character_tracks",
+        "official_rulebook"
+      ],
+      "verification": "tracks_cross_checked_with_community_data_biographical_facts_checked_with_official_book"
+    },
+    {
+      "id": "peter_akimoto",
+      "name_en": "Peter Akimoto",
+      "name_zh": "彼得·秋本",
+      "color": "green",
+      "paired_character_id": "brandon_jaspers",
+      "age": 13,
+      "birthday": {
+        "month": 9,
+        "day": 3
+      },
+      "height_inches": 59,
+      "weight_lb": 98,
+      "hobbies_en": [
+        "Bugs",
+        "Basketball"
+      ],
+      "traits": {
+        "speed": {
+          "track": [
+            0,
+            3,
+            3,
+            3,
+            4,
+            6,
+            6,
+            7,
+            7
+          ],
+          "start_index": 4,
+          "start_value": 4
+        },
+        "might": {
+          "track": [
+            0,
+            2,
+            3,
+            3,
+            4,
+            5,
+            5,
+            6,
+            8
+          ],
+          "start_index": 3,
+          "start_value": 3
+        },
+        "sanity": {
+          "track": [
+            0,
+            3,
+            4,
+            4,
+            4,
+            5,
+            6,
+            6,
+            7
+          ],
+          "start_index": 4,
+          "start_value": 4
+        },
+        "knowledge": {
+          "track": [
+            0,
+            3,
+            4,
+            4,
+            5,
+            6,
+            7,
+            7,
+            8
+          ],
+          "start_index": 3,
+          "start_value": 4
+        }
+      },
+      "source_refs": [
+        "character_tracks",
+        "official_rulebook"
+      ],
+      "verification": "tracks_cross_checked_with_community_data_biographical_facts_checked_with_official_book"
+    },
+    {
+      "id": "professor_longfellow",
+      "name_en": "Professor Longfellow",
+      "name_zh": "朗费罗教授",
+      "color": "white",
+      "paired_character_id": "father_rhinehardt",
+      "age": 57,
+      "birthday": {
+        "month": 7,
+        "day": 27
+      },
+      "height_inches": 71,
+      "weight_lb": 153,
+      "hobbies_en": [
+        "Gaelic Music",
+        "Drama",
+        "Fine Wines"
+      ],
+      "traits": {
+        "speed": {
+          "track": [
+            0,
+            2,
+            2,
+            4,
+            4,
+            5,
+            5,
+            6,
+            6
+          ],
+          "start_index": 4,
+          "start_value": 4
+        },
+        "might": {
+          "track": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            5,
+            6,
+            6
+          ],
+          "start_index": 3,
+          "start_value": 3
+        },
+        "sanity": {
+          "track": [
+            0,
+            1,
+            3,
+            3,
+            4,
+            5,
+            5,
+            6,
+            7
+          ],
+          "start_index": 3,
+          "start_value": 3
+        },
+        "knowledge": {
+          "track": [
+            0,
+            4,
+            5,
+            5,
+            5,
+            5,
+            6,
+            7,
+            8
+          ],
+          "start_index": 5,
+          "start_value": 5
+        }
+      },
+      "source_refs": [
+        "character_tracks",
+        "official_rulebook"
+      ],
+      "verification": "tracks_cross_checked_with_community_data_biographical_facts_checked_with_official_book"
+    },
+    {
+      "id": "vivian_lopez",
+      "name_en": "Vivian Lopez",
+      "name_zh": "薇薇安·洛佩兹",
+      "color": "blue",
+      "paired_character_id": "madame_zostra",
+      "age": 42,
+      "birthday": {
+        "month": 1,
+        "day": 11
+      },
+      "height_inches": 65,
+      "weight_lb": 142,
+      "hobbies_en": [
+        "Old Movies",
+        "Horses"
+      ],
+      "traits": {
+        "speed": {
+          "track": [
+            0,
+            3,
+            4,
+            4,
+            4,
+            4,
+            6,
+            7,
+            8
+          ],
+          "start_index": 4,
+          "start_value": 4
+        },
+        "might": {
+          "track": [
+            0,
+            2,
+            2,
+            2,
+            4,
+            4,
+            5,
+            6,
+            6
+          ],
+          "start_index": 3,
+          "start_value": 2
+        },
+        "sanity": {
+          "track": [
+            0,
+            4,
+            4,
+            4,
+            5,
+            6,
+            7,
+            8,
+            8
+          ],
+          "start_index": 3,
+          "start_value": 4
+        },
+        "knowledge": {
+          "track": [
+            0,
+            4,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            7
+          ],
+          "start_index": 4,
+          "start_value": 5
+        }
+      },
+      "source_refs": [
+        "character_tracks",
+        "official_rulebook"
+      ],
+      "verification": "tracks_cross_checked_with_community_data_biographical_facts_checked_with_official_book"
+    },
+    {
+      "id": "zoe_ingstrom",
+      "name_en": "Zoe Ingstrom",
+      "name_zh": "佐伊·英格斯特罗姆",
+      "color": "yellow",
+      "paired_character_id": "missy_dubourde",
+      "age": 8,
+      "birthday": {
+        "month": 11,
+        "day": 5
+      },
+      "height_inches": 45,
+      "weight_lb": 49,
+      "hobbies_en": [
+        "Dolls",
+        "Music"
+      ],
+      "traits": {
+        "speed": {
+          "track": [
+            0,
+            4,
+            4,
+            4,
+            4,
+            5,
+            6,
+            8,
+            8
+          ],
+          "start_index": 4,
+          "start_value": 4
+        },
+        "might": {
+          "track": [
+            0,
+            2,
+            2,
+            3,
+            3,
+            4,
+            4,
+            6,
+            7
+          ],
+          "start_index": 4,
+          "start_value": 3
+        },
+        "sanity": {
+          "track": [
+            0,
+            3,
+            4,
+            5,
+            5,
+            6,
+            6,
+            7,
+            8
+          ],
+          "start_index": 3,
+          "start_value": 5
+        },
+        "knowledge": {
+          "track": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            4,
+            5,
+            5,
+            5
+          ],
+          "start_index": 3,
+          "start_value": 3
+        }
+      },
+      "source_refs": [
+        "character_tracks",
+        "official_rulebook"
+      ],
+      "verification": "tracks_cross_checked_with_community_data_biographical_facts_checked_with_official_book"
+    }
+  ]
+}

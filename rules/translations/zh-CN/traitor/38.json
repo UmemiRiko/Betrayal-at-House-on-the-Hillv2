@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 38,
+  "side": "traitor",
+  "title_en": "Hellbeasts",
+  "title_zh": "地狱兽",
+  "source_path": "rules/奸徒规则书.pdf",
+  "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
+  "source_content_sha256": "67a4bd2de79665732247027881f9d551da1cf45422d81af2537d22e00ff1638a",
+  "pdf_pages": [
+    41
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:30:49.378566+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "Firebats are picky creatures. They only come out at night, and they can’t breed without drinking human blood. Still, they’re cute, and they’re your pets. You’ve brought them the humans they need. Now all you have to do is make sure they can get to the blood.",
+      "pdf_page": 41,
+      "zh": "火蝠是挑剔的生物。它们只在晚上出来，不喝人血就无法繁殖。不过，它们很可爱，而且是你的宠物。你为他们带来了他们需要的人。现在你所要做的就是确保它们能够接触到血液。"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 41,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Your explorer is still in the game but has turned traitor.",
+      "pdf_page": 41,
+      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Gather small red monster tokens to represent Firebats. Put a number of them equal to half the number of players, rounded up, in the room where the haunt was revealed.",
+      "pdf_page": 41,
+      "zh": "收集小红色怪物标记代表火蝠。将相当于玩家人数一半的数量（向上取整）放入显示“作祟”的房间中。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Heroes",
+      "pdf_page": 41,
+      "zh": "对英雄的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Their bodies contain the blood your Firebats need in order to breed. The heroes will try to fi nd a way to stop you.",
+      "pdf_page": 41,
+      "zh": "它们的身体含有火蝠繁殖所需的血液。 英雄会想办法阻止你。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 41,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . all the heroes are dead.",
+      "pdf_page": 41,
+      "zh": "。 。 。所有的英雄都死了。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Must Do This . . .",
+      "pdf_page": 41,
+      "zh": "你必须这样做。 。 。"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . when you roll for how many spaces the Firebats move on the monster turn. Put as many Firebat tokens in the room where the haunt was revealed as the result of the roll. Firebats cannot move on the turn they appear.",
+      "pdf_page": 41,
+      "zh": "。 。 。当您掷骰子时，Firebats 在怪物 回合移动了多少个空格。将尽可能多的火蝠标记放入因掷骰结果而显露出作祟的房间中。火蝠在出现的回合无法移动。"
+    },
+    {
+      "kind": "heading",
+      "source": "Firebats",
+      "pdf_page": 41,
+      "zh": "火蝠"
+    },
+    {
+      "kind": "heading",
+      "source": "Speed 3",
+      "pdf_page": 41,
+      "zh": "速度3"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Attack Rules",
+      "pdf_page": 41,
+      "zh": "特殊攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Firebats can’t attack or be attacked.",
+      "pdf_page": 41,
+      "zh": "火蝠无法攻击或被攻击。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "After you have moved all the Firebats, roll 1 die for each Firebat token in the same room as one or more heroes. All heroes in that room take physical damage equal to the result. (The Armor card can prevent only 1 point of that damage.)",
+      "pdf_page": 41,
+      "zh": "移动完所有 Firebat 后，在与一个或多个 英雄 位于同一房间的每个 Firebat 标记 掷 1 个骰子。该房间中的所有英雄都取身体伤害等于结果。 （护甲卡只能防止1点该伤害。）"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Firebats don’t slow heroes moving through their room.",
+      "pdf_page": 41,
+      "zh": "火蝠不会减慢英雄穿过房间的速度。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 41,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Your little batlings sup greedily on the humans scattered about the mansion. In no time, more fi rebats will grace the manor with their burning presence. The cycle of life . . . what could be more beautiful?",
+      "pdf_page": 41,
+      "zh": "你们的小动物贪婪地吃着散布在宅邸周围的人类。很快，更多的火蝠就会以他们燃烧的存在为庄园增光添彩。生命的循环。 。 。还有什么比这更美丽的呢？"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}

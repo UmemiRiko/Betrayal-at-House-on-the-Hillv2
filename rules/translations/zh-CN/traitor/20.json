@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "builder_version": 5,
+  "number": 20,
+  "side": "traitor",
+  "title_en": "Ghost Bride",
+  "title_zh": "幽灵新娘",
+  "source_path": "rules/奸徒规则书.pdf",
+  "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
+  "source_content_sha256": "3fdabb509206a4742188a87fba9a25b1e7908c23096230349bd7084f3dcf5b29",
+  "pdf_pages": [
+    23
+  ],
+  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_provider": "Google Translate",
+  "generated_at": "2026-12-01T06:28:30.983700+00:00",
+  "paragraphs": [
+    {
+      "kind": "paragraph",
+      "source": "An apparition in white lace shimmers into view. “You’ve left me alone these long years,” speaks a feminine voice, “but I waited. For you. For our wedding.” The ghost glides towards one of your fellow explorers and says, “Once you are dead like me, we can be together . . . forever.” The ghost fades, but the faint sound of an organ playing a wedding march sighs gently through the house. Tears come to your eyes. You hate it when love is denied. You’re going to see this wedding through. Whether the groom wants it or not.",
+      "pdf_page": 23,
+      "zh": "一个穿着白色蕾丝的幽灵闪入视野。 “这些年来你一直让我独自一人，”一个女性的声音说道，“但我一直在等待。为了你。为了我们的婚礼。”鬼魂滑向你的同伴“探索者”并说道：“一旦你像我一样死了，我们就可以永远在一起了。”鬼魂渐渐消散，但风琴演奏婚礼进行曲的微弱声音却在屋子里轻轻地叹息着。泪水夺眶而出。当爱被拒绝时，你会讨厌它。你将会见证这场婚礼。不管新郎愿不愿意。"
+    },
+    {
+      "kind": "heading",
+      "source": "Right Now",
+      "pdf_page": 23,
+      "zh": "立即设置"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Your explorer is still in the game but has turned traitor.",
+      "pdf_page": 23,
+      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Put a small magenta monster token (representing the Ghost Bride) in your room. You can move it on the monster turn.",
+      "pdf_page": 23,
+      "zh": "在你的房间里放一个小洋红色怪物标记（代表幽灵新娘）。你可以在怪物回合移动它。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The Ghost Bride chooses as her groom the hero carrying the Ring, unless that character is female, in which case she chooses the oldest male hero. Then announce who the chosen groom is. (If there are no male heroes, choose one at random from the box and put his fi gure in the Entrance Hall. That character cannot move or take any actions during the scenario but can be attacked.)",
+      "pdf_page": 23,
+      "zh": "幽灵新娘选择携带“戒指”的“英雄”作为她的新郎，除非该角色是女性，在这种情况下，她会选择最年长的男性“英雄”。然后宣布选定的新郎是谁。 （如果没有男性英雄，则从框中随机选择一个并将其人物放入入口大厅中。该角色在场景中无法移动或采取任何行动，但可以受到攻击。）"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Set up the Turn/Damage track with a plastic clip at 0. You’ll use it to keep track of time after the wedding starts.",
+      "pdf_page": 23,
+      "zh": "使用塑料夹将转动/损坏轨迹设置为 0。婚礼开始后，您将使用它来记录时间。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "If the Chapel isn’t in the house, search the room stack for it and put it in the house. This room should be as hard as possible for the heroes to reach. Then shuffl e the room stack.",
+      "pdf_page": 23,
+      "zh": "如果礼拜堂不在房子里，请在房间堆栈中搜索它并将其放入房子中。这个房间应该尽可能让英雄难以到达。然后洗牌房间堆栈。"
+    },
+    {
+      "kind": "heading",
+      "source": "What You Know About the Heroes",
+      "pdf_page": 23,
+      "zh": "对英雄的了解"
+    },
+    {
+      "kind": "paragraph",
+      "source": "They’re trying to stop the wedding.",
+      "pdf_page": 23,
+      "zh": "他们试图阻止婚礼。"
+    },
+    {
+      "kind": "heading",
+      "source": "You Win When . . .",
+      "pdf_page": 23,
+      "zh": "获胜条件"
+    },
+    {
+      "kind": "paragraph",
+      "source": ". . . you get the Ghost Bride to marry her chosen groom.",
+      "pdf_page": 23,
+      "zh": "。 。 。你让幽灵新娘嫁给她选择的新郎。"
+    },
+    {
+      "kind": "heading",
+      "source": "Ghost Bride",
+      "pdf_page": 23,
+      "zh": "幽灵新娘"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The traits of the Bride depend on the total number of players.",
+      "pdf_page": 23,
+      "zh": "新娘的特质取决于玩家总数。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "3–4 players",
+      "pdf_page": 23,
+      "zh": "3-4 名玩家"
+    },
+    {
+      "kind": "stats",
+      "source": "Speed 4 Sanity 6",
+      "pdf_page": 23,
+      "zh": "速度 4 理智 6"
+    },
+    {
+      "kind": "paragraph",
+      "source": "5–6 players",
+      "pdf_page": 23,
+      "zh": "5-6 名玩家"
+    },
+    {
+      "kind": "stats",
+      "source": "Speed 5 Sanity 7",
+      "pdf_page": 23,
+      "zh": "速度 5 理智 7"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The Ghost Bride can move through walls as if through connecting doors, but not through fl oors or ceilings. She cannot be damaged or stunned by any means, other than Sanity attacks from the Ring. If she attacks and is defeated, her traits are not reduced.",
+      "pdf_page": 23,
+      "zh": "幽灵新娘可以穿过墙壁，就像穿过连接门一样，但不能穿过地板或天花板。除了来自戒指的理智攻击之外，她不能以任何方式被损坏或眩晕。如果她攻击并被击败，她的特性不会减少。"
+    },
+    {
+      "kind": "heading",
+      "source": "Special Attack Rules",
+      "pdf_page": 23,
+      "zh": "特殊攻击规则"
+    },
+    {
+      "kind": "paragraph",
+      "source": "The Ghost Bride makes Sanity attacks, infl icting mental damage against anyone other than the chosen groom.",
+      "pdf_page": 23,
+      "zh": "幽灵新娘会发动理智攻击，对所选新郎以外的任何人造成精神伤害。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "When the Ghost Bride attacks the chosen groom, she reduces his Might by dealing mental damage, as shown in the following table.",
+      "pdf_page": 23,
+      "zh": "当幽灵新娘攻击选定的新郎时，她会通过处理精神伤害来减少他的力量，如下表所示。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Mental Damage Might 1–2 –1 3–4 –2 5+ –3",
+      "pdf_page": 23,
+      "zh": "精神损害 力量 1–2 –1 3–4 –2 5+ –3"
+    },
+    {
+      "kind": "heading",
+      "source": "How to Get the Ghost Bride",
+      "pdf_page": 23,
+      "zh": "如何获得幽灵新娘"
+    },
+    {
+      "kind": "heading",
+      "source": "Married",
+      "pdf_page": 23,
+      "zh": "已婚"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Kill the chosen groom. He then becomes a ghost under your control. He drops all items, including the Ring.",
+      "pdf_page": 23,
+      "zh": "杀死选定的新郎。然后他就变成了你控制下的幽灵。他掉落了所有物品，包括戒指。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Put the chosen groom and the Ghost Bride in the Chapel. This starts the wedding.",
+      "pdf_page": 23,
+      "zh": "将选定的新郎和幽灵新娘放入礼拜堂。婚礼就此开始。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "At the end of each of your turns, advance the Turn/Damage track to the next number, beginning with 1. The wedding will be complete on Turn 3.",
+      "pdf_page": 23,
+      "zh": "在每个回合结束时，将回合/伤害轨道前进到下一个数字，从 1 开始。婚礼将在第 3 回合完成。"
+    },
+    {
+      "kind": "heading",
+      "source": "If You Win . . .",
+      "pdf_page": 23,
+      "zh": "胜利结局"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Weddings always make you cry.",
+      "pdf_page": 23,
+      "zh": "婚礼总是让你哭泣。"
+    }
+  ],
+  "quality_checks": [
+    "page_mapping",
+    "term_tokens_restored",
+    "untranslated_spans_reviewed",
+    "arabic_number_review"
+  ]
+}
