@@ -4,14 +4,14 @@
   "number": 26,
   "side": "traitor",
   "title_en": "Pay the Piper",
-  "title_zh": "付钱给风笛手",
+  "title_zh": "付钱给吹笛人",
   "source_path": "rules/奸徒规则书.pdf",
   "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
   "source_content_sha256": "74fd50b03e3f475cf8233d580cf94e13571d378c6d803cc9031ffdb8d3f5289d",
   "pdf_pages": [
     29
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:30:20.256371+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "You hear the skitter, scritch, scratch all the time, now. Your friends don’t seem to notice. But you do. Rats in the walls. At fi rst, you ignored the rats, but then you began hearing their whispery voices in your head. They promise friendship, trust, even devotion. All for you. Why? Because you are their friend, their kin. You are a wererat with special powers and responsibilities. The skitter, scritch, scratch of your rat cousins spells out what you must do.",
       "pdf_page": 29,
-      "zh": "现在你总是能听到飞掠声、刮擦声、刮擦声。你的朋友似乎没有注意到。但你确实如此。墙上有老鼠。起初，你忽略了老鼠，但后来你开始在脑海中听到它们的低语声。他们承诺友谊、信任，甚至奉献。一切都是为了你。为什么？因为你是他们的朋友，他们的亲人。你是一只拥有特殊权力和责任的鼠人。你的老鼠表亲的掠过、刮擦、刮擦声表明你必须做什么。"
+      "zh": "现在，你无时无刻不听见那窸窣刮擦声。朋友们似乎没有察觉，你却听得清清楚楚。墙里有老鼠。起初你没理会，后来却开始在脑海里听见它们的低语。它们许诺友谊、信任，甚至忠诚，全都献给你。为什么？因为你是它们的朋友、它们的同族。你是鼠人，拥有特殊的力量，也肩负特殊的责任。鼠类亲族的窸窣刮擦声，正告诉你必须做些什么。"
     },
     {
       "kind": "heading",
@@ -31,25 +31,25 @@
       "kind": "paragraph",
       "source": "Your explorer is still in the game but has turned traitor.",
       "pdf_page": 29,
-      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+      "zh": "你的探索者仍留在游戏中，但已成为奸徒。"
     },
     {
       "kind": "paragraph",
       "source": "If any of your traits are below their starting values, restore them to their starting values now. Then add 1 to each trait.",
       "pdf_page": 29,
-      "zh": "如果您的任何特征低于其起始值，请立即将其恢复至起始值。然后为每个特征加 1。"
+      "zh": "若你的任何属性低于初始值，立即将其恢复至初始值。然后所有属性各加1。"
     },
     {
       "kind": "paragraph",
       "source": "Set aside a number of small red monster tokens (representing Rats) equal to twice the number of players. Put one Rat token in each unoccupied room with an event or omen symbol. If there are more Rat tokens than there are eligible rooms, you can double them up in rooms as you choose. If there are fewer Rat tokens than rooms, you decide which rooms to put them in.",
       "pdf_page": 29,
-      "zh": "留出一些相当于玩家人数两倍的红色小怪物标记（代表老鼠）。在每个空闲的房间里放置一个带有事件或预兆符号的老鼠标记。如果老鼠标记的数量多于符合条件的房间，您可以根据需要在房间中将它们加倍。如果老鼠标记的数量少于房间，则您可以决定将它们放入哪些房间。"
+      "zh": "取出数量为玩家人数两倍的红色小型怪物标记，代表老鼠。在每间无人且带有事件或预兆符号的房间放1个老鼠标记。若标记多于符合条件的房间，可自行选择房间重复放置；若标记少于房间，则自行决定放在哪些房间。"
     },
     {
       "kind": "paragraph",
       "source": "Set aside 5 triangular Sanity Roll tokens.",
       "pdf_page": 29,
-      "zh": "留出5个三角形理智检定标记。"
+      "zh": "取出5个三角形理智检定标记备用。"
     },
     {
       "kind": "heading",
@@ -61,7 +61,7 @@
       "kind": "paragraph",
       "source": "They’re trying to kill all the Rats in the house, which would prevent you from completing your wicked rat-thing ritual.",
       "pdf_page": 29,
-      "zh": "他们试图杀死房子里的所有老鼠，这会阻止你完成邪恶的老鼠仪式。"
+      "zh": "他们正设法杀死屋内所有老鼠，以阻止你完成邪恶的鼠怪仪式。"
     },
     {
       "kind": "heading",
@@ -73,7 +73,7 @@
       "kind": "paragraph",
       "source": ". . . you either kill all the heroes or complete your ritual.",
       "pdf_page": 29,
-      "zh": "。 。 。你要么杀死所有的英雄，要么完成你的仪式。"
+      "zh": "杀死所有英雄，或完成仪式。"
     },
     {
       "kind": "heading",
@@ -85,7 +85,7 @@
       "kind": "stats",
       "source": "Speed 3 Might 2 Sanity 1",
       "pdf_page": 29,
-      "zh": "速度 3 力量 2 理智 1"
+      "zh": "速度3，力量2，理智1。"
     },
     {
       "kind": "heading",
@@ -97,19 +97,19 @@
       "kind": "paragraph",
       "source": "If a Rat is defeated, it’s killed instead of being stunned.",
       "pdf_page": 29,
-      "zh": "如果老鼠被击败，它会被杀死而不是眩晕。"
+      "zh": "老鼠被击败时会死亡，而非眩晕。"
     },
     {
       "kind": "paragraph",
       "source": "A group of Rats in the same room can make an attack together. When they do this, they add their Might scores together for one large attack against a single target (maximum of 8 dice). A group of Rats that attacks this way unsuccessfully doesn’t take damage.",
       "pdf_page": 29,
-      "zh": "同一房间内的一群老鼠可以一起发起攻击。当他们这样做时，他们将“力量”分数加在一起，以进行针对单个目标的一次大规模攻击（最多 8 个骰子）。以这种方式攻击失败的一群老鼠不会受到伤害。"
+      "zh": "同一房间内的一群老鼠可以联合攻击。将这些老鼠的力量相加，对单一目标发动一次强力攻击，最多掷8颗骰子。以此方式联合攻击的一群老鼠若攻击失败，不会受到伤害。"
     },
     {
       "kind": "paragraph",
       "source": "While in the Pentagram Chamber, you can’t be affected by the heroes in any way. Neither the Rats nor the heroes can enter the Pentagram Chamber.",
       "pdf_page": 29,
-      "zh": "在五芒星密室中，你不会受到英雄的任何影响。老鼠和英雄都不能进入五芒星密室。"
+      "zh": "奸徒在五芒星密室中时，英雄无法以任何方式影响你。老鼠和英雄都不能进入五芒星密室。"
     },
     {
       "kind": "heading",
@@ -121,19 +121,19 @@
       "kind": "paragraph",
       "source": "Move to the Pentagram Chamber. Once there, you’ll be safe as you work on the ritual.",
       "pdf_page": 29,
-      "zh": "移至五芒星密室。一旦到达那里，您在进行仪式时就会很安全。"
+      "zh": "前往五芒星密室。抵达后，你就能安全地举行仪式。"
     },
     {
       "kind": "paragraph",
       "source": "While in the Pentagram Chamber, you can attempt a Sanity roll of 3+ to perform the ritual. If you succeed, put a Sanity Roll token on your character card and put a Rat token (if any are available) in a room adjacent to the Pentagram Chamber. That room doesn’t need to have a connecting door. The number of Sanity rolls needed to complete the ritual is based on the number of players:",
       "pdf_page": 29,
-      "zh": "在五芒星密室中，您可以尝试3+的理智检定来执行仪式。如果你成功了，在你的角色卡上放一个理智检定标记，并在五芒星密室旁边的房间里放一只老鼠标记（如果有的话）。那个房间不需要有连通门。完成仪式所需的理智卷数取决于玩家数量："
+      "zh": "身处五芒星密室时，你可以尝试进行结果为3+的理智检定来举行仪式。成功则在你的角色卡上放1个理智检定标记，并在五芒星密室的一个相邻房间放1个老鼠标记（若有可用标记）。两间房不必有门相通。完成仪式所需成功理智检定次数取决于玩家人数："
     },
     {
       "kind": "paragraph",
       "source": "Number of Players Rolls Needed 3–4 5 5–6 4",
       "pdf_page": 29,
-      "zh": "所需玩家掷骰数 3–4 5 5–6 4"
+      "zh": "玩家人数／所需成功检定次数：3–4人／5次；5–6人／4次。"
     },
     {
       "kind": "heading",
@@ -145,13 +145,27 @@
       "kind": "paragraph",
       "source": "Your lovely, lovely children lap up the spilled blood and tussle over the larger chunks, hissing at each other. Children will be children, after all. And children need to eat.",
       "pdf_page": 29,
-      "zh": "你们可爱的孩子们舔着溢出的血，在大块的血块上扭打在一起，互相发出嘶嘶声。孩子终究是孩子。孩子们需要吃饭。"
+      "zh": "你那些可爱、可爱的孩子们舔舐着洒落的鲜血，为较大的肉块扭打，彼此嘶叫。毕竟，孩子终究是孩子。而孩子们需要吃东西。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 22,
+    "source_content_sha256": "74fd50b03e3f475cf8233d580cf94e13571d378c6d803cc9031ffdb8d3f5289d",
+    "translation_content_sha256": "0d43676fe987af2c08f10b6bc5705754964c1f6098e3ae3848ffcb0e83f33db1",
+    "reviewed_at": "2026-12-03T08:37:48.547314+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、时序及组件规范名。"
+    ]
+  }
 }

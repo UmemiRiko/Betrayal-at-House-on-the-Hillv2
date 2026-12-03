@@ -11,7 +11,7 @@
   "pdf_pages": [
     19
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:28:12.584086+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "They thought they knew you. They thought you’d do whatever they told you to do, but they were wrong. They tried to take the girl away from you, and that was their biggest mistake. Now she’s safe from them. You summoned a phantom to guard her, keeping her hidden within the house. When they come to get her, you’ll have a little surprise ready for them. Soon, your old “friends” won’t be in any condition to boss you around again.",
       "pdf_page": 19,
-      "zh": "他们以为他们认识你。他们认为你会做他们告诉你做的任何事情，但他们错了。他们试图把女孩从你身边夺走，这是他们最大的错误。现在她已经安全了。你召唤了一个幻影来守护她，将她藏在房子里。当他们来接她时，你会为他们准备一个小惊喜。很快，你的老“朋友”就再也无法对你发号施令了。"
+      "zh": "他们自以为了解你，以为你会对他们言听计从，可他们错了。他们试图从你身边夺走女孩，这是最大的错误。现在她安全了，再也不用受他们威胁。你召来幻影看守她，将她藏在房子里。等他们来救她，你会送上一份小小的惊喜。很快，你那些老“朋友”就再也没有能力对你发号施令了。"
     },
     {
       "kind": "heading",
@@ -31,31 +31,31 @@
       "kind": "paragraph",
       "source": "Your explorer is still in the game but has turned traitor.",
       "pdf_page": 19,
-      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+      "zh": "你的探索者仍在游戏中，但已成为奸徒。"
     },
     {
       "kind": "paragraph",
       "source": "The explorer with the Girl loses her, and she fl ees. Set aside the Girl card and a small magenta monster token (representing the Girl), and adjust that explorer’s traits accordingly.",
       "pdf_page": 19,
-      "zh": "探索者和女孩失去了她，她逃走了。将女孩卡片和小洋红色怪物标记（代表女孩）放在一边，并相应地调整探索者的特性。"
+      "zh": "持有女孩的探索者失去她，她逃走了。将女孩卡及一枚代表女孩的洋红色小型怪物标记放在一旁，并相应调整该探索者的属性。"
     },
     {
       "kind": "paragraph",
       "source": "Set aside a small purple monster token to represent the Phantom.",
       "pdf_page": 19,
-      "zh": "留出一个小紫色怪物标记代表Phantom。"
+      "zh": "留出一枚紫色小型怪物标记，代表幻影。"
     },
     {
       "kind": "paragraph",
       "source": "Set aside at least 20 distinctive tokens. (Red or orange monster tokens work well for this.)",
       "pdf_page": 19,
-      "zh": "留出至少 20 个独特的标记。 （红色或橙色怪物标记非常适合此目的。）"
+      "zh": "留出至少20枚易于辨识的标记。（红色或橙色怪物标记很合适。）"
     },
     {
       "kind": "paragraph",
       "source": "Set up the Turn/Damage track with a plastic clip at 0. You’ll use it to keep track of time.",
       "pdf_page": 19,
-      "zh": "使用塑料夹将转动/损坏轨迹设置为 0。您将用它来记录时间。"
+      "zh": "取出回合／伤害轨道，用一个塑料夹标在0处，以记录时间。"
     },
     {
       "kind": "heading",
@@ -79,31 +79,31 @@
       "kind": "paragraph",
       "source": ". . . either you blow up the house before the Girl escapes, or all the heroes are dead.",
       "pdf_page": 19,
-      "zh": "。 。 。要么在女孩逃脱之前炸毁房子，要么所有英雄都死了。"
+      "zh": "在女孩逃出之前炸毁房子，或者所有英雄死亡。"
     },
     {
       "kind": "heading",
       "source": "You Must Do This . . .",
       "pdf_page": 19,
-      "zh": "你必须这样做。 。 。"
+      "zh": "你必须执行的事项"
     },
     {
       "kind": "paragraph",
       "source": ". . . at the end of each of your turns. Advance the Turn/Damage track to the next number. Then roll a number of dice equal to that number. Consult the following table to see if the house blows up.",
       "pdf_page": 19,
-      "zh": "。 。 。在你的每个回合结束时。将转弯/伤害轨道前进到下一个数字。然后掷骰子的数量等于该数字。查阅下表，看看房子是否会爆炸。"
+      "zh": "在你的每个回合结束时，将回合／伤害轨道的标记前进至下一个数字，再掷等于该数字数量的骰子。按下表判定房子是否爆炸。"
     },
     {
       "kind": "paragraph",
       "source": "# of Players House Blows Up on:",
       "pdf_page": 19,
-      "zh": "玩家之家爆炸的数量："
+      "zh": "玩家人数／房屋爆炸所需的掷骰结果："
     },
     {
       "kind": "paragraph",
       "source": "3 8+ 4 7+ 5 6+ 6 5+",
       "pdf_page": 19,
-      "zh": "3 8+ 4 7+ 5 6+ 6 5+"
+      "zh": "3人：8+；4人：7+；5人：6+；6人：5+。"
     },
     {
       "kind": "heading",
@@ -121,13 +121,13 @@
       "kind": "paragraph",
       "source": "The Phantom appears each time the explorers discover a basement room with an event or omen symbol. When one of those rooms is discovered, put the Phantom token and the Girl token in that room. Then put one of the distinctive tokens in that room.",
       "pdf_page": 19,
-      "zh": "每当探索者发现带有事件或预兆符号的地下室时，幻影就会出现。当发现其中一个房间时，将幻影标记和女孩标记放入该房间。然后将其中一个独特的标记放入那个房间。"
+      "zh": "每当探索者发现带有事件或预兆符号的地下室房间时，幻影就会出现。将幻影标记和女孩标记放在该房间，再在其中放一枚易于辨识的标记。"
     },
     {
       "kind": "paragraph",
       "source": "After the Phantom appears, a hero can attack it. If the Phantom is defeated, it’s killed and the explorers gain custody of the Girl. Otherwise, it escapes with the Girl—set both tokens aside. It shows up again (you put both tokens back) the next time a hero discovers a basement room with an event or omen symbol.",
       "pdf_page": 19,
-      "zh": "幻影出现后，英雄可以攻击它。如果幻影被击败，它就会被杀死，而探索者将获得女孩的监护权。否则，它会与 女孩 一起转义——将两个 标记 放在一边。下次 英雄 发现带有事件或 预兆 符号的地下室时，它会再次出现（你将两个 标记 放回去）。"
+      "zh": "幻影出现后，英雄可以攻击它。如果幻影被击败，它就被杀死，探索者救下女孩。否则，幻影带着女孩逃走，将两枚标记放到一旁。下次英雄发现带有事件或预兆符号的地下室房间时，它会再次出现，将两枚标记放回新房间。"
     },
     {
       "kind": "paragraph",
@@ -145,7 +145,7 @@
       "kind": "paragraph",
       "source": "The Phantom never moves to the same room twice until each basement room has a distinctive token.",
       "pdf_page": 19,
-      "zh": "幻影永远不会两次移动到同一个房间，直到每个地下室都有一个独特的标记。"
+      "zh": "在所有地下室房间都放有一枚易于辨识的标记之前，幻影不会两次进入同一个房间。"
     },
     {
       "kind": "heading",
@@ -157,7 +157,7 @@
       "kind": "paragraph",
       "source": "The Phantom doesn’t attack, but it can defend itself. If it defends successfully, it fl ees.",
       "pdf_page": 19,
-      "zh": "幻影不会攻击，但可以防御自己。如果它防御成功，它就会逃跑。"
+      "zh": "幻影不会主动攻击，但可以防御。防御成功后，它会逃走。"
     },
     {
       "kind": "heading",
@@ -169,13 +169,27 @@
       "kind": "paragraph",
       "source": "Tick, tock, tick, tock . . . BOOM!",
       "pdf_page": 19,
-      "zh": "滴答，滴答，滴答，滴答。 。 。繁荣！"
+      "zh": "滴答，滴答，滴答，滴答……轰！"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 26,
+    "source_content_sha256": "1fc6c4f45928400bf7d4caa537300abc259ba2474fc9e6077ca4293948bf6143",
+    "translation_content_sha256": "c53a547fdec0532205dbc17c86647636fbfc9662561f8e641f6038cdd7a38a95",
+    "reviewed_at": "2026-12-03T08:37:48.518772+00:00",
+    "notes": [
+      "逐段对照英文复核叙事、检定、数量、时序、例外和胜负条件；组件名称按Catalog规范。"
+    ]
+  }
 }

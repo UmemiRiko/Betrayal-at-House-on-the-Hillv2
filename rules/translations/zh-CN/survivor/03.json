@@ -11,7 +11,7 @@
   "pdf_pages": [
     5
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:27:03.228368+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "Acackling, rasping laugh echoes through the house. “No, no, no! Mustn’t hide from me, my naughty little monkeys! You’ve been very bad little toadlings, stealing Ooma’s book. Very bad. I’m afraid Ooma’s going to have to whack your little noses off—or something worse, much worse.”",
       "pdf_page": 5,
-      "zh": "刺耳的笑声在屋子里回荡。 “不，不，不！别躲着我，我顽皮的小猴子！你们这些小蟾蜍真是太坏了，偷了乌玛的书。太糟糕了。我担心乌玛得把你们的小鼻子打掉——或者更糟糕、更糟糕的事情。”"
+      "zh": "一阵嘶哑刺耳的怪笑在屋里回荡。‘不，不，不！不许躲着我，你们这些调皮的小猴子！你们这些小蟾蜍太坏了，居然偷乌玛的书。太坏了！看来乌玛只好把你们的小鼻子敲掉——或者做些更糟、更糟的事。’"
     },
     {
       "kind": "heading",
@@ -31,7 +31,7 @@
       "kind": "paragraph",
       "source": "The Witch has cast a spell that makes her invulnerable. She can also turn people into Frogs.",
       "pdf_page": 5,
-      "zh": "女巫施下了咒语，使她刀枪不入。她还可以把人变成青蛙。"
+      "zh": "女巫施下了使自己无懈可击的法术。她还能把人变成青蛙。"
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
       "kind": "paragraph",
       "source": ". . . you kill the Witch.",
       "pdf_page": 5,
-      "zh": "。 。 。你杀了女巫。"
+      "zh": "杀死女巫。"
     },
     {
       "kind": "heading",
@@ -55,31 +55,31 @@
       "kind": "paragraph",
       "source": "You must use the spellbook (represented by the Book card) to cast a Form of Mortal spell on the Witch. This will make her vulnerable to attacks. The spell requires a mandrake root (represented by a pentagonal item token).",
       "pdf_page": 5,
-      "zh": "你必须使用咒语书（由书卡代表）对女巫施放凡人形态咒语。这将使她容易受到攻击。该法术需要曼德拉草根（用五边形物品标记表示）。"
+      "zh": "你们必须使用法术书（以‘书’卡牌表示），对女巫施放‘凡人形态’，使她能够受到攻击。这个法术需要曼德拉草根（以五边形物品标记表示）。"
     },
     {
       "kind": "paragraph",
       "source": "To kill the Witch, you must follow these steps, in order. Each hero can attempt only one of these steps each turn.",
       "pdf_page": 5,
-      "zh": "要杀死女巫，您必须按顺序执行以下步骤。每个英雄每回合只能尝试其中一个步骤。"
+      "zh": "要杀死女巫，必须依次完成以下步骤。每名英雄每回合只能尝试其中一个步骤。"
     },
     {
       "kind": "paragraph",
       "source": "1. Find a mandrake root. If you discover a new room with a mandrake root in it, the traitor will place a Root token in that room. Some might also be in existing rooms.",
       "pdf_page": 5,
-      "zh": "1. 找到曼德拉根。如果你发现一个新的房间里有曼德拉草根，奸徒会在那个房间里放置一个根标记。有些也可能位于现有房间内。"
+      "zh": "1. 找到曼德拉草根。如果你发现的新房间里有曼德拉草根，奸徒会在该房间放置一个曼德拉草根标记。已经发现的房间中也可能有这些标记。"
     },
     {
       "kind": "paragraph",
       "source": "2. If you’re in a room with a Root token, you can attempt a Knowledge roll of 4+ to dig up the mandrake. If you succeed, put the token on your character card.",
       "pdf_page": 5,
-      "zh": "2. 如果你在一个有根标记的房间里，你可以尝试4+的知识检定来挖曼德拉草。如果成功，请将标记放在你的角色卡上。"
+      "zh": "2. 如果你与曼德拉草根标记处于同一房间，可以尝试一次知识检定，结果达到 4+ 即可挖出曼德拉草根。成功后，将该标记放到你的角色卡上。"
     },
     {
       "kind": "paragraph",
       "source": "3. If you have a Root token and the Book while you’re in the same room as the Witch, you can attempt a Knowledge roll of 6+ to cast Form of Mortal. If you succeed, you can then attack the Witch normally. After you cast the spell on her, any successful attack will kill her. If you fail the roll, you keep the Root token and can try again next turn.",
       "pdf_page": 5,
-      "zh": "3.如果你和女巫在同一个房间时拥有根标记和书，你可以尝试使用6+的知识检定来施放凡人形态。如果成功了，就可以正常攻击女巫了。当你对她施展法术后，任何成功的攻击都会杀死她。如果掷骰失败，您将保留根标记，并可以在下回合重试。"
+      "zh": "3. 如果你持有曼德拉草根标记和‘书’，并与女巫处于同一房间，可以尝试一次知识检定，结果达到 6+ 即可施放‘凡人形态’。成功后，你便能正常攻击女巫。对她施放此法术后，任何一次成功的攻击都会将她杀死。检定失败时，你保留曼德拉草根标记，可以在下回合重试。"
     },
     {
       "kind": "heading",
@@ -91,7 +91,7 @@
       "kind": "paragraph",
       "source": "A hero who is turned into a Frog drops all items and discards any companions. That hero’s Might and Knowledge are reduced to their lowest numbers above the skull symbol. A Frog can’t attack, draw cards, or discover rooms. Another explorer who isn’t a Frog can pick up and carry a Frog like an item. (Frogs can’t do anything while being carried.) If you’re in the same room as a Frog while you have the Book, you can attempt a Knowledge roll of 4+ to turn the Frog back into a human. The restored hero’s traits return to their starting values.",
       "pdf_page": 5,
-      "zh": "变成青蛙的英雄会掉落所有物品并丢弃任何同伴。该英雄的力量和知识都减少到骷髅符号上方的最低数字。青蛙无法攻击、抽牌或发现房间。另一位不是青蛙的探索者可以像拿起物品一样拿起并携带青蛙。 （青蛙在被携带时无法做任何事情。）如果你在拥有这本书的情况下与青蛙在同一个房间，你可以尝试4+的知识检定将青蛙变回人类。恢复后的英雄特质恢复到初始值。"
+      "zh": "变成青蛙的英雄掉落所有物品，并弃掉所有同伴。该英雄的力量和知识降至各自属性轨道上紧邻骷髅符号的最低非死亡数值。青蛙不能攻击、抽牌或发现房间。其他尚未变成青蛙的探索者可以像拾取物品一样拾起并携带青蛙；被携带的青蛙不能进行任何行动。如果你持有‘书’，并与一只青蛙处于同一房间，可以尝试一次知识检定，结果达到 4+ 即可使它恢复人形。恢复人形的英雄将所有属性恢复至初始值。"
     },
     {
       "kind": "heading",
@@ -103,7 +103,7 @@
       "kind": "paragraph",
       "source": "The Witch is invulnerable and can’t be attacked until you cast Form of Mortal on her. Explorers can attack the Cat when it appears.",
       "pdf_page": 5,
-      "zh": "女巫是刀枪不入的，除非你对她施放凡人形态，否则她不会受到攻击。 探索者 猫出现时可以攻击它。"
+      "zh": "女巫无懈可击：在对她施放‘凡人形态’之前，不能攻击她。猫出现后，探索者可以攻击猫。"
     },
     {
       "kind": "heading",
@@ -115,13 +115,28 @@
       "kind": "paragraph",
       "source": "The witch screams, “Noooooo! You can’t do this! Make them stop, my sweetmeat! You’ll regret this! I’ll crawl into your nightmares and make you bleed! Your brain will itch until you scratch a hole in your skull just to let some out! I’ll—” Just as you’re ready to smash a lamp over your head to shut out her grating voice, she is gone . . . for now.",
       "pdf_page": 5,
-      "zh": "女巫尖叫道：“不！你不能这样做！让他们停下来，我的甜心！你会后悔的！我会爬进你的噩梦，让你流血！你的大脑会发痒，直到你在头骨上划出一个洞，只是为了让一些东西流出来！我会——”正当你准备把一盏灯砸在头上以阻止她刺耳的声音时，她已经走了。 。 。目前。"
+      "zh": "女巫尖叫起来：‘不——！你们不能这样！阻止他们，我的小甜心！你们会后悔的！我要钻进你们的噩梦，让你们流血！你们的脑子会痒得受不了，直到把头骨挠出个洞，好让脑浆流出来！我要——’你正准备拿一盏灯砸向自己的脑袋，好让自己听不见那刺耳的声音，她却消失了……至少暂时如此。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 17,
+    "source_content_sha256": "de7d38c4f0ad000ac7c71310136ac821f933749be4123aebfc711fdcb46de581",
+    "translation_content_sha256": "9e94dc93f6a5d3fc43cbd6cfd261c7e0a4c9b8bb54f35bd5008e3418eece3583",
+    "reviewed_at": "2026-12-03T08:37:48.361214+00:00",
+    "notes": [
+      "Root 在本章指曼德拉草根，与第 7 号藤蔓根株区分。",
+      "理智对抗、青蛙限制及每回合一步的限制均逐句核对。"
+    ]
+  }
 }

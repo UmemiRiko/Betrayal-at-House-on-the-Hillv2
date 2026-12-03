@@ -4,14 +4,14 @@
   "number": 14,
   "side": "survivor",
   "title_en": "The Stars Are Right",
-  "title_zh": "星星是对的",
+  "title_zh": "群星归位",
   "source_path": "rules/好人规则书.pdf",
   "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
   "source_content_sha256": "25816616331c9284ae42703404d955437b630d66966e41f181052e8bf576a84e",
   "pdf_pages": [
     16
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:27:59.746588+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "The bookshelves of this old mansion are packed with sinister tomes. Horrible titles speak of evil, death, madness, and the names of Things That Should Not Be. Why did your companion bring you to this macabre collection? What forbidden knowledge would she hope to gain? Your questions are answered when rhythmic chanting echoes through the corridors. The cult that inhabits this house is shouting to summon an ancient creature—and the loudest voice is that of your traitorous companion. The traitor is here to complete the ritual by bringing the cultists everything they need . . . including human sacrifi ces.",
       "pdf_page": 16,
-      "zh": "这座古老宅邸的书架上摆满了险恶的书籍。可怕的标题讲述了邪恶、死亡、疯狂和不应该发生的事情的名称。为什么你的同伴带你去看这个令人毛骨悚然的收藏？她希望获得什么禁忌知识？当有节奏的呼喊声在走廊里回响时，你的问题就得到了解答。居住在这座房子里的邪教正在呼喊着召唤一种古老的生物——而最响亮的声音是你叛徒同伴的声音。 奸徒来这里是为了完成仪式，为信徒们带来他们需要的一切。 。 。包括人类的牺牲。"
+      "zh": "这座古宅的书架上塞满了不祥的典籍。骇人的书名谈论着邪恶、死亡、疯狂，以及那些不应存在之物的名字。你的同伴为什么把你带来参观这批可怕的藏书？她想获得什么禁忌知识？当有节奏的吟唱在走廊中回响，问题便有了答案。盘踞在这里的邪教正高声呼唤，试图召来某个远古生物——其中最响亮的，正是你那叛变同伴的声音。奸徒来此是为了向邪教徒提供完成仪式所需的一切……包括人祭。"
     },
     {
       "kind": "heading",
@@ -31,7 +31,7 @@
       "kind": "paragraph",
       "source": "Set aside a number of pentagonal item tokens (representing cans of Paint) equal to the number of players. Put one in each of the following rooms, in order (as many as you can): Kitchen, Larder, Junk Room, Storeroom, Research Laboratory, Attic. If there are more Paint tokens than there are rooms, you may put more than one token in a room, again in order. If none of these rooms are in play, search through the room stack until you fi nd one of them and put it in play on a legal fl oor, then put all Paint tokens on it. Then shuffl e that stack.",
       "pdf_page": 16,
-      "zh": "预留与玩家人数相等的五边形物品标记（代表油漆罐）。按顺序在以下每个房间中放置一个（尽可能多）：厨房、食品储藏室、杂物房、储物室、研究实验室、阁楼。如果油漆标记的数量多于房间的数量，您可以在一个房间中放置多个标记，同样按顺序排列。如果这些房间都不是在场，则在房间堆栈中搜索，直到找到其中一个并将其在场放在合法地板上，然后将所有油漆标记放在上面。然后洗牌该堆栈。"
+      "zh": "留出与玩家人数相等的五边形物品标记，代表颜料罐。依次在以下已发现的房间中各放一枚，能放多少就放多少：厨房、食品储藏室、杂物房、储物室、研究实验室、阁楼。如果颜料标记多于这些房间的数量，按相同顺序继续分配，一个房间可以放多枚。如果这些房间均未在场，从房间板块堆中找出其中一个，放置在允许的楼层，并把所有颜料标记放在其中，再将板块堆洗混。"
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
       "kind": "paragraph",
       "source": "The traitor is working with a fanatic cult. The Cultists are trying to summon their god by bringing sacrifi ces into the Pentagram Chamber. They can sacrifi ce items and a few specifi c omens—along with the explorers’ corpses. You don’t know how many sacrifi ces are needed, so you must stop the Cultists as quickly as possible.",
       "pdf_page": 16,
-      "zh": "奸徒正在与一个狂热的邪教合作。邪教徒试图通过将祭品带入五芒星密室来召唤他们的神。他们可以牺牲物品和一些特定的“预兆”——以及“探索者”的尸体。你不知道需要多少牺牲，所以你必须尽快阻止邪教徒。"
+      "zh": "奸徒与一个狂热邪教勾结。邪教徒正将祭品带入五芒星密室，试图召唤他们的神。他们可以献祭物品和少数特定预兆，以及探索者的尸体。你们不知道需要多少祭品，因此必须尽快阻止邪教徒。"
     },
     {
       "kind": "heading",
@@ -55,19 +55,19 @@
       "kind": "paragraph",
       "source": ". . . you desecrate the pentagram before the god is summoned.",
       "pdf_page": 16,
-      "zh": "。 。 。你在神被召唤之前亵渎了五角星。"
+      "zh": "在邪神被召来之前，污损五芒星法阵。"
     },
     {
       "kind": "heading",
       "source": "How to Desecrate the Pentagram",
       "pdf_page": 16,
-      "zh": "如何亵渎五角星"
+      "zh": "如何污损五芒星法阵"
     },
     {
       "kind": "paragraph",
       "source": "You can desecrate the pentagram by fi nding cans of paint (Paint tokens) and throwing them on the fl oor of the Pentagram Chamber. Pick up the Paint tokens scattered around the house. You can carry only one Paint token at a time. You can throw a Paint token into the Pentagram Chamber from an adjacent room with a connecting door. Doing this counts as 1 space of movement. You must throw every Paint token in the house into the Pentagram Chamber to desecrate the pentagram.",
       "pdf_page": 16,
-      "zh": "你可以通过找到油漆罐（油漆标记）并将它们扔到五芒星密室的地板上来亵渎五角星。捡起散落在房子周围的油漆标记。您一次只能携带一件油漆标记。你可以从相邻的有连通门的房间将油漆标记扔进五芒星密室。这样做算作 1 个移动空间。你必须将房子里的所有油漆标记扔进五芒星密室才能亵渎五角星。"
+      "zh": "找到颜料罐（颜料标记），将其扔到五芒星密室的地板上，便可污损法阵。拾取散落在屋内的颜料标记，每人一次只能携带一枚。你可以从与五芒星密室有门相连的相邻房间将颜料标记扔入其中，此举花费1格移动力。必须将屋内所有颜料标记都扔进五芒星密室，才能污损法阵。"
     },
     {
       "kind": "heading",
@@ -79,7 +79,7 @@
       "kind": "paragraph",
       "source": "If your explorer is killed, tip that fi gure over in its room to mark his or her corpse. A Cultist or the traitor can then pick up your explorer’s corpse like an item and carry it. (That player takes your fi gure to show that it’s being carried.) While the traitor or a Cultist is carrying your corpse, it uses 2 spaces of movement to enter a room.",
       "pdf_page": 16,
-      "zh": "如果你的探索者被杀了，把那个人物翻到它的房间里以标记他或她的尸体。然后，邪教徒或奸徒可以像捡起物品一样捡起你的探索者的尸体并携带它。 （该玩家通过你的身影来表明它正在被携带。）当奸徒或邪教携带你的尸体时，它会使用 2 个移动空间来进入房间。"
+      "zh": "如果你的探索者被杀，将模型放倒在所在房间，代表尸体。邪教徒或奸徒随后可以像拾取物品一样拾取并携带你的尸体。（由操控者拿走你的模型，表示尸体正被携带。）奸徒或邪教徒携带尸体时，每进入一个房间需花费2格移动力。"
     },
     {
       "kind": "heading",
@@ -91,13 +91,27 @@
       "kind": "paragraph",
       "source": "The house shakes, and you hear glass shattering around you. The walls sweat as the cultists’ dread god draws near. Just as your world is about to be torn away from you, paint splashes across the wooden fl oor, desecrating the pentagram. You stop the horrible ritual. The world is safe, for now, but the echoes of the cultists’ chant still burn in your mind. Clutching at your head, you feel blood dripping steadily from your damaged ears. In time your body will heal . . . but will your soul?",
       "pdf_page": 16,
-      "zh": "房子在摇晃，你听到周围玻璃破碎的声音。当信徒们的恐惧之神逼近时，墙壁开始冒汗。就在你的世界即将被撕裂时，油漆溅到了木地板上，亵渎了五角星。你停止了可怕的仪式。目前世界是安全的，但邪教徒圣歌的回声仍然在你的脑海中燃烧。你捂着头，感觉到血液从受损的耳朵里不断地滴下来。随着时间的推移，你的身体会痊愈。 。 。但你的灵魂会吗？"
+      "zh": "房子摇晃起来，四周响起玻璃碎裂声。邪教徒那可怕的神逐渐逼近，墙壁也渗出了汗水。就在你的世界即将被撕裂之际，颜料泼上木地板，污损了五芒星法阵。你们终止了可怕的仪式。世界暂时安全了，邪教徒的吟唱却仍灼烧着你的脑海。你捂着头，感到鲜血从受伤的双耳不断滴下。身体终将痊愈……可灵魂呢？"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 13,
+    "source_content_sha256": "25816616331c9284ae42703404d955437b630d66966e41f181052e8bf576a84e",
+    "translation_content_sha256": "be21d1a55fdc551abfc1dd2e43e38a65e714dbe591c189740b577fbf875ebb04",
+    "reviewed_at": "2026-12-03T08:37:48.387082+00:00",
+    "notes": [
+      "逐段对照英文复核叙事、检定、数量、时序、例外和胜负条件；组件名称按Catalog规范。"
+    ]
+  }
 }

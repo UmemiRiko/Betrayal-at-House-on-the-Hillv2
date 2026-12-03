@@ -4,14 +4,14 @@
   "number": 42,
   "side": "traitor",
   "title_en": "Comes the Hero",
-  "title_zh": "英雄来了",
+  "title_zh": "英雄降临",
   "source_path": "rules/奸徒规则书.pdf",
   "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
   "source_content_sha256": "10f1c85b21ae4b8b209e79df729ebe74df45d35470a717b7d4501bac4dab6728",
   "pdf_pages": [
     45
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:31:02.996901+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "Immortality is something most people would pay anything for. That’s why you’re amazed that yours came so cheaply. All you need to do is open a little gateway to Hell, and your master will let you keep this gift forever. Even though you’re immortal, time’s a-wasting. Best not to wait too long before opening the dread gate.",
       "pdf_page": 45,
-      "zh": "永生是大多数人愿意付出一切代价的东西。这就是为什么你会惊讶于你的东西如此便宜。你所需要做的就是打开一个通往地狱的小门，你的主人就会让你永远保留这份礼物。即使你是不朽的，时间也是浪费。最好不要等待太久才打开恐惧之门。"
+      "zh": "多数人愿为永生付出一切，所以你才会惊讶：自己付出的代价竟如此低廉。只需打开一扇小小的地狱之门，主人就会让你永远保有这份礼物。虽然你已不朽，时间却仍在流逝。最好别拖太久，赶快打开那扇恐怖之门。"
     },
     {
       "kind": "heading",
@@ -31,19 +31,19 @@
       "kind": "paragraph",
       "source": "Your explorer is still in the game but has turned traitor.",
       "pdf_page": 45,
-      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+      "zh": "你的探索者仍留在游戏中，但已成为奸徒。"
     },
     {
       "kind": "paragraph",
       "source": "Raise any of your traits below its starting number to that number.",
       "pdf_page": 45,
-      "zh": "将您的任何特征从其起始数字以下提高到该数字。"
+      "zh": "将所有低于初始值的属性恢复至各自的初始值。"
     },
     {
       "kind": "paragraph",
       "source": "If you don’t already have a weapon card (such as the Revolver, Axe, or Blood Dagger), search through the item or omen stack and take the fi rst weapon you come to. Then shuffl e that stack.",
       "pdf_page": 45,
-      "zh": "如果您还没有武器卡（例如左轮手枪、斧头或鲜血匕首），请搜索该物品或预兆堆栈并拿走您找到的第一个武器。然后洗牌该堆栈。"
+      "zh": "如果你没有武器牌（如左轮手枪、斧头或鲜血匕首），搜索物品牌堆或预兆牌堆，拿取找到的第一张武器牌，然后洗混该牌堆。"
     },
     {
       "kind": "heading",
@@ -67,7 +67,7 @@
       "kind": "paragraph",
       "source": ". . . you open the gate to Hell.",
       "pdf_page": 45,
-      "zh": "。 。 。你打开了地狱之门。"
+      "zh": "……你打开地狱之门。"
     },
     {
       "kind": "heading",
@@ -85,19 +85,19 @@
       "kind": "paragraph",
       "source": "1. You must sacrifi ce (kill) one of the heroes using a weapon, then bring the body to the Catacombs, Chasm, or Pentagram Chamber. You can pick up a body as you would pick up an item and then carry it. Tip over the hero’s fi gure and put it on your card to show you are carrying it. The body is a dead weight; while carrying it, each room you enter counts as 2 spaces of movement. The Dog cannot carry a body.",
       "pdf_page": 45,
-      "zh": "1. 你必须使用武器牺牲（杀死）其中一个英雄，然后将尸体带到地下墓穴、深渊或五芒星密室。你可以像拿起物品一样拿起尸体，然后携带它。翻倒英雄的人物并将其放在您的卡片上，以表明您携带着它。身体是一个沉重的负担；携带它时，您进入的每个房间都算作 2 个移动空间。 狗无法携带尸体。"
+      "zh": "1. 你必须用武器献祭（杀死）一名英雄，再将尸体带到地下墓穴、深渊或五芒星密室。你可以像捡起物品一样捡起并携带尸体。将该英雄的人物模型放倒，放在你的角色卡上，表示你正携带尸体。尸体十分沉重：携带期间，每进入一个房间都要花费2格移动力。狗不能携带尸体。"
     },
     {
       "kind": "paragraph",
       "source": "2. Once the body is in one of those rooms, you can attempt a Sanity roll or Knowledge roll of 4+ to open the gate to Hell. You can attempt this roll only once during your turn.",
       "pdf_page": 45,
-      "zh": "2.一旦尸体进入这些房间之一，你可以尝试理智检定或知识检定4+来打开地狱之门。在你的回合中你只能尝试一次此检定。"
+      "zh": "2. 尸体进入上述任一房间后，你可以尝试一次理智或知识检定，结果达到4+即可打开地狱之门。你的每个回合只能尝试一次此检定。"
     },
     {
       "kind": "heading",
       "source": "Coping with Immortality",
       "pdf_page": 45,
-      "zh": "应对不朽"
+      "zh": "不朽之身"
     },
     {
       "kind": "paragraph",
@@ -115,7 +115,7 @@
       "kind": "paragraph",
       "source": "Explorers don’t slow your movement.",
       "pdf_page": 45,
-      "zh": "探索者 不要放慢你的动作。"
+      "zh": "探索者不会减缓你的移动。"
     },
     {
       "kind": "heading",
@@ -127,7 +127,7 @@
       "kind": "paragraph",
       "source": "You can’t be attacked and don’t take damage from card effects or room effects.",
       "pdf_page": 45,
-      "zh": "你不会受到攻击，也不会受到卡牌效果或房间效果的伤害。"
+      "zh": "你不能成为攻击目标，也不会受到卡牌效果或房间效果造成的伤害。"
     },
     {
       "kind": "paragraph",
@@ -145,13 +145,27 @@
       "kind": "paragraph",
       "source": "As the gate rips its way through the house and into your world, you can already hear the shrieks of the damned mingling sweetly with the cries of the yet-to-be-damned. Damnation and terror, death and destruction . . . and you’re immune to it all. Enjoy.",
       "pdf_page": 45,
-      "zh": "当大门穿过房子进入你的世界时，你已经可以听到被诅咒者的尖叫声与尚未被诅咒者的哭声甜蜜地混合在一起。诅咒与恐怖，死亡与毁灭。 。 。而你对这一切都免疫。享受。"
+      "zh": "地狱之门撕裂房屋，在这个世界敞开。你已听见受诅咒者的尖叫，与尚未遭诅咒者的哭喊甜美地交织。诅咒、恐惧、死亡、毁灭……而你不受这一切影响。尽情享受吧。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 22,
+    "source_content_sha256": "10f1c85b21ae4b8b209e79df729ebe74df45d35470a717b7d4501bac4dab6728",
+    "translation_content_sha256": "9c06db30cfa4fdb0ea72802a5f1ccf28b5273ab520d96bcc779506971f497470",
+    "reviewed_at": "2026-12-03T08:37:48.588324+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、检定与例外；规范名以组件目录为准。"
+    ]
+  }
 }

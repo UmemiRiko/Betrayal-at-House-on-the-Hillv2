@@ -4,14 +4,14 @@
   "number": 5,
   "side": "survivor",
   "title_en": "I Was a Teenage Lycanthrope",
-  "title_zh": "我是一个青少年狼人",
+  "title_zh": "我曾是少年狼人",
   "source_path": "rules/好人规则书.pdf",
   "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
   "source_content_sha256": "1a8bebc0ce86dae70034281fd76c240370d3974cd759d8945de0793211e4c65e",
   "pdf_pages": [
     7
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:27:10.139605+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "Ascream rips through the mansion, growing louder and more terrifi ed, until you’re sure you’ll have to scream too if it doesn’t stop. Just as you think you can’t take any more, the scream quivers and deepens, turning into a howl of pure rage. Your shadow shakes as you realize you stand bathed in the light of the full moon.",
       "pdf_page": 7,
-      "zh": "阿斯克里姆冲破了宅邸，声音越来越大，越来越害怕，直到你确信如果它不停止的话你也得尖叫。正当你以为自己再也受不了的时候，尖叫声开始颤抖、加深，变成了纯粹愤怒的嚎叫。当你意识到自己沐浴在满月的光辉中时，你的影子开始颤抖。"
+      "zh": "一声尖叫划破宅邸的寂静，越来越响，也越来越惊恐。你确信，如果它再不停下，自己也会跟着尖叫。就在你快要忍无可忍时，尖叫声颤抖着低沉下去，化作充满狂怒的长嚎。你发现自己正沐浴在满月的光中，连影子都在发抖。"
     },
     {
       "kind": "heading",
@@ -31,7 +31,7 @@
       "kind": "paragraph",
       "source": "Set aside a number of small red monster tokens equal to the number of players in the game. Set aside one pentagonal item token (representing Silver Bullets).",
       "pdf_page": 7,
-      "zh": "预留与游戏玩家人数相等的小红色怪物标记。留出一个五边形物品标记（代表银弹）。"
+      "zh": "准备与玩家人数相等的红色小怪物标记，以及一个五边形物品标记，用来表示银弹。"
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
       "kind": "paragraph",
       "source": "The traitor is a Werewolf that will become more and more powerful. A Werewolf can infect others with lycanthropy, turning them into Werewolves as well.",
       "pdf_page": 7,
-      "zh": "奸徒是一个会变得越来越强大的狼人。狼人可以用狼人感染其他人，将他们也变成狼人。"
+      "zh": "奸徒是一名狼人，而且会越来越强大。狼人还能传播狼人诅咒，使其他人也变成狼人。"
     },
     {
       "kind": "heading",
@@ -55,7 +55,7 @@
       "kind": "paragraph",
       "source": ". . . all of the Werewolves are dead. You do not need to kill the Dog to win.",
       "pdf_page": 7,
-      "zh": "。 。 。所有的狼人都死了。你不需要杀死狗来获胜。"
+      "zh": "所有狼人死亡。获胜无须杀死狗。"
     },
     {
       "kind": "heading",
@@ -67,49 +67,49 @@
       "kind": "paragraph",
       "source": "You must fi nd the Revolver and create Silver Bullets. To do this, you must follow these steps. Each hero can attempt a step only once each turn.",
       "pdf_page": 7,
-      "zh": "你必须找到左轮手枪并创造银弹。为此，您必须遵循以下步骤。每个英雄每回合只能尝试一次步骤。"
+      "zh": "你们必须找到‘左轮手枪’，并制造银弹。按以下步骤行动。每名英雄每回合对同一步骤只能尝试一次。"
     },
     {
       "kind": "paragraph",
       "source": "1. If you don’t have the Revolver, you can fi nd it in the Attic, Game Room, Junk Room, Master Bedroom, or Vault. While you are in one of those rooms, you can attempt a Knowledge roll of 5+. If you succeed, search the item stack for the Revolver card and take it. Then shuffl e that stack. You can search multiple times in the same room, but you can’t search more than once during your turn.",
       "pdf_page": 7,
-      "zh": "1. 如果您没有左轮手枪，您可以在阁楼、游戏室、杂物房、主卧室或金库中找到。当您在其中一个房间时，您可以尝试 5+ 的知识检定。如果成功，请在物品堆栈中搜索左轮手枪卡并拿走它。然后洗牌该堆栈。您可以在同一个房间内搜索多次，但在轮到您时不能搜索多次。"
+      "zh": "1. 如果你们还没有‘左轮手枪’，可以在阁楼、游戏室、杂物房、主卧室或金库寻找。在这些房间之一时，你可以尝试一次知识检定，结果达到 5+ 即可从物品牌堆中找出并拿取‘左轮手枪’，然后将牌堆洗匀。可以在同一个房间多次搜索，但每回合最多搜索一次。"
     },
     {
       "kind": "paragraph",
       "source": "2. Go to the Research Laboratory or the Furnace Room. While there, you can attempt a Knowledge roll of 5+ to create Silver Bullets. If you succeed, take the Silver Bullets token. One explorer can work on creating Silver Bullets while another explorer is looking for the Revolver. (These two tasks can be done in either order.)",
       "pdf_page": 7,
-      "zh": "2. 前往研究实验室或熔炉房。在那里，您可以尝试 5+ 的知识检定来创建银弹。如果你成功了，就拿走银弹标记。一个探索者可以致力于创造银弹，而另一个探索者正在寻找左轮手枪。 （这两项任务可以按任一顺序完成。）"
+      "zh": "2. 前往研究实验室或熔炉房。在那里，你可以尝试一次知识检定，结果达到 5+ 即可制造银弹。成功后，拿取银弹标记。一名探索者可以制造银弹，同时由另一名探索者寻找‘左轮手枪’；这两项任务没有先后顺序要求。"
     },
     {
       "kind": "paragraph",
       "source": "3. The hero who created the Silver Bullets must give them to the hero with the Revolver (or vice versa).",
       "pdf_page": 7,
-      "zh": "3. 创造银弹的英雄必须将它们与左轮手枪一起交给英雄（反之亦然）。"
+      "zh": "3. 制造银弹的英雄必须将银弹交给持有‘左轮手枪’的英雄，或由后者把‘左轮手枪’交给制造银弹的英雄。"
     },
     {
       "kind": "paragraph",
       "source": "4. A hero with the Silver Bullets and the Revolver can kill a Werewolf or the Dog (see below).",
       "pdf_page": 7,
-      "zh": "4. 带有银弹的英雄和左轮手枪可以杀死狼人或狗（见下文）。"
+      "zh": "4. 同时持有银弹和‘左轮手枪’的英雄可以杀死狼人或狗，详见下文。"
     },
     {
       "kind": "heading",
       "source": "You Must Do This on Your Turn",
       "pdf_page": 7,
-      "zh": "轮到你时必须这样做"
+      "zh": "你在自己的回合中必须执行的事项"
     },
     {
       "kind": "paragraph",
       "source": "If you are attacked by a Werewolf or the Dog and take damage, you have been bitten and might be affected by the curse of lycanthropy. At the start of each your subsequent turns, you must attempt a Sanity roll of 4+ to resist the curse. If you fail, you become a Werewolf, and you are no longer a hero. (You must then read this haunt in the Traitor’s Tome and do everything described under “Right Now.”)",
       "pdf_page": 7,
-      "zh": "如果你被狼人或狗攻击并受到伤害，你就被咬伤了，并且可能受到狼人诅咒的影响。在接下来的每个回合开始时，您必须尝试 4+ 的 理智检定 来抵抗诅咒。如果你失败了，你就会变成狼人，并且不再是英雄。 （然后您必须阅读奸徒规则书中的作祟，并执行“立即设置”中描述的所有操作。）"
+      "zh": "如果你受到狼人或狗的攻击并因此受伤，就被视为遭到咬伤，可能受到狼人诅咒影响。此后，在你的每个回合开始时，必须尝试一次理智检定，结果达到 4+ 才能抵抗诅咒。失败时，你变成狼人，不再是英雄；立即阅读‘奸徒规则书’中本章的内容，并执行其中‘立即设置’的全部事项。"
     },
     {
       "kind": "paragraph",
       "source": "Heroes who have been bitten but have resisted becoming Werewolves still win if the Werewolves are killed . . . at least until the next full moon.",
       "pdf_page": 7,
-      "zh": "英雄被咬但拒绝成为狼人的人，如果狼人被杀，仍然获胜。 。 。至少到下一个满月为止。"
+      "zh": "被咬伤但一直抵抗住变身的英雄，在所有狼人被杀死时仍然获胜……至少到下次满月之前如此。"
     },
     {
       "kind": "heading",
@@ -121,7 +121,7 @@
       "kind": "paragraph",
       "source": "If a hero who has Silver Bullets defeats a Werewolf or Dog once using the Revolver, the Werewolf or the Dog is killed. (The Revolver never runs out of bullets.)",
       "pdf_page": 7,
-      "zh": "如果拥有银弹的英雄使用左轮手枪击败狼人或狗，狼人或狗就会被杀死。 （左轮手枪永远不会用完子弹。）"
+      "zh": "持有银弹的英雄只须用‘左轮手枪’击败狼人或狗一次，就能将其杀死。‘左轮手枪’的子弹不会耗尽。"
     },
     {
       "kind": "heading",
@@ -133,13 +133,28 @@
       "kind": "paragraph",
       "source": "Clouds scud across the full moon, blocking its light. The house grows dark and quiet as you stand over the battered body of your dead friend. You had to do it to survive—but can you live with the knowledge of what you have done?",
       "pdf_page": 7,
-      "zh": "云层掠过满月，挡住了它的光芒。当你站在死去朋友的伤痕累累的尸体旁时，房子变得黑暗而安静。为了生存你必须这样做——但是你能在知道自己所做的事情的情况下生活吗？"
+      "zh": "流云掠过满月，遮住月光。屋子变得幽暗而寂静，你站在死去朋友伤痕累累的尸体旁。为了活下去，你别无选择——但你能带着这份记忆继续生活吗？"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 20,
+    "source_content_sha256": "1a8bebc0ce86dae70034281fd76c240370d3974cd759d8945de0793211e4c65e",
+    "translation_content_sha256": "d412042e4eefc90010d01d8af5e214445834a93d5bbd3df8057b7c1d7eb7124a",
+    "reviewed_at": "2026-12-03T08:37:48.366029+00:00",
+    "notes": [
+      "修正开场 A scream 被误译为人名；补正银弹与手枪的交接关系。",
+      "每回合限制保留为同一步骤最多一次，不套用第 3 号每回合仅能尝试一个步骤的措辞。"
+    ]
+  }
 }

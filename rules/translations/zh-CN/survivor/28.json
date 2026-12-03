@@ -4,14 +4,14 @@
   "number": 28,
   "side": "survivor",
   "title_en": "Ring of King Solomon",
-  "title_zh": "所罗门王的指环",
+  "title_zh": "所罗门王的戒指",
   "source_path": "rules/好人规则书.pdf",
   "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
   "source_content_sha256": "f33281154b58cf9a13549eb2000475de6b71b27435df3e9f7e4217eabd8bc72b",
   "pdf_pages": [
     30
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:30:28.287525+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "As you idly study the ring, your eyes suddenly catch inscriptions you’d missed earlier. Did they just appear? The strange marks look almost like pictograms, but even as you stare at them, they rearrange themselves into a language you can read: “King Solomon’s Ring.” The letters morph once more: “Demons Bow to You.” And, then, one last shift: “The Hellgate is Open.” The house quakes. A hot, sickly sweet wind blows through the house. A scream, promising an eon of pain, sounds from another room. You’ve never heard anything so terrible, nor can you imagine what sort of creature could give voice to something so purely malicious. Except, perhaps, a demon from Hell.",
       "pdf_page": 30,
-      "zh": "当你懒洋洋地研究戒指时，你的眼睛突然看到了你之前错过的铭文。他们是刚刚出现的吗？这些奇怪的标记看起来几乎像象形文字，但即使你盯着它们看，它们也会重新排列成一种你可以读到的语言：“所罗门王的戒指”。字母再次变形：“恶魔向你鞠躬。”然后，最后一个转变：“地狱之门已打开。”房子在震动。一阵炎热、令人恶心的甜风吹过房子。另一个房间里传来一声尖叫，预示着永恒的痛苦。你从未听过如此可怕的事情，也无法想象什么样的生物能够发出如此纯粹恶意的声音。也许除了来自地狱的恶魔。"
+      "zh": "你漫不经心地端详戒指，突然发现先前未曾留意的铭文。它们是刚刚出现的吗？那些奇怪符号几乎像象形文字，但在你凝视时，它们重新排列成你读得懂的文字：“所罗门王之戒。”文字再次变化：“恶魔向你俯首。”最后又一次改变：“地狱之门已开启。”房屋震颤，一股炽热、甜腻得令人作呕的风吹遍屋内。另一个房间传来惨叫，仿佛预告着无尽岁月的折磨。你从未听过如此可怕的声音，也无法想象何种生物能发出如此纯粹恶毒的叫声。也许只有来自地狱的恶魔。"
     },
     {
       "kind": "heading",
@@ -31,7 +31,7 @@
       "kind": "paragraph",
       "source": "Demons are entering the house through a portal from Hell. They want to kill everyone. Different Demons have different physical and mental traits.",
       "pdf_page": 30,
-      "zh": "恶魔正通过地狱之门进入房子。他们想杀死所有人。不同的恶魔有不同的身体和精神特征。"
+      "zh": "恶魔正通过来自地狱的传送门进入房屋，想杀死所有人。不同恶魔的身体与精神属性各不相同。"
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
       "kind": "paragraph",
       "source": ". . . you destroy the Demon Lord. To do this, you must defeat the Demon Lord twice while you are carrying the Ring. Each attack can use Might or Sanity.",
       "pdf_page": 30,
-      "zh": "。 。 。你消灭了魔王。为此，必须在携带戒指的状态下打倒魔王两次。每次攻击都可以使用力量或理智。"
+      "zh": "消灭恶魔领主。你必须在携带戒指时击败恶魔领主两次；每次攻击都可使用力量或理智。"
     },
     {
       "kind": "heading",
@@ -55,7 +55,7 @@
       "kind": "paragraph",
       "source": "If you make a Sanity attack against the Demon Lord using the Ring, add 2 to the result of your roll. Defeating the Demon Lord the fi rst time stuns it. Defeating it a second time destroys it. (If the Demon Lord attacks the hero carrying the Ring and loses, that also counts as one of the two defeats needed.) If you make a successful Sanity attack against any other Demon using the Ring, you gain control of that Demon. (You can control more than one Demon.) You can move it and attack other Demons or the traitor with it during your subsequent turns. If another hero takes the Ring, he or she controls any conquered Demons as well. If the Ring is dropped or stolen by the traitor, all controlled Demons become uncontrolled. If you defeat a Demon or Demon Lord but don’t have the Ring, you stun the monster as usual.",
       "pdf_page": 30,
-      "zh": "如果使用戒指对魔王进行了理智攻击，则掷骰结果加2。第一次打败魔王就让它震惊了。第二次击败它就会摧毁它。 （如果魔王攻击携带着戒指的英雄并且失败，这也算作所需的两次失败之一。）如果你使用戒指对任何其他恶魔进行了成功的理智攻击，你就获得了该恶魔的控制权。 （你可以控制多个恶魔。）你可以移动它并在随后的回合中用它攻击其他恶魔或奸徒。如果另一个英雄占领了戒指，他或她也控制了所有被征服的恶魔。如果戒指被奸徒掉落或偷走，所有受控制的恶魔都会变得不受控制。如果你打败了恶魔或魔王但没有戒指，你会像往常一样击晕怪物。"
+      "zh": "使用戒指对恶魔领主进行理智攻击时，检定结果加2。第一次击败它使其眩晕，第二次击败它则将其消灭。（若恶魔领主攻击携带戒指的英雄却落败，也计入所需的两次击败。）使用戒指对其他恶魔成功进行理智攻击时，你会获得该恶魔的控制权；你可以同时控制多个恶魔。在之后自己的回合中，你可移动这些恶魔，并让它们攻击其他恶魔或奸徒。若另一名英雄接过戒指，也会接管所有已被降服的恶魔。若戒指被丢下，或被奸徒偷走，所有受控恶魔都会脱离控制。若你击败恶魔或恶魔领主时没有携带戒指，则按通常的怪物规则使其眩晕。"
     },
     {
       "kind": "heading",
@@ -67,13 +67,29 @@
       "kind": "paragraph",
       "source": "King Solomon’s Ring blazes upon your fi nger as the demon lord fi nally succumbs. Again the house quakes. The hot, sickly sweet wind wavers, slows, then reverses. The Hellgate becomes a Helldrain—the stench, the heat, and the reddish fl ames are sucked back. Tendrils of fi re snake forth from the portal, each brutally grabbing hold of a demon. Screaming again, now like souls tortured beyond the breaking point, the struggling demons are pulled into the maw. As the last shrieking demon disappears through the portal, the Helldrain collapses like an eye closing. Silence descends. Hell is done with you. But, you wonder, idly studying the ring . . . are you done with Hell?",
       "pdf_page": 30,
-      "zh": "所罗门王的戒指在你的手指上燃烧，恶魔领主最终屈服。房子又震动了。炎热、令人作呕的甜风摇曳、减慢，然后逆转。地狱之门变成了地狱排水沟——恶臭、炎热和微红色的火焰都被吸了回来。火卷须从传送门中蜿蜒而出，每一条都残酷地抓住了一个恶魔。再次尖叫，就像灵魂被折磨到了崩溃的边缘，挣扎的恶魔被拉进了胃里。当最后一个尖叫的恶魔从传送门中消失时，地狱沟就像闭上了眼睛一样崩溃了。 寂静下降。地狱已经结束了。但是，你想知道，懒洋洋地研究着戒指。 。 。你受够地狱了吗？"
+      "zh": "恶魔领主终于倒下，所罗门王的戒指在你指间绽放光芒。房屋再次震动。炽热甜腻的风摇摆、减缓，随后倒卷。地狱之门变成了吞向地狱的漩涡，将恶臭、热浪和暗红火焰吸回。一条条火焰触须从门中蜿蜒伸出，粗暴地抓住恶魔。挣扎的恶魔被拖进巨口，再次发出惨叫，像是灵魂遭受了超越承受极限的折磨。最后一只恶魔尖叫着消失在门内，漩涡如闭眼般合拢。四周归于寂静。地狱已与你了结。可你漫不经心地端详着戒指，暗自思量……你与地狱，是否也已了结？"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 9,
+    "source_content_sha256": "f33281154b58cf9a13549eb2000475de6b71b27435df3e9f7e4217eabd8bc72b",
+    "translation_content_sha256": "344696b3bd0aa0dc45cf26b33ade44b695c5a00619e419354488653949f75d87",
+    "reviewed_at": "2026-12-03T08:46:15.736153+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、时序及组件规范名。",
+      "跨章节术语及显式数量复核。",
+      "跨章节术语及显式数量复核。"
+    ]
+  }
 }

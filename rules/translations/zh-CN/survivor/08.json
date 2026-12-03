@@ -11,7 +11,7 @@
   "pdf_pages": [
     10
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:27:41.780834+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "First you hear a faint sound from outside the room, as if someone were scrambling up the walls or scraping long talons across them. A few seconds later, you catch a glimpse of tattered silver robes swirling across the edge of your vision. You turn to run to the door just as you hear something enter the room behind you. The creature sighs. The sound creeps across the room, and you feel a terrible chill boring into your heart. Death is nigh.",
       "pdf_page": 10,
-      "zh": "首先，你听到房间外面传来微弱的声音，好像有人在爬上墙壁或用长爪刮过墙壁。几秒钟后，你瞥见破烂的银色长袍在你的视野边缘旋转。你转身跑向门口，正当你听到身后有东西进入房间的声音时。该生物叹了口气。声音在房间里蔓延，你感到一股可怕的寒意钻进你的心。死亡临近了。"
+      "zh": "房外先传来一阵轻响，仿佛有人正攀着墙壁，或用长爪刮过墙面。几秒后，余光里闪过旋动的破烂银袍。你刚转身朝门口跑去，便听见身后有什么进入房间。那生物叹了口气。声音在房间里蔓延，可怕的寒意直钻心底。死亡近了。"
     },
     {
       "kind": "heading",
@@ -31,7 +31,7 @@
       "kind": "paragraph",
       "source": "Set aside a number of triangular Knowledge Roll tokens equal to the number of players. Set aside an equal number of triangular Sanity Roll tokens.",
       "pdf_page": 10,
-      "zh": "留出与玩家人数相等的三角形知识检定标记。留出相同数量的三角形理智检定标记。"
+      "zh": "准备与玩家人数相等的三角形知识检定标记，再准备同样数量的三角形理智检定标记。"
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
       "kind": "paragraph",
       "source": "The traitor has used the Spirit Board to summon a baleful Banshee. While carrying the Spirit Board, the traitor is immune to the Banshee’s wail.",
       "pdf_page": 10,
-      "zh": "奸徒使用了通灵板召唤了邪恶的女妖。当携带通灵板时，奸徒免疫女妖的哀嚎。"
+      "zh": "奸徒用‘通灵板’召唤了一只恶毒的女妖。只要携带‘通灵板’，奸徒便免疫女妖的哀嚎。"
     },
     {
       "kind": "heading",
@@ -55,37 +55,37 @@
       "kind": "paragraph",
       "source": ". . . you successfully perform an exorcism to banish the Banshee.",
       "pdf_page": 10,
-      "zh": "。 。 。你成功地进行了驱魔仪式，驱逐了女妖。"
+      "zh": "成功完成驱魔仪式，放逐女妖。"
     },
     {
       "kind": "heading",
       "source": "How to Banish the Banshee",
       "pdf_page": 10,
-      "zh": "如何驱逐女妖"
+      "zh": "如何放逐女妖"
     },
     {
       "kind": "paragraph",
       "source": "You must perform an exorcism before the Banshee kills you all. This requires a number of successful exorcism rolls equal to the number of players. Each roll requires a specifi c room or item, and each one requires a Sanity roll or a Knowledge roll. Each hero can attempt only one exorcism roll during his or her turn. You can attempt a Sanity roll of 5+ to perform an exorcism while in the Chapel, Crypt, or Pentagram Chamber, or while carrying the Holy Symbol or Spirit Board. You can attempt a Knowledge roll of 5+ to perform an exorcism while in the Library or Research Laboratory, or while carrying the Book or Crystal Ball.",
       "pdf_page": 10,
-      "zh": "你必须在女妖杀死你们之前进行驱魔。这需要成功的驱魔掷骰次数等于玩家的数量。每卷都需要一个特定的房间或物品，并且每卷都需要一个理智检定或知识检定。每个英雄在他或她的回合中只能尝试一次驱魔检定。您可以尝试在礼拜堂、地穴或五芒星密室中或携带圣徽或通灵板时使用5+的理智检定进行驱魔。您可以尝试在图书馆或研究实验室中或携带书或水晶球时使用5+的知识检定进行驱魔。"
+      "zh": "必须赶在女妖杀光你们之前完成驱魔。需要成功完成与玩家人数相等次数的驱魔检定。每次检定都必须借助特定的房间或物品，并使用理智或知识进行。每名英雄每回合只能尝试一次驱魔检定。在礼拜堂、地穴或五芒星密室中，或者持有‘圣徽’或‘通灵板’时，可以尝试一次结果达到 5+ 的理智检定进行驱魔。在图书馆或研究实验室中，或者持有‘书’或‘水晶球’时，可以尝试一次结果达到 5+ 的知识检定进行驱魔。"
     },
     {
       "kind": "paragraph",
       "source": "Each time you succeed at an exorcism roll, put a Sanity Roll or Knowledge Roll token (depending on the trait used) on the item card or room tile you used for that part of the exorcism.",
       "pdf_page": 10,
-      "zh": "每次你成功完成驱魔检定后，在你用于该驱魔部分的物品卡或房间瓷砖上放置一个理智检定标记（取决于所使用的特质）。"
+      "zh": "每次驱魔检定成功后，根据使用的属性，将一个理智检定标记或知识检定标记放在这次借助的物品卡牌或房间板块上。"
     },
     {
       "kind": "paragraph",
       "source": "If any hero successfully uses an item or room as part of an exorcism roll, no hero can use that item or room in an exorcism again. (For example, if you successfully perform a Sanity roll in the Chapel, then no one can use the Chapel again.)",
       "pdf_page": 10,
-      "zh": "如果任何英雄成功地使用了某个物品或房间作为驱魔检定的一部分，则任何英雄都不能在驱魔中再次使用该物品或房间。 （例如，如果您在礼拜堂中成功执行了理智检定，则任何人都无法再次使用礼拜堂。）"
+      "zh": "任何英雄成功借助某件物品或某个房间完成驱魔检定后，所有英雄都不能再次借助同一物品或房间进行驱魔。例如，曾在礼拜堂成功完成一次理智检定后，任何人都不能再次使用礼拜堂驱魔。"
     },
     {
       "kind": "paragraph",
       "source": "When the heroes have placed a number of these tokens equal to the number of players, the Banshee is banished.",
       "pdf_page": 10,
-      "zh": "当英雄放置的标记数量等于玩家数量时，女妖就会被放逐。"
+      "zh": "当英雄放置的这些标记数量等于玩家人数时，女妖被放逐。"
     },
     {
       "kind": "heading",
@@ -97,7 +97,7 @@
       "kind": "paragraph",
       "source": "The Banshee can’t be attacked. Stealing the Spirit Board from the Traitor will cause him or her to be affected by the Banshee but will not grant immunity to the hero who carries the Board.",
       "pdf_page": 10,
-      "zh": "女妖无法被攻击。从奸徒偷走通灵板会导致他或她受到女妖的影响，但不会赋予携带委员会的英雄豁免权。"
+      "zh": "女妖不能被攻击。从奸徒手中偷走‘通灵板’，会使奸徒也受到女妖哀嚎的影响，但持有它的英雄不会因此获得免疫。"
     },
     {
       "kind": "heading",
@@ -109,13 +109,27 @@
       "kind": "paragraph",
       "source": "The shrieking grows closer and closer. Then the walls begin to shake. When you glance into a nearby mirror, you can see your hair turning white. The screeching is coming from just outside the door! The doorknob turns as you cry out the last words of the exorcism. Then . . . silence.",
       "pdf_page": 10,
-      "zh": "尖叫声越来越近。然后墙壁开始摇晃。当你看附近的镜子时，你会发现你的头发变白了。尖叫声是从门外传来的！当你喊出驱魔的最后一句话时，门把手转动了。然后 。 。 。沉默。"
+      "zh": "尖啸越来越近，墙壁开始震动。你瞥向旁边的镜子，看见自己的头发正变白。尖啸就在门外！你喊出驱魔咒的最后几个字时，门把手转动了。然后……一片寂静。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 16,
+    "source_content_sha256": "5db9d7a46bc176e31f2f13c9b63edad2580fd0c29a4d91b3f678b004f992d41d",
+    "translation_content_sha256": "3a0a37388b9f62082e0db7b6ad1386b934ee374e56988e64f6187d08a4dd3dac",
+    "reviewed_at": "2026-12-03T08:37:48.373147+00:00",
+    "notes": [
+      "补回遗漏的知识检定标记；明确驱魔资源不可重复使用，通灵板仅保护奸徒。"
+    ]
+  }
 }

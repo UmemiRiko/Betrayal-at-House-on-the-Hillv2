@@ -1,5 +1,7 @@
 """Validate all local Chinese chapter mappings and mechanical Arabic numbers."""
 from collections import Counter
+import hashlib
+import json
 import re
 from pathlib import Path
 import sys
@@ -53,8 +55,56 @@ def validate_references(catalog=None):
     return len(REFERENCE_PAGES)
 
 
+def validate_proofreading(catalog=None):
+    """Coverage/digest/term checks support, but never replace, semantic review."""
+    from rules.translation_terms import term_failures
+    catalog = catalog or Catalog()
+    directory = catalog.root / 'rules/translations/zh-CN'
+    failures, titles = [], {}
+    paths = sorted(directory.glob('*/*.json'))
+    if len(paths) != 100:
+        failures.append('Expected 100 source-reviewed chapters')
+    for path in paths:
+        doc = json.loads(path.read_text(encoding='utf8'))
+        key = f"{doc['number']} {doc['side']}"
+        review = doc.get('proofreading', {})
+        if review.get('scope') != 'all_paragraphs' or review.get('paragraph_count') != len(doc['paragraphs']):
+            failures.append(f'{key}: incomplete proofreading coverage')
+        source = [{k: p[k] for k in ('kind', 'source', 'pdf_page')} for p in doc['paragraphs']]
+        digest = hashlib.sha256(json.dumps(source, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
+        if digest != doc.get('source_content_sha256') or digest != review.get('source_content_sha256'):
+            failures.append(f'{key}: reviewed source digest mismatch')
+        translation = dict(title_zh=doc['title_zh'], paragraphs=[p['zh'] for p in doc['paragraphs']])
+        digest = hashlib.sha256(json.dumps(translation, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
+        if digest != review.get('translation_content_sha256'):
+            failures.append(f'{key}: reviewed translation digest mismatch')
+        if doc.get('translation_method') != 'ai_proofread_against_source':
+            failures.append(f'{key}: unexpected review method')
+        prior = titles.setdefault(doc['number'], doc['title_zh'])
+        if prior != doc['title_zh']:
+            failures.append(f'{key}: chapter title differs between sides')
+    failures.extend(str(finding) for finding in term_failures(catalog, paths))
+    review = catalog.translation_review
+    if not review or set(review['reviewed']['cards']) != set(catalog.cards) or set(review['reviewed']['rooms']) != set(catalog.rooms):
+        failures.append('Component proofreading coverage is incomplete')
+    base_review = json.loads((catalog.root / 'rules/translations/base_rulebook_review.json').read_text(encoding='utf8'))
+    base = (catalog.root / base_review['path']).read_bytes()
+    if hashlib.sha256(base).hexdigest() != base_review['translation_sha256']:
+        failures.append('Reviewed Chinese base rulebook digest mismatch')
+    if base_review['source_sha256'] != catalog.sources['rules/规则书.pdf']['sha256']:
+        failures.append('Reviewed base rulebook source mismatch')
+    if len(re.findall(rb'^--- Page \d+ ---', base, re.M)) != base_review['page_sections']:
+        failures.append('Reviewed Chinese base rulebook page sections are incomplete')
+    if failures:
+        raise ValueError('\n'.join(failures))
+    return len(paths), len(catalog.cards), len(catalog.rooms)
+
+
 if __name__ == "__main__":
     count = validate()
     refs = validate_references()
+    reviewed, cards, rooms = validate_proofreading()
     print(f"PASS: 100 Chinese chapters / {count} paragraphs; source hashes, complete page mappings, tokens, Arabic numbers and rounding checked.")
     print(f"PASS: {refs} common-rule references; hashes, page mappings, exact source excerpts and Arabic numbers checked.")
+    print(f"PASS: {reviewed} reviewed chapters / {cards} cards / {rooms} rooms; coverage, reviewed digests, paired titles and canonical terms checked.")
+    print("PASS: Chinese base rulebook transcription; reviewed digest, source mapping and 23 page sections checked.")

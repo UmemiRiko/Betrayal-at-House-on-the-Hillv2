@@ -11,7 +11,7 @@
   "pdf_pages": [
     9
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:27:17.330252+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "Your masters are fi nally here. You grovel on the ground as a giant, fl oating eye descends from the ship and hovers just above you. It is time for your friends to discover the truth and bow before their new lords.",
       "pdf_page": 9,
-      "zh": "你们的主人终于来了。你跪在地上，一只巨大的、漂浮的眼睛从船上降下来，盘旋在你的上方。是时候让你的朋友们发现真相并向他们的新领主鞠躬了。"
+      "zh": "你的主人们终于来了。一只巨大的漂浮眼球从飞船中降下，悬在你头顶，你匍匐在地。是时候让朋友们看清真相，向他们的新主人俯首了。"
     },
     {
       "kind": "heading",
@@ -31,13 +31,13 @@
       "kind": "paragraph",
       "source": "If there are three or four players, set aside one small orange monster token to represent the Alien. If there are fi ve or six players, set aside two tokens. Put the Alien token (or tokens) in the room where this haunt was revealed. Put a pentagonal item token (representing the Spaceship) there as well.",
       "pdf_page": 9,
-      "zh": "如果有三到四名玩家，请留出一个小橙色怪物标记来代表外星人。如果有五六名玩家，请留出两个标记。将外星人标记（或标记）放入出现此作祟的房间中。在那里也放一个五边形物品标记（代表宇宙飞船）。"
+      "zh": "如果有三名或四名玩家，取出一个橙色小怪物标记，表示外星人；如果有五名或六名玩家，则取出两个。将外星人标记放在揭示本次作祟的房间，并在那里放置一个五边形物品标记，表示宇宙飞船。"
     },
     {
       "kind": "paragraph",
       "source": "Put your explorer’s fi gure on the Spaceship token. Your explorer is now out of the game, along with all of that character’s items and omens, awaiting transport.",
       "pdf_page": 9,
-      "zh": "将你的探索者的人物放在宇宙飞船标记上。您的探索者现已退出游戏，连同该角色的所有物品和预兆正在等待运输。"
+      "zh": "将你的探索者棋子放在宇宙飞船标记上。你的探索者连同其全部物品和预兆退出游戏，等待飞船载走。"
     },
     {
       "kind": "heading",
@@ -49,7 +49,7 @@
       "kind": "paragraph",
       "source": "They’re trying to keep you from abducting them. They have a way to free themselves from the Aliens’ control.",
       "pdf_page": 9,
-      "zh": "他们试图阻止你绑架他们。他们有办法摆脱外星人的控制。"
+      "zh": "他们想阻止你绑架他们，也有办法摆脱外星人的控制。"
     },
     {
       "kind": "heading",
@@ -61,7 +61,7 @@
       "kind": "paragraph",
       "source": ". . . all the heroes are either dead or on the Spaceship.",
       "pdf_page": 9,
-      "zh": "。 。 。所有的英雄要么死了，要么在宇宙飞船上。"
+      "zh": "所有英雄都已死亡或登上宇宙飞船。"
     },
     {
       "kind": "heading",
@@ -73,7 +73,7 @@
       "kind": "stats",
       "source": "Speed 4 Might 6 Sanity 6",
       "pdf_page": 9,
-      "zh": "速度 4 力量 6 理智 6"
+      "zh": "速度 4；力量 6；理智 6。"
     },
     {
       "kind": "heading",
@@ -85,31 +85,31 @@
       "kind": "paragraph",
       "source": "The Aliens have a mind-control ability. Instead of making a Might attack, an Alien can make a Sanity attack against each hero in the same room as it. Resolve each attack separately. If a hero defeats the Alien during this special attack, neither takes damage. If an Alien defeats a hero, that hero doesn’t take damage but falls under the Alien’s control instead.",
       "pdf_page": 9,
-      "zh": "外星人拥有精神控制能力。外星人可以对同一个房间中的每个“英雄”进行“理智”攻击，而不是进行“力量”攻击。分别解决每次攻击。如果英雄在此特殊攻击中击败了外星人，则双方都不会受到伤害。如果外星人击败了英雄，则该英雄不会受到伤害，而是会落入外星人的控制之下。"
+      "zh": "外星人拥有精神控制能力。外星人可以放弃一次力量攻击，改为分别对同一房间内的每名英雄进行一次理智攻击，逐个结算。若英雄在这种特殊攻击中获胜，双方都不受到伤害；若外星人获胜，该英雄也不受到伤害，但改为受外星人控制。"
     },
     {
       "kind": "paragraph",
       "source": "Once an Alien takes control of a hero, you move that hero on his or her turn toward the room with the Spaceship token. The controlled hero does not need to make die rolls or take damage required by room tiles. Controlled heroes cannot attack or take other actions. After the controlled hero gets to the room with the Spaceship, he or she boards the Spaceship at the beginning of his or her next turn. That hero is then out of the game.",
       "pdf_page": 9,
-      "zh": "一旦外星人控制了英雄，你就可以在他或她轮到他或她时将其移动到拥有宇宙飞船标记的房间。受控制的英雄不需要掷骰子或受到房间瓷砖所需的伤害。被控制的英雄无法攻击或采取其他行动。被控制的英雄到达有飞船的房间后，他或她在下一回合开始时登上飞船。那么英雄就退出了游戏。"
+      "zh": "外星人控制一名英雄后，在该英雄自己的回合，由你将其朝宇宙飞船标记所在房间移动。受控英雄无须进行房间板块要求的掷骰，也不会受到房间板块要求的伤害。受控英雄不能攻击或进行其他行动。他到达宇宙飞船所在房间之后，在下一个自己的回合开始时登船并退出游戏。"
     },
     {
       "kind": "paragraph",
       "source": "The heroes know a secret way to free each other from an Alien’s control. Aliens can control someone only once. When a hero is freed, he or she becomes immune to the Aliens’ mindcontrol ability.",
       "pdf_page": 9,
-      "zh": "英雄知道一种秘密方法，可以将彼此从外星人的控制中解放出来。外星人只能控制一个人一次。当“英雄”被释放时，他或她就会对外星人的精神控制能力免疫。"
+      "zh": "英雄知道一种秘密方法，能帮助彼此摆脱外星人的控制。每名英雄只能被外星人控制一次；一旦获救，就免疫外星人的精神控制能力。"
     },
     {
       "kind": "paragraph",
       "source": "Aliens are immune to Speed attacks (such as those using the Revolver or Dynamite).",
       "pdf_page": 9,
-      "zh": "外星人对速度攻击免疫（例如使用左轮手枪或炸药的攻击）。"
+      "zh": "外星人免疫速度攻击，例如‘左轮手枪’或‘炸药’的攻击。"
     },
     {
       "kind": "paragraph",
       "source": "Aliens that are stunned can still maintain control of any heroes they have defeated in Sanity combat.",
       "pdf_page": 9,
-      "zh": "眩晕的外星人仍然可以控制他们在理智战斗中击败的任何英雄。"
+      "zh": "外星人即使处于眩晕状态，仍能维持对之前在理智战斗中击败的英雄的控制。"
     },
     {
       "kind": "heading",
@@ -121,13 +121,27 @@
       "kind": "paragraph",
       "source": "Your masters are pleased with your gift to them. Your friends will make most excellent subjects for xenobiological experiments. And, of course, the masters have promised to let you keep the eyes as souvenirs.",
       "pdf_page": 9,
-      "zh": "你的主人对你送给他们的礼物很满意。你的朋友将为异种生物学实验提供最优秀的实验对象。当然，大师们也答应让您保留眼睛作为纪念品。"
+      "zh": "主人们很满意你献上的礼物。你的朋友会成为极好的异星生物学实验对象。当然，主人们也答应了，让你留下他们的眼睛作纪念。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 18,
+    "source_content_sha256": "6636d8245d97972e14a7c187cd456645032cfea63bd1bc844f988657302f61cc",
+    "translation_content_sha256": "28828e8f6f1a638fdadcc5f7e7845d7ef3620842be90145490153ac4a0cbf8cb",
+    "reviewed_at": "2026-12-03T08:37:48.493128+00:00",
+    "notes": [
+      "保留群体理智攻击逐人结算、双方不受伤、受控者免房间检定及眩晕不解除控制。"
+    ]
+  }
 }

@@ -4,14 +4,14 @@
   "number": 13,
   "side": "survivor",
   "title_en": "Perchance to Dream",
-  "title_zh": "或许有梦想",
+  "title_zh": "也许会入梦",
   "source_path": "rules/好人规则书.pdf",
   "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
   "source_content_sha256": "d08043949c2eb1c7d29547d9963abfb5c76cea3423f93594f1f7107b0987c008",
   "pdf_pages": [
     15
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:28:03.240168+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "Wake up, wake up! Why won’t the dreamer wake up? One of your fellow explorers has fallen asleep in the bedroom. You poke and prod, and then deliver a stinging slap. Nothing wakes the dreamer. In a terrible place like this, that can’t be good. The dreamer thrashes, crying out, “Come back! Don’t do it!” Must be a nightmare.",
       "pdf_page": 15,
-      "zh": "醒醒吧，醒醒吧！做梦的人为什么还不醒？你的一位同伴探索者在卧室里睡着了。你戳戳戳戳，然后打出令人刺痛的一巴掌。没有什么能叫醒做梦的人。在这样一个可怕的地方，这可不是什么好事。做梦者拼命挣扎，大喊：“回来！别这么做！”一定是一场噩梦。"
+      "zh": "醒醒，醒醒！做梦的人怎么还不醒？你的一位探索者同伴在卧室里睡着了。你又戳又推，最后还狠狠扇了一巴掌，却怎么也叫不醒。在这种可怕的地方，这可不是什么好兆头。做梦者翻腾挣扎，喊着：“回来！别这么做！”看来是在做噩梦。"
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
       "kind": "paragraph",
       "source": "The dreamer’s subconscious mind has released Nightmares into the house. If enough Nightmares escape the house, you’ll lose. You don’t know how many need to escape, so you must stop as many as you can. (The traitor has written down that number based on rules in the Traitor’s Tome.)",
       "pdf_page": 15,
-      "zh": "做梦者的潜意识已将噩梦释放到房子里。如果有足够多的噩梦从房子里逃出来，你就输了。你不知道有多少人需要逃跑，所以你必须尽可能阻止他们。 （奸徒已根据奸徒规则书中的规则记下了该数字。）"
+      "zh": "做梦者的潜意识将梦魇释放到了屋内。若有足够数量的梦魇逃出房子，你们就输了。你们不知道需要逃出多少只，因此必须尽可能多地阻止它们。（奸徒已按奸徒规则书的规则秘密记下这个数量。）"
     },
     {
       "kind": "heading",
@@ -55,7 +55,7 @@
       "kind": "paragraph",
       "source": ". . . you wake the dreamer before an unknown number of Nightmares escape into the world. (The traitor knows that exact number.)",
       "pdf_page": 15,
-      "zh": "。 。 。在未知数量的噩梦逃入这个世界之前，你唤醒了做梦者。 （奸徒知道确切的数字。）"
+      "zh": "在一定数量的梦魇逃到外界之前，唤醒做梦者。你们不知道这个数量，奸徒知道确切数字。"
     },
     {
       "kind": "heading",
@@ -73,13 +73,13 @@
       "kind": "paragraph",
       "source": "1. Carry the Holy Symbol to the room with the dreamer’s body in it.",
       "pdf_page": 15,
-      "zh": "1. 将圣徽带到梦者尸体所在的房间。"
+      "zh": "1. 将圣徽带到做梦者身体所在的房间。"
     },
     {
       "kind": "paragraph",
       "source": "2. As long as the Holy Symbol is carried by a hero in the room, any hero in the room can attempt a Sanity roll or Might roll of 5+ to wake the dreamer. After each success, take a Sanity Roll or Might Roll token (depending on the trait used). The dreamer awakens when the heroes have a number of these tokens equal to the number of players.",
       "pdf_page": 15,
-      "zh": "2.只要房间内的英雄携带圣徽，房间内的任何英雄都可以尝试5+的理智检定或力量检定来唤醒做梦者。每次成功后，进行一次理智卷或力量检定标记（取决于所使用的特性）。当英雄身上的这些标记的数量等于玩家的数量时，梦者就会醒来。"
+      "zh": "2. 只要房间内有英雄携带圣徽，该房间内的任何英雄都可进行理智或力量检定，结果须达5+，以尝试唤醒做梦者。每成功一次，拿取一枚对应所用属性的理智检定标记或力量检定标记。当英雄共同获得的这两种标记总数等于玩家人数时，做梦者醒来。"
     },
     {
       "kind": "paragraph",
@@ -97,7 +97,7 @@
       "kind": "paragraph",
       "source": "Nightmares infl ict mental damage instead of physical damage. If you attack a Nightmare and defeat it, it’s killed instead of being stunned.",
       "pdf_page": 15,
-      "zh": "噩梦会造成精神伤害，而不是身体伤害。如果你攻击梦魇并击败它，它会被杀死而不是眩晕。"
+      "zh": "梦魇造成精神伤害，而非身体伤害。如果你攻击梦魇并将其击败，它会被杀死，而非眩晕。"
     },
     {
       "kind": "heading",
@@ -109,13 +109,27 @@
       "kind": "paragraph",
       "source": "The roaming nightmares lose all cohesion and vanish. The dreamer ceases thrashing, but gives voice to one fi nal scream in a deep, hellish voice: “NOOOOO! Don’t make me go back!” Your friend wakes, blinking, and in a normal voice says, “I had the strangest dream.”",
       "pdf_page": 15,
-      "zh": "漫游的噩梦失去了所有凝聚力并消失了。做梦者停止了殴打，但以低沉、地狱般的声音发出了最后的尖叫：“不！不要让我回去！”你的朋友醒来，眨着眼睛，用正常的声音说：“我做了一个最奇怪的梦。”"
+      "zh": "游荡的梦魇失去形体，消失无踪。做梦者不再挣扎，却以低沉、仿佛来自地狱的声音发出最后一声惨叫：“不——！别让我回去！”你的朋友醒来，眨了眨眼，用正常的声音说：“我做了个特别奇怪的梦。”"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 16,
+    "source_content_sha256": "d08043949c2eb1c7d29547d9963abfb5c76cea3423f93594f1f7107b0987c008",
+    "translation_content_sha256": "62a25c0a4841dba8a5254d21e24ce55b93201ec094953a9f270148a36440e339",
+    "reviewed_at": "2026-12-03T08:37:48.384980+00:00",
+    "notes": [
+      "逐段对照英文复核叙事、检定、数量、时序、例外和胜负条件；组件名称按Catalog规范。"
+    ]
+  }
 }

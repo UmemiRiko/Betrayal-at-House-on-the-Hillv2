@@ -12,7 +12,7 @@ def uid(prefix):
 
 
 def max_players(state):
-    return 8 if (state.get("settings") or {}).get("expanded_players") else 6
+    return 12 if (state.get("settings") or {}).get("expanded_players") else 6
 
 
 def new_state(catalog, rng, version=0, players=None, host=None):
@@ -134,7 +134,7 @@ def validate_state(state, catalog):
     for index, pid in enumerate(seats, 1):
         require(players[pid]["seat_no"] == index, "固定座次不一致")
     if state["phase"] != "lobby":
-        require(3 <= len(seats) <= max_players(state), "需保留 3–8 个固定座位")
+        require(3 <= len(seats) <= max_players(state), f"需保留 3–{max_players(state)} 个固定座位")
         require(state["turn"]["player_id"] in seats, "回合引用无效")
         require(type(state["turn"].get("number")) is int and state["turn"]["number"] >= 1, "回合数无效")
         require(type(state["turn"].get("round_number", 1)) is int and state["turn"].get("round_number", 1) >= 1, "整轮数无效")

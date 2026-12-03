@@ -30,6 +30,8 @@ class Catalog:
         self.haunts = {h["number"]: h for h in self.raw["rules/haunts.json"]["haunts"]}
         self.sources = {s["path"]: s for s in self.read("rules/data_sources.json")["sources"]
                         if "path" in s}
+        from .localization import apply_component_translations
+        self.translation_review = apply_component_translations(self)
 
     def read(self, relative):
         return json.loads((self.root / relative).read_text(encoding="utf-8-sig"))

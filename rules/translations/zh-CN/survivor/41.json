@@ -4,14 +4,14 @@
   "number": 41,
   "side": "survivor",
   "title_en": "Invisible Traitor",
-  "title_zh": "隐形叛徒",
+  "title_zh": "隐形奸徒",
   "source_path": "rules/好人规则书.pdf",
   "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
   "source_content_sha256": "c1ac8a808e03a26c437a629e65cb9a99f2709bdcd30b84fd76924c4bdb657f61",
   "pdf_pages": [
     44
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:30:55.976763+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "You hear one of your companions whisper a strange word . . . and then scream. You’ve never heard a sound that horrid from a living being before. You rush to your friend, but when you get there, you are alone. Then you hear a shuffl ing and a harsh, cold laugh. You have a terrible feeling that one of your friends has turned into a foe.",
       "pdf_page": 44,
-      "zh": "你听到你的一个同伴低声说了一个奇怪的词。 。 。然后尖叫。你以前从未听过生物发出如此可怕的声音。你冲向你的朋友，但当你到达那里时，你却孤身一人。然后你听到一阵脚步声和一声刺耳、冰冷的笑声。你有一种可怕的感觉，你的一个朋友变成了敌人。"
+      "zh": "你听见一位同伴低声念出一个怪词……随后发出尖叫。你从未听过活物发出如此骇人的声音。你向朋友冲去，可赶到时那里却空无一人。接着传来拖沓的脚步声，以及一声刺耳冰冷的笑声。一个可怕的念头浮上心头：你的一位朋友已变成敌人。"
     },
     {
       "kind": "heading",
@@ -43,13 +43,13 @@
       "kind": "paragraph",
       "source": ". . . the traitor is dead.",
       "pdf_page": 44,
-      "zh": "。 。 。 奸徒已经死了。"
+      "zh": "……奸徒死亡。"
     },
     {
       "kind": "heading",
       "source": "Fighting Blind",
       "pdf_page": 44,
-      "zh": "盲目战斗"
+      "zh": "盲战"
     },
     {
       "kind": "paragraph",
@@ -61,7 +61,7 @@
       "kind": "paragraph",
       "source": "Roll Result 0–2 Nothing.",
       "pdf_page": 44,
-      "zh": "掷骰结果 0–2 无。"
+      "zh": "检定结果：0–2，无效果。"
     },
     {
       "kind": "paragraph",
@@ -73,7 +73,7 @@
       "kind": "paragraph",
       "source": "5+ The hero detected the traitor’s movement and knows which room he or she is in now. Once during your turn, you can attempt to attack the invisible traitor. If the traitor is in the same room as you, you fi ght normally. If the traitor isn’t there, you fail and can’t make another attack that turn. If you fi re the Revolver or throw Dynamite into a room where the traitor is, resolve the attack normally.",
       "pdf_page": 44,
-      "zh": "5+ 英雄检测到奸徒的移动并知道他或她现在在哪个房间。在你的回合中，你可以尝试攻击隐形的奸徒。如果奸徒和你在同一个房间，你就可以正常战斗。如果奸徒不存在，你就会失败并且无法在该回合进行另一次攻击。如果您发射左轮手枪或将炸药扔进奸徒所在的房间，则正常解决攻击。"
+      "zh": "5+：该英雄察觉到奸徒的移动，得知奸徒现在所在的房间。你的每个回合可以尝试攻击隐形奸徒一次。如果奸徒与你同处一室，照常战斗；如果奸徒不在该房间，攻击失败，本回合不能再攻击。如果你向奸徒所在的房间发射左轮手枪或投掷炸药，照常结算攻击。"
     },
     {
       "kind": "heading",
@@ -85,7 +85,7 @@
       "kind": "paragraph",
       "source": "If you are carrying the Skull at the beginning of your turn, you can attempt a Sanity roll of 4+ to track down the traitor. On a success, the traitor must tell you which fl oor he or she is on. If you are carrying the Spirit Board at the beginning of your turn, you can attempt a Knowledge roll of 4+ to track down the traitor. On a success, the traitor must tell you what symbol, if any, is printed on the room where he or she is.",
       "pdf_page": 44,
-      "zh": "如果你在回合开始时携带着头骨，你可以尝试使用4+的理智检定来追踪奸徒。如果成功，“奸徒”必须告诉您他或她在哪一层。如果你在回合开始时携带着通灵板，你可以尝试使用4+的知识检定来追踪奸徒。如果成功，“奸徒”必须告诉您他或她所在的房间上印有什么符号（如果有）。"
+      "zh": "如果你在回合开始时持有头骨，可以尝试一次理智检定，结果达到4+即可追踪奸徒。若成功，奸徒必须告知自己所在的楼层。如果你在回合开始时持有通灵板，可以尝试一次知识检定，结果达到4+即可追踪奸徒。若成功，奸徒必须告知自己所在房间印有什么符号（若没有符号，也必须说明）。"
     },
     {
       "kind": "heading",
@@ -97,13 +97,27 @@
       "kind": "paragraph",
       "source": "The traitor lies dead, her body visible now that the evil has left it. She doesn’t look so terrible now when you can actually see her. You don’t know why your friend turned against you. You just hope that whatever caused her transformation won’t bring her back in some other, even more hideous form . . .",
       "pdf_page": 44,
-      "zh": "奸徒已经死了，邪恶已经离开了她，她的尸体清晰可见。当你真正看到她时，她看起来并不那么可怕。你不知道为什么你的朋友反对你。你只是希望无论是什么导致了她的转变，都不会让她以其他更可怕的形式回来。 。 。"
+      "zh": "奸徒倒地死去，邪恶离体后，她的身体终于显现出来。如今能看清她了，反倒觉得她没那么可怕。你不知道朋友为何会背叛你们，只希望那股令她转变的力量，不会再让她以另一种更加骇人的形态归来……"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 14,
+    "source_content_sha256": "c1ac8a808e03a26c437a629e65cb9a99f2709bdcd30b84fd76924c4bdb657f61",
+    "translation_content_sha256": "1acff935c445bf26052937725b75db9f4fac086beb9e07a57b8cf401db39c4a2",
+    "reviewed_at": "2026-12-03T08:37:48.455633+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、检定与例外；规范名以组件目录为准。"
+    ]
+  }
 }

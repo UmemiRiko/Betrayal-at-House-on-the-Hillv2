@@ -11,7 +11,7 @@
   "pdf_pages": [
     46
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:30:59.782825+00:00",
   "paragraphs": [
@@ -19,13 +19,27 @@
       "kind": "paragraph",
       "source": "This haunt uses the hidden traitor rules described on page 17 of the rulebook. All players read this haunt in the Secrets of Survival booklet.",
       "pdf_page": 46,
-      "zh": "此作祟使用规则手册第17页中描述的隐藏的奸徒规则。所有玩家都阅读好人规则书小册子中的作祟。"
+      "zh": "本作祟使用规则书第17页的隐藏奸徒规则。所有玩家均阅读《好人规则书》中的本篇作祟。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 1,
+    "source_content_sha256": "c15d5d9af334c29fceebb6005e38ecfc90e8792e7f9c8f4ffe1afdcc9f4d4e25",
+    "translation_content_sha256": "dccce2f858217911021b7f7c32968097500a40fb8668098f5f0954f4462583ca",
+    "reviewed_at": "2026-12-03T08:37:48.590653+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、检定与例外；规范名以组件目录为准。"
+    ]
+  }
 }

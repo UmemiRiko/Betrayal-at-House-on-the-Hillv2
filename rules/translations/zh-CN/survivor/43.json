@@ -12,7 +12,7 @@
     46,
     47
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:30:58.583739+00:00",
   "paragraphs": [
@@ -20,7 +20,7 @@
       "kind": "paragraph",
       "source": "Next to the spear, you fi nd a note that reads: “Ever since I touched that meteorite, ’I can feel the change working in me. I have studied it and looked at it under a microscope, and have found a twisted DNA that never came from this world. But what is even worse is that I have heard the creatures inside my blood. Talking to me. Telling me how much better use they can make of my body than what I have done with it. “I have sought an antidote serum, but I am out of time, and soon I will belong to the microbes entirely. Before that happens, if I can steel myself, I intend to run upon my spear like the ancient Romans and hopefully eradicate the alien spores once and for all. “If I do not succeed, perhaps these notes will help whoever comes after. I pray, though, that this disease will die with me. “You will know it by three stages. At fi rst, it feels like a particularly virulent fever, as your immune system fi ghts against it . . .” Uh oh. You’ve been feeling stuffed up ever since you got here. “In the second stage, the spores take over the host’s mind.” Can you trust all your friends? “And in the third stage . . . horror.”",
       "pdf_page": 46,
-      "zh": "在长矛旁边，你会发现一张纸条，上面写着：“自从我触摸了那块陨石，‘我能感觉到在我体内发生的变化。我研究了它，在显微镜下观察它，发现了一种从未来自这个世界的扭曲DNA。但更糟糕的是，我听到了我血液中的生物的声音。它们对我说话。告诉我，它们可以比我用它做的更好地利用我的身体。“我正在寻找一种解毒血清，但我找不到了。随着时间的推移，很快我就会完全属于微生物。在那之前，如果我能坚强起来，我打算像古罗马人一样用我的长矛奔跑，希望一劳永逸地消灭外星孢子。 “如果我没有成功，也许这些笔记会对后来的人有所帮助。不过，我祈祷这种疾病会和我一起死去。“你会通过三个阶段知道这一点。起初，感觉就像一场特别严重的发烧，因为你的免疫系统正在对抗它。 。 ”。呃哦。自从你来到这里之后，你就一直感觉很闷。 “在第二阶段，孢子接管宿主的思想。”你能相信你所有的朋友吗？ “而到了第三阶段。 。 。恐怖。”"
+      "zh": "长矛旁有一张纸条，上面写着：“自从碰过那块陨石，我就能感觉到体内正在发生变化。我研究它，用显微镜观察它，发现了一种绝不属于这个世界的扭曲DNA。更糟的是，我听见了血液里那些生物的声音。它们对我说话，告诉我，它们比我更懂得如何利用我的身体。\n“我一直在寻找解毒血清，但已经没有时间了，很快我就会完全属于这些微生物。在那之前，如果能鼓起勇气，我打算效仿古罗马人，扑向自己的长矛自尽，希望能彻底消灭这些外星孢子。\n“如果我失败了，也许这些笔记能帮助后来者。不过，我仍祈祷这场疾病能随我一同死去。\n“这种疾病有三个阶段。起初，你的免疫系统与它作战，感觉就像患了极其猛烈的高烧……”糟了。你自从来到这里就一直觉得鼻塞不适。“第二阶段，孢子控制宿主的思想。”你还能信任所有朋友吗？“而第三阶段……便是恐怖。”"
     },
     {
       "kind": "heading",
@@ -32,7 +32,7 @@
       "kind": "paragraph",
       "source": "Take a set of small monster tokens of the same color, numbered from 1 up to twice the number of explorers, and mix them up. Each player takes two and looks at them but doesn’t show them to anyone. Whoever has the token numbered 1 is the traitor. More traitors might appear as the haunt progresses. You remain a traitor even if you lose the token numbered 1 later on. If the Research Laboratory is not in the house, the haunt revealer searches the room stack for that tile and places it in a legal position. Then shuffl e the room stack. Set up the Turn/Damage track with a plastic clip at 1. You’ll use this to keep track of time Set aside a pile of triangular Knowledge roll tokens, as well as a pentagonal item token to represent the Serum.",
       "pdf_page": 46,
-      "zh": "取一组相同颜色的小怪物标记，编号从1到探索者数量的两倍，然后将它们混合起来。每个玩家拿两个并查看它们，但不向任何人展示。谁的标记编号为1，谁就是奸徒。随着作祟的进展，可能会出现更多的奸徒。即使您后来失去了编号为 1 的标记，您仍然是奸徒。如果研究实验室不在房子里，则作祟揭示者会在房间堆栈中搜索该图块并将其放置在合法位置。然后洗牌房间堆栈。在 1 处用塑料夹设置转动/损坏轨迹。您将用它来记录时间放置一堆三角形知识检定标记，以及一个五边形物品标记来代表血清。"
+      "zh": "取同一种颜色的小型怪物标记，编号从1至探索者人数的两倍，将它们混匀。每位玩家拿取两个，私下查看，不向任何人展示。拿到1号标记的人就是奸徒。随着作祟推进，可能出现更多奸徒；即使后来失去1号标记，也仍是奸徒。如果研究实验室尚未入场，由作祟揭示者从房间牌堆中找出该板块，合法放置，然后洗混房间牌堆。设置回合／伤害轨道，将塑料夹夹在1处，用来记录时间。另备一堆三角形知识检定标记，以及一个代表血清的五边形物品标记。"
     },
     {
       "kind": "heading",
@@ -44,7 +44,7 @@
       "kind": "paragraph",
       "source": "This haunt uses the hidden traitor rules described on page 17 of the rulebook. You all read this booklet, but one of you is a traitor.",
       "pdf_page": 46,
-      "zh": "此作祟使用规则手册第17页中描述的隐藏的奸徒规则。你们都读过这本小册子，但其中有一个是奸徒。"
+      "zh": "本作祟使用规则书第17页的隐藏奸徒规则。所有玩家都阅读本篇规则，但你们中有一人是奸徒。"
     },
     {
       "kind": "paragraph",
@@ -56,7 +56,7 @@
       "kind": "paragraph",
       "source": "Anyone who holds the traitor token cannot reveal it at any time.",
       "pdf_page": 46,
-      "zh": "任何持有奸徒标记的人任何时候都不能泄露它。"
+      "zh": "任何持有奸徒标记的人，都不能在任何时候公开该标记。"
     },
     {
       "kind": "heading",
@@ -68,55 +68,55 @@
       "kind": "paragraph",
       "source": "The heroes win when they have created the Serum and all living explorers have been inoculated.",
       "pdf_page": 46,
-      "zh": "当他们创造出血清并且所有活着的探索者都已接种时，英雄获胜。"
+      "zh": "英雄制作出血清，且所有仍存活的探索者均已接种时，英雄获胜。"
     },
     {
       "kind": "paragraph",
       "source": "If all the explorers are dead, or have become traitors or Aliens, then the traitor or traitors win. If the traitors win, the person who became a traitor most recently loses instead.",
       "pdf_page": 46,
-      "zh": "如果所有的探索者都死了，或者变成了奸徒或外星人，那么奸徒或奸徒获胜。如果奸徒获胜，那么最近成为奸徒的人就会输。"
+      "zh": "如果所有探索者都已死亡、成为奸徒或变成外星人，奸徒阵营获胜。不过，最后一个成为奸徒的玩家反而算作失败。"
     },
     {
       "kind": "heading",
       "source": "You Must Do This on Your Turn",
       "pdf_page": 46,
-      "zh": "轮到你时必须这样做"
+      "zh": "你的回合必须执行"
     },
     {
       "kind": "paragraph",
       "source": "The fi rst time each turn you occupy a room with another explorer, you must give each other one of your face-down monster tokens, chosen at random. If there are multiple other explorers in the room, exchange with only one; he or she must be an explorer you have not previously exchanged with, if possible. You can make only one exchange during each of your turns.",
       "pdf_page": 46,
-      "zh": "每次你第一次与另一个探索者占据一个房间时，你必须给对方一个面朝下的怪物标记，随机选择。如果房间内有多个其他探索者，则仅与一个交换；如果可能的话，他或她必须是您以前从未与之交换过的“探索者”。您在每个回合中只能进行一次交换。"
+      "zh": "在你的每个回合，第一次与另一名探索者同处一室时，你们必须各自随机选取自己的一枚面朝下怪物标记，互相交换。如果房间内还有多名探索者，只与其中一人交换；如果可能，必须选择此前尚未与你交换过的人。你的每个回合只能交换一次。"
     },
     {
       "kind": "paragraph",
       "source": "If you receive the token numbered 1 during one of these exchanges, you permanently become a traitor, even if you trade away that token later.",
       "pdf_page": 46,
-      "zh": "如果您在其中一次交换中收到编号为 1 的标记，您将永久成为奸徒，即使您稍后将其交易掉标记。"
+      "zh": "如果在交换中收到1号标记，你便永久成为奸徒，即使后来又将该标记换走也不例外。"
     },
     {
       "kind": "heading",
       "source": "The Haunt Revealer Must Do This . . .",
       "pdf_page": 46,
-      "zh": "作祟 揭露者必须这样做。 。 。"
+      "zh": "作祟揭示者必须这样做……"
     },
     {
       "kind": "paragraph",
       "source": ". . . at the end of his or her turn each round. Advance the Turn/Damage track to the next number. Then roll a number of dice equal to the turn number. This is a physical attack using Might against every explorer in the house; each explorer resists the attack using Might as normal. Traitors are not immune to this attack—the alien disease battles everyone’s immune system. There is no upper limit to the number of dice for this attack.",
       "pdf_page": 46,
-      "zh": "。 。 。在他或她每轮回合结束时。将转弯/伤害轨道前进到下一个数字。然后掷骰子的数量等于轮数。这是使用力量对屋内所有探索者进行物理攻击；每个探索者都正常使用力量抵抗攻击。 奸徒 无法免受这种攻击——外来疾病会与每个人的免疫系统作斗争。此次攻击的骰子数量没有上限。"
+      "zh": "……每轮自己的回合结束时，将回合／伤害轨道推进至下一个数字，然后掷等于该回合数字数量的骰子。这是对房屋内每一名探索者发动的力量身体攻击；每名探索者照常使用力量防御。奸徒也不能免疫此次攻击——外星疾病正与每个人的免疫系统作战。此次攻击的骰子数量没有上限。"
     },
     {
       "kind": "heading",
       "source": "Creating the Serum",
       "pdf_page": 47,
-      "zh": "创建血清"
+      "zh": "制作血清"
     },
     {
       "kind": "paragraph",
       "source": "Once per turn, if you are in the Research Laboratory, you can attempt a Knowledge roll of 5+. Add 1 die to this roll for each other explorer in the room, and an additional die if the Book is present. If the roll is successful, put a Knowledge Roll token in the room. Explorers can also search for herbs to create the Serum in the Conservatory or Gardens, if these rooms are in the house. At the end of your turn in either of these rooms, you can attempt a Knowledge roll of 3+. If the roll is successful, take a Knowledge Roll token (representing the herbs) and place it on your character card. Treat this token as an item; it can be dropped, traded, or stolen. You can search for herbs each turn and carry more than one Knowledge Roll token at a time. It is possible to collect more Knowledge Roll tokens than the number of players. Creating the Serum requires collecting as many Knowledge Roll tokens in the Research Laboratory as the number of explorers. At least one token must be discovered in the lab; at least one other must be from collected herbs. Whoever creates or brings the last token to the room takes the Serum token. If you are carrying the Serum, you can inject it into yourself or another willing explorer in the same room by spending 1 space of movement. Once injected, any explorer who is not a traitor no longer exchanges face-down monster tokens with other explorers, and he or she is no longer attacked by the alien disease. If any injected explorer’s traits are below their starting values, they are restored to their starting values.",
       "pdf_page": 47,
-      "zh": "每回合一次，如果你在研究实验室，你可以尝试 5+ 的知识检定。为房间中的每个探索者添加 1 个骰子，如果有书，则添加一个额外的骰子。如果掷骰成功，在房间里放置一个知识检定标记。 探索者还可以在温室或花园中寻找草药来制造血清（如果这些房间位于房屋内）。在这两个房间中的任何一个房间结束时，您都可以尝试 3+ 的知识检测定。如果掷骰成功，则将知识检定标记（代表草药）放在你的角色卡上。将此标记视为一个项目；它可以被丢弃、交易或被盗。您可以每轮搜索草药，并一次携带多个知识检定标记。可以收集比玩家数量更多的知识检定标记。创建血清需要在研究实验室中收集与探索者数量一样多的知识检定标记。必须在实验室中发现至少一个标记；至少另一种必须来自采集的草药。谁创建或将最后一个标记带到房间，谁就获得血清标记。如果您携带血清，您可以通过花费 1 个移动空间将其注射到自己或同一房间中的其他愿意的探索者体内。一旦注射，任何非奸徒的探索者将不再与其他探索者交换面朝下的怪物标记，并且他或她不再受到外来疾病的攻击。如果任何注入的探索者的特征低于其起始值，它们将恢复到起始值。"
+      "zh": "在研究实验室中，你每回合可以尝试一次知识检定，结果达到5+即可成功。房间内每有另一名探索者，此检定就多掷1颗骰子；书也在房间内时，再多掷1颗。成功后，在该房间放置一个知识检定标记。\n如果温室或花园已入场，探索者也可以在那里寻找制作血清的草药。在这两个房间之一结束自己的回合时，可以尝试一次知识检定，结果达到3+便获得一个知识检定标记，放在自己的角色卡上，代表草药。该标记视为物品，可以丢弃、交易或偷取。你每回合都可以寻找草药，并可同时携带多个知识检定标记；收集的标记总数可以超过玩家人数。\n要制作血清，必须在研究实验室中凑齐数量等于探索者人数的知识检定标记，其中至少一个来自实验室的检定，另至少一个来自采集的草药。完成最后一次检定或将最后一个所需标记带入房间的人，拿取血清标记。\n持有血清时，你可以花费1格移动力，给自己或同处一室且自愿的另一名探索者注射。不是奸徒的探索者接种后，不再与其他探索者交换面朝下的怪物标记，也不再受到外星疾病攻击。任何接受注射的探索者，其低于初始值的属性均恢复至各自的初始值。"
     },
     {
       "kind": "heading",
@@ -134,7 +134,7 @@
       "kind": "paragraph",
       "source": "If a traitor dies for any reason other than being injected with the Serum, that player announces that he or she is a traitor and that a transformation to the third stage is taking place. The transforming traitor skips his or her next turn. On that player’s subsequent turn, that explorer becomes an Alien. He or she drops any items (including Knowledge Roll tokens).",
       "pdf_page": 47,
-      "zh": "如果奸徒因注射血清以外的任何原因死亡，该玩家会宣布他或她是一个奸徒，并且正在向第三阶段转变。变形的奸徒会跳过他或她的下一个回合。在该玩家的下一个回合中，那个探索者变成了外星人。他或她掉落任何物品（包括知识检定标记）。"
+      "zh": "奸徒因注射血清以外的任何原因死亡时，该玩家必须宣布自己是奸徒，并正转化至第三阶段。正在转化的奸徒跳过自己的下一个回合；到再下一次自己的回合时，该探索者变成外星人，并掉落所有物品（包括知识检定标记）。"
     },
     {
       "kind": "heading",
@@ -152,37 +152,53 @@
       "kind": "paragraph",
       "source": "Aliens are not affected by the disease and cannot trade or be traded items or tokens. Aliens are treated as monsters for the purposes of movement and taking damage. If you are carrying the Serum, you can inject an unwilling explorer or an Alien in the same room with the Serum by defeating that character in physical combat using Speed. Doing so kills the traitor or Alien. A traitor who is injected is permanently killed and does not transform into an Alien. If you are carrying the Serum and are in the same room as a transforming traitor, you can inject the traitor by spending 1 space of movement. This also kills the traitor permanently.",
       "pdf_page": 47,
-      "zh": "外星人不受疾病影响，不能交易或被交易物品或标记。出于移动和受到伤害的目的，外星人被视为“怪物”。如果你携带血清，你可以通过使用速度在物理战斗中击败该角色，将不情愿的探索者或外星人注射到与血清相同的房间中。这样做会杀死“奸徒”或外星人。被注射的奸徒将被永久杀死，并且不会转变为外星人。如果您携带血清并且与变形的奸徒在同一个房间，您可以通过花费1个移动空间来注入奸徒。这也会永久杀死奸徒。"
+      "zh": "外星人不受疾病影响，不能交出或接收交易的物品或标记。在移动和承受伤害方面，外星人视为怪物。\n持有血清时，你可以用速度进行身体战斗，击败同处一室且不愿接种的探索者或外星人，强制给对方注射。如此会杀死奸徒或外星人。接受注射的奸徒永久死亡，不会转化为外星人。\n如果你持有血清，且与正在转化的奸徒同处一室，可以花费1格移动力给其注射，同样使其永久死亡。"
     },
     {
       "kind": "heading",
       "source": "If the Heroes Win . . .",
       "pdf_page": 47,
-      "zh": "如果英雄获胜。 。 。"
+      "zh": "如果英雄获胜……"
     },
     {
       "kind": "paragraph",
       "source": "Your infected friends looked exactly like themselves, but they were somehow . . . different. As you go out into the world from the house, you know that you will look carefully at everyone you meet from now on—seeking the signs . . .",
       "pdf_page": 47,
-      "zh": "你被感染的朋友看起来和他们自己一模一样，但他们却有些不同。 。 。不同的。当你走出家门走向外面的世界时，你知道从现在开始你会仔细观察你遇到的每一个人——寻找迹象。 。 。"
+      "zh": "被感染的朋友看起来与从前一模一样，却又有某种……不同。离开房屋、回到外面的世界后，你知道自己今后会仔细审视每一个遇见的人——寻找那些征兆……"
     },
     {
       "kind": "heading",
       "source": "If the Traitor Wins . . .",
       "pdf_page": 47,
-      "zh": "如果奸徒获胜。 。 。"
+      "zh": "如果奸徒获胜……"
     },
     {
       "kind": "paragraph",
       "source": "You’ve heard there are billions of life forms like these on this planet! It’s time to fi nd a major population center and start reproducing in earnest.",
       "pdf_page": 47,
-      "zh": "您听说过这个星球上有数十亿种这样的生命形式！是时候找到一个主要的人口中心并开始认真繁殖了。"
+      "zh": "听说这个星球上有数十亿个这样的生命！该找一处人口密集的大城市，开始大举繁殖了。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 27,
+    "source_content_sha256": "6d569477f2fcc37425eea806fe274d73d141b4399443b9c4760b0e8ac79d87ef",
+    "translation_content_sha256": "eb5fc9dbce21edfd313016f961d7d2d285da6680b154d74fa5c219a4b54481a0",
+    "reviewed_at": "2026-12-03T08:46:15.742313+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、检定与例外；规范名以组件目录为准。",
+      "跨章节术语及显式数量复核。",
+      "跨章节术语及显式数量复核。"
+    ]
+  }
 }

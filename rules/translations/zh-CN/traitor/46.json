@@ -11,7 +11,7 @@
   "pdf_pages": [
     49
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:31:15.315296+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "As you wander the corridors, you smell the aroma of a delicious banquet. You have been invited to a feast! As you try to guess the main course, your anticipation soon turns to fi endish delight. Human body parts scattered through the hallways, half-gnawed and overcooked, lead to a severed human head on a silver platter. Your friends in the House on the Hill have prepared your favorite meal. You are a civilized cannibal, and the freaks in the house are ready to help you prepare the next course: the victims you brought here yourself.",
       "pdf_page": 49,
-      "zh": "当你漫步在走廊上时，你会闻到美味宴会的香气。你被邀请参加一场盛宴！当你试图猜测主菜时，你的期待很快就会变成极度的喜悦。走廊里散落着人类的身体部位，半啃和煮过头，银盘上有一个被砍下的人头。您山上之家的朋友已经准备了您最喜欢的饭菜。你是一个文明的食人者，房子里的怪人已经准备好帮助你准备下一道菜：你自己带来的受害者。"
+      "zh": "漫步走廊时，你闻到了丰盛宴席的香气。你受邀来赴宴了！你正猜想着主菜是什么，期待很快便化成邪恶的狂喜。走廊里散落着煮得过熟、啃剩一半的人体残肢，循着它们望去，银盘上赫然摆着一颗人头。山丘上房屋中的朋友为你备好了最爱的佳肴。你是个文明的食人者，屋里的怪人们也已准备好帮你烹制下一道菜：那些由你亲自带来的受害者。"
     },
     {
       "kind": "heading",
@@ -31,19 +31,19 @@
       "kind": "paragraph",
       "source": "Your explorer is still in the game but has turned traitor.",
       "pdf_page": 49,
-      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+      "zh": "你的探索者仍留在游戏中，但已成为奸徒。"
     },
     {
       "kind": "paragraph",
       "source": "If the Dining Room isn’t in the house, search the room stack for it and put it on the ground fl oor. Then shuffl e that stack.",
       "pdf_page": 49,
-      "zh": "如果餐厅不在房子里，请在房间的书架中寻找它并将其放在一楼。然后洗牌该堆栈。"
+      "zh": "如果餐厅尚未入场，从房间牌堆中找出它，放置在一楼，然后洗混该牌堆。"
     },
     {
       "kind": "paragraph",
       "source": "Put a number of small purple monster tokens in the Dining Room equal to the number of heroes. These represent Cannibal Freaks.",
       "pdf_page": 49,
-      "zh": "在餐厅中放入与英雄数量相等的小紫色怪物标记。这些代表食人怪。"
+      "zh": "在餐厅放置数量等于英雄人数的小型紫色怪物标记，代表食人怪人。"
     },
     {
       "kind": "heading",
@@ -55,7 +55,7 @@
       "kind": "paragraph",
       "source": "Victims captured by the Cannibal Freaks have just escaped from the Attic. The heroes will probably try to save them.",
       "pdf_page": 49,
-      "zh": "被食人怪抓住的受害者刚刚从阁楼逃脱。 英雄可能会尝试拯救他们。"
+      "zh": "食人怪人抓来的受害者刚从阁楼逃脱。英雄多半会试图救走他们。"
     },
     {
       "kind": "heading",
@@ -67,7 +67,7 @@
       "kind": "paragraph",
       "source": ". . . either all the Victims are eaten or all the heroes are dead. If even one Victim escapes through the front door, you can win only by killing all the heroes.",
       "pdf_page": 49,
-      "zh": "。 。 。要么所有受害者都被吃掉，要么所有英雄都死了。即使只有一名受害者从前门逃走，只有杀死所有的英雄才能获胜。"
+      "zh": "……所有受害者被吃掉，或所有英雄死亡。只要有一名受害者从前门逃出，你就只能靠杀死所有英雄获胜。"
     },
     {
       "kind": "heading",
@@ -91,37 +91,37 @@
       "kind": "paragraph",
       "source": "If a Cannibal Freak is defeated by an attack, it’s killed instead of stunned.",
       "pdf_page": 49,
-      "zh": "如果食人怪物被攻击击败，它会被杀死，而不是眩晕。"
+      "zh": "食人怪人被攻击击败时直接死亡，不会眩晕。"
     },
     {
       "kind": "paragraph",
       "source": "Victims cannot attack. If you or a Cannibal Freak defeats a Victim in combat, the Victim is killed, and the attacker can feast (see “Feasting” below). A Victim infl icts no damage if it defeats the attacker.",
       "pdf_page": 49,
-      "zh": "受害者无法攻击。如果你或食人怪在战斗中击败了受害者，受害者就会被杀死，而攻击者可以享受盛宴（参见下面的“盛宴”）。如果受害者击败了攻击者，则不会造成任何伤害。"
+      "zh": "受害者不能攻击。你或食人怪人在战斗中击败受害者时，受害者死亡，攻击者可以进食（见下文“进食”）。受害者即使击败攻击者，也不造成伤害。"
     },
     {
       "kind": "paragraph",
       "source": "You and Cannibal Freaks do not slow Victims; Victims do not slow you or Freaks.",
       "pdf_page": 49,
-      "zh": "你和食人怪不会减缓受害者的速度；受害者不会减慢你或怪物的速度。"
+      "zh": "你和食人怪人不会减缓受害者的移动，受害者也不会减缓你或食人怪人的移动。"
     },
     {
       "kind": "heading",
       "source": "Feasting",
       "pdf_page": 49,
-      "zh": "盛宴"
+      "zh": "进食"
     },
     {
       "kind": "paragraph",
       "source": "When a Victim is killed, it becomes a Corpse (fl ip its token over to the stunned side to show this). When a hero is killed, tip over the dead hero’s fi gure. If you’re in the same room as a Corpse or dead hero at the start of your turn, you or a Cannibal Freak can feast on that body as long as there is no living hero in the room with you.",
       "pdf_page": 49,
-      "zh": "当受害者被杀死时，它会变成尸体（将其标记翻转到眩晕一侧以显示这一点）。当英雄被杀死时，翻倒死去的英雄的雕像。如果你在回合开始时与尸体或死者英雄在同一个房间，只要房间里没有活着的英雄，你或食人怪就可以享用尸体。"
+      "zh": "受害者死亡后变成尸体，将其标记翻到眩晕面来表示。英雄死亡时，将其人物模型放倒。如果你在自己的回合开始时与尸体或死亡英雄同处一室，且该房间没有活着的英雄，你或食人怪人就可以吃掉该尸体。"
     },
     {
       "kind": "paragraph",
       "source": "If you spend an entire turn feasting on a Corpse or dead hero (taking no other actions), you add 1 to each of your traits. A Cannibal Freak can also increase its traits in this way. (Keep track of increased traits on a piece of paper.) Once a dead hero or Corpse has been eaten, remove it from play.",
       "pdf_page": 49,
-      "zh": "如果你在整个回合中享用尸体或死者英雄（不采取其他行动），你的每个特质都会增加 1 点。食人怪也可以通过这种方式增强其特性。 （在一张纸上记录增加的特征。）一旦死亡的英雄或尸体被吃掉，将其从游戏中移除。"
+      "zh": "如果你用整个回合吃一具受害者或英雄的尸体，不采取任何其他行动，你的每项属性均增加1点。食人怪人也可以通过这种方式提高属性，在纸上记录增加后的属性。一具受害者或英雄的尸体被吃掉后，将其移出游戏。"
     },
     {
       "kind": "heading",
@@ -133,13 +133,27 @@
       "kind": "paragraph",
       "source": "You raise the head of your victim high and chant the fi nal ritual phrase: “Through fl esh and bone and blood I am become fl esh and bone and blood no more!” Power fl oods through your body, and you can feel mortality slip from your cells. Immortality fi lls the empty vessel of your fl esh. The cannibal freaks bow down and worship you.",
       "pdf_page": 49,
-      "zh": "你高高地举起受害者的头，吟诵最后的仪式短语：“通过肉、骨和血，我不再是肉、骨和血！”能量涌入你的身体，你会感觉到死亡从你的细胞中消失。不朽充满了你肉体的空容器。食人怪们向你鞠躬膜拜。"
+      "zh": "你高举受害者的头颅，吟诵仪式最后的咒句：“经由血肉与骨骼，我已不再是血肉与骨骼！”力量涌遍全身，你感觉到凡人的局限正从每个细胞中消退。不朽填满了你这具空荡的肉身。食人怪人纷纷俯首，对你顶礼膜拜。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 20,
+    "source_content_sha256": "005119602fbd4e24f3d02a318b17b5f72136f66292a455f9b9485b63c37714a9",
+    "translation_content_sha256": "d42e8409757d1833ce57498aa5f571bb7f3c6342958969a69452a5539d4f8749",
+    "reviewed_at": "2026-12-03T08:37:48.599080+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、检定与例外；规范名以组件目录为准。"
+    ]
+  }
 }

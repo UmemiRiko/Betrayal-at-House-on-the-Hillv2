@@ -7,11 +7,11 @@
   "title_zh": "降神会",
   "source_path": "rules/奸徒规则书.pdf",
   "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
-  "source_content_sha256": "d534796359d1298a6a85245f4d77dc5e50f31774bbb22427e1e3b441d51158b7",
+  "source_content_sha256": "c7364e9a8bcf1d7d843cbb7a5980e4fdd70c1a69b9e83d8f40537d52da450ea6",
   "pdf_pages": [
     5
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:26:58.920181+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "Adread chill descends upon the house, and mist rises in lazy coils from the fl oor. A voice clatters through the air. “I must rest . . . put my soul to rest . . . or die . . . ” As the words fade, the spirit board you are carrying begins to throb, matching the rhythm of your heart. Looking down at the board, you see the mist coil into letters on its surface: K I L L T H E M A L L.",
       "pdf_page": 5,
-      "zh": "可怕的寒意降临到房子上，薄雾从地板上懒洋洋地升起。一个声音在空中响起。 “我必须休息……让我的灵魂休息……否则就会死……”随着这句话的消失，你携带的灵板开始跳动，与你的心跳节奏相匹配。低头看板，您会看到薄雾在其表面盘绕成字母：K I L L T H E M A L L。"
+      "zh": "可怕的寒意笼罩山屋，薄雾从地板上盘旋升起。一个刺耳的声音回荡着：“我要安息……让我的灵魂安息……否则，你们就得死……”话音消退，你携带的通灵板开始颤动，节奏与你的心跳一致。你低头望去，薄雾在板面凝成几个字：杀光他们。"
     },
     {
       "kind": "heading",
@@ -31,25 +31,25 @@
       "kind": "paragraph",
       "source": "Your explorer is still in the game but has turned traitor.",
       "pdf_page": 5,
-      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+      "zh": "你的探索者仍然在场，但已经成为奸徒。"
     },
     {
       "kind": "paragraph",
       "source": "Set aside a small purple monster token to represent the Ghost.",
       "pdf_page": 5,
-      "zh": "留出一个小紫色怪物标记代表幽灵。"
+      "zh": "取一枚紫色小怪物标记代表幽灵，放在一旁备用。"
     },
     {
       "kind": "paragraph",
       "source": "Set aside 1 triangular Knowledge Roll token and 1 triangular Sanity Roll token.",
       "pdf_page": 5,
-      "zh": "预留 1 个三角形知识检定 标记 和 1 个三角形理智 卷标记。"
+      "zh": "取 1 枚三角形知识检定标记和 1 枚三角形理智检定标记，放在一旁备用。"
     },
     {
       "kind": "paragraph",
       "source": "If the Pentagram Chamber isn’t in the house, search the room stack for it and put it next to a basement doorway at least 5 tiles away from you or as far away from you as possible. Then shuffl e that stack.",
       "pdf_page": 5,
-      "zh": "如果五芒星密室不在房子里，请在房间的书架中搜索它，并将其放在地下室门口旁边，距离您至少 5 格或离您尽可能远。然后洗牌该堆栈。"
+      "zh": "若五芒星密室尚未在屋内，从房间牌堆中找出它，接在地下室的一处空门旁，距离你至少 5 块板块；若无法满足，就尽可能放得远。之后洗混房间牌堆。"
     },
     {
       "kind": "heading",
@@ -61,7 +61,7 @@
       "kind": "paragraph",
       "source": "They are trying to summon the Ghost before you do. If they succeed, they’ll gain control of the Ghost and receive a quest to complete. If they fail, they’ll try to destroy the Ghost instead.",
       "pdf_page": 5,
-      "zh": "他们正试图在你之前召唤幽灵。如果他们成功了，他们将获得对幽灵的控制权并收到一个需要完成的任务。如果他们失败了，他们会尝试消灭幽灵。"
+      "zh": "他们正试图抢先召唤幽灵。若成功，便取得幽灵的控制权，并获得一个必须完成的任务；若未能完成任务，他们就得改为设法消灭幽灵。"
     },
     {
       "kind": "heading",
@@ -73,49 +73,43 @@
       "kind": "paragraph",
       "source": ". . . all the heroes are dead, regardless of who summons the Ghost fi rst.",
       "pdf_page": 5,
-      "zh": "。 。 。无论谁先召唤幽灵，所有的英雄都死了。"
+      "zh": "无论哪方率先召唤幽灵，所有英雄死亡时，你获胜。"
     },
     {
       "kind": "heading",
       "source": "How to Summon the Ghost",
       "pdf_page": 5,
-      "zh": "如何召唤鬼魂"
+      "zh": "如何召唤幽灵"
     },
     {
       "kind": "paragraph",
       "source": "You are racing against the other explorers to summon the Ghost. To summon it, you must conduct a séance.",
       "pdf_page": 5,
-      "zh": "你正在与其他探索者赛跑以召唤幽灵。要召唤它，你必须举行降神会。"
+      "zh": "你正与其他探索者争抢召唤幽灵的机会，必须先完成降神会。"
     },
     {
       "kind": "paragraph",
       "source": "While you have the Spirit Board, you can attempt a Knowledge roll or a Sanity roll of 5+. During your turn, you can attempt only one of these rolls. On a success, take one token for the appropriate trait roll. When you’ve collected one Knowledge Roll token and one Sanity Roll token, you summon the Ghost.",
       "pdf_page": 5,
-      "zh": "当您拥有通灵板时，您可以尝试知识检测或理智检测5+。在你的回合中，你只能尝试其中一次掷骰。成功后，为相应的属性检测设置一个标记。当你收集到一张知识检定标记和一张理智检定标记时，你就可以召唤幽灵。"
+      "zh": "持有通灵板时，你可尝试知识或理智检定，目标均为 5+；在自己的回合中，只能尝试其中一种检定一次。成功时，取得一枚与本次属性相对应的检定标记。集齐一枚知识检定标记和一枚理智检定标记时，你就召唤出幽灵。"
     },
     {
       "kind": "paragraph",
       "source": "If you succeed with your summoning before the heroes do, put the Ghost token in the same room next to your explorer’s fi gure. If the heroes succeed fi rst, they will tell you what happens.",
       "pdf_page": 5,
-      "zh": "如果你在英雄之前召唤成功，请将幽灵标记放在你的探索者人物旁边的同一个房间里。如果英雄先成功，他们会告诉你会发生什么。"
+      "zh": "若你抢在英雄之前完成召唤，将幽灵标记放在你的探索者所在房间、棋子旁边。若英雄率先成功，由他们告诉你接下来会发生什么。"
     },
     {
       "kind": "heading",
-      "source": "If You Summon the",
+      "source": "If You Summon the Ghost First . . .",
       "pdf_page": 5,
-      "zh": "如果你召唤"
-    },
-    {
-      "kind": "heading",
-      "source": "Ghost First . . .",
-      "pdf_page": 5,
-      "zh": "鬼先。 。 。"
+      "zh": "若你率先召唤幽灵"
     },
     {
       "kind": "paragraph",
       "source": "Ghost’s declaration (read aloud): “I will have my revenge against the living!”",
       "pdf_page": 5,
-      "zh": "鬼魂的宣言（大声朗读）：“我要向生者报仇！”"
+      "zh": "幽灵宣告（大声朗读）：“我要向活人复仇！”"
     },
     {
       "kind": "heading",
@@ -127,49 +121,49 @@
       "kind": "stats",
       "source": "Speed 4 Sanity 6",
       "pdf_page": 5,
-      "zh": "速度 4 理智 6"
+      "zh": "速度 4，理智 6。"
     },
     {
       "kind": "paragraph",
       "source": "You control the Ghost if you summon it fi rst or if the heroes summon it fi rst but then fail in their quest. If your explorer dies, you still control the Ghost.",
       "pdf_page": 5,
-      "zh": "如果你先召唤幽灵，或者如果英雄先召唤它但随后任务失败，你就可以控制幽灵。如果你的探索者死了，你仍然可以控制幽灵。"
+      "zh": "若你率先召唤幽灵，或英雄先召唤它却未能完成任务，你便取得幽灵的控制权。即使你的探索者死亡，你仍继续控制幽灵。"
     },
     {
       "kind": "paragraph",
       "source": "The Ghost must move toward a hero during each turn you control it, attacking if it can.",
       "pdf_page": 5,
-      "zh": "在你控制的每个回合中，幽灵必须朝英雄移动，如果可以的话进行攻击。"
+      "zh": "在你控制幽灵的每个回合中，它必须朝一名英雄移动，并在能够攻击时发起攻击。"
     },
     {
       "kind": "paragraph",
       "source": "At the end of your fi rst turn in control of the Ghost, the house begins collapsing. The fi rst room to collapse must be the Attic; if the Attic isn’t in the house, choose any unoccupied upper-fl oor room. After that, at the end of each explorer’s turn, tell that explorer to choose a new room to collapse.",
       "pdf_page": 5,
-      "zh": "在你控制幽灵的第一个回合结束时，房子开始倒塌。第一个倒塌的房间一定是阁楼；如果阁楼不在房子里，请选择任何未被占用的楼上房间。之后，在每个探索者回合结束时，告诉探索者选择一个新的房间进行折叠。"
+      "zh": "你首次控制幽灵的回合结束时，山屋开始崩塌。第一个崩塌的房间必须是阁楼；若屋内没有阁楼，就选择一间无人占据的楼上房间。此后，每名探索者回合结束时，让该玩家选择一个新的房间崩塌。"
     },
     {
       "kind": "paragraph",
       "source": "To collapse a room, turn the room tile over so its back is showing. A room can’t collapse unless it is adjacent to another collapsed room. The adjacent rooms don’t need to have connecting doors. If an occupied room collapses, all explorers in that room are killed.",
       "pdf_page": 5,
-      "zh": "要折叠房间，请将房间瓷砖翻过来，使其背面露出来。一个房间不能倒塌，除非它与另一个倒塌的房间相邻。相邻的房间不需要有连通门。如果一个被占用的房间倒塌，该房间中的所有“探索者”都会被杀死。"
+      "zh": "房间崩塌时，将板块翻到背面。除第一个房间外，后续崩塌的房间必须与已经崩塌的房间相邻，但不必有门相通。若有探索者的房间崩塌，里面所有探索者都死亡。"
     },
     {
       "kind": "paragraph",
       "source": "Once the entire upper fl oor has collapsed, start collapsing the ground fl oor, beginning with the Grand Staircase. (Use pentagonal item tokens to mark each of the Grand Staircase, Foyer, and Entrance Hall as collapsed.) Once the ground fl oor is gone, collapse the basement, starting with the Basement Landing",
       "pdf_page": 5,
-      "zh": "一旦整个上层地板倒塌，就开始倒塌底层，从大楼梯开始。 （使用五边形项目标记将大楼梯，门厅和入口大厅标记为已折叠。）一旦底层消失，从地下室平台开始折叠地下室。"
+      "zh": "楼上全部崩塌后，开始让一层崩塌，从大楼梯开始。用五边形物品标记分别标记大楼梯、门厅和入口大厅的崩塌状态。一层全部崩塌后，再从地下室平台开始让地下室崩塌。"
     },
     {
       "kind": "paragraph",
       "source": "If the Mystic Elevator’s roll would take it to a fl oor where there are no uncollapsed rooms with open doorways, then it does not move.",
       "pdf_page": 5,
-      "zh": "如果神秘电梯的滚动会将其带到没有未倒塌的房间且门口打开的楼层，那么它就不会移动。"
+      "zh": "若神秘电梯的掷骰结果指向某楼层，而该楼层已没有尚未崩塌且带空门的房间，则电梯不移动。"
     },
     {
       "kind": "paragraph",
       "source": "Only the Ghost can move through collapsed rooms. The Ghost can also move through walls as though they were connecting doorways, but not through fl oors and ceilings.",
       "pdf_page": 5,
-      "zh": "只有幽灵可以穿过倒塌的房间。幽灵还可以穿过墙壁，就像它们连接门口一样，但不能穿过地板和天花板。"
+      "zh": "只有幽灵可以穿过已崩塌的房间。幽灵还可以穿墙，如同墙上有相连的门；但不能穿过楼板或天花板。"
     },
     {
       "kind": "heading",
@@ -181,19 +175,19 @@
       "kind": "paragraph",
       "source": "No one can attack until after the séance has been completed. If the heroes control the Ghost, they will tell you about special rules for attacking.",
       "pdf_page": 5,
-      "zh": "在降神会结束之前，任何人都不能攻击。如果英雄控制了幽灵，他们会告诉你特殊的攻击规则。"
+      "zh": "降神会完成之前，任何人都不能攻击。若英雄控制幽灵，由他们说明与攻击有关的特殊规则。"
     },
     {
       "kind": "paragraph",
       "source": "The Ghost makes Sanity attacks, which infl ict mental damage. Only a hero who possesses the Ring or a hero in the Pentagram Chamber can attack the Ghost, using Sanity only.",
       "pdf_page": 5,
-      "zh": "幽灵发动理智攻击，造成精神伤害。只有拥有戒指或五芒星密室中的英雄的英雄才能仅使用理智攻击Ghost。"
+      "zh": "幽灵用理智攻击，造成精神伤害。只有持有戒指或位于五芒星密室的英雄才能攻击幽灵，且只能使用理智。"
     },
     {
       "kind": "paragraph",
       "source": "If the Ghost attacks and rolls lower than a hero, it is not harmed.",
       "pdf_page": 5,
-      "zh": "如果幽灵攻击并掷骰低于英雄，则不会受到伤害。"
+      "zh": "幽灵主动攻击时，若掷骰结果低于英雄，幽灵不受伤害。"
     },
     {
       "kind": "heading",
@@ -205,13 +199,38 @@
       "kind": "paragraph",
       "source": "The mists fi ll the house now, from top to bottom. You glide through them, as silent as the ghost hovering by your side. Your heartbeat slows and stills. Silence. Now there are two spirits destined to haunt this place together. Forever.",
       "pdf_page": 5,
-      "zh": "现在，雾气充满了房子，从上到下。你滑过它们，就像盘旋在你身边的幽灵一样安静。你的心跳减慢并停止。 寂静。现在有两个灵魂注定要一起来到作祟这个地方。永远。"
+      "zh": "如今，浓雾从上到下填满山屋。你穿行其中，像身旁漂浮的幽灵一样无声无息。心跳越来越慢，终于停止。一片寂静。现在，有两个灵魂注定永远徘徊在这里，作祟不休。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "source_repairs": [
+    {
+      "kind": "joined_wrapped_heading",
+      "originals": [
+        "If You Summon the",
+        "Ghost First . . ."
+      ],
+      "source": "If You Summon the Ghost First . . .",
+      "pdf_page": 5
+    }
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 31,
+    "source_content_sha256": "c7364e9a8bcf1d7d843cbb7a5980e4fdd70c1a69b9e83d8f40537d52da450ea6",
+    "translation_content_sha256": "7c68f9f7de12acd7f1b558e24dff8a8fdf91dc8505af66f0f65650bfa9c8e410",
+    "reviewed_at": "2026-12-03T08:37:48.483056+00:00",
+    "notes": [
+      "合并跨行标题；奸徒须各成功一次知识与理智检定；崩塌按探索者回合推进，勿误译成折叠。"
+    ]
+  }
 }

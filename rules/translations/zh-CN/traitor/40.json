@@ -11,7 +11,7 @@
   "pdf_pages": [
     43
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:30:53.406157+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "The spirit board slides back and forth, back and forth across the letters, moving without anyone’s aid. Everyone stares in horrifi ed fascination as it spells out: B U R I E D A L I V E. Stupid board. Its little activity just broke the spell you used to keep your companions from realizing they’re missing one of their own—the victim you buried alive just before entering the house. If you don’t do something, your fellow explorers might fi nd your victim. That would never do! It’s all well and good to torture someone, but if your victim doesn’t die, it’s like . . . well, it’s like a nice dinner without dessert. And you love dessert.",
       "pdf_page": 43,
-      "zh": "灵板来回滑动，在字母上来回滑动，无需任何人的帮助即可移动。每个人都惊恐万状地盯着它，上面写着：B U R I E D A L I V E。愚蠢的董事会。它的小动作只是打破了你用来阻止你的同伴意识到他们失踪了的一个人的魔咒——你在进入房子之前活埋的受害者。如果你不采取行动，你的同伴探索者可能会找到你的受害者。那是绝对不行的！折磨某人固然很好，但如果你的受害者没有死，那就像是……。 。 。好吧，这就像一顿没有甜点的美味晚餐。而且你喜欢甜点。"
+      "zh": "通灵板无须任何人推动，便在字母间来回滑动。众人惊恐却又着迷地看着它拼出：“B U R I E D A L I V E——活埋。”愚蠢的通灵板。这小小的动静竟打破了你的咒语，让同伴们想起自己少了一个人——正是你进屋前活埋的受害者。再不做点什么，其他探索者就可能找到对方。绝不能如此！折磨人固然不错，可要是受害者没死，就像……好吧，就像一顿丰盛晚餐没有甜点。而你最爱甜点。"
     },
     {
       "kind": "heading",
@@ -31,19 +31,19 @@
       "kind": "paragraph",
       "source": "Your explorer is still in the game but has turned traitor.",
       "pdf_page": 43,
-      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+      "zh": "你的探索者仍留在游戏中，但已成为奸徒。"
     },
     {
       "kind": "paragraph",
       "source": "Set up the Turn/Damage track with a plastic clip at 0. You’ll use it to keep track of time.",
       "pdf_page": 43,
-      "zh": "使用塑料夹将转动/损坏轨迹设置为 0。您将用它来记录时间。"
+      "zh": "设置回合／伤害轨道，将塑料夹夹在0处，用它记录时间。"
     },
     {
       "kind": "paragraph",
       "source": "Choose an already discovered basement room in the house. Secretly write down your choice. The person you buried is in that room. If there are fewer than fi ve rooms (including the Basement Landing) currently in the basement, draw and place basement rooms until there are fi ve. Then write down which one is the burial room.",
       "pdf_page": 43,
-      "zh": "选择房子里一个已经发现的地下室。偷偷写下你的选择。你埋葬的人就在那个房间里。如果地下室目前少于五个房间（包括地下室平台），则抽取并放置地下室房间，直到有五个。然后写下哪一间是墓室。"
+      "zh": "选择房屋地下层中一个已被发现的房间，秘密记下你的选择，被埋者就在其中。如果地下层目前不足5个房间（含地下室平台），抽取并放置地下层房间，直到共有5个，再记下哪一个是埋人房间。"
     },
     {
       "kind": "heading",
@@ -55,7 +55,7 @@
       "kind": "paragraph",
       "source": "They’re trying to rescue the buried person.",
       "pdf_page": 43,
-      "zh": "他们正试图营救被埋的人。"
+      "zh": "他们正试图救出被埋者。"
     },
     {
       "kind": "heading",
@@ -67,19 +67,19 @@
       "kind": "paragraph",
       "source": ". . . the buried person is dead.",
       "pdf_page": 43,
-      "zh": "。 。 。被埋的人已经死了。"
+      "zh": "……被埋者死亡。"
     },
     {
       "kind": "heading",
       "source": "You Must Do This . . .",
       "pdf_page": 43,
-      "zh": "你必须这样做。 。 。"
+      "zh": "你必须这样做……"
     },
     {
       "kind": "paragraph",
       "source": ". . . at the end of your turn. Advance the Turn/ Damage track to the next number, beginning with 1. Then roll a number of dice equal to that number. The buried person takes that much physical damage. Keep track of the total amount: The buried person can take 12 points of damage before dying.",
       "pdf_page": 43,
-      "zh": "。 。 。在你的回合结束时。将回合/伤害轨道前进到下一个数字，从 1 开始。然后掷骰子数量等于该数字。被埋葬的人拿走那么多身体伤害。记录总金额：被埋葬的人在死亡前可能会受到 12 点伤害。"
+      "zh": "……在你的回合结束时，将回合／伤害轨道推进至下一个数字，从1开始。然后掷等于该数字数量的骰子，对被埋者造成等于结果的身体伤害。记录累计伤害：被埋者承受12点伤害后就会死亡。"
     },
     {
       "kind": "heading",
@@ -91,13 +91,13 @@
       "kind": "paragraph",
       "source": "The Spirit Board will help the heroes. The explorer currently carrying it can’t trade or drop it.",
       "pdf_page": 43,
-      "zh": "通灵板将帮助英雄。当前携带它的探索者无法交易或掉落它。"
+      "zh": "通灵板会帮助英雄。当前持有它的探索者不能交易或丢弃它。"
     },
     {
       "kind": "paragraph",
       "source": "If you defeat the hero carrying the Spirit Board by 2 or more with a Might attack, you can steal the Spirit Board instead of infl icting damage. If you do so, the Spirit Board is immediately destroyed, and the card is discarded.",
       "pdf_page": 43,
-      "zh": "如果你用力量攻击击败了2个或更多携带通灵板的英雄，你可以偷走通灵板而不是造成伤害。这样做的话，通灵板立即被破坏，并且该卡被舍弃。"
+      "zh": "如果你用力量攻击击败持有通灵板的英雄，且检定结果至少高出对方2点，你可以选择偷走通灵板，代替造成伤害。若如此做，通灵板立即被摧毁，弃掉该牌。"
     },
     {
       "kind": "heading",
@@ -109,13 +109,27 @@
       "kind": "paragraph",
       "source": "Ahhhh, yes. Your frantic companions were just too late. Somehow this whole exercise has made you a little peckish. Time for a late dinner . . . with dessert.",
       "pdf_page": 43,
-      "zh": "啊啊，是的。你那些疯狂的同伴来得太晚了。不知何故，整个练习让你有点饿了。是时候吃晚饭了。 。 。配甜点。"
+      "zh": "啊，没错。手忙脚乱的同伴们还是来晚了。不知怎的，这番折腾让你有点饿了。该吃顿宵夜了……当然，要有甜点。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 16,
+    "source_content_sha256": "55179f0d28ca78923d04af0253ec469c6de44d6be214d9397c63487b0370a511",
+    "translation_content_sha256": "d772c739c1406f9333fa767d5374b7b573c791a94075373b1364e220e07ac094",
+    "reviewed_at": "2026-12-03T08:37:48.583502+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、检定与例外；规范名以组件目录为准。"
+    ]
+  }
 }

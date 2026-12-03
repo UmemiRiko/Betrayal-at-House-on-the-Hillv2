@@ -18,12 +18,12 @@
       "paragraphs": [
         {
           "source": "A few of the haunts feature a hidden traitor, whose identity is secret from all the other players. When a haunt calls for a hidden traitor, count out small monster tokens of one color, numbered from 1 up to the number of players. Shuffle the tokens and deal out one to each player, face down (with the “S” showing). Whoever gets the token numbered 1 is the traitor. Play continues clockwise from the person to the left of the haunt revealer.",
-          "zh": "少数作祟使用隐藏奸徒，其身份对其他玩家保密。取同色小怪物标记，编号从 1 到玩家人数，洗混后每人暗发一枚（S 面朝上）。拿到 1 号的是奸徒。从揭示者左手边玩家开始，按正常方向继续。具体剧本可以改变发标记方式。",
+          "zh": "少数作祟使用隐藏奸徒，其身份对所有其他玩家保密。取同色小怪物标记，编号从 1 到玩家人数，洗匀后每人暗发一枚，S 面朝上。拿到 1 号的玩家是奸徒。从作祟揭示者左手边的玩家开始，按顺时针方向继续游戏。",
           "pdf_page": 9
         },
         {
           "source": "Haunts with hidden traitors do not appear in the Traitor’s Tome. Instead, the goal and abilities of the traitor are described under the haunt in Secrets of Survival, which everyone reads.",
-          "zh": "隐藏奸徒剧本的目标和能力写在《好人规则书》的对应章节中，由所有玩家共同阅读；不使用《奸徒规则书》中另一号剧本的内容。",
+          "zh": "隐藏奸徒剧本不在《奸徒规则书》中另列规则。奸徒的目标和能力写在《好人规则书》的本号章节内，由所有玩家共同阅读。",
           "pdf_page": 10
         },
         {
@@ -63,7 +63,7 @@
       "paragraphs": [
         {
           "source": "When your explorer becomes a traitor, if you are being impeded by a previously drawn event card (such as the Debris or Webs), you are freed from that effect. In addition, you can use the following abilities (unless a haunt says otherwise).",
-          "zh": "探索者成为奸徒时，解除此前抽到的事件对自己的妨碍，例如瓦砾或蛛网。除非本章另有规定，奸徒还可使用下列能力。隐藏奸徒应同时遵守隐藏身份及本章的公开限制。",
+          "zh": "探索者成为奸徒时，解除此前抽到的事件对自己的妨碍，例如‘坠落碎屑’或‘蛛网’。除非本章另有规定，奸徒还可使用下列能力。",
           "pdf_page": 9
         },
         {
@@ -73,7 +73,7 @@
         },
         {
           "source": "• You can choose not to be affected by an event card or the Bite omen card. If you choose to be affected by a card, you do so after reading it but before making any rolls or doing any other action stated on the card. You then have to accept the result of any rolls or penalties.",
-          "zh": "可以选择不受事件牌或咬伤预兆的影响。若选择接受某张牌的影响，必须在读牌后、掷骰或进行牌上任何操作前决定；一旦接受，就必须承担掷骰结果和惩罚。",
+          "zh": "可以选择不受事件牌或‘噬咬’预兆牌的影响。若选择接受某张牌的影响，必须在读牌后、掷骰或进行牌上任何操作前决定；一旦接受，就必须承担掷骰结果和惩罚。",
           "pdf_page": 9
         },
         {
@@ -118,7 +118,7 @@
         },
         {
           "source": "• Like the tr aitor, monsters can ignore any harmful text on a room tile. A monster still slides to the Basement Landing when it moves onto the Coal Chute. It can pass through the Revolving Wall without rolling. Monsters can freely move up or down from the Coal Chute and Collapsed Room, and they can climb up to the Gallery. However, monsters cannot benefit from text on a room tile that increases a trait (such as the Larder or Gymnasium).",
-          "zh": "怪物可忽略房间板块的有害文字；进入煤槽仍须滑到地下室平台。通过旋转墙不必掷骰，可以自由沿煤槽或坍塌房间上下移动，也可攀上画廊。但不能利用食物储藏室、健身房等房间文字增加属性。",
+          "zh": "怪物与奸徒一样，可以忽略房间板块的有害文字；进入煤槽仍须滑到地下室平台。通过旋转墙不必检定，可以自由沿煤槽或坍塌房间上下移动，也可攀上画廊。但不能利用食品储藏室、健身房等房间文字增加属性。",
           "pdf_page": 10
         },
         {

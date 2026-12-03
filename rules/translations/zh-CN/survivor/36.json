@@ -4,14 +4,14 @@
   "number": 36,
   "side": "survivor",
   "title_en": "Better with Friends",
-  "title_zh": "和朋友一起更好",
+  "title_zh": "与朋友相伴更好",
   "source_path": "rules/好人规则书.pdf",
   "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
   "source_content_sha256": "d2d69c9f147fa49c3819135f33c1bff085c11023dbff04b6852603f0f2b1e580",
   "pdf_pages": [
     39
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:30:45.690018+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "The medallion glows a bluish-black, pulsing steadily in the gloom. You feel the house shift as water rushes into the basement. Didn’t someone mention a boat stored in the attic? All of you immediately run up the stairs—all except the one who brought you here. Your traitorous companion doesn’t seem interested in escaping. The house is sinking! You don’t have time to fi gure out why, but you might have enough time to escape.",
       "pdf_page": 39,
-      "zh": "奖章发出蓝黑色的光芒，在黑暗中稳定地跳动。当水涌入地下室时，你会感觉到房子在移动。没有人提到阁楼里有一艘船吗？你们所有人都立即跑上楼梯——除了带你们来这里的人。你的叛徒同伴似乎对逃跑不感兴趣。房子正在下沉！你没有时间找出原因，但你可能有足够的时间逃跑。"
+      "zh": "徽章在昏暗中泛着蓝黑色光芒，稳定地搏动。水涌入地下室，你感觉房屋正在挪动。不是有人提过，阁楼里存着一艘船吗？所有人立刻冲上楼梯，唯独带你们来这里的人没有动。背叛你们的同伴似乎无意逃离。房屋正在下沉！你没时间弄清原因，但也许还有时间逃生。"
     },
     {
       "kind": "heading",
@@ -31,7 +31,7 @@
       "kind": "paragraph",
       "source": "The traitor has lured you here to die. The house is sinking into an underground swamp, and you will drown unless you escape.",
       "pdf_page": 39,
-      "zh": "奸徒已经把你引诱到这里来送死了。房子正在陷入地下沼泽，除非你逃脱，否则你就会被淹死。"
+      "zh": "奸徒将你们骗来送死。房屋正在沉入地下沼泽，若不能逃脱，你们就会溺死。"
     },
     {
       "kind": "heading",
@@ -43,43 +43,43 @@
       "kind": "paragraph",
       "source": ". . . at least half the heroes who started the haunt (rounding up) escape the house alive. You can’t leave any living heroes behind in the house when you escape.",
       "pdf_page": 39,
-      "zh": "。 。 。发起“作祟”（向上取整）的“英雄”中至少有一半人活着逃离了房子。当你逃跑时，你不能把任何活着的英雄留在房子里。"
+      "zh": "作祟开始时的英雄中，至少半数（向上取整）活着逃出房屋。逃离时，不能将任何仍活着的英雄留在屋内。"
     },
     {
       "kind": "heading",
       "source": "How to Escape the House",
       "pdf_page": 39,
-      "zh": "如何逃离房子"
+      "zh": "如何逃离房屋"
     },
     {
       "kind": "paragraph",
       "source": "The Rowboat is in the Attic. If the Attic is not yet in the house, you’ll have to explore the upper fl oor until you fi nd it. Pick up the Rowboat and carry it from the Attic to the Balcony or Tower. (Put the Rowboat token on your character card while you’re carrying it.) The Rowboat is a heavy item, so while you’re carrying it, each room you enter counts as 2 spaces of movement. (Only one hero can carry the Rowboat, but it can be traded.) The Dog cannot carry the Rowboat. As soon as all the living heroes are in the Balcony or Tower with the Rowboat, you escape. You can’t escape while any living hero is still in the house.",
       "pdf_page": 39,
-      "zh": "划艇位于阁楼。如果阁楼还没有在房子里，你就必须探索上层直到找到它。拿起划艇并将其从阁楼带到阳台或塔楼。 （携带划艇标记时将其放在角色卡上。）划艇是重物，因此在携带划艇时，您进入的每个房间都算作2个移动空间。 （只有一艘英雄可以携带划艇，但可以交易。）狗不能携带划艇。一旦所有活着的英雄都在划艇的阳台或塔楼中，你就可以逃脱。当任何活着的英雄仍在房子里时，你无法逃脱。"
+      "zh": "划艇位于阁楼。若阁楼尚未入场，必须探索楼上，直到找到它。拿起划艇，从阁楼运到阳台或塔楼；携带时将划艇标记放在自己的角色卡上。划艇很重，携带期间每进入一间房间都消耗2点移动力。每次只能由一名英雄携带，但可以转交。狗不能携带划艇。所有存活英雄与划艇一起到达阳台或塔楼时，便立即逃脱。只要屋内仍留有任何活着的英雄，就不能逃离。"
     },
     {
       "kind": "heading",
       "source": "Effects of Flooding",
       "pdf_page": 39,
-      "zh": "洪水的影响"
+      "zh": "水淹的影响"
     },
     {
       "kind": "paragraph",
       "source": "If any explorer (including the traitor) begins a turn on a fl ooded level of the house, the following effects apply: Partially Flooded: Move 2 fewer spaces that turn. Fully Flooded: Move 4 fewer spaces that turn and take 2 points of physical damage. This damage cannot be prevented or reduced in any way. No matter how fl ooded the house is, you can always move at least 1 space each turn.",
       "pdf_page": 39,
-      "zh": "如果任何探索者（包括奸徒）在房屋被淹没的楼层开始转弯，则会产生以下效果： 部分被淹没：转弯时少移动 2 个空格。完全淹没：减少移动 4 个转弯空间并获得 2 分 身体伤害。这种损害无法以任何方式预防或减少。无论房子被水淹没多少，你总是可以每回合至少移动 1 个空间。"
+      "zh": "任何探索者（包括奸徒）若在被水淹的楼层开始回合，受到以下影响：部分淹没，当回合少移动2格；完全淹没，当回合少移动4格，并承受2点身体伤害，该伤害不能以任何方式防止或减少。无论淹水多严重，每回合始终至少可以移动1格。"
     },
     {
       "kind": "heading",
       "source": "Slowing the Flood",
       "pdf_page": 39,
-      "zh": "减缓洪水"
+      "zh": "延缓水淹"
     },
     {
       "kind": "paragraph",
       "source": "The traitor is using the Turn/Damage track to mark the passage of time. During your turn, you can drop the Medallion in a partially or fully fl ooded room to stop the sinking for one turn. When you do, discard that card. During the traitor’s next turn, he or she does not advance the Turn/Damage track.",
       "pdf_page": 39,
-      "zh": "奸徒 使用转弯/损坏轨道来标记时间的流逝。在你的回合中，你可以将徽章扔进部分或完全被淹没的房间，以阻止下沉一回合。当你这样做时，弃掉那张卡。在奸徒的下一个回合中，他或她不会推进回合/伤害轨迹。"
+      "zh": "奸徒使用回合／伤害轨道记录时间。在自己的回合中，你可以将徽章扔在部分或完全淹没的房间，阻止房屋下沉一个回合；弃掉徽章牌。奸徒的下个回合不推进回合／伤害轨道。"
     },
     {
       "kind": "heading",
@@ -91,13 +91,27 @@
       "kind": "paragraph",
       "source": "Paddling with all your might, you move the boat away from the foundering house. You can hear your friend screaming at you over and over: “Come back! Come back! Death is better with friends! Share it with me!” Hmmm. That’s one offer of hospitality you should refuse.",
       "pdf_page": 39,
-      "zh": "你用尽全力划桨，把船从正在下沉的房子移开。你可以听到你的朋友一遍又一遍地对你尖叫：“回来！回来！和朋友一起死亡更好！与我分享！”嗯。这是你应该拒绝的一项招待提议。"
+      "zh": "你用尽全力划桨，让船远离下沉的房屋。朋友的尖叫一遍遍传来：“回来！回来！死也要有朋友作伴才好！和我一起吧！”嗯，这份盛情，你还是谢绝为妙。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 13,
+    "source_content_sha256": "d2d69c9f147fa49c3819135f33c1bff085c11023dbff04b6852603f0f2b1e580",
+    "translation_content_sha256": "4d41a49d4809c29eea863733fcdf78b13a4fbafcd2c0e21cfe3ba68c82bd7445",
+    "reviewed_at": "2026-12-03T08:37:48.439563+00:00",
+    "notes": [
+      "逐段对照英文审校。原文两方关于水淹是否影响奸徒存在冲突：好人段8含奸徒，奸徒段20明确不含；忠实保留，待核原版。"
+    ]
+  }
 }

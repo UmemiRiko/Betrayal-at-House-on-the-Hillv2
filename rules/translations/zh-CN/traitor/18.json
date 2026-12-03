@@ -4,14 +4,14 @@
   "number": 18,
   "side": "traitor",
   "title_en": "United We Stand",
-  "title_zh": "我们团结一致",
+  "title_zh": "团结则存",
   "source_path": "rules/奸徒规则书.pdf",
   "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
   "source_content_sha256": "ab99ba9465768fbc51075a388bf495b5b4e39be6b7c4906055e242e6ee06ac04",
   "pdf_pages": [
     21
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:30:30.490260+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "At fi rst, the pain is agonizing, but soon enough, it gives clarity—and understanding. The fl esh is weak . . . but it can be molded, just like wax. The more malleable the wax becomes, the stronger you grow. Your fl esh is fl owing. Now all you need is more fl esh. A lot more fl esh.",
       "pdf_page": 21,
-      "zh": "起初，痛苦是令人痛苦的，但很快，它就带来了清晰和理解。肉身薄弱。 。 。但它可以像蜡一样被模制。蜡的延展性越强，你就会变得越强壮。你的肉在流动。现在你需要的只是更多的肉。肉多了很多。"
+      "zh": "起初，疼痛令人难以忍受，但很快，它带来了清醒与领悟。血肉是软弱的……但也能像蜡一样塑形。蜡越柔韧，你就越强大。你的血肉在流淌。现在，你只需要更多血肉，多得多的血肉。"
     },
     {
       "kind": "heading",
@@ -31,13 +31,13 @@
       "kind": "paragraph",
       "source": "Your explorer is still in the game but has turned traitor.",
       "pdf_page": 21,
-      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+      "zh": "你的探索者仍在游戏中，但已成为奸徒。"
     },
     {
       "kind": "paragraph",
       "source": "Take the Turn/Damage track and two plastic clips. Set one along the top to 5, representing your new Might. Set the other along the bottom to the number of explorers + 1, representing your new Speed. Your mental traits remain unchanged.",
       "pdf_page": 21,
-      "zh": "拿走转弯/损坏轨道和两个塑料夹。将顶部的 1 设置为 5，代表您的新力量。将底部的另一个设置为数字探索者 + 1，代表您的新速度。你的心理特征保持不变。"
+      "zh": "取出回合／伤害轨道和两个塑料夹。将上方的夹子标在5处，代表你新的力量；将下方的夹子标在“探索者人数+1”处，代表你新的速度。精神属性不变。"
     },
     {
       "kind": "heading",
@@ -61,19 +61,19 @@
       "kind": "paragraph",
       "source": ". . . you kill at least two of the heroes to absorb them and gain strength, then escape through the front door. Alternatively, you win if all but one of the heroes are dead (no one will believe his or her wild story).",
       "pdf_page": 21,
-      "zh": "。 。 。你杀死至少两个英雄来吸收它们并获得力量，然后从前门逃走。或者，如果英雄中除了一个之外的所有人都死了（没有人会相信他或她的疯狂故事），你就赢了。"
+      "zh": "杀死至少两名英雄，将其吸收以增强力量，然后从前门逃出。或者，当英雄中只剩一人存活时，你也获胜，因为没人会相信那个人离奇的故事。"
     },
     {
       "kind": "heading",
       "source": "Special Movement Rule",
       "pdf_page": 21,
-      "zh": "特殊运动规则"
+      "zh": "特殊移动规则"
     },
     {
       "kind": "paragraph",
       "source": "Roll a number of dice equal to your Speed to determine your movement each turn, instead of your normal movement. You can always move at least 1 space no matter what you roll.",
       "pdf_page": 21,
-      "zh": "掷骰子的数量等于您的速度，以确定您每轮的移动，而不是正常的移动。无论你滚动什么，你总是可以移动至少 1 格。"
+      "zh": "每个回合，掷与你的速度数值相等数量的骰子，以结果决定可移动格数，代替通常的移动方式。无论掷骰结果如何，你始终至少可以移动1格。"
     },
     {
       "kind": "heading",
@@ -91,19 +91,19 @@
       "kind": "paragraph",
       "source": "A hero using the Ring can attack you with Sanity. If the hero defeats you, he or she can move you in any direction as many spaces as the difference in die rolls instead of infl icting damage. If the Dynamite explodes in your room, you are stunned for one turn.",
       "pdf_page": 21,
-      "zh": "使用戒指的英雄可以用理智攻击你。如果英雄击败了你，他或她可以将你向任何方向移动，距离与骰子的差异相同，而不是造成伤害。如果炸药在你的房间爆炸，你将在一个回合中成为眩晕。"
+      "zh": "使用戒指的英雄可以用理智攻击你。如果英雄击败你，可以不造成伤害，而是将你向任意方向移动，格数等于双方掷骰结果之差。如果炸药在你的房间内爆炸，你会眩晕一个回合。"
     },
     {
       "kind": "paragraph",
       "source": "If any heroes escape from the house, you can attempt to pull them back in. You must be in the Entrance Hall, a room with an outside-facing window (Grand Staircase, Master Bedroom, Bedroom, Chapel, and Dining Room), or a room that is open to the outside (Conservatory, Entrance Hall, Gardens, Graveyard, Patio, Tower, and Balcony). Make a Might roll against the Might of the strongest hero outside the house. That hero adds 1 to the roll for each other hero who is also outside. If you roll higher, you pull a hero of your choice back into the house and can then attack him or her normally (place the hero in your room). You can do this multiple times during a turn until you fail an attack.",
       "pdf_page": 21,
-      "zh": "如果有英雄逃出房子，你可以尝试将他们拉回来。你必须在入口大厅，一个有朝外窗户的房间（楼梯、主卧室、卧室、礼拜堂和餐厅），或者一个向外开放的房间（温室、入口大厅、花园、墓园、壁炉、塔楼和阳台）。与屋外最强英雄的力量进行力量检测。该英雄为同样在场外的其他英雄增加 1 点。如果你掷得更高，你可以将你选择的英雄拉回屋里，然后可以正常攻击他或她（将英雄放在你的房间里）。你可以在一个回合中多次执行此操作，直到攻击失败。"
+      "zh": "如果有英雄逃出房屋，你可以尝试将其拉回。你必须位于入口大厅，或有朝外窗户的房间（大楼梯、主卧室、卧室、礼拜堂、餐厅），或通向屋外的房间（温室、入口大厅、花园、墓园、露台、塔楼、阳台）。与屋外力量最高的英雄进行力量对抗检定；每有一名其他英雄也在屋外，该英雄的检定结果便加1。如果你的结果更高，就将你选择的一名英雄拉回屋内，放在你的房间中，随后你可正常攻击该英雄。每回合你可以反复尝试拉人，直到一次攻击失败为止。"
     },
     {
       "kind": "paragraph",
       "source": "If you kill a hero, you absorb him or her into your body. Increase your Might by 1 and reduce your Speed by 1.",
       "pdf_page": 21,
-      "zh": "如果你杀死了一个‘英雄’，你就会把他或她吸收到你的身体里。将您的力量增加1，并将您的速度减少1。"
+      "zh": "每杀死一名英雄，你就将其吸收进身体。你的力量增加1，速度减少1。"
     },
     {
       "kind": "heading",
@@ -115,13 +115,27 @@
       "kind": "paragraph",
       "source": "Flesh, fl esh, glorious fl esh! It bubbles and streams and swells over your every muscle and pore, growing larger and thicker, absorbing more and more victims! Will it stop? Can it stop? You don’t know, and you don’t care anymore. There is only fl esh.",
       "pdf_page": 21,
-      "zh": "肉，肉，光荣的肉！它在你的每一块肌肉和毛孔上冒泡、流淌、膨胀，变得越来越大、越来越厚，吸收了越来越多的受害者！它会停止吗？能停下来吗？你不知道，你也不再关心。只有肉体。"
+      "zh": "血肉，血肉，辉煌的血肉！它在你的每一块肌肉、每一个毛孔上翻涌、流淌、膨胀，变得越来越庞大、越来越厚实，吸收越来越多的受害者！它会停止吗？它能停止吗？你不知道，也不再关心。只剩血肉。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 17,
+    "source_content_sha256": "ab99ba9465768fbc51075a388bf495b5b4e39be6b7c4906055e242e6ee06ac04",
+    "translation_content_sha256": "4e3f44fa712c8c91b2f64b3e62f86df4a7ef03b52fa1ad2cd961d4cacf4f0fc6",
+    "reviewed_at": "2026-12-03T08:37:48.525175+00:00",
+    "notes": [
+      "逐段对照英文复核叙事、检定、数量、时序、例外和胜负条件；组件名称按Catalog规范。"
+    ]
+  }
 }

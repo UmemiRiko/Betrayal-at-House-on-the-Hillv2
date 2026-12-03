@@ -4,14 +4,14 @@
   "number": 23,
   "side": "survivor",
   "title_en": "Tentacled Horror",
-  "title_zh": "触手恐怖",
+  "title_zh": "触手恐魔",
   "source_path": "rules/好人规则书.pdf",
   "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
   "source_content_sha256": "f246049987b3d2e2768799c9e2191fc9cc64d89351bd915ada535e034d7a836f",
   "pdf_pages": [
     25
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:28:43.763644+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "Ropy lengths of muscled tissue fl ail into view. Jagged, horn-rimmed suckers cover the boneless arm, pulsing and clicking like disembodied teeth. The rubbery length scuttles across a fellow explorer’s leg, then tightens convulsively. Horn-rimmed suckers saw at your friend’s limb, nearly severing it, before he is pulled out of sight as if being reeled in. Your friend’s screams grow fainter in the distance before abruptly stopping. Then the tentacle returns.",
       "pdf_page": 25,
-      "zh": "肌肉组织的绳状长度映入眼帘。锯齿状、角边的吸盘覆盖在无骨的手臂上，像没有实体的牙齿一样脉动和咔嗒作响。橡胶般的长度掠过一个家伙“探索者”的腿，然后痉挛般收紧。角边吸盘看到了你朋友的肢体，几乎将其切断，然后他被拉出了视线，就像被卷入一样。你朋友的尖叫声在远处变得越来越微弱，然后突然停止。然后触手返回。"
+      "zh": "绳索般的肌肉组织挥舞着闯入视野。柔软无骨的长臂上布满边缘锯齿状的角质吸盘，像脱离躯体的牙齿般搏动、咔嗒作响。橡胶般的长肢掠过一位探索者同伴的腿，随即抽搐着收紧。带角质边缘的吸盘锯割着朋友的肢体，几乎将其切断，然后像收线般把他拖出你的视野。朋友的惨叫越来越远，忽然戛然而止。接着，那条触手又回来了。"
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
       "kind": "paragraph",
       "source": "A Tentacled Horror is searching for you. Each of its Tentacles is represented by an Arm token and a Sucker token. If a Sucker pulls you to its matching Arm, you’ll be killed at the start of the next monster turn, unless you’re rescued fi rst. The Tentacles grow stronger over time.",
       "pdf_page": 25,
-      "zh": "一只触手恐怖生物正在寻找你。它的每条触手都由手臂标记和吸盘标记代表。如果吸盘将你拉到它匹配的手臂上，你将在下一个怪物回合开始时被杀死，除非你先被救。随着时间的推移，触手会变得更强。"
+      "zh": "一头触手恐魔正在搜寻你们。它的每条触手都由一枚手臂标记和一枚吸盘标记组成。如果吸盘将你拖至与其配对的手臂处，下次怪物回合开始时，你就会被杀死，除非有人及时救你。触手会随时间变得更强。"
     },
     {
       "kind": "heading",
@@ -55,7 +55,7 @@
       "kind": "paragraph",
       "source": ". . . you destroy the creature.",
       "pdf_page": 25,
-      "zh": "。 。 。你摧毁了这个生物。"
+      "zh": "消灭这个生物。"
     },
     {
       "kind": "heading",
@@ -67,19 +67,19 @@
       "kind": "paragraph",
       "source": "Find the Head of the Tentacled Horror and destroy it by doing the following: The hero carrying the Crystal Ball must use it to fi nd where the creature’s Head is. Make a Knowledge roll of 4+ to gaze into it successfully; an unsuccessful roll results in the negative consequences listed on the card. If the roll is successful, instead of searching for a card, roll 4 dice to determine where the Head is located.",
       "pdf_page": 25,
-      "zh": "找到触手恐怖生物的头部并通过执行以下操作摧毁它：携带水晶球的英雄必须使用它来找到该生物的头部在哪里。使知识检定达到4+即可成功凝视它；不成功的掷骰会导致卡片上列出的负面后果。如果掷骰成功，则不再寻找牌，而是掷 4 个骰子来确定头的位置。"
+      "zh": "找到触手恐魔的头部并将其摧毁，方法如下：携带水晶球的英雄必须借助它寻找头部的位置。进行知识检定，结果须达4+，才能成功凝视水晶球；失败则承受卡牌所列的负面后果。成功后，不按卡牌效果寻找卡牌，而是掷4颗骰子，确定头部所在房间。"
     },
     {
       "kind": "paragraph",
       "source": "Result Room 0 Larder 1 Kitchen 2 Organ Room 3 Chasm 4–5 Underground Lake 6 Conservatory 7 Crypt 8 Furnace Room",
       "pdf_page": 25,
-      "zh": "结果室 0 食品储藏室 1 厨房 2 管风琴室 3 深渊 4–5 地下湖 6 温室 7 地穴 8 熔炉房"
+      "zh": "掷骰结果／房间：0／食品储藏室；1／厨房；2／管风琴室；3／深渊；4–5／地下湖；6／温室；7／地穴；8／熔炉房。"
     },
     {
       "kind": "paragraph",
       "source": "The Crystal Ball shatters after it’s used to fi nd the Head. Discard that card. If the room has not been discovered yet, search through the room stack until you fi nd it. Then give it to the traitor, and tell that player to connect the room to any unexplored doorway on an appropriate fl oor. Shuffl e the room stack. Place a small monster token in that room to represent the creature’s Head.",
       "pdf_page": 25,
-      "zh": "水晶球在用来寻找头部后破碎了。丢弃该卡。如果尚未发现房间，请搜索房间堆栈，直到找到它。然后将其交给“奸徒”，并告诉该玩家将房间连接到适当楼层上任何未探索的门口。洗牌房间堆栈。在那个房间里放置一个小怪物标记来代表该生物的头部。"
+      "zh": "水晶球找到头部后便会破碎，弃掉该卡。如果对应房间尚未发现，从房间板块堆中找出它，交给奸徒，由该玩家将其连接到允许楼层上的任意未探索门口，再将板块堆洗混。在该房间放一枚小型怪物标记，代表头部。"
     },
     {
       "kind": "heading",
@@ -91,19 +91,19 @@
       "kind": "paragraph",
       "source": "Arms can’t attack or be attacked. Suckers can attack and be attacked normally. If a Sucker defeats a hero in physical combat, the hero takes no damage. He or she is instead grabbed by the Sucker and drops all items, which remain in that room. The Sucker then ends its movement. When you defeat a Sucker in physical combat, it is stunned and retreats. It drops any hero it is grabbing. Then put the Sucker token in the same room as the matching Arm token. Arms don’t slow hero movement. Only Suckers do. The creature’s Head can attack heroes. Each time the Head would take damage, instead place a triangular Might Roll token in that room. When the heroes have placed all 3 tokens, they destroy the Head.",
       "pdf_page": 25,
-      "zh": "武器不能攻击或被攻击。吸盘可以正常攻击和被攻击。如果吸盘在物理战斗中击败了英雄，则英雄不会受到任何伤害。相反，他或她被吸盘抓住并掉落了留在该房间中的所有物品。然后吸盘结束其运动。当你在物理战斗中击败傻瓜时，它会变成眩晕并撤退。它会掉落它所抓住的任何英雄。然后将吸盘标记与配套的手臂标记放在同一个房间。手臂不会减慢英雄的移动速度。只有吸盘才会这么做。该生物的头部可以攻击英雄。每次头部受到伤害时，在那个房间里放置一个三角形的力量检定标记。当英雄放置完所有3个标记后，他们会摧毁头部。"
+      "zh": "手臂不能攻击，也不能被攻击。吸盘可以正常攻击及被攻击。如果吸盘在身体战斗中击败英雄，该英雄不受伤害，而是被吸盘抓住，放下所有物品，留在该房间；随后吸盘结束移动。当你在身体战斗中击败吸盘，它便眩晕并撤退，松开抓住的英雄。将吸盘标记放回与其配对的手臂标记所在房间。手臂不会减缓英雄移动，只有吸盘会。头部可以攻击英雄。每当头部本应受到伤害时，改为在其所在房间放一枚三角形力量检定标记；全部 3 枚标记放入后，英雄摧毁头部。"
     },
     {
       "kind": "heading",
       "source": "You Must Do This on Your Turn . . .",
       "pdf_page": 25,
-      "zh": "轮到你时必须这样做。 。 。"
+      "zh": "你的回合必须执行的事项"
     },
     {
       "kind": "paragraph",
       "source": ". . . if you are grabbed. You cannot use items, but you can still make an attack against the Sucker that is grabbing you. If you defeat it, the Sucker drops you and retreats, but for the rest of the turn, each room you move into counts as 2 spaces of movement. If you tie or are defeated, you take no damage, but your turn is over.",
       "pdf_page": 25,
-      "zh": "。 。 。如果你被抓住了。你不能使用物品，但你仍然可以对抓住你的吸盘进行攻击。如果你打败了它，吸盘就会把你扔下并撤退，但在接下来的回合中，你进入的每个房间都算作 2 个移动空间。如果你平局或被击败，你不会受到任何伤害，但你的回合结束。"
+      "zh": "如果你被抓住：你不能使用物品，但仍可攻击抓住你的吸盘。如果击败它，吸盘会松开你并撤退；本回合剩余时间内，你每进入一个房间需花费2格移动力。如果平局或被击败，你不受伤害，但回合立刻结束。"
     },
     {
       "kind": "heading",
@@ -115,19 +115,35 @@
       "kind": "paragraph",
       "source": "The sucker-rimmed tentacle lashes back and forth in agony, bringing down part of the ceiling and then one wall. A scream begins far below your senses and ripples up through the scale, ascending beyond your puny hearing. The creature’s last call penetrates dimensions you cannot imagine. Finally, That Which Should Not Be is no more.",
       "pdf_page": 25,
-      "zh": "带有吸盘边缘的触手痛苦地来回抽打，击倒了部分天花板，然后是一堵墙。一声尖叫从远低于你感官的地方开始，并通过音阶向上传播，超越你微弱的听力。该生物最后的呼唤穿透了你无法想象的维度。最后，“不应该的事情”已经不复存在了。"
+      "zh": "长满吸盘的触手痛苦地四处抽打，击塌了一部分天花板，又撞倒一面墙。一声尖叫从低于你感知范围的音域开始，沿着音阶上升，最终超出了你微不足道的听觉极限。那生物最后的呼喊穿透了你无法想象的维度。终于，那不应存在之物消亡了。"
     },
     {
       "kind": "paragraph",
       "source": "You suspect you’ll meet it again only in your dreams.",
       "pdf_page": 25,
-      "zh": "你怀疑只有在梦中才能再次见到它。"
+      "zh": "你想，也许以后只有在梦中才会再遇见它。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 18,
+    "source_content_sha256": "f246049987b3d2e2768799c9e2191fc9cc64d89351bd915ada535e034d7a836f",
+    "translation_content_sha256": "56ddfbc74981855d1c79cc4b1c77cafa460020b5d0a9a0359912f67cc747ee63",
+    "reviewed_at": "2026-12-03T08:46:15.730000+00:00",
+    "notes": [
+      "逐段对照英文复核叙事、检定、数量、时序、例外和胜负条件；组件名称按Catalog规范。",
+      "跨章节术语及显式数量复核。",
+      "跨章节术语及显式数量复核。"
+    ]
+  }
 }

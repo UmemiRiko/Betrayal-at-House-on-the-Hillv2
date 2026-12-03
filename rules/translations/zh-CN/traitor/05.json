@@ -4,14 +4,14 @@
   "number": 5,
   "side": "traitor",
   "title_en": "I Was a Teenage Lycanthrope",
-  "title_zh": "我是一个青少年狼人",
+  "title_zh": "我曾是少年狼人",
   "source_path": "rules/奸徒规则书.pdf",
   "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
   "source_content_sha256": "f2444c1aa05b00e10e22b0561edc7cbd98342e491584c93b872c47e923b7ecf1",
   "pdf_pages": [
     8
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:27:28.988163+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "Moonlight streams into the room, caressing your skin. You stumble to a window and stare up at the full moon. Your mind begins to scream as it dies, even as your body howls with delight and newfound power.",
       "pdf_page": 8,
-      "zh": "月光洒进房间，抚摸着你的肌肤。你跌跌撞撞地走到窗前，抬头凝视着满月。你的思想在死亡时开始尖叫，而你的身体则因喜悦和新发现的力量而嚎叫。"
+      "zh": "月光洒进房间，轻抚你的皮肤。你踉跄地走到窗前，仰望满月。人的意识在消亡时发出尖叫，身体却因喜悦和新获得的力量而长嚎。"
     },
     {
       "kind": "heading",
@@ -31,25 +31,25 @@
       "kind": "paragraph",
       "source": "Your explorer is still in the game but has turned traitor.",
       "pdf_page": 8,
-      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+      "zh": "你的探索者继续参与游戏，但已成为奸徒。"
     },
     {
       "kind": "paragraph",
       "source": "Put a small red monster token on your explorer’s character card.",
       "pdf_page": 8,
-      "zh": "在你的探索者的角色卡上放一个红色的小怪物标记。"
+      "zh": "在你的探索者的角色卡上放置一个红色小怪物标记。"
     },
     {
       "kind": "paragraph",
       "source": "You are now a Werewolf. Drop all your items. If you have the Girl or the Madman, you lose custody of them. Set those cards aside and adjust your traits accordingly. Use small monster tokens to represent them; they remain in the same room and can be collected by other explorers.",
       "pdf_page": 8,
-      "zh": "你现在是狼人了。放下你的所有物品。如果您拥有 女孩 或 疯汉，您将失去对它们的监护权。将这些卡放在一边并相应地调整你的特征。用小怪物标记来代表它们；它们留在同一个房间，可以被其他探索者收集。"
+      "zh": "你现在是狼人。掉落所有物品。如果你带着‘女孩’或‘疯汉’，他们会离开你：将相应卡牌放在一旁，撤销其属性影响，并用小怪物标记表示他们。他们留在原房间，可以由其他探索者接走。"
     },
     {
       "kind": "paragraph",
       "source": "Raise any trait below its starting value to that value. Then increase your traits by 1 point for each hero in the game. For example, if there are three heroes, you get 3 points total to spend on increasing your traits (not 3 points in every trait).",
       "pdf_page": 8,
-      "zh": "将低于其起始值的任何特征提高到该值。然后游戏中每出现一个英雄，你的特质就会增加1点。例如，如果有三个英雄，则您总共获得 3 点用于增强您的特质（而不是每个特质 3 点）。"
+      "zh": "将所有低于初始值的属性恢复至初始值。然后，游戏中每有一名英雄，你就获得 1 点属性提升额度，自行分配到各属性。例如，有三名英雄时，你总共可以提升 3 点属性，而不是每项属性都提升 3 点。"
     },
     {
       "kind": "heading",
@@ -61,7 +61,7 @@
       "kind": "paragraph",
       "source": "You probably knew something about them, but you’re now too wolfi sh to remember.",
       "pdf_page": 8,
-      "zh": "你可能对他们有所了解，但你现在太狼了，记不起了。"
+      "zh": "你曾经或许了解他们，但如今狼性占据了头脑，你什么也想不起来。"
     },
     {
       "kind": "heading",
@@ -73,19 +73,19 @@
       "kind": "paragraph",
       "source": ". . . all the heroes are either dead or have changed into Werewolves.",
       "pdf_page": 8,
-      "zh": "。 。 。所有的英雄要么死了，要么变成了狼人。"
+      "zh": "所有英雄都已死亡或变成狼人。"
     },
     {
       "kind": "heading",
       "source": "You Must Do This . . .",
       "pdf_page": 8,
-      "zh": "你必须这样做。 。 。"
+      "zh": "你必须执行的事项"
     },
     {
       "kind": "paragraph",
       "source": ". . . at the beginning of each of your turns. You gain 1 Might or 1 Speed. You cannot raise a trait above the maximum printed on your character card.",
       "pdf_page": 8,
-      "zh": "。 。 。在你的每个回合开始时。你获得 1 力量或 1 速度。你的特质不能提升到超过你的角色卡上印制的最大值。"
+      "zh": "在你的每个回合开始时，选择力量提升 1 点，或速度提升 1 点。属性不能超过角色卡上印出的最高值。"
     },
     {
       "kind": "heading",
@@ -97,7 +97,7 @@
       "kind": "paragraph",
       "source": "Put a small orange monster token in the same room as you. This token represents the Dog, a monster that you control. You don’t need the Dog card; the Dog has its own rules for this haunt.",
       "pdf_page": 8,
-      "zh": "将一个小橙子怪物标记放在与你同一个房间里。这个标记代表了狗，一个你控制的怪物。您不需要狗卡； 狗对此作祟有自己的规则。"
+      "zh": "在你所在房间放置一个橙色小怪物标记，表示由你控制的怪物‘狗’。不需要‘狗’卡牌；本次作祟使用这里列出的狗的专属规则。"
     },
     {
       "kind": "heading",
@@ -109,7 +109,7 @@
       "kind": "stats",
       "source": "Speed 4 Might 4 Sanity 3",
       "pdf_page": 8,
-      "zh": "速度 4 力量 4 理智 3"
+      "zh": "速度 4；力量 4；理智 3。"
     },
     {
       "kind": "heading",
@@ -121,13 +121,13 @@
       "kind": "paragraph",
       "source": "Whenever you or the Dog defeats a hero, that hero takes damage normally. At the start of each of that hero’s subsequent turns, he or she must attempt a Sanity roll of 4+ to resist the curse of lycanthropy. If the roll fails, that hero becomes a Werewolf and is no longer a hero. That player then reads this haunt in the Traitor’s Tome and does everything described under “Right Now.”",
       "pdf_page": 8,
-      "zh": "每当你或狗击败英雄时，英雄会正常受到伤害。在“英雄”随后的每个回合开始时，他或她必须尝试 4+ 的“理智检定”来抵抗狼人的诅咒。如果掷骰失败，则英雄将成为狼人并且不再是英雄。然后，该玩家读取奸徒规则书中的作祟，并执行“立即设置”中描述的所有操作。"
+      "zh": "每当你或狗击败一名英雄，该英雄正常受到伤害。此后，在该英雄的每个回合开始时，他必须尝试一次理智检定，结果达到 4+ 才能抵抗狼人诅咒。失败时，该英雄变成狼人，不再是英雄。该玩家随后阅读‘奸徒规则书’的本章，并执行其中‘立即设置’的全部事项。"
     },
     {
       "kind": "paragraph",
       "source": "None of a Werewolf’s traits can be reduced to the skull symbol unless it is attacked with a special item described in the Secrets of Survival booklet. All damage that it takes from any other source is halved (rounded up).",
       "pdf_page": 8,
-      "zh": "除非受到好人规则书小册子中描述的特殊物品的攻击，否则狼人的任何特征都不会被简化为骷髅符号。来自任何其他来源的所有伤害都会减半（向上取整）。"
+      "zh": "除非受到‘好人规则书’本章所述特殊物品的攻击，否则狼人的任何属性都不能降至骷髅符号。来自其他任何来源的伤害均减半，向上取整。"
     },
     {
       "kind": "paragraph",
@@ -139,7 +139,7 @@
       "kind": "paragraph",
       "source": "If you win and another Werewolf has killed a hero, that Werewolf’s player wins too.",
       "pdf_page": 8,
-      "zh": "如果你赢了，而另一个狼人杀了一个英雄，那么那个狼人的玩家也赢了。"
+      "zh": "你获胜时，如果另一个狼人曾杀死至少一名英雄，该狼人的玩家也一同获胜。"
     },
     {
       "kind": "heading",
@@ -151,13 +151,29 @@
       "kind": "paragraph",
       "source": "You glide through the house and out into the gardens, enjoying the soothing tang of blood upon your tongue. With a fl ick of your tail you leap the mossy wall and land beside the driveway. Already you can smell the ashen-sweat scent of more humans less than a mile away. Tonight’s hunt has only just begun.",
       "pdf_page": 8,
-      "zh": "你滑行穿过房子，进入花园，享受舌头上令人舒缓的血腥味。尾巴一抖，你就跳过了长满青苔的墙壁，降落在车道旁边。你已经可以在不到一英里之外闻到更多人的灰汗气味。今晚的狩猎才刚刚开始。"
+      "zh": "你轻快地穿过屋子，来到花园，回味着舌尖上令人舒畅的血腥味。尾巴一甩，你跃过长满青苔的围墙，落在车道旁。不到一英里外，更多人类的灰涩汗味已钻进你的鼻子。今夜的狩猎，才刚刚开始。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 23,
+    "source_content_sha256": "f2444c1aa05b00e10e22b0561edc7cbd98342e491584c93b872c47e923b7ecf1",
+    "translation_content_sha256": "91e31f34dc333f3264ed6757826d1c6f147e972d0e026dd3f2f8d4e5025aa887",
+    "reviewed_at": "2026-12-03T08:46:15.722073+00:00",
+    "notes": [
+      "保留被感染者逐次转变和额外狼人获胜条件；区分总属性提升额度与每项属性提升。",
+      "跨章节术语及显式数量复核。",
+      "跨章节术语及显式数量复核。"
+    ]
+  }
 }

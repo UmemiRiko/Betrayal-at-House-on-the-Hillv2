@@ -11,7 +11,7 @@
   "pdf_pages": [
     31
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:30:32.233806+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "Your fellow explorer pores over the yellowed pages of the book, paying no attention to your surroundings. Your friend mumbles something about death, bodies, and reanimating dead fl esh. What madness! Then your friend looks up, the unholy light of zeal clear in eye and countenance. “To the laboratory! “Tonight, I shall realize the dream of necrotic revitalization! Limbs once dead shall twitch, a brain once lifeless will wake, and a body once moribund will rise. Tonight, the dead shall walk!”",
       "pdf_page": 31,
-      "zh": "你的同伴探索者盯着泛黄的书页，没有注意周围的环境。你的朋友咕哝着一些关于死亡、尸体和复活死肉的事情。多么疯狂啊！然后你的朋友抬起头来，他的眼睛和脸上都闪烁着邪恶的热情之光。 “去实验室！”今晚，我将实现坏死复活的梦想！死去的四肢会抽搐，失去生命的大脑会苏醒，垂死的身体会复活。今晚，死者将行走！”"
+      "zh": "探索者同伴埋头研读泛黄的书页，对周遭毫不在意。他低声念叨着死亡、尸体和让死去血肉复苏之类的话。真是疯了！随后，他抬起头，眼神和脸上清楚显露出狂热而邪恶的光芒。“去实验室！今晚，我将实现让死去组织重获生命的梦想！死去的四肢将再次抽动，沉寂的大脑将重新苏醒，濒死的躯体将再次站起。今晚，死者将会行走！”"
     },
     {
       "kind": "heading",
@@ -31,7 +31,7 @@
       "kind": "paragraph",
       "source": "Set aside 5 pentagonal item tokens to represent Torches. Set up the Turn/Damage track with a plastic clip at 0. You’ll need it to keep track of Torch hits.",
       "pdf_page": 31,
-      "zh": "留出 5 个五角形物品标记 代表火把。使用塑料夹将转动/损坏轨迹设置为 0。您需要它来跟踪火炬命中情况。"
+      "zh": "取出5个五边形物品标记，代表火把。将回合／伤害轨道的塑料夹置于0，用来记录火把命中次数。"
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
       "kind": "paragraph",
       "source": "Your traitorous companion has animated Frankenstein’s Monster. To test its strength, the traitor will command it to kill you all. The Monster is very tough, so you should do your best to avoid it. Fortunately, it does have one weakness: fi re.",
       "pdf_page": 31,
-      "zh": "你的叛徒同伴已经将弗兰肯斯坦的怪物动画化了。为了测试它的力量，奸徒会命令它杀死你们所有人。 怪物非常难，所以你应该尽力避免它。幸运的是，它确实有一个弱点：火。"
+      "zh": "背叛你的同伴已让弗兰肯斯坦的怪物复活。为测试它的力量，奸徒会命令它杀死你们所有人。怪物非常强悍，应尽力躲开。所幸它确实有个弱点：火。"
     },
     {
       "kind": "heading",
@@ -55,7 +55,7 @@
       "kind": "paragraph",
       "source": ". . . the Monster is dead.",
       "pdf_page": 31,
-      "zh": "。 。 。 怪物死了。"
+      "zh": "怪物死亡。"
     },
     {
       "kind": "heading",
@@ -67,19 +67,19 @@
       "kind": "paragraph",
       "source": "There are two ways to kill Frankenstein’s Monster:",
       "pdf_page": 31,
-      "zh": "杀死弗兰肯斯坦的怪物有两种方法："
+      "zh": "有两种方法可以杀死弗兰肯斯坦的怪物："
     },
     {
       "kind": "paragraph",
       "source": "1. Death by Fire: Go to the Charred Room, Furnace Room, Pentagram Room, or Kitchen to fi nd and light a torch. Put a Torch token on your explorer’s character card. There’s no limit to the number of Torches you can fi nd, but each explorer can carry only one at a time. When in the Monster’s room or an adjacent room with a connecting door, you can attempt a Speed attack to throw the Torch at the Monster. If you defeat the Monster, it takes one Torch hit. Advance the Turn/Damage track by 1 and discard the Torch token. This attack does not stun the Monster. If it defeats you, you lose the Torch; return it to the pile of set-aside tokens. Each hero can throw only one Torch per turn. The Monster is killed once it has been hit by a number of Torches equal to the number of players.",
       "pdf_page": 31,
-      "zh": "1. 火死：前往烧焦房间、熔炉房、五角星房间或厨房找到并点燃火把。将火炬标记放在你的探索者的角色卡上。您可以找到的火把数量没有限制，但每个探索者一次只能携带一个。当在怪物的房间或有连通门的相邻房间时，你可以尝试进行速度攻击，将火炬扔向怪物。如果你打败了怪物，需要火炬击中一次。将转弯/伤害轨迹前进 1 并使用弃掉火炬标记。这次攻击并没有击晕怪物。如果它打败了你，你就会失去火炬；将其放回到预留的标记堆中。每个英雄每回合只能投掷一根火把。 怪物一旦被等于玩家数量的火把击中就会被杀死。"
+      "zh": "1. 烧死：前往烧焦房间、熔炉房、五芒星密室或厨房，找到并点燃一根火把。在自己的角色卡上放1个火把标记。可找到的火把总数不限，但每名探索者同时只能携带1根。身处怪物所在房间，或与其相邻且有门相通的房间时，你可进行速度攻击，将火把扔向怪物。若击败怪物，算作火把命中1次；将回合／伤害轨道推进1格，并弃掉火把标记。这次攻击不会使怪物眩晕。若怪物击败你，你会失去火把，将其标记放回备用区。每名英雄每回合只能投掷1根火把。火把命中次数达到玩家人数时，怪物死亡。"
     },
     {
       "kind": "paragraph",
       "source": "2. Death by Falling: The Monster isn’t very bright. It must always move toward the closest explorer it can attack. Lure it into the Tower or Chasm. Then you can attempt a Might roll of 6+ in one of those rooms to push the Monster to its death. You can attempt this roll once during your turn.",
       "pdf_page": 31,
-      "zh": "2.坠亡：怪物不是很亮。它必须始终向它可以攻击的最近的探索者移动。将其引诱至塔楼或深渊。然后你可以在其中一个房间中尝试使用 6+ 的 力量检定 将怪物推向死亡。在你的回合中，你可以尝试一次此检定。"
+      "zh": "2. 摔死：怪物不太聪明，始终必须移向它能够攻击的最近探索者。将其引到塔楼或深渊，然后在其中一间房间尝试进行结果为6+的力量检定，将怪物推下去摔死。每个自己的回合可尝试一次这项检定。"
     },
     {
       "kind": "heading",
@@ -91,13 +91,27 @@
       "kind": "paragraph",
       "source": "Riiip! You feed another page of the book to the candle fl ame. These notes are a true abomination. You hope that the book’s destruction will ensure that the secret of reanimation remains hidden for all time. Riiip! There goes the introduction. The next few pages are fi lled with formulas and tables, diagrams and fi gures . . . Yes. It all makes a certain horrid sense. A sudden light breaks upon you—a light so brilliant and wondrous, yet so simple, that you are dazzled by the book’s possibilities. How surprising that you alone should be reserved to discover so astonishing a secret. You burn your fi nger, just a bit, patting out the burning page.",
       "pdf_page": 31,
-      "zh": "噗！您将书的另一页放入蜡烛火焰中。这些笔记真是令人憎恶。你希望这本书的销毁能够确保复活的秘密永远被隐藏。噗！介绍就到这里了。接下来的几页充满了公式和表格、图表和图形。 。 。是的。这一切都有某种可怕的意义。一束光突然照在你身上——这束光如此明亮、奇妙，但又如此简单，以至于你对这本书的可能性感到眼花缭乱。令人惊讶的是，你竟然独自发现了如此惊人的秘密。你的手指被烧伤了一点点，拍打着烧着的纸页。"
+      "zh": "撕啦！你又撕下一页书纸送进烛火。这些笔记实在亵渎天理。你希望烧毁这本书，便能让复活的秘密永远不为人知。撕啦！序言烧掉了。接下来几页写满公式、表格、图解和数字……是的，这些东西竟然有着某种可怕的道理。你突然灵光一闪：那个念头如此灿烂奇妙，却又如此简单，书中蕴藏的可能令你目眩神迷。如此惊人的秘密竟注定要由你独自发现，真是不可思议。你拍灭正在燃烧的纸页，手指被轻轻烫了一下。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 13,
+    "source_content_sha256": "656ba10d872d50cb7d20cc1c940376d0bed77e86e53ac89a330b1046c4088174",
+    "translation_content_sha256": "0b8397b7583c019ef2f065f626c3f8b0b14ce5e03497df7ba9dbafce7ed7abb9",
+    "reviewed_at": "2026-12-03T08:37:48.421557+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、时序及组件规范名。"
+    ]
+  }
 }

@@ -11,7 +11,7 @@
   "pdf_pages": [
     32
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:30:34.231560+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "Asick certainty clutches your stomach as the coffi n lid creaks open. There have been too many clues, too many coincidences, and too many revelations to doubt the reality of the pale hand now pushing the lid completely back. The hand is coarse and broad, with squat fi ngers. Hair grows from the palm. The nails are long and fi ne and cut to a sharp point. The girl standing beside you clutches your arm. “We have to kill it,” you yell, “kill it before it completely awakens!” That’s when you see the fresh bite marks on your friend’s neck and the new fangs in your friend’s mouth.",
       "pdf_page": 32,
-      "zh": "当棺材盖吱吱作响地打开时，一种令人作呕的确定性抓住了你的胃。太多的线索、太多的巧合、太多的启示，让我们无法怀疑那只苍白的手现在将盖子完全推开的真实性。手粗而宽，手指粗壮。头发是从手掌长出来的。指甲又长又细，而且锋利。站在你旁边的女孩抓住了你的手臂。 “我们必须杀死它，”你喊道，“在它完全苏醒之前杀死它！”那时你会看到朋友脖子上新的咬痕和朋友嘴里的新尖牙。"
+      "zh": "棺盖吱呀打开，一种令人反胃的确信攫住了你。已有太多线索、巧合和揭示，令你无法否认眼前这只苍白手掌的真实；它正将棺盖完全推开。那只手粗大宽阔，手指短粗，掌心长着毛，指甲细长，修成尖锐的末端。身旁的女孩紧抓你的手臂。“必须杀死它！”你大喊，“趁它还没完全醒来！”就在此时，你看见朋友脖子上新鲜的咬痕，以及嘴里新长出的獠牙。"
     },
     {
       "kind": "heading",
@@ -31,7 +31,7 @@
       "kind": "paragraph",
       "source": "The traitor and the Girl (now the Bride) are both Vampires in league with Dracula. Dracula is very powerful, but he awakens slowly. You have a couple of turns to act quickly before he is fully conscious. He and his minions will try to kill you or turn you into Vampires.",
       "pdf_page": 32,
-      "zh": "奸徒和女孩（现在的新娘）都是与德古拉结盟的吸血鬼。德古拉很强大，但他觉醒得很慢。在他完全清醒之前，你有几个回合可以快速采取行动。他和他的爪牙会试图杀死你或将你变成吸血鬼。"
+      "zh": "奸徒与女孩（如今已是新娘）都是与德古拉结盟的吸血鬼。德古拉十分强大，但苏醒缓慢。在他完全清醒之前，你们还有几个回合可以迅速行动。他和爪牙们会设法杀死你们，或将你们变成吸血鬼。"
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
       "kind": "paragraph",
       "source": ". . . Dracula and the Bride have both been destroyed.",
       "pdf_page": 32,
-      "zh": "。 。 。德古拉和新娘都被摧毁了。"
+      "zh": "德古拉和新娘均被消灭。"
     },
     {
       "kind": "heading",
@@ -55,13 +55,13 @@
       "kind": "paragraph",
       "source": "If you use the Spear to defeat a Vampire with a Might attack, you stake its heart and kill it. Any other successful attack infl icts damage against the traitor, or stuns Count Dracula and the Bride, as normal.",
       "pdf_page": 32,
-      "zh": "如果你使用长矛通过力量攻击击败吸血鬼，你就锁定了它的心脏并杀死了它。任何其他成功的攻击都会像平常一样对奸徒造成伤害，或眩晕德古拉伯爵和新娘。"
+      "zh": "若你使用长矛进行力量攻击并击败吸血鬼，便刺穿其心脏，将其杀死。其他成功的攻击按通常规则对奸徒造成伤害，或使德古拉与新娘眩晕。"
     },
     {
       "kind": "paragraph",
       "source": "The traitor is keeping track of the number of turns that pass after the haunt begins. Immediately after the traitor advances the Turn/ Damage track, one of the other explorers rolls a number of dice equal to the number of players. When the result of that roll is lower than the current turn number, the sun comes up. Vampires weaken as the day goes by. At the start of each traitor turn after the sun comes up, each Vampire (including Dracula, the Bride, and the traitor) loses 1 from each trait. Tell the traitor to keep track of Dracula’s and the Bride’s traits on a piece of paper. If a Vampire’s trait drops to 0 or to the skull symbol, it immediately bursts into fl ames and is destroyed.",
       "pdf_page": 32,
-      "zh": "奸徒 记录作祟 开始后经过的圈数。在奸徒进入回合/伤害轨道后，另一个探索者会立即掷出与玩家数量相等的骰子。当该掷骰的结果低于当前回合数时，太阳就会升起。随着时间的流逝，吸血鬼的力量逐渐减弱。在太阳升起后的每个奸徒回合开始时，每个吸血鬼（包括德古拉、新娘和奸徒）的每个特质都会损失 1 点。告诉奸徒在一张纸上记录德古拉和新娘的特征。如果吸血鬼的特质降至 0 或骷髅符号，它会立即起火并被摧毁。"
+      "zh": "奸徒会记录作祟开始后经过的回合数。每当奸徒推进回合／伤害轨道后，立即由另一名探索者掷与玩家人数相等的骰子。若结果低于当前回合数，太阳便升起。白昼推移，吸血鬼会逐渐衰弱。日出后，每个奸徒回合开始时，每个吸血鬼（包括德古拉、新娘和奸徒）的所有属性各减1。让奸徒用纸记录德古拉与新娘的属性。若吸血鬼的任一属性降至0或骷髅符号，便立即燃烧并被消灭。"
     },
     {
       "kind": "heading",
@@ -73,7 +73,7 @@
       "kind": "paragraph",
       "source": "If you defeat a Vampire, you infl ict damage normally. If you are also carrying the Holy Symbol, you can force that Vampire to move 1 room away from you (through a connecting door) for each point of damage you infl ict.",
       "pdf_page": 32,
-      "zh": "如果你击败吸血鬼，你会正常造成伤害。如果你还携带着圣徽，你每造成一点伤害，你就可以迫使吸血鬼离开你1个房间（通过一扇连接门）。"
+      "zh": "若你击败吸血鬼，照常造成伤害。若你还携带圣徽，则每造成1点伤害，还可迫使该吸血鬼沿相通的门远离你1个房间。"
     },
     {
       "kind": "heading",
@@ -85,13 +85,27 @@
       "kind": "paragraph",
       "source": "A stake through the heart, the light of the sun—these were your weapons against the blood-sucking scourge and its nightwalking children. Day has come. The vampires have been destroyed. The legend of Dracula remains just that: a legend. They truly are gone, you think, idly rubbing a wound on your neck. Better have that looked at, just in case.",
       "pdf_page": 32,
-      "zh": "刺穿心脏的木桩、阳光——这些都是你对抗吸血祸害及其夜行之子的武器。这一天已经到来。吸血鬼已被消灭。德古拉的传奇仍然只是一个传奇。你想，他们真的走了，懒洋洋地擦着你脖子上的伤口。最好看一下，以防万一。"
+      "zh": "贯穿心脏的尖桩、太阳的光芒——这些便是你对抗吸血祸害和它那些夜行子嗣的武器。白昼已至，吸血鬼已被消灭。德古拉的传说依旧只是传说。它们真的都消失了，你一边想着，一边无意识地揉着脖子上的伤口。保险起见，最好找人检查一下。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 12,
+    "source_content_sha256": "c0e4bb60d3c1b2599f39c69051cfd142f1b9537dc099031e42d5726a670ce14c",
+    "translation_content_sha256": "d511a3b1c84a394aa6c5b70b6497a3f9fc53e6238f4e7cf151c8760547c181a7",
+    "reviewed_at": "2026-12-03T08:37:48.424053+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、时序及组件规范名。"
+    ]
+  }
 }

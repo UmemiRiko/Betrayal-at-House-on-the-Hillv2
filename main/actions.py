@@ -255,7 +255,7 @@ def apply(state, actor, kind, p, catalog, rng):
                                                    "spectator", "recovery_hash")}
             player.update(seat_no=None, entity_id=None, spectator=False)
             fresh["players"][pid] = player
-        limit = 8 if expanded else 6
+        limit = max_players(fresh)
         for index, pid in enumerate(fresh["players"]):
             fresh["players"][pid]["spectator"] = index >= limit
         fresh["host_player_id"] = state["host_player_id"]
@@ -273,15 +273,14 @@ def apply(state, actor, kind, p, catalog, rng):
         require(cid in catalog.characters, "未知角色")
         character = catalog.characters[cid]
         pair = character.get("paired_character_id")
-        seated = sum(not x["spectator"] for x in state["players"].values())
-        lock_pair = seated <= 6
+        lock_pair = not state["settings"]["expanded_players"]
         for player in state["players"].values():
             if player["id"] == actor or player["character_id"] is None:
                 continue
             if player["character_id"] == cid:
                 require(False, "角色已被选用", 409)
             if lock_pair and pair and player["character_id"] == pair:
-                require(False, "6 人及以下时，同一面板正反面的另一个角色不可同时选用", 409)
+                require(False, "未开启扩展人数时，同一面板正反面的角色不可同时选用", 409)
         state["players"][actor]["character_id"] = cid
         return
     if kind == "set_settings":
@@ -292,6 +291,10 @@ def apply(state, actor, kind, p, catalog, rng):
         if not expanded:
             require(sum(not x["spectator"] for x in state["players"].values()) <= 6,
                     "当前已有 7 名以上玩家；请先移除多余座位再关闭扩展人数")
+            chosen = {player["character_id"] for player in state["players"].values()
+                      if not player["spectator"] and player["character_id"] is not None}
+            require(not any(catalog.characters[cid].get("paired_character_id") in chosen for cid in chosen),
+                    "当前已同时选择同一面板的正反面；请先调整角色再关闭扩展人数")
         state["settings"]["expanded_players"] = expanded
         return
     if kind == "start_game":
@@ -300,11 +303,11 @@ def apply(state, actor, kind, p, catalog, rng):
         ids = [pid for pid, player in state["players"].items() if not player["spectator"]]
         require(3 <= len(ids) <= max_players(state), f"需要 3–{max_players(state)} 名玩家")
         require(all(state["players"][pid]["character_id"] for pid in ids), "所有玩家需先选择角色")
-        if len(ids) <= 6:
+        if not state["settings"]["expanded_players"]:
             chosen = {state["players"][pid]["character_id"] for pid in ids}
             for cid in chosen:
                 pair = catalog.characters[cid].get("paired_character_id")
-                require(not (pair and pair in chosen), "6 人及以下时不能同时选用同一面板的正反面角色")
+                require(not (pair and pair in chosen), "未开启扩展人数时不能同时选用同一面板的正反面角色")
         rng.shuffle(ids)
         state["seat_order"] = ids
         room_ids = {}
@@ -707,7 +710,7 @@ def apply(state, actor, kind, p, catalog, rng):
         elif source == "statue":
             require(number == 42 and role == "survivor", "只有本剧本英雄可激活雕像", 403)
         elif source == "alien":
-            require(number == 43 and role == "traitor", "尚未满足异形身份条件", 403)
+            require(number == 43 and role == "traitor", "尚未满足外星人身份条件", 403)
             state["haunt"]["revealed"] = list(set(state["haunt"]["revealed"] + [actor]))
         else:
             require(source == "traitor_monster" and role == "traitor", "只有奸徒可创建自己的怪物", 403)

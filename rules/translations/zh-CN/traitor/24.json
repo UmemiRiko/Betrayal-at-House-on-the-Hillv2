@@ -4,14 +4,14 @@
   "number": 24,
   "side": "traitor",
   "title_en": "Fly Away Home",
-  "title_zh": "飞走回家",
+  "title_zh": "飞回家去",
   "source_path": "rules/奸徒规则书.pdf",
   "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
   "source_content_sha256": "4246a211e2114b475236bb1e8840260e260343c786316aa72fc9ebd03ab21728",
   "pdf_pages": [
     27
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:28:53.516646+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "Ashushing, sandpapery sound grows louder and louder outside the windows of the house. Looking out, you see countless glowing red eyes staring at you. You begin to laugh and cry. You can feel your face warm as tears of blood begin to fall from your eyes. Yes, this is what your life has been for . . . to let in your masters and give them your blood. You open the windows wide.",
       "pdf_page": 27,
-      "zh": "屋子窗外沙沙般的声音越来越大。放眼望去，无数双红红的眼睛正盯着你。你开始笑又哭。当血泪开始从你的眼睛里流下来时，你会感到你的脸温暖。是的，这就是你一生的目的。 。 。让你的主人进来并给他们你的血。你把窗户打开。"
+      "zh": "窗外传来沙纸摩擦般的沙沙声，越来越响。向外望去，无数双泛着红光的眼睛正盯着你。你又哭又笑，血泪从眼角滑落，温热了脸颊。没错，这就是你一生的使命……迎接主人入内，献上自己的鲜血。你将窗户大大敞开。"
     },
     {
       "kind": "heading",
@@ -31,19 +31,19 @@
       "kind": "paragraph",
       "source": "Your explorer is dead. Remove his or her fi gure from the game.",
       "pdf_page": 27,
-      "zh": "你的探索者死了。从游戏中删除他或她的人物。"
+      "zh": "你的探索者死亡。将其模型移出游戏。"
     },
     {
       "kind": "paragraph",
       "source": "Set aside 24 small red monster tokens (representing Bats). Put 3 of them in the Tower or Attic. If neither room has been discovered, the haunt begins with fewer Bats.",
       "pdf_page": 27,
-      "zh": "留出24个小红色怪物标记（代表蝙蝠）。将其中 3 个放入塔楼或阁楼。如果两个房间都没有被发现，则“作祟”开始时蝙蝠数量会减少。"
+      "zh": "留出24枚红色小型怪物标记，代表蝙蝠。将其中3枚放在塔楼或阁楼。如果两个房间都未被发现，作祟开始时的蝙蝠就会少一些。"
     },
     {
       "kind": "paragraph",
       "source": "Put 3 Bat tokens in the Chasm or Catacombs. The same conditions apply.",
       "pdf_page": 27,
-      "zh": "将 3 个蝙蝠标记放入深渊或地下墓穴。相同的条件适用。"
+      "zh": "将3枚蝙蝠标记放在深渊或地下墓穴。同样，如果两个房间都未被发现，就不放这3枚。"
     },
     {
       "kind": "heading",
@@ -67,19 +67,19 @@
       "kind": "paragraph",
       "source": ". . . all the heroes are dead.",
       "pdf_page": 27,
-      "zh": "。 。 。所有的英雄都死了。"
+      "zh": "所有英雄死亡。"
     },
     {
       "kind": "heading",
       "source": "Each Hero Must Do This . . .",
       "pdf_page": 27,
-      "zh": "每个英雄都必须这样做。 。 。"
+      "zh": "每名英雄必须执行的事项"
     },
     {
       "kind": "paragraph",
       "source": ". . . at the beginning of his or her turn. That hero takes 1 point of physical damage for each Bat token on his or her character card.",
       "pdf_page": 27,
-      "zh": "。 。 。在他或她的回合开始时。对于角色卡上的每一个蝙蝠标记，英雄需要1点身体伤害。"
+      "zh": "在自己的回合开始时，角色卡上每有一枚蝙蝠标记，该英雄就受到1点身体伤害。"
     },
     {
       "kind": "heading",
@@ -103,19 +103,19 @@
       "kind": "paragraph",
       "source": "During the monster turn, roll a number of dice equal to the number of players. Set aside that many Bat tokens.",
       "pdf_page": 27,
-      "zh": "在怪物回合中，掷骰子的数量等于玩家的数量。留出那么多蝙蝠标记。"
+      "zh": "在怪物回合中，掷与玩家人数相等数量的骰子，留出等于掷骰结果数量的蝙蝠标记。"
     },
     {
       "kind": "paragraph",
       "source": "During the monster turn, Bats enter the house. You can put Bat tokens in the Tower, Chasm, Conservatory, Entrance Hall, Gardens, Graveyard, Patio, Tower, Balcony, and any room with an outward-facing window (Grand Staircase, Master Bedroom, Bedroom, Chapel, and Dining Room). If a room is set up so that the window is false (faces another wall), you can still put a Bat token there. You can place only one Bat token in each of these rooms, unless there are more Bats than rooms. In that case, you choose which rooms each get an extra Bat token.",
       "pdf_page": 27,
-      "zh": "在怪物回合中，蝙蝠进入了房子。您可以将蝙蝠标记放入塔楼、深渊、温室、入口大厅、花园、墓园、露台、塔楼、 阳台，以及任何有朝外窗户的房间（大楼梯、主卧室、卧室、礼拜堂和餐厅）。如果房间的窗户是假的（面向另一堵墙），你仍然可以在那里放一只蝙蝠标记。每个房间只能放置一只蝙蝠标记，除非蝙蝠的数量多于房间。在这种情况下，您可以选择哪些房间获得额外的蝙蝠标记。"
+      "zh": "在怪物回合中，蝙蝠进入房屋。你可以将蝙蝠标记放在塔楼、深渊、温室、入口大厅、花园、墓园、露台、阳台，以及任何有朝外窗户的房间（大楼梯、主卧室、卧室、礼拜堂、餐厅）。即使房间摆放后窗户正对另一堵墙，成为假窗，仍可在那里放蝙蝠标记。每个上述房间只能放一枚，除非本次进入的蝙蝠多于这些房间；此时由你选择哪些房间额外增加一枚。"
     },
     {
       "kind": "paragraph",
       "source": "Bats can continue to move after entering the house. Entering counts as moving 1 space.",
       "pdf_page": 27,
-      "zh": "蝙蝠进入房屋后可以继续活动。输入算作移动 1 个空格。"
+      "zh": "蝙蝠进入房屋后仍可继续移动。进入房屋花费1格移动力。"
     },
     {
       "kind": "paragraph",
@@ -133,13 +133,13 @@
       "kind": "paragraph",
       "source": "Bats don’t attack normally. Instead, roll 1 die for each Bat attacking a hero. On a roll of 2, that Bat latches onto the victim. Put the Bat token on that hero’s character card.",
       "pdf_page": 27,
-      "zh": "蝙蝠通常不会攻击。相反，为每只攻击英雄的蝙蝠投掷 1 个骰子。投掷 2 时，蝙蝠会抓住受害者。将蝙蝠标记放在英雄的角色卡上。"
+      "zh": "蝙蝠不按通常规则攻击。每只攻击英雄的蝙蝠各掷1颗骰子，掷出2时，该蝙蝠附着在受害者身上，将它的标记放到该英雄的角色卡上。"
     },
     {
       "kind": "paragraph",
       "source": "Unattached Bats don’t affect hero movement. For each Bat that is attached to a hero, that hero moves 1 fewer space that turn. (A hero can always move a minimum of 1 space.)",
       "pdf_page": 27,
-      "zh": "未附着的蝙蝠不会影响英雄的移动。对于每一个附在 英雄 上的蝙蝠，英雄 转动时会少移动 1 个距离。 （英雄 总是可以移动至少 1 个空格。）"
+      "zh": "未附着的蝙蝠不会减缓英雄移动。每有一只蝙蝠附着在英雄身上，该英雄当回合可移动的距离就减少1格。（英雄始终至少可以移动1格。）"
     },
     {
       "kind": "heading",
@@ -151,13 +151,27 @@
       "kind": "paragraph",
       "source": "Slowly, the shushing of wings fades as dawn lightens the sky and the vampire bats roost in the house. Below them lie the dried-out husks of food vessels that once ran foolishly about the place. Already the vessels are turning to dust, joining the many others who gave their blood to the bat lords of the manor.",
       "pdf_page": 27,
-      "zh": "黎明照亮天空，吸血蝙蝠在屋子里栖息，翅膀的嗡嗡声慢慢消失。它们下面躺着干涸的食物容器外壳，它们曾经愚蠢地在这个地方到处乱跑。这些船只已经化为尘土，与许多其他人一起向庄园的蝙蝠领主献血。"
+      "zh": "晨光照亮天空，吸血蝙蝠在屋内栖息，拍翼的沙沙声渐渐平息。它们下方躺着干瘪的躯壳——那些食物的容器，曾愚蠢地在这里四处奔逃。如今，这些容器已开始化为尘土，与无数前人一样，将鲜血献给了庄园的蝙蝠领主。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 23,
+    "source_content_sha256": "4246a211e2114b475236bb1e8840260e260343c786316aa72fc9ebd03ab21728",
+    "translation_content_sha256": "3a6fd34377f72c25404c8ea16e8d3c410e5eafbcb522d1890f66e5054aca0c1c",
+    "reviewed_at": "2026-12-03T08:37:48.542313+00:00",
+    "notes": [
+      "逐段对照英文复核叙事、检定、数量、时序、例外和胜负条件；组件名称按Catalog规范。"
+    ]
+  }
 }

@@ -11,7 +11,7 @@
   "pdf_pages": [
     43
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:30:52.360279+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "The spirit board slides back and forth, back and forth across the letters, moving without anyone’s aid. Everyone stares in horrifi ed fascination as it spells out: B U R I E D A L I V E. Looking around, you realize that you haven’t seen one of your friends since you entered this house. Some twisted magic must have prevented you from remembering! If your friend really is buried alive, you must fi nd that person now.",
       "pdf_page": 43,
-      "zh": "灵板来回滑动，在字母上来回滑动，无需任何人的帮助即可移动。每个人都惊恐万状地盯着上面写着：“B U R I E D A L I V E”（埋葬了）。环顾四周，你发现自从你进入这所房子以来，你还没有见过你的朋友。一定是某种扭曲的魔法阻止了你的记忆！如果你的朋友真的被活埋了，你现在就必须找到那个人。"
+      "zh": "通灵板无须任何人推动，便在字母间来回滑动。众人惊恐却又着迷地看着它拼出：“B U R I E D A L I V E——活埋。”环顾四周，你才发现，进入这座房屋以后就一直没见过一位朋友。一定是某种邪恶魔法封住了你们的记忆！如果朋友真的被活埋，你们必须立刻找到她。"
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
       "kind": "paragraph",
       "source": "The traitor has buried a (nonplayer) friend of yours in a basement room. (The traitor will secretly write down that information.) You don’t know which room the person is buried in, but you know that it was in the house when the haunt began.",
       "pdf_page": 43,
-      "zh": "奸徒已将你的一位（非玩家）朋友埋在地下室里。 （奸徒会秘密地记下该信息。）你不知道这个人被埋在哪个房间，但你知道当作祟开始时它就在房子里。"
+      "zh": "奸徒将你们的一位朋友（非玩家角色）活埋在地下层的某个房间，并会秘密记下该房间。你们不知道朋友被埋在哪里，但知道该房间在作祟开始时就已位于房屋中。"
     },
     {
       "kind": "heading",
@@ -55,7 +55,7 @@
       "kind": "paragraph",
       "source": ". . . you fi nd and dig up the buried person before he or she dies. The Spirit Board will help you.",
       "pdf_page": 43,
-      "zh": "。 。 。您在被埋者死前找到并挖出他或她。 通灵板将为您提供帮助。"
+      "zh": "……在被埋者死亡前找到并挖出对方。通灵板会帮助你们。"
     },
     {
       "kind": "heading",
@@ -67,7 +67,7 @@
       "kind": "paragraph",
       "source": "Each time you move into a room, you can search it by attempting a Knowledge roll of 3+ in that room. If you succeed at this roll, ask the traitor whether this is the burial room. That player must answer truthfully. You can search a room only once during your turn Once you’ve found the burial room, you can attempt a Might roll of 4+ in that room to help dig up the buried person. You can attempt one roll during your turn. Each time a hero succeeds, put a Might Roll token in that room. To save the buried person, the heroes need to place a number of successful Might rolls equal to the number of players.",
       "pdf_page": 43,
-      "zh": "每次您进入一个房间时，您都可以通过在该房间中尝试 知识检定 3+ 来搜索它。如果你成功掷骰子，请询问奸徒这是否是墓室。该玩家必须如实回答。在你的回合中你只能搜索一次房间一旦你找到了墓室，你就可以在那个房间里尝试 力量检定 4+ 来帮助挖掘埋葬的人。您可以在轮到您时尝试一次掷骰。每次英雄成功时，在那个房间里放一个力量检定标记。为了拯救被埋的人，英雄需要投出与玩家人数相同的成功次数的力量。"
+      "zh": "每次进入一个房间，你都可以在该房间尝试一次知识检定，结果达到3+即可搜索。若成功，询问奸徒这里是否是埋人房间，奸徒必须如实回答。每个房间在你的每个回合只能搜索一次。找到埋人房间后，你可以在该房间尝试力量检定，结果达到4+即可帮助挖掘；你的每个回合只能尝试一次这种检定。每有一名英雄成功，就在该房间放置一个力量检定标记。要救出被埋者，英雄成功的力量检定总次数必须达到玩家人数。"
     },
     {
       "kind": "heading",
@@ -79,31 +79,31 @@
       "kind": "paragraph",
       "source": "Once the haunt begins, you can’t use the Spirit Board to look at the top tile of the room stack. Instead, you can use it to fi nd the buried person. The hero with the Spirit Board can’t voluntarily give it away, trade it, or drop it. If that hero dies, the Spirit Board drops with all the character’s items as normal. Any explorer can pick up the Spirit Board along with the other dropped items. The hero with the Spirit Board can use it once during each of his or her turns until the burial room has been found. When this happens, discard the Spirit Board card. When you use the Spirit Board to fi nd the burial room, you can’t move or take any other actions that turn. Attempt a Sanity roll to fi nd the burial room and consult the table.",
       "pdf_page": 43,
-      "zh": "一旦作祟开始，你就无法使用通灵板查看房间堆栈的顶部图块。相反，你可以用它来找到被埋葬的人。带有通灵板的英雄不能自愿放弃、交易或丢弃它。如果英雄死亡，通灵板会像平常一样与角色的所有物品一起掉落。任何探索者都可以捡起通灵板以及其他掉落的物品。 英雄和通灵板可以在每个回合中使用一次，直到找到墓室。当这种情况发生时，弃掉通灵板卡。当你使用通灵板寻找墓室时，你不能移动或采取任何其他行动。尝试理智检定找到墓室并查阅桌子。"
+      "zh": "作祟开始后，通灵板不再能查看房间牌堆顶部的板块，改为帮助寻找被埋者。持有通灵板的英雄不能主动赠送、交易或丢弃它。如果该英雄死亡，通灵板照常与该角色的全部物品一起掉落，任何探索者都可以捡起它及其他掉落的物品。在找到埋人房间之前，持有通灵板的英雄每个自己的回合可以使用它一次；一旦找到该房间，便弃掉通灵板牌。使用通灵板寻找埋人房间的整个回合，你都不能移动或采取任何其他行动。进行一次理智检定，并查阅下表。"
     },
     {
       "kind": "paragraph",
       "source": "Die Roll Result 0–2 No effect.",
       "pdf_page": 43,
-      "zh": "骰子结果 0–2 无效果。"
+      "zh": "检定结果：0–2，无效果。"
     },
     {
       "kind": "paragraph",
       "source": "3–4 Move any explorer 3 spaces.",
       "pdf_page": 43,
-      "zh": "3–4 移动任意探索者 3 个空格。"
+      "zh": "3–4：将任意一名探索者移动3格。"
     },
     {
       "kind": "paragraph",
       "source": "5–6 Heal the buried person. The traitor is keeping track of how much damage the buried person has taken. Roll 2 dice and tell the traitor to subtract the result from the buried person’s damage total.",
       "pdf_page": 43,
-      "zh": "5-6 治愈被埋葬的人。 奸徒 正在记录被埋者受到的伤害。掷 2 个骰子并告诉奸徒从被埋者的总伤害中减去结果。"
+      "zh": "5–6：治疗被埋者。奸徒正在记录被埋者的累计伤害。掷2颗骰子，要求奸徒从被埋者的累计伤害中减去该结果。"
     },
     {
       "kind": "paragraph",
       "source": "7+ The traitor must announce the room where your friend is buried.",
       "pdf_page": 43,
-      "zh": "7+ 奸徒 必须宣布埋葬您朋友的房间。"
+      "zh": "7+：奸徒必须公布你们的朋友被埋在哪个房间。"
     },
     {
       "kind": "heading",
@@ -115,13 +115,27 @@
       "kind": "paragraph",
       "source": "Digging frantically, you fi nally free your trapped friend. Your companion’s fi ngernails are broken— splintered from clawing at the wooden coffi n— and blood runs down her shaking hands. Your friend hasn’t made a sound since being freed. Slowly you help her out of the house, sure that with the proper care she will be good as new . . . someday.",
       "pdf_page": 43,
-      "zh": "你疯狂地挖掘，终于解救了被困的朋友。你同伴的指甲断了——因为抓木棺材而碎裂了——血顺着她颤抖的双手流下来。你的朋友被释放后就没有发出过任何声音。慢慢地，你帮助她走出家门，确保经过适当的护理，她会焕然一新。 。 。有一天。"
+      "zh": "一番疯狂挖掘后，你们终于救出了被困的朋友。她抓挠木棺，指甲都已断裂，鲜血顺着颤抖的双手流淌。获救后，她始终一言不发。你们慢慢扶她走出房屋，坚信只要得到妥善照料，她终有一天……会恢复如初。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 17,
+    "source_content_sha256": "b8df451d442af9ecb2180570b113128fb96ad982450b70cce33c124616e6ef57",
+    "translation_content_sha256": "78b97fb52e9379640ef5523eb65ddc3a3f4f61cf74b18957dc2d50f50048e2a4",
+    "reviewed_at": "2026-12-03T08:37:48.453129+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、检定与例外；规范名以组件目录为准。"
+    ]
+  }
 }

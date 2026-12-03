@@ -2,7 +2,13 @@
 
 `zh-CN/survivor/01.json` 至 `50.json`、`zh-CN/traitor/01.json` 至 `50.json` 共 100 份，对应本项目提供的第二版基础游戏两本英文 PDF。章节和实际 PDF 页号来自 `rules/haunts.json`；每份记录原书 SHA-256、来源页号、逐段原文、中文和生成方式。第 34、43、50 号好人章节包含两页。
 
-译文通过 Google Translate 自动生成，并使用本地人物、房间、卡牌及游戏术语表统一名称，不宣称官方汉化，也未逐句人工审校。已检查来源摘要、页码覆盖、未替换标记、英文残留、原文阿拉伯数字及向上/向下取整；修正了识别到的 PDF 向量卡牌图标及部分数值表达。此类检查不能证明所有句子的语义准确。游戏页面明确标注自动翻译，每段可展开英文，另可查看当前获准的原书 PDF 页。
+初稿通过 Google Translate 生成。2026-12-03 已由 AI 按英文原文逐段精校全部 100 份章节（1816 段），核对叙事、名称、检定属性、数量、取整、行动时机、限制及胜负条件，并交叉检查卡牌、房间和通用规则的对应。属于非官方译文，不宣称经过人工或官方审校。每段仍可展开英文，也可打开当前获准的原书 PDF 页。
+
+共同术语见 `../translation_glossary.json`；人物、卡牌和房间名称以组件目录为准。“吵闹鬼”“幽灵”“幽影”“幻影”等不同对象分别对应英文专名。第 31 号的图标断段、第 50 号的双栏线索表及跨行标题已经重组，`source_repairs` 保留原提取内容；PDF 原件没有改变。双方书中原有的信息差和特殊例外分别保留，不据此擅自修改玩法。
+
+`components.zh-CN.json` 记录全部 80 张卡牌、47 个房间的机械说明和名称核对，以及需要修改的中文字段。参考用户资料备份中的英文卡面、房间图和基础规则书。游戏加载目录时应用这些精校文字，修改仅限中文字段；稳定 ID、结构化数值、组件摘要和原有存档标识不变。后续修订组件文字应在此文件维护，不要只改未加载的副本。四份 `common_references.json` 引用通则和游戏内“游戏须知”也已核对。
+
+[基础规则完整中文校订稿](../ChineseRules.md) 保留现有识别稿的 23 个页面分节及原译者署名，对照本地英文原书核对并修正了错名、识别错字与条件错误；原稿在 `tmp/proofreading/base_rulebook_original.md` 备份。`base_rulebook_review.json` 记录校订稿与原书摘要。原书词汇表的作祟骰数量与正文不一致，本项目沿用正文第 15 页的六骰规则，校订稿已明示。
 
 ## 游玩时的访问
 
@@ -18,13 +24,9 @@
 
 ```powershell
 python rules/validate_translations.py
-python -m unittest tests.test_haunt_flow -v
+python -m unittest discover -v
 ```
 
-只有重新生成译文时才使用 `rules/translate_chapters.py`，它依赖作者环境中的 PyMuPDF 和外部翻译端点。它只读取公开规则 PDF 与静态目录，不读取存档、玩家身份或暗标记。生成器复用原文相同的已有段落；`rules/review_translations.py` 检查并修复英文残留和翻译占位符，再运行完整校验。重新生成会覆盖本地章节，手工校订前请保留副本。
+每份精校章节保存 `proofreading` 覆盖信息、原文和最终中文的 SHA-256。校验器检查全部章节的覆盖、对应页码、数字、取整方向、双方同名标题、共同术语，以及全部卡牌和房间的覆盖。自动检查辅助定位问题，不能代替逐段语义判断。修改章节后用 `proofreading_tools.write_reviewed` 更新审校记录；仅在重新核对后记录为精校。
 
-```powershell
-python rules/translate_chapters.py
-python rules/review_translations.py
-python rules/validate_translations.py
-```
+旧的 `translate_chapters.py` 和 `review_translations.py` 已跳过整章精校版本，避免自动翻译覆盖本次修订。前者仅在补建未精校初稿时依赖 PyMuPDF 和外部翻译端点；原书改变时须重新逐段核对。`proofread_*.py` 为本次审校修改记录，最终交付以本目录 JSON 为准，不应直接用早期批次覆盖后续交叉审校结果。

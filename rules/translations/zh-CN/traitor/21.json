@@ -11,7 +11,7 @@
   "pdf_pages": [
     24
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:28:36.538458+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "Tired, you lean back against the wall. Something’s making a noise behind it. Tick. Tick-tick. Tick. What the heck? Rats, maybe, or an insect? You remember when wasps got into the wall at your house. Damn vermin! You crouch down to peer into a large crack in the wainscoting. An ashen hand emerges, grasps you around the neck, and pulls you through. You die before you can scream. Blink. Blink. Sniff. “Mmmm, hungry.” Must eat fl esh. Kill. Eat. EAT!",
       "pdf_page": 24,
-      "zh": "累了，你靠在墙上。背后有什么东西在发出声音。打钩。滴答滴答。打钩。到底是什么？也许是老鼠，或者是昆虫？您还记得黄蜂何时进入您家的墙壁。该死的害虫！你蹲下身子，向护墙板的一条大裂缝里看去。一只苍白的手出现，抓住你的脖子，把你拉了过去。在你尖叫之前你就死了。眨。眨。闻一闻。 “嗯嗯，饿了。”一定要吃肉。杀。吃。吃！"
+      "zh": "疲倦的你靠在墙上。墙后有什么正在发出声音。嗒。嗒嗒。嗒。什么鬼？老鼠，还是虫子？你想起家里墙壁曾闹过黄蜂。该死的害虫！你蹲下来，朝护墙板上一道大裂缝里看去。一只灰白的手伸出，攥住你的脖子，把你拉了进去。你还没来得及尖叫就死了。眨眼。眨眼。嗅嗅。“嗯……饿。”必须吃肉。杀。吃。吃！"
     },
     {
       "kind": "heading",
@@ -31,25 +31,25 @@
       "kind": "paragraph",
       "source": "Your explorer is dead. Drop all your items and replace your explorer’s fi gure with the large circular Zombie Lord token.",
       "pdf_page": 24,
-      "zh": "你的探索者死了。放下所有物品，用大圆形僵尸领主标记替换探索者的人物。"
+      "zh": "你的探索者死亡。放下所有物品，用大型圆形僵尸领主标记替换你的探索者模型。"
     },
     {
       "kind": "paragraph",
       "source": "Take a number of small red monster tokens (representing Zombies) equal to the number of players. Place them in the following rooms (in order): Crypt, Graveyard, Entrance Hall, Underground Lake, Gardens, Chapel, Conservatory, and Pentagram Chamber. If there are more players than the number of these rooms that have been discovered, put one additional Zombie token in each room, in order, until all tokens are placed.",
       "pdf_page": 24,
-      "zh": "取一些与玩家数量相等的红色小怪物标记（代表僵尸）。将它们放置在以下房间（按顺序）：地穴、墓园、入口大厅、地下湖、花园、礼拜堂、花园和五芒星密室。如果玩家数量多于已发现的这些房间的数量，则按顺序在每个房间中额外放置一个僵尸标记，直到所有标记都放置完毕。"
+      "zh": "取出与玩家人数相等的红色小型怪物标记，代表僵尸。按以下顺序，在已发现的房间中分配：地穴、墓园、入口大厅、地下湖、花园、礼拜堂、温室、五芒星密室。如果玩家人数多于这些已发现的房间数，就按相同顺序在每个房间再放一枚，直到所有标记均放完。"
     },
     {
       "kind": "paragraph",
       "source": "Once you’ve placed those Zombie tokens, put another Zombie token in each room that has one (again placing them in order).",
       "pdf_page": 24,
-      "zh": "一旦您放置了这些僵尸标记，请在每个有僵尸的房间中放置另一个僵尸标记（再次按顺序放置它们）。"
+      "zh": "放完上述僵尸标记后，再按相同顺序，在每个已有僵尸标记的房间中各加放一枚僵尸标记。"
     },
     {
       "kind": "paragraph",
       "source": "Take the Turn/Damage track and a plastic clip. You’ll need it to keep track of damage.",
       "pdf_page": 24,
-      "zh": "拿走转弯/损坏轨道和塑料夹。您需要它来跟踪损坏情况。"
+      "zh": "取出回合／伤害轨道和一个塑料夹，用于记录伤害。"
     },
     {
       "kind": "heading",
@@ -73,7 +73,7 @@
       "kind": "paragraph",
       "source": ". . . all the heroes are dead.",
       "pdf_page": 24,
-      "zh": "。 。 。所有的英雄都死了。"
+      "zh": "所有英雄死亡。"
     },
     {
       "kind": "heading",
@@ -97,13 +97,13 @@
       "kind": "paragraph",
       "source": "Defeating a Zombie with a weapon that requires a Might attack kills it. Dynamite can also kill Zombies. Any other attack stuns a Zombie as normal.",
       "pdf_page": 24,
-      "zh": "使用需要“力量”攻击的武器击败僵尸才能杀死它。 炸药也可以杀死僵尸。任何其他攻击都会像平常一样使僵尸昏迷。"
+      "zh": "用以力量发动攻击的武器击败僵尸，会将其杀死；炸药也可以杀死僵尸。其他任何攻击都只会照常使僵尸眩晕。"
     },
     {
       "kind": "paragraph",
       "source": "If a hero dies, he or she becomes a Zombie (and then has the same traits as a Zombie). That player reads the Traitor’s Tome and continues to move that Zombie during his or her regular turn. If the traitor wins, and a player’s Zombie has killed a hero, that player also wins.",
       "pdf_page": 24,
-      "zh": "如果英雄死亡，他或她就会成为僵尸（然后具有与僵尸相同的特征）。该玩家读取奸徒规则书，并在他或她的常规回合中继续移动该僵尸。如果奸徒获胜，并且玩家的僵尸杀死了英雄，则该玩家也获胜。"
+      "zh": "英雄死亡后变为僵尸，属性与普通僵尸相同。该玩家阅读奸徒规则书，继续在自己原定的回合中移动这只僵尸。如果奸徒获胜，而且该玩家的僵尸曾杀死一名英雄，该玩家也获胜。"
     },
     {
       "kind": "paragraph",
@@ -133,13 +133,13 @@
       "kind": "paragraph",
       "source": "You control the Zombie Lord. It is governed by all the normal rules that govern monsters: It rolls for movement and cannot pick up items, explore new rooms, and so on.",
       "pdf_page": 24,
-      "zh": "你控制僵尸领主。它受到控制怪物的所有正常规则的约束：它滚动移动，不能拾取物品、探索新房间等。"
+      "zh": "你控制僵尸领主。它遵守所有通常的怪物规则：以掷骰决定移动距离，不能拾取物品、探索新房间等。"
     },
     {
       "kind": "paragraph",
       "source": "The Zombie Lord can be harmed only by an explorer carrying the Medallion. It takes damage instead of being stunned; 7 points of damage kills it. Use the Turn/Damage track to record damage. Damage does not reduce the Zombie Lord’s traits.",
       "pdf_page": 24,
-      "zh": "僵尸领主只能被携带“徽章”的“探索者”伤害。它会受到伤害而不是眩晕； 7点伤害将其杀死。使用转弯/损坏轨迹记录损坏情况。伤害不会降低僵尸领主的特性。"
+      "zh": "只有携带徽章的探索者才能伤害僵尸领主。它受到伤害，而非眩晕；累计受到7点伤害就被杀死。用回合／伤害轨道记录伤害。伤害不会降低僵尸领主的属性。"
     },
     {
       "kind": "heading",
@@ -151,13 +151,27 @@
       "kind": "paragraph",
       "source": "Everyone is dead. Sniff. Still hungry. Sniff, sniff. The thought trickles into your dead, blasted consciousness, that even though not quite as juicy, the fl esh of a zombie is still fl esh. You advance. “Mmmm, hungry.” Must eat zombie fl esh. Kill. Eat. EAT!",
       "pdf_page": 24,
-      "zh": "每个人都死了。闻一闻。还是饿了。闻一闻，闻一闻。这个想法慢慢地渗入你死去的、被诅咒的意识中，尽管僵尸的肉不再那么多汁，但它仍然是肉。你前进。 “嗯嗯，饿了。”必须吃僵尸肉。杀。吃。吃！"
+      "zh": "所有人都死了。嗅嗅。还是饿。嗅嗅，嗅嗅。一个念头缓缓渗入你那死去、残破的意识：僵尸的肉虽然没那么鲜嫩多汁，但毕竟也是肉。你向前走去。“嗯……饿。”必须吃僵尸肉。杀。吃。吃！"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 23,
+    "source_content_sha256": "d2ce6b22396f2051cb4f348145c5a63209e15e6a02bfdb21ce8159898a4d64f7",
+    "translation_content_sha256": "f9307e4aeaee1a751622827f078f21803d1e4ab2036c88c1c8778c75856b6b3f",
+    "reviewed_at": "2026-12-03T08:37:48.534748+00:00",
+    "notes": [
+      "逐段对照英文复核叙事、检定、数量、时序、例外和胜负条件；组件名称按Catalog规范。"
+    ]
+  }
 }

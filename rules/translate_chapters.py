@@ -189,6 +189,13 @@ def build(catalog, number, side, terms, output):
     source_hash = hashlib.sha256(path.read_bytes()).hexdigest()
     if source_hash != catalog.sources[spec["path"]]["sha256"]:
         raise ValueError("Source PDF changed")
+    destination = output / side / f"{number:02}.json"
+    if destination.exists():
+        reviewed = json.loads(destination.read_text(encoding="utf-8"))
+        if reviewed.get("proofreading", {}).get("scope") == "all_paragraphs":
+            if reviewed.get("source_sha256") != source_hash or reviewed.get("pdf_pages") != spec["pdf_pages"]:
+                raise ValueError("Proofread chapter source changed; source-aligned proofreading is required")
+            return "proofread (protected)"
     with pymupdf.open(path) as doc:
         paragraphs = []
         for page_no in spec["pdf_pages"]:
@@ -203,7 +210,6 @@ def build(catalog, number, side, terms, output):
         elif number == 25 and side == "survivor":
             part["source"] = part["source"].replace("room with a symbol .", "room with an event, item, or omen symbol.")
     source_content_hash = hashlib.sha256(json.dumps(paragraphs, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
-    destination = output / side / f"{number:02}.json"
     if destination.exists():
         old = json.loads(destination.read_text(encoding="utf-8"))
         if old.get("builder_version") == VERSION and old.get("source_content_sha256") == source_content_hash:

@@ -11,7 +11,7 @@
   "pdf_pages": [
     22
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:28:25.650451+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "It has now been three centuries since you were given the portrait by a dear, dear friend. In it, you have stored your ills and infi rmities, your age and your injuries— and also your morality, for you are now supremely evil. It has been your ward against all harm, and with it, you have had many happy opportunities to harm all those around you. But it is no longer safe. You’re certain they’re after it. They want it for themselves. You must protect it . . . at any cost.",
       "pdf_page": 22,
-      "zh": "自从一位亲爱的朋友送给你这幅肖像以来，已经过去三个世纪了。在里面，你储存了你的疾病和虚弱，你的年龄和你的伤害——还有你的道德，因为你现在是极其邪恶的。它一直是你抵御一切伤害的屏障，有了它，你就有了很多伤害周围人的快乐机会。但它不再安全了。你确信他们在追寻它。他们自己想要它。你必须保护它。 。 。不惜任何代价。"
+      "zh": "自从一位亲爱的、亲爱的朋友将肖像赠给你，已经过去了三个世纪。你把病痛、衰弱、年龄、创伤都存进其中，连道德也一并舍弃，如今你已邪恶至极。它一直庇护你免受一切伤害，让你有无数机会愉快地伤害身边的人。可现在，它不再安全。你确信他们正打它的主意，想将它据为己有。你必须保护它……不惜一切代价。"
     },
     {
       "kind": "heading",
@@ -31,19 +31,19 @@
       "kind": "paragraph",
       "source": "Your explorer is still in the game but has turned traitor.",
       "pdf_page": 22,
-      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+      "zh": "你的探索者仍在游戏中，但已成为奸徒。"
     },
     {
       "kind": "paragraph",
       "source": "If any of your traits are below their starting values, raise them to their starting values.",
       "pdf_page": 22,
-      "zh": "如果您的任何特征低于其起始值，请将其提高至起始值。"
+      "zh": "如果你的任何属性低于起始值，将其恢复至起始值。"
     },
     {
       "kind": "paragraph",
       "source": "Then, do the following a number of times equal to the number of heroes in the game: Determine which of your traits above its starting value is the least above that value. (A trait at its starting value counts as 0 above that value.) You may choose from among tied traits. Increase that trait by 1.",
       "pdf_page": 22,
-      "zh": "然后，执行以下操作，次数等于游戏中英雄的数量：确定高于起始值的特征中哪一个至少高于该值。 （起始值的特征在该值之上算作 0。）您可以从绑定特征中进行选择。将该特质增加 1。"
+      "zh": "随后重复以下步骤，次数等于游戏中的英雄人数：比较你各项属性高出其起始值的幅度，选择幅度最小的一项（正好处于起始值的属性算高出0）。若有并列，由你选择。将选中的属性增加1。"
     },
     {
       "kind": "heading",
@@ -67,37 +67,37 @@
       "kind": "paragraph",
       "source": ". . . you destroy at least three Paint tokens, or all the heroes are dead.",
       "pdf_page": 22,
-      "zh": "。 。 。你摧毁了至少三个油漆标记，或者所有的英雄都死了。"
+      "zh": "摧毁至少三枚颜料标记，或者所有英雄死亡。"
     },
     {
       "kind": "heading",
       "source": "Destroying Paint Tokens",
       "pdf_page": 22,
-      "zh": "销毁油漆标记"
+      "zh": "摧毁颜料标记"
     },
     {
       "kind": "paragraph",
       "source": "The heroes will place Paint tokens in the House at appropriate times. These can be picked up, dropped, traded, and stolen like regular items, but they cannot be carried by the Dog. Each explorer can carry only one Paint token at a time.",
       "pdf_page": 22,
-      "zh": "英雄会在适当的时候将油漆标记放置在房子里。它们可以像普通物品一样拾取、掉落、交易和偷窃，但不能由狗携带。每个探索者一次只能携带一个油漆标记。"
+      "zh": "英雄会在适当的时候将颜料标记放入房屋。颜料标记可以像普通物品一样被拾取、放下、交易和偷取，但不能由狗携带。每名探索者一次只能携带一枚。"
     },
     {
       "kind": "paragraph",
       "source": "If you are carrying a Paint token on your turn, you can destroy it instead of making an attack.",
       "pdf_page": 22,
-      "zh": "如果你的回合中携带了油漆标记，你可以摧毁它而不是进行攻击。"
+      "zh": "在你的回合中，如果你携带一枚颜料标记，可以放弃攻击来摧毁它。"
     },
     {
       "kind": "heading",
       "source": "You Can Do This . . .",
       "pdf_page": 22,
-      "zh": "你可以做到这一点。 。 。"
+      "zh": "你可以执行的事项"
     },
     {
       "kind": "paragraph",
       "source": ". . . after you have fi nished moving on your turn. Since it is your house, you can search through the stack of room tiles, choose one, and put it in any legal place. Then shuffl e that stack.",
       "pdf_page": 22,
-      "zh": "。 。 。当你完成轮到你的移动后。由于这是你的房子，你可以在一堆房间瓷砖中搜索，选择一张，然后将其放在任何合法的地方。然后洗牌该堆栈。"
+      "zh": "在自己回合中结束移动后，由于这是你的房子，你可以查看房间板块堆，选出一张，放置在任何合法位置，然后将板块堆洗混。"
     },
     {
       "kind": "heading",
@@ -109,7 +109,7 @@
       "kind": "paragraph",
       "source": "You must not look upon your portrait. Whenever you enter or start your turn in the Gallery, you must attempt a Sanity roll of 4+. If you fail, you take 1 die of mental damage (this damage ignores your general immunity, as described below).",
       "pdf_page": 22,
-      "zh": "你不可以直视你的肖像。每当您进入或开始轮到画廊时，您必须尝试理智检定 4+。如果失败，您将承受 1 个精神伤害 骰子（此伤害忽略您的一般免疫力，如下所述）。"
+      "zh": "你绝不能直视自己的肖像。每当你进入画廊，或在画廊开始自己的回合，都必须进行理智检定，结果须达4+。失败则受到1颗骰子的精神伤害；如下文所述，这种伤害无视你通常拥有的免疫能力。"
     },
     {
       "kind": "heading",
@@ -121,13 +121,13 @@
       "kind": "paragraph",
       "source": "You cannot be harmed by normal means. Your traits cannot be reduced by events, room features, or damage, except where the haunt rules state otherwise. You can still take damage from entering the Gallery, as described above.",
       "pdf_page": 22,
-      "zh": "正常手段不会伤害您。你的特质不会因事件、房间功能或损坏而减少，除非作祟规则另有规定。如上所述，您仍然可能因进入画廊而受到伤害。"
+      "zh": "普通手段无法伤害你。除非作祟规则另有说明，你的属性不会因事件、房间效果或伤害而降低。如上所述，进入画廊仍会使你受伤。"
     },
     {
       "kind": "paragraph",
       "source": "When you acquire or lose an item, you increase or decrease your traits normally, as described on the card. (Exception: You take no damage if the Blood Dagger is stolen from you.)",
       "pdf_page": 22,
-      "zh": "当你获得或失去一件物品时，你的特质通常会增加或减少，如卡片上所述。 （例外：如果鲜血匕首被盗，你不会受到任何伤害。）"
+      "zh": "获得或失去物品时，照卡牌说明正常增减你的属性。（例外：鲜血匕首被偷走时，你不受伤害。）"
     },
     {
       "kind": "paragraph",
@@ -145,13 +145,27 @@
       "kind": "paragraph",
       "source": "The last of them struggle in desperation, but you know they cannot harm you. Your portrait still protects you, as you have protected it. Eventually, they all break against your limitless vitality. You shall endure . . . forever.",
       "pdf_page": 22,
-      "zh": "最后的他们在绝望中挣扎，但你知道他们无法伤害你。你的肖像仍然保护着你，就像你保护了它一样。最终，它们都会破坏你无限的活力。你要忍耐。 。 。永远。"
+      "zh": "最后几人还在绝望地挣扎，但你知道，他们伤不了你。肖像依旧庇护着你，正如你保护着它。最终，他们全都在你无穷的生命力面前败亡。你将长存……直到永远。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 22,
+    "source_content_sha256": "9cc0f895f70a4308db6c2e207ba0953aa58c401b9a73c958ceba2a4c71090c23",
+    "translation_content_sha256": "9ab40dfc1fa44bcb055e94e62b06c46825d3a20db788532a28e9014ed95cf804",
+    "reviewed_at": "2026-12-03T08:37:48.527454+00:00",
+    "notes": [
+      "逐段对照英文复核叙事、检定、数量、时序、例外和胜负条件；组件名称按Catalog规范。"
+    ]
+  }
 }

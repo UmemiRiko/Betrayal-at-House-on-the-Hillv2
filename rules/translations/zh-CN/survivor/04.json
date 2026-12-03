@@ -11,7 +11,7 @@
   "pdf_pages": [
     6
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:27:05.624610+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "The web was so large your mind refused to see it. Now you are entangled in it, your face and body pressed into the sticky strands. Already the web is beginning to harden against your skin. If you don’t get out soon, you might never escape. At the edge of your vision, you see a shadow detach itself from the ceiling. No, not a shadow—a spider gliding across the web. It hovers over you, and you feel your stomach catch fi re. Looking down, you see a stinger stabbing into your belly. You scream . . . but will anyone hear?",
       "pdf_page": 6,
-      "zh": "蛛网太大了，你的大脑拒绝看到它。现在你被它缠住了，你的脸和身体都被压进了粘糊糊的线里。蛛网已经开始在你的皮肤上变硬。如果你不尽快出去，你可能永远也逃不掉。在你视野的边缘，你看到一个影子从天花板上脱离出来。不，不是影子，而是一只在网上滑行的蜘蛛。它盘旋在你的上方，你感觉你的胃着火了。低头一看，你发现一根毒刺刺进了你的腹部。你尖叫。 。 。但有人会听到吗？"
+      "zh": "那张蛛网大得让你的头脑不愿承认它的存在。如今你已被缠住，脸和身体紧贴着黏稠的蛛丝，蛛网开始在你的皮肤上硬化。再不尽快脱身，恐怕就永远逃不掉了。余光中，你看见一个黑影从天花板上分离出来。不，那不是影子，而是一只沿蛛网滑行的蜘蛛。它悬在你上方，你的腹部突然火烧般疼痛。低头一看，一根毒刺正扎进你的肚子。你尖叫起来……有人能听见吗？"
     },
     {
       "kind": "heading",
@@ -31,7 +31,7 @@
       "kind": "paragraph",
       "source": "The haunt revealer has been caught in a sticky web. That character is now a trapped explorer. The trapped explorer can’t move but can still attempt to destroy the web by attacking it. He or she can also use or trade items. If the Medical Kit hasn’t been found yet, any hero who has the opportunity to draw an item card may search through the item stack and take the Medical Kit card instead of drawing normally. Then shuffl e that stack. Set aside a number of triangular Might Roll tokens equal to the number of players. The trapped explorer has been infested with giant spider eggs. Eventually, they’re going to hatch.",
       "pdf_page": 6,
-      "zh": "作祟揭露者被粘在一张粘网上。该角色现在是一个被困的探索者。被困的探索者无法移动，但仍然可以尝试通过攻击来摧毁它。他或她还可以使用或交易物品。如果还没有找到医疗包，则任何有机会抽取物品卡的英雄都可以在物品堆栈中搜索并获取医疗包卡，而不是正常抽取。然后洗牌该堆栈。留出与玩家人数相等的三角形力量检定标记。被困的探索者已经长满了巨大的蜘蛛蛋。最终，它们会孵化。"
+      "zh": "作祟揭示者被黏稠的蛛网困住，成为‘受困探索者’。该探索者不能移动，但仍可以通过攻击尝试破坏蛛网，也可以使用或交换物品。如果尚未找到‘医疗包’，任何获得抽取物品牌机会的英雄，都可以改为从物品牌堆中找出并拿取‘医疗包’，然后将牌堆洗匀。准备与玩家人数相等的三角形力量检定标记。受困探索者体内已被植入巨大的蜘蛛卵，它们迟早会孵化。"
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
       "kind": "paragraph",
       "source": "A tremendously large Spider has awakened. It wants to protect the trapped explorer until its eggs hatch.",
       "pdf_page": 6,
-      "zh": "巨大的蜘蛛苏醒了。它想要保护被困的探索者，直到它的蛋孵化。"
+      "zh": "一只庞大的蜘蛛已经苏醒。它要保护受困探索者，直到卵孵化。"
     },
     {
       "kind": "heading",
@@ -55,31 +55,31 @@
       "kind": "paragraph",
       "source": ". . . the trapped explorer has been freed, the eggs have been destroyed, and at least one hero exits the house.",
       "pdf_page": 6,
-      "zh": "。 。 。被困的探索者已被释放，鸡蛋已被摧毁，并且至少有一个英雄离开了房子。"
+      "zh": "受困探索者已经获救、蜘蛛卵已经被消灭，且至少一名英雄离开屋子。"
     },
     {
       "kind": "heading",
       "source": "How to Destroy the Web and Eggs",
       "pdf_page": 6,
-      "zh": "如何摧毁网和蛋"
+      "zh": "如何破坏蛛网和消灭蜘蛛卵"
     },
     {
       "kind": "paragraph",
       "source": "As long as the eggs have not been destroyed, none of the trapped explorer’s traits can drop to the skull symbol. You can destroy the web by making Might attacks. The web defends with Might 4. If you defeat it, put a Might Roll token in that room instead of infl icting damage. You don’t take damage if the web defeats you. When that room has a number of Might Roll tokens equal to the number of players, the web has been destroyed. The trapped explorer can then move and act normally. If you’re in the same room as the trapped explorer while you have the Medical Kit, you can attempt a Knowledge roll of 4+ to destroy the eggs. If you have the Healing Salve, you can use it to destroy the eggs without a Knowledge roll.",
       "pdf_page": 6,
-      "zh": "只要蛋没有被破坏，被困探索者的任何特质都不会掉落到骷髅符号上。您可以通过武力攻击来摧毁蛛网。蛛网用力量进行防御 4。如果你打败了它，在那个房间里放置一个力量检定标记而不是造成伤害。即使蛛网打败了你，你也不会受到伤害。当那个房间的力量检定标记数量等于玩家数量时，蛛网就被破坏了。被困的探索者随后可以正常移动和行动。如果你和被困的探索者在同一个房间，同时你有医疗包，你可以尝试4+的知识检测来摧毁鸡蛋。如果你有疗伤药膏，你可以用它来破坏卵子，无需知识检测。"
+      "zh": "只要蜘蛛卵尚未被消灭，受困探索者的任何属性都不能降至骷髅符号。你们可以通过力量攻击破坏蛛网；蛛网以力量 4 防御。攻击获胜时，不造成伤害，而是在该房间放置一个力量检定标记。攻击落败时，你不受到伤害。当该房间的力量检定标记数量等于玩家人数时，蛛网被破坏，受困探索者可以正常移动和行动。如果你持有‘医疗包’，并与受困探索者处于同一房间，可以尝试一次知识检定，结果达到 4+ 即可消灭蜘蛛卵。如果你持有‘疗伤药膏’，可以使用它直接消灭蜘蛛卵，无须进行知识检定。"
     },
     {
       "kind": "heading",
       "source": "How to Exit the House",
       "pdf_page": 6,
-      "zh": "如何离开家"
+      "zh": "如何离开屋子"
     },
     {
       "kind": "paragraph",
       "source": "After the trapped explorer is free and the eggs have been destroyed, heroes can exit the house. You can attempt a Knowledge roll (picking the lock) or a Might roll (breaking the lock) of 6+ to open the front door in the Entrance Hall. If you succeed, draw an event card and end your turn. On subsequent turns, all heroes who are still alive can exit the house from the Entrance Hall by spending 1 space of movement.",
       "pdf_page": 6,
-      "zh": "被困的探索者获释并且蛋被摧毁后，英雄可以离开房子。您可以尝试 6+ 的 知识检定（撬锁）或 力量检定（破锁）来打开 入口大厅 中的前门。如果你成功了，抽一张事件卡并结束你的回合。在接下来的回合中，所有还活着的英雄都可以通过花费1个移动空间从入口大厅离开房子。"
+      "zh": "受困探索者获救且蜘蛛卵被消灭后，英雄便可以离开屋子。你可以在入口大厅尝试一次结果达到 6+ 的知识检定（撬锁）或力量检定（砸锁），打开前门。成功后，抽取一张事件牌并结束你的回合。在之后的回合中，所有仍然存活的英雄都可以花费 1 点移动力，从入口大厅离开屋子。"
     },
     {
       "kind": "heading",
@@ -91,13 +91,27 @@
       "kind": "paragraph",
       "source": "Brushing cobwebs from your eyes, you stumble from the manor. Looking back, you see a light fl ickering from a window above you. You can just make out a shiver of movement . . . then another. Time to leave—now.",
       "pdf_page": 6,
-      "zh": "你擦掉眼睛上的蜘蛛网，跌跌撞撞地走出庄园。回头一看，你看到头顶的窗户里有灯光闪烁。你只能听到一阵颤抖的动静。 。 。然后是另一个。是时候离开了——现在。"
+      "zh": "你拂去眼前的蛛丝，跌跌撞撞地走出宅邸。回头望去，上方的一扇窗里有光在闪烁。你隐约看见什么动了一下……接着又有什么动了。该离开了——马上。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 13,
+    "source_content_sha256": "22373442f1f83dc3ffde14c97ffbd2c0f26b90f878cca9fc40b00bdc70114476",
+    "translation_content_sha256": "d8f0d27eb5a5851b344ceb418d634a5816737772ea216b0eb6a77d302e4e05cb",
+    "reviewed_at": "2026-12-03T08:37:48.363548+00:00",
+    "notes": [
+      "统一蜘蛛卵、医疗包、力量检定；核对受困者不死亡、解救及出门条件。"
+    ]
+  }
 }

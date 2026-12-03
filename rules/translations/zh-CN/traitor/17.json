@@ -11,7 +11,7 @@
   "pdf_pages": [
     20
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:28:19.893618+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "The trembling of the house and an echo of pained laughter inform you that your companions have disturbed your old friend, the poltergeist. Their insensitivity is appalling. Can’t they just let him rest, after all he’s suffered? Well, you’ll just have to eliminate the disturbance . . .",
       "pdf_page": 20,
-      "zh": "房子的颤抖和痛苦的笑声的回响告诉你，你的同伴打扰了你的老朋友，恶作剧鬼。他们的麻木不仁令人震惊。难道他们就不能让他休息一下吗？好吧，你只需消除干扰即可。 。 。"
+      "zh": "房屋的震颤与痛苦的笑声告诉你：同伴们惊扰了你的老朋友——吵闹鬼。他们实在太不体谅别人了。它已经受过那么多苦，难道就不能让它安息吗？看来，你只能亲手除掉这些扰人清静的家伙……"
     },
     {
       "kind": "heading",
@@ -31,19 +31,19 @@
       "kind": "paragraph",
       "source": "Your explorer is still in the game but has turned traitor.",
       "pdf_page": 20,
-      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+      "zh": "你的探索者仍然在场，但已经成为奸徒。"
     },
     {
       "kind": "paragraph",
       "source": "Place a small purple monster token (representing the Poltergeist) in the room where the haunt was revealed.",
       "pdf_page": 20,
-      "zh": "将一个小紫色的怪物标记（代表恶作剧鬼）放在作祟被揭露的房间里。"
+      "zh": "在作祟揭示的房间放置一枚紫色小怪物标记，代表吵闹鬼。"
     },
     {
       "kind": "paragraph",
       "source": "Set up the Turn/Damage track with a plastic clip at 4.",
       "pdf_page": 20,
-      "zh": "在 4 处用塑料夹设置转动/损坏轨道。"
+      "zh": "将回合／伤害轨道的指示夹放在 4。"
     },
     {
       "kind": "heading",
@@ -55,7 +55,7 @@
       "kind": "paragraph",
       "source": "They are attempting to exorcise the Poltergeist.",
       "pdf_page": 20,
-      "zh": "他们正试图驱除恶作剧鬼。"
+      "zh": "他们正在设法驱除吵闹鬼。"
     },
     {
       "kind": "heading",
@@ -67,49 +67,49 @@
       "kind": "paragraph",
       "source": ". . . all the heroes are dead.",
       "pdf_page": 20,
-      "zh": "。 。 。所有的英雄都死了。"
+      "zh": "所有英雄死亡。"
     },
     {
       "kind": "heading",
       "source": "Helping the Poltergeist",
       "pdf_page": 20,
-      "zh": "帮助恶作剧鬼"
+      "zh": "协助吵闹鬼"
     },
     {
       "kind": "paragraph",
       "source": "You can help the Poltergeist by attacking your fellow explorers or by fi nding or stealing items for the Poltergeist.",
       "pdf_page": 20,
-      "zh": "你可以通过攻击你的同伴探索者或者为恶作剧者寻找或偷窃物品来帮助恶作剧者。"
+      "zh": "你可以攻击其他探索者，或为吵闹鬼寻找、偷取物品，来协助它。"
     },
     {
       "kind": "heading",
       "source": "The Poltergeist",
       "pdf_page": 20,
-      "zh": "恶作剧鬼"
+      "zh": "吵闹鬼"
     },
     {
       "kind": "stats",
       "source": "Speed 3 Might X Sanity 4",
       "pdf_page": 20,
-      "zh": "速度 3 力量 X 理智 4"
+      "zh": "速度 3，力量 X，理智 4。"
     },
     {
       "kind": "paragraph",
       "source": "Unlike a regular monster, the Poltergeist can pick up, steal, trade, and drop any number of items, just like an explorer. However, it ignores all the normal effects of items it carries.",
       "pdf_page": 20,
-      "zh": "与普通的“怪物”不同，恶作剧鬼可以拾取、窃取、交易和掉落任意数量的物品，就像“探索者”一样。然而，它忽略了它携带的物品的所有正常效果。"
+      "zh": "吵闹鬼与通常的怪物不同：它可以像探索者一样拾取、偷取、交易和放下任意数量的物品，但它携带的物品不产生通常的物品效果。"
     },
     {
       "kind": "paragraph",
       "source": "The Poltergeist starts with Might 4. Each time it picks up an item, advance the Turn/ Damage track by 1. At the end of each monster turn, if the Poltergeist is in the Junk Room, Storeroom, Attic, Library, Wine Cellar, Research Laboratory, or Operating Laboratory, draw an item card for the Poltergeist and advance the Turn/Damage track by 1.",
       "pdf_page": 20,
-      "zh": "恶作剧鬼从 力量 4 开始。每次拾取物品时，将回合/伤害轨迹前进 1。在每个 怪物 回合结束时，如果恶作剧鬼位于 杂物房、储物室、阁楼、图书馆， 酒窖、研究实验室或手术实验室，为吵闹鬼抽一张物品卡，并将回合/伤害轨迹前进 1。"
+      "zh": "吵闹鬼的初始力量为 4。它每拾取一件物品，将回合／伤害轨道的数值提高 1。在每个怪物回合结束时，若吵闹鬼位于杂物房、储物室、阁楼、图书馆、酒窖、研究实验室或手术实验室，为它抽一张物品牌，并将回合／伤害轨道的数值提高 1。"
     },
     {
       "kind": "paragraph",
       "source": "Each time the Poltergeist loses an item, lower the Turn/Damage track by 1.",
       "pdf_page": 20,
-      "zh": "每次吵闹鬼失去一件物品，将回合/伤害轨迹降低 1。"
+      "zh": "吵闹鬼每失去一件物品，将回合／伤害轨道的数值降低 1。"
     },
     {
       "kind": "heading",
@@ -121,25 +121,25 @@
       "kind": "paragraph",
       "source": "The Poltergeist can make a separate Might attack against each hero it reaches each turn (but it cannot attack a given hero more than once). When attacking, the Poltergeist’s Might is equal to the current value of the Turn/ Damage track (maximum 8). It can choose to steal an item (and add to its Might) if it would infl ict 2 or more points of damage. The Poltergeist is not harmed if the hero wins the combat.",
       "pdf_page": 20,
-      "zh": "恶作剧鬼可以对它每回合到达的每个英雄进行单独的力量攻击（但它不能多次攻击给定的英雄）。攻击时，恶作剧鬼的力量等于回合/伤害轨迹的当前值（最大8）。如果它会造成 2 点或更多点伤害，它可以选择窃取物品（并添加到其力量）。如果英雄赢得战斗，恶作剧鬼不会受到伤害。"
+      "zh": "每个回合，吵闹鬼可对它移动过程中遇到的每名英雄分别进行一次力量攻击，但同一名英雄最多被它攻击一次。攻击时，它的力量等于回合／伤害轨道的当前数值，最多按 8 计算。若本应造成至少 2 点伤害，它可以改为偷取一件物品，并相应提高自己的力量。在这种战斗中，即使英雄获胜，吵闹鬼也不受伤害。"
     },
     {
       "kind": "paragraph",
       "source": "The Poltergeist is immune to Might attacks and cannot be harmed by the Revolver. If the Dynamite explodes in the room with the Poltergeist, the Poltergeist drops all items it is carrying and is removed from play, but it can re-form on its next turn (see below).",
       "pdf_page": 20,
-      "zh": "恶作剧鬼免疫力量攻击，也不会被左轮手枪伤害。如果炸药在房间里与恶作剧鬼一起爆炸，恶作剧鬼会掉落其携带的所有物品并从游戏中移除，但它可以在下一回合重新形成（见下文）。"
+      "zh": "吵闹鬼免疫力量攻击，左轮手枪也不能伤害它。若炸药在吵闹鬼所在房间爆炸，它会放下携带的全部物品，并暂时移出游戏；它可在下一个怪物回合重新凝聚，见下文。"
     },
     {
       "kind": "heading",
       "source": "Re.Forming the Poltergeist",
       "pdf_page": 20,
-      "zh": "重塑恶作剧之魂"
+      "zh": "吵闹鬼重新凝聚"
     },
     {
       "kind": "paragraph",
       "source": "At the start of each monster turn, the Poltergeist has the option to re-form in any room with an omen symbol . If it does, it drops any items it was carrying; set the Turn/Damage track to 3. The Poltergeist than appears in the omen room of your choice before continuing its turn. If it re-forms in the Junk Room, advance the Turn/ Damage track to 4.",
       "pdf_page": 20,
-      "zh": "在每个怪物回合开始时，恶作剧鬼可以选择在任何带有预兆符号的房间中重新形成。如果是，它会掉落携带的所有物品；将回合/伤害轨道设置为 3。吵闹鬼会出现在您选择的预兆房间中，然后继续回合。如果它在杂物房中重新形成，请将转弯/伤害轨道前进到4。"
+      "zh": "在每个怪物回合开始时，吵闹鬼都可以选择在任意带有预兆符号的房间重新凝聚。选择这样做时，先将它原先携带的全部物品放下，并将回合／伤害轨道设为 3；随后，它出现在你选择的预兆房间，继续本回合的行动。若在杂物房重新凝聚，则将回合／伤害轨道改设为 4。"
     },
     {
       "kind": "heading",
@@ -151,13 +151,27 @@
       "kind": "paragraph",
       "source": "The cloud of levitating objects spins in glee as the fi nal intruder falls to the fl oor. At last all is peaceful, and you can sit down for a quiet chat with your old friend . . .",
       "pdf_page": 20,
-      "zh": "当最后一个入侵者倒在地板上时，悬浮物体云团欢快地旋转。终于一切都平静了，你可以坐下来和你的老朋友安静地聊天了。 。 。"
+      "zh": "最后一名闯入者倒地时，那团悬浮的物件欢快地旋转起来。终于安静了，你总算可以坐下来，和老朋友好好聊聊……"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 23,
+    "source_content_sha256": "bffe1f58836a2e6b6e5da28910bc1e8cb440bc914fbcbc5a9fdf318cde5e61ba",
+    "translation_content_sha256": "8c5ee4b6d61798880a77da838f7b23a7bc26dc251ead3db772fad2c52f44a326",
+    "reviewed_at": "2026-12-03T08:37:48.521873+00:00",
+    "notes": [
+      "全部怪物称呼统一为吵闹鬼；攻击次数按每名目标分别计算；力量上限与轨道数值分开表述；重新凝聚不误译为永久死亡。"
+    ]
+  }
 }

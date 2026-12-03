@@ -7,11 +7,11 @@
   "title_zh": "女妖之嚎",
   "source_path": "rules/奸徒规则书.pdf",
   "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
-  "source_content_sha256": "0143254b4f77ab74b35413d6abf07083606fe43528a6c9961568554a57184e6e",
+  "source_content_sha256": "679e67f664f18ca9f1d335aac31a39ed0ce8de9e9927a40ee07c29f165bef3d6",
   "pdf_pages": [
     11
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:27:26.472666+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "First you hear a faint sound from just outside the room, as if someone were scrambling up the walls or scraping long talons across them. A few seconds later, you catch a glimpse of tattered silver robes swirling across the edge of your vision. You turn to run to the door just as you hear something enter the room behind you. The creature sighs. The sound creeps across the room, and you feel a terrible chill boring into your heart. Death is nigh, but not for you. The spirit board protects you from your darling’s deadly voice. If you can just be alone with her, you know she will agree to stay with you . . . for eternity.",
       "pdf_page": 11,
-      "zh": "首先，你听到房间外面传来微弱的声音，好像有人在爬上墙壁或用长爪刮过墙壁。几秒钟后，你瞥见破烂的银色长袍在你的视野边缘旋转。你转身跑向门口，正当你听到身后有东西进入房间的声音时。该生物叹了口气。声音在房间里蔓延，你感到一股可怕的寒意钻进你的心。死亡临近，但不适合你。灵魂板可以保护你免受你亲爱的致命声音的伤害。如果你能单独和她在一起，你知道她会同意和你在一起。 。 。为了永恒。"
+      "zh": "房外先传来一阵轻响，仿佛有人正攀着墙壁，或用长爪刮过墙面。几秒后，余光里闪过旋动的破烂银袍。你刚转身朝门口跑去，便听见身后有什么进入房间。那生物叹了口气。声音在房间里蔓延，可怕的寒意直钻心底。死亡近了，却不是为你而来。通灵板保护着你，让你免受心爱之人致命嗓音的伤害。只要能与她独处，你知道她就会答应永远陪伴你。"
     },
     {
       "kind": "heading",
@@ -31,13 +31,13 @@
       "kind": "paragraph",
       "source": "Your explorer is still in the game but has turned traitor.",
       "pdf_page": 11,
-      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+      "zh": "你的探索者继续参与游戏，但已成为奸徒。"
     },
     {
       "kind": "paragraph",
       "source": "Put the large circular Banshee token in the room with your explorer. Decide which way it is facing (use the arrow printed on its token).",
       "pdf_page": 11,
-      "zh": "将大型圆形女妖标记和你的探索者放在房间里。确定它面向的方向（使用其标记上印有的箭头）。"
+      "zh": "将大型圆形女妖标记放在你的探索者所在房间，并用标记上印出的箭头确定她的朝向。"
     },
     {
       "kind": "heading",
@@ -49,7 +49,7 @@
       "kind": "paragraph",
       "source": "They plan to silence the Banshee.",
       "pdf_page": 11,
-      "zh": "他们计划让女妖沉默。"
+      "zh": "他们打算让女妖停止哀嚎。"
     },
     {
       "kind": "heading",
@@ -61,73 +61,73 @@
       "kind": "paragraph",
       "source": ". . . all the heroes are dead.",
       "pdf_page": 11,
-      "zh": "。 。 。所有的英雄都死了。"
+      "zh": "所有英雄死亡。"
     },
     {
       "kind": "heading",
       "source": "The Banshee",
       "pdf_page": 11,
-      "zh": "女妖号"
+      "zh": "女妖"
     },
     {
-      "kind": "heading",
+      "kind": "stats",
       "source": "Speed 8",
       "pdf_page": 11,
-      "zh": "速度8"
+      "zh": "速度 8。"
     },
     {
       "kind": "paragraph",
       "source": "The Banshee usually moves according to its own plan. It always moves as many spaces as its Speed roll. Each time you can move the Banshee, roll 2 dice to determine how it moves.",
       "pdf_page": 11,
-      "zh": "女妖通常按照自己的计划行动。它总是移动与其速度检定一样多的空格。每次您可以移动 女妖 时，掷 2 个骰子来确定它的移动方式。"
+      "zh": "女妖通常按照自己的方式移动。她必须移动完速度掷骰结果所给出的全部格数。每次可以移动女妖时，另掷 2 颗骰子，决定她如何移动。"
     },
     {
       "kind": "paragraph",
       "source": "Die Roll Banshee’s Move 0 Put the Banshee in any room up to 8 tiles away. It does not pass through any other rooms this turn. 1 Choose which room the Banshee moves into fi rst. For the rest of its movement this turn, it always turns left, if possible. 2 Choose which room the Banshee moves into fi rst. For the rest of its movement this turn, it always moves straight ahead, if possible. If the only options it has are turning left or right, determine randomly which way it goes. 3 Choose which room the Banshee moves into fi rst. For the rest of its movement this turn, it always turns right, if possible. 4 This turn, you control the Banshee’s movement, but its wail can affect only one explorer once.",
       "pdf_page": 11,
-      "zh": "掷骰结果 女妖 的招式 0 将 女妖 放置在距离 8 格以内的任意房间中。本回合它不会穿过任何其他房间。 1 选择 女妖 首先进入哪个房间。在本轮的剩余运动中，如果可能的话，它总是向左转。 2 选择 女妖 首先进入哪个房间。在本回合的其余运动中，如果可能的话，它总是向前直线移动。如果它唯一的选择是左转或右转，则随机确定它的前进方向。 3 选择 女妖 首先进入哪个房间。在本轮的其余运动中，如果可能的话，它总是向右转。 4 本回合，你控制女妖的移动，但它的哀嚎只能影响一个探索者一次。"
+      "zh": "掷骰结果｜女妖的移动方式\n0｜将女妖直接放到距离不超过 8 个板块的任意房间。本回合她不经过途中任何其他房间。\n1｜由你选择她首先进入哪个房间；本回合剩余移动中，只要可能，她便一直左转。\n2｜由你选择她首先进入哪个房间；本回合剩余移动中，只要可能，她便一直直行。如果只能左转或右转，随机决定方向。\n3｜由你选择她首先进入哪个房间；本回合剩余移动中，只要可能，她便一直右转。\n4｜本回合由你控制她的移动，但她的哀嚎只能影响一名探索者一次。"
     },
     {
       "kind": "paragraph",
       "source": "When turning, the Banshee “hugs” the left or right wall. For example, if it must turn left but can’t, it will go straight; if it can’t go straight, it will turn right; and if it’s in a dead-end room, then it will leave the way it entered. The Banshee can’t affect or be affected by the movement of others. Like any monster, it can’t discover new rooms.",
       "pdf_page": 11,
-      "zh": "转弯时，女妖“拥抱”左侧或右侧墙壁。例如，如果必须左转但不能，它就会直行；如果不能直行，就右转；如果它在一个死胡同的房间里，那么它就会离开它进入的路。女妖不能影响其他人的行动，也不会被其他人的行动影响。与任何怪物一样，它无法发现新房间。"
+      "zh": "转弯时，女妖遵循贴着左墙或右墙前进的方式。例如，应当左转却无法左转时，她就直行；也无法直行时则右转；走进死路时，就沿进入的方向原路返回。女妖不会影响其他角色的移动，其他角色也不会影响她的移动。与所有怪物一样，她不能发现新房间。"
     },
     {
       "kind": "paragraph",
       "source": "If the Banshee enters the Upper Landing, the Collapsed Room, the Gallery, the Foyer (when Stairs from Basement is in play), or a room with the Secret Stairs, Secret Passage, or Wall Switch tokens, you decide whether to move it to the corresponding room elsewhere as its next move. If you move it elsewhere, you also decide its facing in its new room. The Banshee cannot use the Mystic Elevator.",
       "pdf_page": 11,
-      "zh": "如果女妖进入楼上平台、坍塌房间、画廊、门厅（当地下室楼梯为在场时）或带有秘密楼梯、秘密通道或墙壁开关的房间标记，你决定是否将它移动到其他地方的相应房间作为它的下一步移动。如果你把它移到别处，你也决定了它在新房间的朝向。女妖无法使用神秘电梯。"
+      "zh": "女妖进入楼上平台、坍塌房间、画廊、门厅（地下室楼梯已出现时），或带有秘密楼梯、秘密通道、墙上开关标记的房间后，由你决定是否将下一格移动用于前往其对应的另一房间。如果这样移动，也由你决定她在新房间中的朝向。女妖不能使用神秘电梯。"
     },
     {
       "kind": "paragraph",
       "source": "If the Banshee passes through or stops in a room with an explorer, it wails. Each explorer in the room must attempt a Sanity roll:",
       "pdf_page": 11,
-      "zh": "如果女妖穿过或停在有探索者的房间里，它就会发出哀嚎。房间里的每个探索者必须尝试理智检定："
+      "zh": "女妖经过或停在有探索者的房间时，就会哀嚎。房间内每名探索者都必须进行一次理智检定："
     },
     {
       "kind": "paragraph",
       "source": "Die Roll Effect 6+ Take 1 die of mental damage.",
       "pdf_page": 11,
-      "zh": "骰子效果 6+ 取 1 个精神伤害 骰子。"
+      "zh": "检定结果｜效果\n6+｜受到 1 颗骰子的精神伤害。"
     },
     {
       "kind": "paragraph",
       "source": "3–5 Take 2 dice of mental damage.",
       "pdf_page": 11,
-      "zh": "3–5 取 2 个精神伤害 骰子。"
+      "zh": "3–5｜受到 2 颗骰子的精神伤害。"
     },
     {
       "kind": "paragraph",
       "source": "0–2 Take 4 dice of mental damage.",
       "pdf_page": 11,
-      "zh": "0–2 拿 4 个精神伤害 骰子。"
+      "zh": "0–2｜受到 4 颗骰子的精神伤害。"
     },
     {
       "kind": "paragraph",
       "source": "You are immune to the Banshee’s wail as long as you have the Spirit Board. If you lose the Spirit Board, you can be affected by the Banshee’s wail.",
       "pdf_page": 11,
-      "zh": "只要你有通灵板，你就免疫女妖的哀嚎。如果你失去了通灵板，你可能会受到女妖哀嚎的影响。"
+      "zh": "只要你持有‘通灵板’，便免疫女妖的哀嚎。失去‘通灵板’后，你也会受到她哀嚎的影响。"
     },
     {
       "kind": "heading",
@@ -139,7 +139,7 @@
       "kind": "paragraph",
       "source": "The Banshee can’t be attacked.",
       "pdf_page": 11,
-      "zh": "女妖无法被攻击。"
+      "zh": "女妖不能被攻击。"
     },
     {
       "kind": "heading",
@@ -151,13 +151,27 @@
       "kind": "paragraph",
       "source": "The banshee’s silver hair wraps around you as you stare into her ice-cold eyes. Now it is just the two of you and your love’s haunting song. Together. Forever.",
       "pdf_page": 11,
-      "zh": "当你凝视着她冰冷的眼睛时，女妖的银色头发缠绕着你。现在只剩下你们两个和你们爱人的难忘之歌。一起。永远。"
+      "zh": "你凝视着她冰冷的眼睛，女妖的银发环绕着你。如今只剩下你们两个，以及爱人那萦绕不散的歌声。相伴。永远。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 23,
+    "source_content_sha256": "679e67f664f18ca9f1d335aac31a39ed0ce8de9e9927a40ee07c29f165bef3d6",
+    "translation_content_sha256": "c5ed5bc36d858d44140d4e2e6f26535611c5c6cb62e680848dd947dbdfd963ff",
+    "reviewed_at": "2026-12-03T08:37:48.498455+00:00",
+    "notes": [
+      "分行保留移动表和理智检定伤害表；区分速度移动掷骰与另掷两骰决定移动方式。"
+    ]
+  }
 }

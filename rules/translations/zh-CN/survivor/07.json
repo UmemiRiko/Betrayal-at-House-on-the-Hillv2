@@ -4,14 +4,14 @@
   "number": 7,
   "side": "survivor",
   "title_en": "Carnivorous Ivy",
-  "title_zh": "肉食性常春藤",
+  "title_zh": "食肉常春藤",
   "source_path": "rules/好人规则书.pdf",
   "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
   "source_content_sha256": "9f67da134c8d8e8799165bacaa17bb9e48f77c31f87f7067f4800a2a474fca65",
   "pdf_pages": [
     9
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:27:21.982706+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "Adry, rasping sound echoes through the house. At fi rst you’re sure giant rattlesnakes are coming to get you, but then you see the tendrils of vines pressing against the windows. As the glass cracks and bursts, you realize the plants are coming—coming for you.",
       "pdf_page": 9,
-      "zh": "干燥、刺耳的声音在房子里回响。起初你确信巨大的响尾蛇会来抓你，但随后你会看到藤蔓的卷须压在窗户上。当玻璃破裂并爆裂时，你意识到植物正在向你袭来。"
+      "zh": "干涩刺耳的摩擦声在屋里回荡。起初你以为有巨大的响尾蛇正朝你逼近，随后才看见藤蔓的卷须抵住了窗户。玻璃开裂、迸碎，你终于明白：那些植物来了——它们是来抓你的。"
     },
     {
       "kind": "heading",
@@ -31,7 +31,7 @@
       "kind": "paragraph",
       "source": "Set aside a pentagonal item token to represent the Plant Spray.",
       "pdf_page": 9,
-      "zh": "留出一个五边形物品标记来代表植物喷雾。"
+      "zh": "准备一个五边形物品标记，用来表示除草喷剂。"
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
       "kind": "paragraph",
       "source": "Each Root/Tip pair in the house is a Creeper. Creepers will try to grab you. The carnivorous plants feed on fertilizer made from dead bodies.",
       "pdf_page": 9,
-      "zh": "房子里的每一对根/尖都是爬行者。苦力怕会试图抓住你。这些食肉植物以尸体制成的肥料为食。"
+      "zh": "屋内每一对根株和藤梢合起来，构成一株藤蔓。藤蔓会试图抓住你。这些食肉植物以尸体制成的肥料为食。"
     },
     {
       "kind": "heading",
@@ -55,19 +55,19 @@
       "kind": "paragraph",
       "source": ". . . you use the Plant Spray to kill a number of Creepers equal to the number of players.",
       "pdf_page": 9,
-      "zh": "。 。 。您使用植物喷雾杀死与玩家数量相同的爬行者。"
+      "zh": "使用除草喷剂杀死与玩家人数相等的藤蔓。"
     },
     {
       "kind": "heading",
       "source": "How to Create Plant Spray",
       "pdf_page": 9,
-      "zh": "如何制作植物喷雾"
+      "zh": "如何制造除草喷剂"
     },
     {
       "kind": "paragraph",
       "source": "Carry the Book to the Research Laboratory or the Kitchen. Once during your turn, if you are in one of those rooms and are carrying the Book, you can attempt a Knowledge roll of 5+ to create the Plant Spray. When you succeed, take the Plant Spray token. You can create Plant Spray only once. If it’s destroyed, you can’t make more.",
       "pdf_page": 9,
-      "zh": "将书带到研究实验室或厨房。一旦轮到你，如果你在其中一个房间并携带书，你可以尝试使用5+的知识检定来创建植物喷雾。当你成功后，服用植物喷雾标记。您只能创建一次植物喷雾。如果它被破坏了，你就无法制造更多。"
+      "zh": "将‘书’带到研究实验室或厨房。在这些房间之一且持有‘书’时，你每回合可以尝试一次知识检定，结果达到 5+ 即可制造除草喷剂。成功后，拿取除草喷剂标记。除草喷剂在本局中只能制造一次；被毁后无法再次制造。"
     },
     {
       "kind": "heading",
@@ -79,19 +79,19 @@
       "kind": "paragraph",
       "source": "You can automatically kill a Creeper by taking the Plant Spray into a room with a Root or Tip token and using it instead of making an attack that turn. (You have enough Plant Spray to attack all the Creepers.) Roots can’t attack and are not affected by normal attacks, only by the Plant Spray. Tips can attack and be attacked normally. If a Tip defeats a hero in physical combat, the hero takes no damage. He or she is instead grabbed by the Tip and drops all items, which remain in that room. The Tip then ends its movement. When you defeat a Tip in combat, it is stunned and drops any grabbed hero it’s carrying. Roots don’t slow hero movement, but Tips do.",
       "pdf_page": 9,
-      "zh": "您可以通过将植物喷雾带入带有根部或尖端标记的房间并使用它来自动杀死爬行者，而不是在该回合进行攻击。 （你有足够的植物喷雾来攻击所有爬行者。）根不能攻击，也不会受到普通攻击的影响，只会受到植物喷雾的影响。提示可以正常攻击和被攻击。如果小费在物理战斗中击败了英雄，则英雄不会受到任何伤害。相反，他或她被提示抓住并掉落了留在该房间中的所有物品。然后尖端结束其运动。当你在战斗中击败小费时，它会变成眩晕，并掉落任何抓住的英雄。根部不会减慢英雄的运动，但尖端会减慢。"
+      "zh": "将除草喷剂带到有根株标记或藤梢标记的房间，使用它替代本回合的攻击，即可直接杀死对应的藤蔓。喷剂的用量足够对付所有藤蔓。根株不能攻击，普通攻击也不能影响根株，只有除草喷剂有效。藤梢可以正常攻击和被攻击。如果藤梢在身体战斗中击败英雄，该英雄不受到伤害，而是被藤梢抓住，并将全部物品掉落在原房间；藤梢随后结束移动。在战斗中击败藤梢会使其眩晕，并释放它抓住的英雄。根株不会阻碍英雄移动，藤梢会。"
     },
     {
       "kind": "heading",
       "source": "You Must Do This on Your Turn . . .",
       "pdf_page": 9,
-      "zh": "轮到你时必须这样做。 。 。"
+      "zh": "你在自己的回合中必须执行的事项"
     },
     {
       "kind": "paragraph",
       "source": ". . . if you are grabbed. You cannot use items, but you can still make an attack against the Tip that is grabbing you. If you defeat the Tip, it is stunned and drops you. You can then move and take the rest of your turn. If the Tip defeats you, you do not take damage, but your turn is over.",
       "pdf_page": 9,
-      "zh": "。 。 。如果你被抓住了。你不能使用物品，但你仍然可以对抓住你的提示进行攻击。如果你打败了小费，它就会变成眩晕，然后你就会掉下来。然后你可以移动并完成剩下的回合。如果提示击败了你，你不会受到伤害，但你的回合结束。"
+      "zh": "被抓住时，你不能使用物品，但仍可以攻击抓住你的藤梢。击败藤梢后，它眩晕并释放你，你随后可以移动并继续本回合剩余的行动。如果藤梢获胜，你不受到伤害，但本回合结束。"
     },
     {
       "kind": "heading",
@@ -103,13 +103,27 @@
       "kind": "paragraph",
       "source": "The tendrils writhe and thrash about, shattering vases, pictures, and furniture alike. For a second, it feels as if the vines will shake the house down, but then they slither away, shrinking back into the ground. The only sound you hear is sobbing. But who’s crying? Oh—it’s you.",
       "pdf_page": 9,
-      "zh": "卷须翻滚翻滚，打碎花瓶、图画和家具。有那么一瞬间，藤蔓感觉好像要把房子摇晃下来，但随后它们就溜走了，缩回到地下。你听到的唯一声音是抽泣。但谁在哭呢？哦——是你。"
+      "zh": "卷须扭动着四处抽打，花瓶、画作和家具纷纷碎裂。有那么一瞬间，你以为藤蔓会把整座屋子摇塌，但它们随后蜿蜒退去，缩回地下。耳边只剩下抽泣声。可是谁在哭？哦——是你自己。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 15,
+    "source_content_sha256": "9f67da134c8d8e8799165bacaa17bb9e48f77c31f87f7067f4800a2a474fca65",
+    "translation_content_sha256": "4b3729d2d4955080e91721dfb7c5dc0c62d590271a586d934480664379b0b1e3",
+    "reviewed_at": "2026-12-03T08:37:48.370757+00:00",
+    "notes": [
+      "将 Creeper、Root、Tip 分别统一为藤蔓、根株、藤梢，消除苦力怕、小费、提示等误译。"
+    ]
+  }
 }

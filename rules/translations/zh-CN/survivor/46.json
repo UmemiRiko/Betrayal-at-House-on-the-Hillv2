@@ -11,7 +11,7 @@
   "pdf_pages": [
     50
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:31:15.306436+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "As you wander the corridors, you smell the aroma of a delicious banquet. You have been invited to a feast! As you try to guess the main course, your anticipation soon turns to horror. Human body parts scattered through the hallways, half-gnawed and overcooked, lead to a severed human head on a silver platter. One of your companions has betrayed you to the deranged cannibals inhabiting this mansion—and it looks like the traitor wants you to become the main course in this cannibal feast.",
       "pdf_page": 50,
-      "zh": "当你漫步在走廊上时，你会闻到美味宴会的香气。你被邀请参加一场盛宴！当你试图猜测主菜时，你的期待很快就会变成恐惧。走廊里散落着人类的身体部位，半啃和煮过头，银盘上有一个被砍下的人头。你的一个同伴向居住在这座宅邸的疯狂食人者出卖了你——看起来奸徒希望你成为这场食人盛宴的主菜。"
+      "zh": "漫步走廊时，你闻到了丰盛宴席的香气。你们受邀来赴宴了！你正猜想着主菜是什么，期待却很快化成恐惧。走廊里散落着煮得过熟、啃剩一半的人体残肢，循着它们望去，银盘上赫然摆着一颗人头。你的一位同伴把你们出卖给了住在宅邸里的疯狂食人者——看样子，奸徒想让你们成为这场食人盛宴的主菜。"
     },
     {
       "kind": "heading",
@@ -31,7 +31,7 @@
       "kind": "paragraph",
       "source": "If the Attic isn’t in the house, search the room stack for it and put it on the upper fl oor. Then shuffl e that stack. Put a number of small magenta monster tokens (representing Victims) in the Attic equal to the number of heroes. All Victims begin play facing the same direction. (Turn each token so that its tip faces that way.)",
       "pdf_page": 50,
-      "zh": "如果阁楼不在房子里，请在房间的书架中搜索它并将其放在上层。然后洗牌该堆栈。在阁楼中放入与英雄数量相等的小洋红色怪物标记（代表受害者）。所有受害者开始游戏时都面向同一方向。 （转动每个标记，使其尖端朝向那个方向。）"
+      "zh": "如果阁楼尚未入场，从房间牌堆中找出它，放置在楼上，再洗混该牌堆。在阁楼放置数量等于英雄人数的小型洋红色怪物标记，代表受害者。所有受害者起初面向同一方向，转动各标记，让尖端指向该方向。"
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
       "kind": "paragraph",
       "source": "The traitor has lured you into a house inhabited by deranged Cannibal Freaks. When the traitor or a Cannibal Freak feasts on a Victim, that being becomes more powerful. The traitor and the other cannibals also want to feast on you.",
       "pdf_page": 50,
-      "zh": "奸徒 引诱你进入一所居住着疯狂食人怪的房子。当“奸徒”或食人怪吃掉受害者时，该生物会变得更加强大。 奸徒和其他食人者也想吃掉你。"
+      "zh": "奸徒把你们引入了食人怪人盘踞的房屋。奸徒或食人怪人每吃掉一名受害者，都会变得更强。奸徒和其他食人者也想吃掉你们。"
     },
     {
       "kind": "heading",
@@ -55,13 +55,13 @@
       "kind": "paragraph",
       "source": ". . . the traitor and all the Cannibal Freaks are dead, or all the Victims and all the heroes escape the house. If even one Victim or hero is killed, you can win only killing all the bad guys.",
       "pdf_page": 50,
-      "zh": "。 。 。 奸徒和所有食人怪都死了，或者所有受害者和所有英雄逃离了房子。即使只有一名受害者或英雄被杀，你也只能杀死所有坏人才能获胜。"
+      "zh": "……奸徒与所有食人怪人死亡，或所有受害者和所有英雄都逃出房屋。只要有任何一名受害者或英雄被杀，你们就只能靠杀死全部敌人获胜。"
     },
     {
       "kind": "paragraph",
       "source": "Each time you get a Victim out of the house, you’ll make it harder for the traitor to win. Once a Victim has exited through the front door, remove that token from the game.",
       "pdf_page": 50,
-      "zh": "每次你把受害者赶出家门，你就会让奸徒更难获胜。一旦受害者从前门退出，就将标记从游戏中删除。"
+      "zh": "每救出一名受害者，都会让奸徒更难获胜。受害者从前门离开后，将其标记移出游戏。"
     },
     {
       "kind": "heading",
@@ -79,7 +79,7 @@
       "kind": "paragraph",
       "source": "The player to the left of the traitor moves the Victims at the start of his or her turn. Unless a hero is in the same room as a Victim, that Victim moves 2 rooms straight ahead. If it can’t move straight ahead, it turns to the next exit on its left and takes that exit. This is the only way that a Victim’s facing can change. Victims react to house dangers and required rolls as if they were monsters. A Victim cannot go through an unexplored door. A Victim stops its movement if it enters the same room as a hero. A Victim won’t move on its own as long as it’s in the same room as a hero. If a hero begins his or her turn in the same room as a Victim, that hero can move with the Victim 2 spaces in any direction before continuing to move and taking actions for that turn. A hero can move only one Victim at a time, but a Victim can be moved multiple times in a round by multiple heroes. Cannibal Freaks and the traitor do not slow Victims; Victims do not slow Freaks or the traitor. You can attempt a Knowledge roll (picking the lock) or a Might roll (breaking down the door) of 5+ to open the front door in the Entrance Hall. If you succeed, draw an event card and end your turn. On subsequent turns, any hero can move out the front door from the Entrance Hall (at the cost of 1 space) with a Victim to escape. A hero can reenter the house (again at the cost of 1 space) to bring out more Victims.",
       "pdf_page": 50,
-      "zh": "奸徒左侧的玩家在他或她的回合开始时移动受害者。除非英雄与受害者在同一个房间，否则该受害者会向前移动 2 个房间。如果它无法直接向前移动，则会转向左侧的下一个出口并从该出口离开。这是改变受害者面貌的唯一方法。受害者对房屋危险和所需掷骰的反应就好像他们是怪物。受害者无法穿过未探索过的门。如果受害者进入与英雄相同的房间，受害者就会停止移动。只要受害者与英雄在同一个房间，它就不会自行移动。如果英雄在与受害者同一个房间开始他或她的回合，则英雄可以与受害者一起向任意方向移动2格，然后继续移动并在该回合中采取行动。一个英雄一次只能移动一个受害者，但一个受害者可以在一轮中多次移动多个英雄。食人怪和奸徒不会减慢受害者的速度；受害者不会减慢怪物或奸徒的速度。您可以尝试5+的知识检定（撬锁）或力量检定（破门）来打开入口大厅中的前门。如果你成功了，抽一张事件卡并结束你的回合。在随后的回合中，任何英雄都可以从入口大厅移出前门（花费1个空间），并带着受害者逃脱。 英雄可以重新进入房屋（同样以 1 个空间为代价）以带出更多受害者。"
+      "zh": "奸徒左手边的玩家在自己的回合开始时移动受害者。只要受害者没有与英雄同处一室，就径直向前移动2个房间。如果无法直行，就向左转至下一个出口，并从该出口移动。这是受害者改变朝向的唯一方式。受害者按怪物的方式处理房屋危险及必须进行的检定，不能穿过尚未探索的门。一旦进入有英雄的房间，受害者立即停止移动；只要仍与英雄同处一室，就不会自行移动。\n英雄在自己的回合开始时若与受害者同处一室，可以先带着该受害者向任意方向移动2格，再继续本回合的移动与行动。一名英雄一次只能带一名受害者，但多名英雄可以在同一轮内先后移动同一名受害者。食人怪人和奸徒不会减缓受害者的移动，受害者也不会减缓食人怪人或奸徒的移动。\n在入口大厅，你可以尝试知识检定（撬锁）或力量检定（破门），结果达到5+便打开前门。成功后，抽一张事件牌并结束自己的回合。之后的回合中，任何英雄均可花费1格移动力，从入口大厅带着受害者走出前门逃离；英雄也可再花费1格移动力重新进入房屋，带出更多受害者。"
     },
     {
       "kind": "heading",
@@ -91,7 +91,7 @@
       "kind": "paragraph",
       "source": "Instead of being stunned, Victims and Cannibal Freaks are killed if defeated. Victims cannot attack. A Victim infl icts no damage if it defeats the attacker.",
       "pdf_page": 50,
-      "zh": "如果被击败，受害者和食人怪就会被杀死，而不是成为眩晕。受害者无法攻击。如果受害者击败了攻击者，则不会造成任何伤害。"
+      "zh": "受害者和食人怪人被击败时直接死亡，不会眩晕。受害者不能攻击，即使在防御中击败攻击者，也不造成伤害。"
     },
     {
       "kind": "heading",
@@ -103,13 +103,27 @@
       "kind": "paragraph",
       "source": "The body of the last slavering freak lies before you, still twitching in a pool of its own saliva and blood. You have won, but . . . ugh.",
       "pdf_page": 50,
-      "zh": "最后一个流口水的怪物的尸体就躺在你面前，仍然在自己的唾液和血液中抽搐。你赢了，但是。 。 。啊。"
+      "zh": "最后一个垂涎欲滴的怪人的尸体倒在你面前，在自己的唾液与鲜血中不断抽搐。你们赢了，可是……呕。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 15,
+    "source_content_sha256": "f7f63010013833b3e135dcdc027428659a7333606152e48f3f4e9acf423ff750",
+    "translation_content_sha256": "10ff67d3c37fa021471ce73a16f89d860ee7378e4b51093bd70fbaa9bb169eda",
+    "reviewed_at": "2026-12-03T08:37:48.468336+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、检定与例外；规范名以组件目录为准。"
+    ]
+  }
 }

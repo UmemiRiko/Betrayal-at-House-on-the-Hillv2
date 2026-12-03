@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "language": "zh-CN",
+  "revision": "zh-CN-proofread-2026-12-03-v1",
+  "path": "rules/ChineseRules.md",
+  "page_sections": 23,
+  "translation_sha256": "5d67ebc983a44af0ef14896e67a5c9e164dfa66cc929b7bf20acb00d6584a015",
+  "source_path": "rules/规则书.pdf",
+  "source_sha256": "94afbab9b3fc51c7a4a0098f9d583c64aaee398b84093be58c12a5523b3af596",
+  "scope": "all_existing_rule_text_checked_against_local_English_base_rulebook",
+  "notes": [
+    "保留出版及原译者署名；不把水印、识别不确定说明和卡牌插图内原文当作规则正文。",
+    "原文词汇表作祟骰数量与正文不一致，沿用正文的六骰规则并显式注明。"
+  ]
+}

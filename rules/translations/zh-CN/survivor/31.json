@@ -4,14 +4,14 @@
   "number": 31,
   "side": "survivor",
   "title_en": "Airborne",
-  "title_zh": "空降兵",
+  "title_zh": "腾空而起",
   "source_path": "rules/好人规则书.pdf",
   "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
-  "source_content_sha256": "b81f0fdfd8d8a89aa9ba5c8265446b9248fc24ace29cd1237b51c7f5644c94ba",
+  "source_content_sha256": "e2678820585e304f8e98827444200edd4af7ebf6eabcaca8dfa3fd27576647a4",
   "pdf_pages": [
     33
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:30:39.831558+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "Adeafening shriek leaves you reeling. A second later, the house seems to crumple and then jerk into the air. But that would be crazy. You rush to the window and see the madness is true: A bird the size of a 747 is carrying the house in its talons, presumably to feed its monstrous brood somewhere. Beneath you the ground gets farther and farther away. If you are going to live, you need to get out of this house fast—but you need some way to survive the fall. You remember one of your friends mentioning some parachutes they stumbled over. You just need to fi nd one. There might not be enough for everyone, but surely the others would agree that you deserve one.",
       "pdf_page": 33,
-      "zh": "震耳欲聋的尖叫声让你感到震惊。一秒钟后，房子似乎塌陷了，然后猛地弹到空中。但那太疯狂了。你冲到窗前，发现疯狂是真的：一只 747 大小的鸟正用爪子叼着房子，大概是为了在某个地方喂养它那可怕的巢穴。你脚下的地面变得越来越远。如果你想活下去，你就需要尽快离开这所房子——但你需要一些方法来度过坠落的危险。您记得您的一位朋友提到过他们绊倒的一些降落伞。你只需要找到一个。可能不足以满足每个人的需要，但其他人肯定会同意你值得拥有。"
+      "zh": "一声震耳欲聋的尖啸让你头晕目眩。紧接着，房屋似乎挤压变形，又猛然腾空。这怎么可能？你冲到窗前，发现这疯狂景象竟是真的：一只波音747般巨大的鸟，正用利爪抓着房屋，大概是要带去某处喂它那些怪物雏鸟。脚下地面越来越远。若想活命，就得尽快离开房子，还得想办法从高空坠落中生还。你记得有个朋友说曾偶然发现几顶降落伞。只要找到一顶就行。它们也许不够所有人使用，但其他人一定会同意，你理应拿到一顶。"
     },
     {
       "kind": "heading",
@@ -31,7 +31,7 @@
       "kind": "paragraph",
       "source": "Set aside a number of pentagonal item tokens equal to half the number of players, rounding down. These represent Parachutes. Remove any basement tiles in the house. If any explorers are in the basement, put them in the Mystic Elevator and put that tile beside any ground-fl oor door. Search the room stack for the Mystic Elevator if it is not in play, then place it on the ground or upper fl oor. Then shuffl e that stack.",
       "pdf_page": 33,
-      "zh": "预留相当于玩家人数一半的五边形物品标记，向下取整。这些代表降落伞。拆除房子里的所有地下室瓷砖。如果地下室有任何探索者，请将它们放入神秘电梯并将该瓷砖放在任何底层门旁边。在房间堆栈中搜索神秘电梯，如果不是在场，则将其放在地面或上层。然后洗牌该堆栈。"
+      "zh": "取出玩家人数一半（向下取整）的五边形物品标记，代表降落伞。移除房屋内所有地下室板块。若有探索者在地下室，将他们放进神秘电梯，并将该板块放到任一底层房门旁。若神秘电梯尚未入场，从房间牌堆找出它，放在底层或楼上，然后洗混房间牌堆。"
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
       "kind": "paragraph",
       "source": "This haunt has no traitor—only heroes. Even so, only some of you can survive.",
       "pdf_page": 33,
-      "zh": "这个作祟没有奸徒——只有英雄。即便如此，只有你们中的一部分人能够幸存。"
+      "zh": "这个作祟没有奸徒，只有英雄。即便如此，也只有部分人能生还。"
     },
     {
       "kind": "heading",
@@ -55,7 +55,7 @@
       "kind": "paragraph",
       "source": ". . . you exit the house with a Parachute. Heroes who do not fi nd a Parachute are killed.",
       "pdf_page": 33,
-      "zh": "。 。 。你带着降落伞离开了房子。 英雄 没有找到降落伞的人会被杀死。"
+      "zh": "携带降落伞离开房屋。没有找到降落伞的英雄会死亡。"
     },
     {
       "kind": "heading",
@@ -65,21 +65,15 @@
     },
     {
       "kind": "paragraph",
-      "source": "Heroes can still explore the house and fi nd new rooms. They cannot enter the basement, however. (If the next room tile can only go in the basement, put it in the discard pile and draw tiles until you can place one.) Several Parachutes are hidden in the house. You can search for a Parachute by making a Knowledge or Speed roll of 4+ in any room with an omen",
+      "source": "Heroes can still explore the house and fi nd new rooms. They cannot enter the basement, however. (If the next room tile can only go in the basement, put it in the discard pile and draw tiles until you can place one.) Several Parachutes are hidden in the house. You can search for a Parachute by making a Knowledge or Speed roll of 4+ in any room with an omen symbol. If you succeed on this roll, take a Parachute token and put it on your character card. Only one Parachute can be found in a given room.",
       "pdf_page": 33,
-      "zh": "英雄仍然可以探索房子并找到新房间。然而，他们不能进入地下室。 （如果下一个房间的瓷砖只能进入地下室，请将其放入弃掉堆中并抽出瓷砖，直到可以放置一块为止。） 房子里藏着几个降落伞。你可以在任何有预兆的房间里通过知识或速度检测定为4+来搜索降落伞"
-    },
-    {
-      "kind": "paragraph",
-      "source": "symbol. If you succeed on this roll, take a Parachute token and put it on your character card. Only one Parachute can be found in a given room.",
-      "pdf_page": 33,
-      "zh": "符号。如果您成功完成此检定，请拿一个降落伞标记并将其放在您的角色卡上。给定房间中只能找到一个降落伞。"
+      "zh": "英雄仍可探索房屋、发现新房间，但不能进入地下室。（若抽到只能放在地下室的房间板块，将其弃掉，继续抽取直到抽到可以放置的板块。）房屋内藏着几顶降落伞。你可在任一带有预兆符号的房间进行结果为4+的知识或速度检定，寻找降落伞。成功则拿1个降落伞标记放在自己的角色卡上。每间房间只能找到1顶降落伞。"
     },
     {
       "kind": "paragraph",
       "source": "You cannot move any farther on the turn you fi nd or steal a Parachute. You can carry only one Parachute at a time.",
       "pdf_page": 33,
-      "zh": "你不能在找到或偷走降落伞的转弯处继续移动。您一次只能携带一个降落伞。"
+      "zh": "找到或偷到降落伞的当回合，你不能再移动。同时只能携带1顶降落伞。"
     },
     {
       "kind": "heading",
@@ -91,19 +85,19 @@
       "kind": "paragraph",
       "source": "You can steal a Parachute from another hero by attacking with Might (resisted by Might as usual) or tricking your opponent with Knowledge (resisted by Knowledge). Unlike the normal rules for stealing items, you can take the Parachute if you win by 1 or more. The loser does not take any damage. The attacker’s turn then ends, whether or not the attack was successful. You can attack other heroes to infl ict damage instead of stealing a Parachute, using the normal rules. A dead hero carrying a Parachute drops it, and any other hero can pick it up. Heroes slow each other as if they were monsters.",
       "pdf_page": 33,
-      "zh": "你可以通过用力量攻击（像往常一样被力量抵抗）或用知识欺骗你的对手（被知识抵抗）从另一个英雄那里窃取降落伞。与普通的偷窃规则不同，如果你赢了 1 或更多，你就可以拿走降落伞。失败者不会受到任何伤害。无论攻击是否成功，攻击者的回合都会结束。您可以使用正常规则攻击其他英雄来造成伤害，而不是偷走降落伞。携带降落伞的死亡英雄会将其掉落，任何其他英雄都可以捡起它。 英雄们彼此减速，就好像他们是怪物一样。"
+      "zh": "你可用力量攻击另一名英雄（照常以力量抵抗），或用知识欺骗对方（以知识抵抗），偷走其降落伞。不同于通常的偷取物品规则，只需以至少1点的差值获胜，就能拿走降落伞。败者不会受到伤害。无论攻击是否成功，攻击者的回合随即结束。你也可按通常规则攻击其他英雄，造成伤害而非偷伞。携带降落伞的英雄死亡时会将伞掉落，其他任何英雄都能拾取。英雄会像怪物一样阻碍彼此移动。"
     },
     {
       "kind": "heading",
       "source": "Exiting the House",
       "pdf_page": 33,
-      "zh": "离开房子"
+      "zh": "离开房屋"
     },
     {
       "kind": "paragraph",
       "source": "Once you have a Parachute, you can exit the house. To do this, move to the Entrance Hall, Balcony, Tower, Coal Chute, or Collapsed Room and spend 1 space of movement. Then make a Knowledge roll (to make sure you know how it works) or a Sanity roll (to psych yourself up) of 4+. On a success, you exit safely.",
       "pdf_page": 33,
-      "zh": "一旦你有了降落伞，你就可以离开房子了。为此，请移动到入口大厅、阳台、塔楼、煤槽或坍塌房间并花费 1 个移动空间。然后制作一个 4+ 的 知识检定（以确保您知道它是如何工作的）或 理智检定（以让自己兴奋起来）。成功后，您可以安全退出。"
+      "zh": "持有降落伞后即可尝试离开房屋。前往入口大厅、阳台、塔楼、煤槽或坍塌房间，花费1点移动力，然后进行结果为4+的知识检定（确保知道如何使用），或理智检定（鼓足勇气）。成功便安全离开。"
     },
     {
       "kind": "heading",
@@ -115,7 +109,7 @@
       "kind": "paragraph",
       "source": "The air rushes past you like a hurricane. With a fl ood of relief you feel your parachute open above you and your fall slow. Then you hear a fl apping noise. Looking up, you see some tears in the fabric of the chute. A few of the ropes seem tangled too. Perhaps the chute got damaged in all the fi ghting, but for now it seems to be okay. The tears don’t seem to be getting any bigger. Not yet, anyway . . .",
       "pdf_page": 33,
-      "zh": "空气像飓风一样从你身边呼啸而过。伴随着一阵如释重负的感觉，你感觉到降落伞在你头顶打开，你的下落速度很慢。然后你会听到扑通扑通的声音。抬头一看，你会看到滑道织物上有一些裂痕。有几根绳子似乎也缠结在一起。也许降落伞在所有战斗中都被损坏了，但现在看起来还不错。眼泪似乎并没有变大。无论如何，还没有。 。 。"
+      "zh": "空气如飓风般从你身旁呼啸而过。头顶降落伞张开，下坠速度放缓，你顿时如释重负。接着，你听见布料扑动的声音。抬头看去，伞面有几道裂口，几根绳索似乎也缠在一起。也许争斗时降落伞受了损，但目前看来还撑得住。裂口似乎没有变大。至少，眼下还没有……"
     },
     {
       "kind": "heading",
@@ -127,13 +121,49 @@
       "kind": "paragraph",
       "source": "Your so-called friends have left you to be food for the chicks of this demonic bird of prey. On the other hand, maybe if you landed on another human body, you’d survive the fall. Your friend over there looks pretty soft . . .",
       "pdf_page": 33,
-      "zh": "你所谓的朋友已经离开你，让你成为这只恶魔猛禽的雏鸟的食物。另一方面，如果你降落在另一个人体上，也许你就能幸存下来。你那边的朋友看起来很温柔。 。 。"
+      "zh": "你所谓的朋友将你抛下，留给这只恶魔猛禽的雏鸟当食物。不过，若落在另一个人身上，也许你能活过这次坠落。那边那位朋友，看起来倒是挺柔软……"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 18,
+    "source_content_sha256": "e2678820585e304f8e98827444200edd4af7ebf6eabcaca8dfa3fd27576647a4",
+    "translation_content_sha256": "67a44a7f0ad59fffd6cddc6226566f6b1b38c71cd50944fdc37a71cb98b65d20",
+    "reviewed_at": "2026-12-03T08:37:48.426587+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、时序及组件规范名。",
+      "合并预兆图标两侧断开的同一自然段，确保完整呈现知识／速度 4+ 搜索降落伞。"
+    ]
+  },
+  "source_repairs": [
+    {
+      "reason": "预兆图标将同一自然段分断；合并原书同页连续文本，不增删原文",
+      "original": [
+        {
+          "kind": "paragraph",
+          "source": "Heroes can still explore the house and fi nd new rooms. They cannot enter the basement, however. (If the next room tile can only go in the basement, put it in the discard pile and draw tiles until you can place one.) Several Parachutes are hidden in the house. You can search for a Parachute by making a Knowledge or Speed roll of 4+ in any room with an omen",
+          "pdf_page": 33,
+          "zh": "英雄仍可探索房屋、发现新房间，但不能进入地下室。（若抽到只能放在地下室的房间板块，将其弃掉，继续抽取直到抽到可以放置的板块。）房屋内藏着几顶降落伞。你可在任一带有预兆"
+        },
+        {
+          "kind": "paragraph",
+          "source": "symbol. If you succeed on this roll, take a Parachute token and put it on your character card. Only one Parachute can be found in a given room.",
+          "pdf_page": 33,
+          "zh": "符号的房间进行结果为4+的知识或速度检定，寻找降落伞。成功则拿1个降落伞标记放在自己的角色卡上。每间房间只能找到1顶降落伞。"
+        }
+      ],
+      "combined": "Heroes can still explore the house and fi nd new rooms. They cannot enter the basement, however. (If the next room tile can only go in the basement, put it in the discard pile and draw tiles until you can place one.) Several Parachutes are hidden in the house. You can search for a Parachute by making a Knowledge or Speed roll of 4+ in any room with an omen symbol. If you succeed on this roll, take a Parachute token and put it on your character card. Only one Parachute can be found in a given room.",
+      "pdf_page": 33
+    }
   ]
 }

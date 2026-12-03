@@ -4,14 +4,14 @@
   "number": 14,
   "side": "traitor",
   "title_en": "The Stars Are Right",
-  "title_zh": "星星是对的",
+  "title_zh": "群星归位",
   "source_path": "rules/奸徒规则书.pdf",
   "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
   "source_content_sha256": "e04f176ba22b816de501d717698ea584e6e2e298de0720a1a56bd5ee4b1d3def",
   "pdf_pages": [
     17
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:27:59.756703+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "Separating yourself from your friends, or victims as you like to think of them, you greet the zealous followers of your cult. Slowly, rhythmically, you begin to stamp your feet and chant. The others join in. Louder and louder your voices grow, praying to all that is evil and unholy that your sacrifi ces will be accepted tonight. The cult is praying that your dread god will appear before you . . . and bathe in the blood of your friends.",
       "pdf_page": 17,
-      "zh": "你将自己与你的朋友或你认为的受害者分开，向你的邪教的热心追随者致意。慢慢地，有节奏地，你开始跺脚并吟唱。其他人也加入进来。你们的声音越来越大，向所有邪恶和不圣洁的事物祈祷，希望你们的牺牲今晚能够被接受。该邪教正在祈祷你的恐惧之神会出现在你面前。 。 。并沐浴在你朋友的鲜血之中。"
+      "zh": "你离开朋友们——或者说，你更愿意称之为受害者的人——去迎接邪教中狂热的追随者。你开始缓慢而有节奏地跺脚吟唱，其他人也加入进来。你们的声音越来越响，向一切邪恶、不洁的存在祈祷，祈求今晚的祭品能被接纳。邪教徒祈盼那可怕的神现身于你们面前……沐浴你朋友的鲜血。"
     },
     {
       "kind": "heading",
@@ -31,13 +31,13 @@
       "kind": "paragraph",
       "source": "Your explorer is still in the game but has turned traitor.",
       "pdf_page": 17,
-      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+      "zh": "你的探索者仍在游戏中，但已成为奸徒。"
     },
     {
       "kind": "paragraph",
       "source": "Put a number of small purple monster tokens (representing Cultists) in the Pentagram Chamber equal to the number of other players.",
       "pdf_page": 17,
-      "zh": "在五芒星密室中放入数量等于其他玩家数量的小紫色怪物标记（代表信徒）。"
+      "zh": "在五芒星密室放置与其他玩家人数相等的紫色小型怪物标记，代表邪教徒。"
     },
     {
       "kind": "heading",
@@ -49,7 +49,7 @@
       "kind": "paragraph",
       "source": ". . . either all the heroes are dead or you summon your god.",
       "pdf_page": 17,
-      "zh": "。 。 。要么所有的英雄都死了，要么你召唤你的神。"
+      "zh": "所有英雄死亡，或者你召唤出你们的神。"
     },
     {
       "kind": "heading",
@@ -61,7 +61,7 @@
       "kind": "paragraph",
       "source": "The only way they can stop you from summoning your god is by desecrating the Pentagram Chamber. To do so, they will use the cans of paint (represented by Paint tokens) that are hidden throughout the house.",
       "pdf_page": 17,
-      "zh": "他们阻止你召唤神灵的唯一方法就是亵渎五芒星密室。为此，他们将使用隐藏在整个房子里的油漆罐（以油漆标记为代表）。"
+      "zh": "他们阻止你召神的唯一办法是污损五芒星密室。为此，他们会利用散布在屋内的颜料罐（以颜料标记表示）。"
     },
     {
       "kind": "heading",
@@ -73,31 +73,31 @@
       "kind": "paragraph",
       "source": "You must make sacrifi ces to summon your god. Build up a total of 13 sacrifi ce points by bringing the following sacrifi ces into the Pentagram Chamber.",
       "pdf_page": 17,
-      "zh": "你必须做出牺牲才能召唤你的神。通过将以下牺牲纳入五芒星密室，总共积累 13 个牺牲点。"
+      "zh": "你必须献祭，才能召来你们的神。将以下祭品带入五芒星密室，累计获得13点献祭点数。"
     },
     {
       "kind": "paragraph",
       "source": "Sacrifi ce Points Explorer’s corpse 4 Girl, Madman, or Dog 2 Any other tradable omen or item 1",
       "pdf_page": 17,
-      "zh": "牺牲点数 探索者的尸体 4 女孩、疯汉或狗 2 任何其他可交易的预兆或物品 1"
+      "zh": "祭品／献祭点数：探索者的尸体／4；女孩、疯汉或狗／2；其他任何可交易的预兆或物品／1。"
     },
     {
       "kind": "paragraph",
       "source": "Item and omen cards that you sacrifi ce are removed from the game and kept in a separate pile. Keep track of sacrifi ce points on a piece of paper.",
       "pdf_page": 17,
-      "zh": "您牺牲的物品和预兆卡牌将从游戏中移除并单独存放在一堆中。在一张纸上记录牺牲点。"
+      "zh": "献祭的物品卡和预兆卡移出游戏，单独放成一堆。在纸上记录献祭点数。"
     },
     {
       "kind": "paragraph",
       "source": "You can sacrifi ce the Girl, Madman, or Dog when you have that card and are in the Pentagram Chamber. You can’t steal, carry, or sacrifi ce Paint tokens.",
       "pdf_page": 17,
-      "zh": "当您拥有该卡并且位于五芒星密室时，您可以牺牲女孩、疯汉或狗。你不能偷窃、携带或牺牲油漆标记。"
+      "zh": "当你持有女孩、疯汉或狗卡且位于五芒星密室时，可以将其献祭。你不能偷取、携带或献祭颜料标记。"
     },
     {
       "kind": "paragraph",
       "source": "Cultists can carry items and explorers’ corpses. Any items they carry do not affect their traits or give them abilities. They cannot carry Paint tokens.",
       "pdf_page": 17,
-      "zh": "信徒可以携带物品和“探索者”尸体。他们携带的任何物品都不会影响他们的特质或赋予他们能力。他们不能携带油漆标记。"
+      "zh": "邪教徒可以携带物品和探索者尸体。携带的物品既不影响其属性，也不赋予其能力。邪教徒不能携带颜料标记。"
     },
     {
       "kind": "heading",
@@ -127,13 +127,13 @@
       "kind": "paragraph",
       "source": "If an explorer is killed, tip that fi gure over in its room to mark his or her corpse.",
       "pdf_page": 17,
-      "zh": "如果探索者被杀，请将其翻倒在其房间中以标记他或她的尸体。"
+      "zh": "如果探索者被杀，将其模型放倒在所在房间，代表尸体。"
     },
     {
       "kind": "paragraph",
       "source": "A Cultist can pick up a corpse and carry it like an item, but while it’s doing this, it uses 2 spaces of movement to enter a room. You can also carry corpses with the same restriction as Cultists. Take an explorer’s fi gure when you’re carrying its corpse.",
       "pdf_page": 17,
-      "zh": "邪教徒可以捡起尸体并像携带物品一样携带它，但在这样做时，它需要 2 个移动空间才能进入房间。你也可以携带尸体，但其限制与邪教徒相同。当你搬运它的尸体时，拍摄一个探索者的身影。"
+      "zh": "邪教徒可以像拾取物品一样拾取并携带尸体，但携带尸体时每进入一个房间需花费2格移动力。你也可以携带尸体，受到同样的限制。携带探索者尸体时，拿走相应模型以作表示。"
     },
     {
       "kind": "heading",
@@ -145,13 +145,27 @@
       "kind": "paragraph",
       "source": "The house shakes and glass shatters as the universe screams. A wound rips through time and space, and through it, your god is reborn. Drenched in the blood of your friends, your god is beautiful and terrible, a wonder and a blight. The world is laid bare before him, and all within it are his children, his blood . . . his sacrifi ces.",
       "pdf_page": 17,
-      "zh": "宇宙在尖叫，房子摇晃，玻璃破碎。一道伤口撕裂了时空，通过它，你的神获得了重生。你的神浸透了你朋友的鲜血，既美丽又可怕，既是奇迹又是毁灭。世界赤裸裸地展现在他面前，里面都是他的孩子，他的血脉。 。 。他的牺牲。"
+      "zh": "宇宙发出尖叫，房屋震颤，玻璃粉碎。时空裂开一道伤口，你们的神从中重生。祂浸透你朋友的鲜血，美丽而恐怖，既是奇迹，也是灾厄。世界赤裸裸地呈现在祂面前，世间万物都是祂的子嗣，祂的血脉……祂的祭品。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 22,
+    "source_content_sha256": "e04f176ba22b816de501d717698ea584e6e2e298de0720a1a56bd5ee4b1d3def",
+    "translation_content_sha256": "39950361debc1d29a089d222e6d9be6c4e5cb656d0dc3d2faa0302e8e1ac62a7",
+    "reviewed_at": "2026-12-03T08:37:48.513660+00:00",
+    "notes": [
+      "逐段对照英文复核叙事、检定、数量、时序、例外和胜负条件；组件名称按Catalog规范。"
+    ]
+  }
 }

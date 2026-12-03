@@ -7,12 +7,12 @@
   "title_zh": "寻宝",
   "source_path": "rules/好人规则书.pdf",
   "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
-  "source_content_sha256": "3f1bae8a66bf2e7c55388a1f4149cc308a8314c79adde613cc5177fae0b25b0a",
+  "source_content_sha256": "61c69c175d37cca03dc9ce858c6dc6eca0fc0f15b3e51cf44a5ab7cefd6a0251",
   "pdf_pages": [
     54,
     55
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:33:30.446977+00:00",
   "paragraphs": [
@@ -20,7 +20,7 @@
       "kind": "paragraph",
       "source": "You have long heard stories about a fortune hidden somewhere in this house. Now, in the center of the pentagram. You’ve just found a framed document. It contains the following message: “I, Josiah Enders, being of sound mind and body, do hereby leave my entire fortune to whoever is clever enough to fi nd it. The clues are scattered throughout the house. Good luck, and be careful!” You’ll do anything to get that treasure. Anything at all.",
       "pdf_page": 54,
-      "zh": "你很早就听说过关于这所房子里藏着一笔财富的故事。现在，在五角星的中心。您刚刚找到了一份带框的文档。它包含以下信息：“我，乔赛亚·恩德斯，身心健康，特此将我的全部财产留给任何聪明能找到它的人。线索散落在房子各处。祝你好运，小心！”为了得到那个宝藏，你会不择手段。任何事情都可以。"
+      "zh": "你早就听说，这座房屋某处藏着一笔财富。如今，你在五芒星中央发现了一份装裱好的文书，上面写着：“我，乔赛亚·恩德斯，身心健全，特此将全部财产留给有足够才智找到它的人。线索散布在整座房屋之中。祝你好运，务必小心！”为了得到这笔宝藏，你愿意做任何事。任何事。"
     },
     {
       "kind": "heading",
@@ -32,19 +32,19 @@
       "kind": "paragraph",
       "source": "This haunt has no traitor—just heroes. You all hope to fi nd the hidden treasure, but there can be only one winner.",
       "pdf_page": 54,
-      "zh": "这个作祟没有奸徒——只有英雄。你们都希望找到隐藏的宝藏，但只有一个获胜者。"
+      "zh": "本作祟没有奸徒，只有英雄。所有人都想找到隐藏的宝藏，但只能有一名胜者。"
     },
     {
       "kind": "paragraph",
       "source": "The haunt revealer takes 20 small red monster tokens, numbered from 1 to 20, then turns them face down and mixes them up. He or she places one token face down in each room in the house that has an event, item, or omen symbol. These tokens represent Clues to fi nding the treasure.",
       "pdf_page": 54,
-      "zh": "作祟揭秘者取20个红色小怪物标记，编号为1到20，然后将它们正面朝下并混合在一起。他或她在房子里每个有事件、物品或预兆符号的房间里放置一个面朝下的标记。这些标记代表寻找宝藏的线索。"
+      "zh": "作祟揭示者拿取编号1至20的小型红色怪物标记共20个，全部翻至面朝下并混匀。在房屋中每个印有事件、物品或预兆符号的房间里，各放置一个面朝下的标记，代表寻找宝藏的线索。"
     },
     {
       "kind": "paragraph",
       "source": "If there are more eligible rooms than tokens, the haunt revealer distributes the Clue tokens as evenly as possible between fl oors. If there are more Clue tokens than eligible rooms, set aside the unused tokens. Place a Clue token face down in a new room with a symbol after the room has been discovered and any event, item, or omen draws have been resolved.",
       "pdf_page": 54,
-      "zh": "如果符合条件的房间多于标记，则作祟揭示者会在楼层之间尽可能均匀地分配线索标记。如果线索标记多于符合条件的房间，则将未使用的标记留出。在发现房间并且解决任何事件、物品或预兆抽奖后，将线索标记面朝下放置在带有符号的新房间中。"
+      "zh": "如果符合条件的房间多于标记，作祟揭示者应将线索标记尽可能均匀地分配到各楼层。如果标记多于符合条件的房间，将未使用的标记放在一旁。之后发现带符号的新房间时，先结算相应的事件、物品或预兆抽牌，再在该房间放置一个面朝下的线索标记。"
     },
     {
       "kind": "heading",
@@ -56,7 +56,7 @@
       "kind": "paragraph",
       "source": ". . . you fi nd the treasure. Only one hero can win.",
       "pdf_page": 54,
-      "zh": "。 。 。你找到了宝藏。只有一个英雄可以获胜。"
+      "zh": "……你找到宝藏。只能有一名英雄获胜。"
     },
     {
       "kind": "heading",
@@ -68,31 +68,31 @@
       "kind": "paragraph",
       "source": "You can search for the treasure in any room that contains a face-down Clue token. To do this, spend 1 space of movement and make a Knowledge roll in the room. Then add to your roll the total number of Clue tokens you currently have, in addition to any bonuses granted by specifi c Clue tokens you are carrying. Traps (tokens 17–20) do not add to your roll. Consult the following table for the result of your search. You can search several rooms, or one room several times, during the same turn.",
       "pdf_page": 54,
-      "zh": "您可以在任何包含面朝下的线索标记的房间中搜索宝藏。为此，请花费 1 个移动空间并在房间中制作一个知识检定。然后，除了您携带的特定线索标记授予的任何加成之外，将您当前拥有的线索标记总数添加到您的卷中。陷阱 (标记 17–20) 不会添加到您的骰子中。请参阅下表了解搜索结果。您可以在同一回合中搜索多个房间，或多次搜索一个房间。"
+      "zh": "你可以在有面朝下线索标记的房间搜索宝藏。花费1格移动力，在该房间进行知识检定。将你当前持有的线索标记数量，以及所持特定线索提供的额外加成，都加到检定结果上。陷阱标记（17–20号）不计入这个数量加成。查阅下表结算搜索结果。你可以在同一回合搜索多个房间，也可以反复搜索同一个房间。"
     },
     {
       "kind": "paragraph",
       "source": "Die Roll Search Result 0 Ouch! You tripped. Take 2 dice of physical damage.",
       "pdf_page": 54,
-      "zh": "骰子卷 搜索结果 0 哎呀！你绊倒了。取 2 个身体伤害的骰子。"
+      "zh": "搜索检定结果：0，哎哟！你绊倒了。掷2颗骰子，受到等于结果的身体伤害。"
     },
     {
       "kind": "paragraph",
       "source": "1–3 Nothing. Try again.",
       "pdf_page": 54,
-      "zh": "1-3 没什么。再试一次。"
+      "zh": "1–3：一无所获。再试一次吧。"
     },
     {
       "kind": "paragraph",
       "source": "4–12 Take the Clue token and turn it face up. Consult the table on the next page for its effect.",
       "pdf_page": 54,
-      "zh": "4–12 拿起线索标记并将其正面朝上。请参阅下一页的表格了解其效果。"
+      "zh": "4–12：拿取线索标记并翻至面朝上。查阅下一页的表格，结算其效果。"
     },
     {
       "kind": "paragraph",
       "source": "13–15 The house begins to collapse! If this is the fi rst time this result has been rolled, turn over an unoccupied room tile on the upper fl oor so that its back is showing. Otherwise, turn over a room adjacent to a room that has already collapsed. The adjacent rooms don’t need to have connecting doors. If an occupied room collapses, all explorers in that room are killed. Once the entire upper fl oor has collapsed, start collapsing the ground fl oor, beginning with the Grand Staircase. Use pentagonal item tokens to mark the Grand Staircase, Foyer, and Entrance Hall as collapsed. If the entire fi rst fl oor collapses, everyone in the basement dies. (If the Mystic Elevator’s roll would take it to a fl oor where there are no uncollapsed rooms with open doorways, then it does not move.) 16 + You fi nd the treasure!",
       "pdf_page": 54,
-      "zh": "13-15 房子开始倒塌！如果这是第一次滚动此结果，请翻转上层未占用的房间瓷砖，使其背面露出。否则，将与已倒塌的房间相邻的房间翻过来。相邻的房间不需要有连通门。如果一个被占用的房间倒塌，该房间中的所有“探索者”都会被杀死。一旦整个上层地板倒塌，就开始倒塌底层，从大楼梯开始。使用五边形项目标记将大楼梯、门厅和入口大厅标记为折叠。如果整个一楼倒塌，地下室里的所有人都会死。 （如果神秘电梯的滚动会将其带到没有未倒塌的房间且门打开的楼层，那么它不会移动。） 16 + 你找到了宝藏！"
+      "zh": "13–15：房屋开始倒塌！第一次掷出此结果时，选择楼上一个没有人的房间，将其板块翻至背面朝上。之后再掷出此结果，就翻倒一个与已倒塌房间相邻的房间。相邻房间无须有门相通。如果有人所在的房间倒塌，其中所有探索者立即死亡。\n楼上全部倒塌后，从大楼梯开始，让一楼的房间倒塌。用五边形物品标记标明大楼梯、门厅和入口大厅已倒塌。如果整个一楼倒塌，地下层的所有人死亡。如果神秘电梯的掷骰结果要求它前往某一楼层，而该楼层没有任何未倒塌且有开放门口的房间，电梯便不移动。\n16+：你找到宝藏！"
     },
     {
       "kind": "heading",
@@ -104,85 +104,145 @@
       "kind": "paragraph",
       "source": "Most clues provide hints about where to look in various rooms. Whenever you collect a Clue token, consult the table on the next page to fi nd out if it grants a bonus in future searches. Some clues are risky and might kill you if you fail the Knowledge check. A few are actually traps— these don’t grant bonuses but instead have a harmful effect. You can continue to search for the treasure in a room even after the clue for that room has been found. Explorers can trade Clue tokens, just like any other items. If you lose a Clue token, whether through trade or theft, you can no longer use its bonus until you get it back.",
       "pdf_page": 54,
-      "zh": "大多数线索都提供了有关在不同房间中寻找位置的提示。每当您收集线索标记时，请查阅下一页的表格，了解它是否会在未来的搜索中授予加成。有些线索是有风险的，如果您未通过“知识”检查，可能会杀死您。有一些实际上是陷阱——它们不会授予加成，反而会产生有害影响。即使找到房间的线索后，您也可以继续寻找房间中的宝藏。 探索者可以交易线索标记，就像任何其他物品一样。如果您丢失了线索标记，无论是通过交易还是盗窃，您都无法再使用它的加成，直到您将其找回来。"
+      "zh": "多数线索提示你在特定房间的什么位置搜索。每拿到一个线索标记，就查阅下一页的表格，了解它是否为今后的搜索提供加成。有些线索带有风险，知识检定失败甚至可能丧命。还有一些其实是陷阱，不提供加成，只会造成有害效果。即使一个房间的线索已被拿走，你仍可继续在该房间搜索宝藏。探索者可以像交易其他物品一样交易线索标记。无论因交易还是被偷而失去线索标记，在取回该标记前都不能使用它的加成。"
     },
     {
       "kind": "paragraph",
-      "source": "ClueResult ClueResult 14 “You shall place your hand in the 1 A map: +7 Knowledge when searching the Catacombs.",
+      "source": "Clue Result 1 A map: +7 Knowledge when searching the Catacombs.",
       "pdf_page": 55,
-      "zh": "ClueResult ClueResult 14 “搜索地下墓穴时，您应将手放在1A地图：+7知识上。"
+      "zh": "线索／效果。1号：一张地图。搜索地下墓穴时，知识检定结果+7。"
     },
     {
       "kind": "paragraph",
-      "source": "2 A wine label: +7 Knowledge when 15 “Have you ever considered looking searching the Wine Cellar.",
+      "source": "2 A wine label: +7 Knowledge when searching the Wine Cellar.",
       "pdf_page": 55,
-      "zh": "2 酒标：+7 知识 当 15 “你有没有考虑过寻找酒窖。"
+      "zh": "2号：一张酒标。搜索酒窖时，知识检定结果+7。"
     },
     {
       "kind": "paragraph",
       "source": "3 A bookmark: +7 Knowledge when searching the Library.",
       "pdf_page": 55,
-      "zh": "3 书签：搜索图书馆时+7知识。"
+      "zh": "3号：一张书签。搜索图书馆时，知识检定结果+7。"
     },
     {
       "kind": "paragraph",
       "source": "4 A note: +7 Knowledge when searching the Dining Room.",
       "pdf_page": 55,
-      "zh": "4 注意：搜索餐厅时+7知识。"
+      "zh": "4号：一张便条。搜索餐厅时，知识检定结果+7。"
     },
     {
       "kind": "paragraph",
-      "source": "16 “How good are you at climbing?” 5 A water-stained map: +6 Knowledge when searching the Conservatory or Underground Lake.",
+      "source": "5 A water-stained map: +6 Knowledge when searching the Conservatory or Underground Lake.",
       "pdf_page": 55,
-      "zh": "16 “你的攀岩水平如何？” 5 水渍地图：搜索温室或地下湖时+6知识。"
+      "zh": "5号：一张有水渍的地图。搜索温室或地下湖时，知识检定结果+6。"
     },
     {
       "kind": "paragraph",
       "source": "6 A biblical quotation: +6 Knowledge when searching the Crypt or Chapel.",
       "pdf_page": 55,
-      "zh": "6 圣经引用：搜索地穴或礼拜堂时+6知识。"
+      "zh": "6号：一段圣经引文。搜索地穴或礼拜堂时，知识检定结果+6。"
     },
     {
       "kind": "paragraph",
       "source": "7 A picture of a secret drawer: +5 Knowledge when searching the Attic, Kitchen, Storeroom, or Larder.",
       "pdf_page": 55,
-      "zh": "7 秘密抽屉的图片：搜索阁楼、厨房、储物室或食品储藏室时+5知识。"
+      "zh": "7号：一幅暗格图。搜索阁楼、厨房、储物室或食品储藏室时，知识检定结果+5。"
     },
     {
       "kind": "paragraph",
       "source": "8 A cryptic passage: +4 Knowledge when searching any basement room.",
       "pdf_page": 55,
-      "zh": "8 神秘通道：搜索任何地下室时+4知识。"
+      "zh": "8号：一段晦涩的文字。搜索地下层任意房间时，知识检定结果+4。"
     },
     {
       "kind": "paragraph",
       "source": "9 A plan of the house, with an X in every room: +3 Knowledge on any search.",
       "pdf_page": 55,
-      "zh": "9 房屋平面图，每个房间都有一个 X：任何搜索时+3 知识。"
+      "zh": "9号：一张房屋平面图，每个房间都标着X。进行任何搜索时，知识检定结果+3。"
     },
     {
       "kind": "paragraph",
       "source": "10 A scientifi c formula: Add your Knowledge to the roll when searching either Laboratory.",
       "pdf_page": 55,
-      "zh": "10 科学公式：在搜索任一实验室时将您的知识添加到卷中。"
+      "zh": "10号：一个科学公式。搜索研究实验室或手术实验室时，将你的知识值加到检定结果上。"
     },
     {
       "kind": "paragraph",
       "source": "11 A musical score: Add your Knowledge to the roll when searching the Organ Room.",
       "pdf_page": 55,
-      "zh": "11 乐谱：搜索管风琴室时，将您的知识添加到乐谱中。"
+      "zh": "11号：一份乐谱。搜索管风琴室时，将你的知识值加到检定结果上。"
     },
     {
       "kind": "paragraph",
       "source": "12 A series of chess moves: Add your Knowledge to the roll when searching the Game Room.",
       "pdf_page": 55,
-      "zh": "12 一系列国际象棋走法：搜索游戏室时，将您的知识添加到骰子中。"
+      "zh": "12号：一连串国际象棋走法。搜索游戏室时，将你的知识值加到检定结果上。"
     },
     {
       "kind": "paragraph",
       "source": "13 “Some of the statues are hollow, if you can move them.” Add your Might to the roll when searching the Statuary Corridor.",
       "pdf_page": 55,
-      "zh": "13 “有些雕像是空心的，如果你能移动它们的话。”搜索 雕像走廊 时，将您的 力量 添加到卷中。"
+      "zh": "13号：“有些雕像是空心的，只要你搬得动它们。”搜索雕像走廊时，将你的力量值加到检定结果上。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "14 “You shall place your hand in the fire. . .” Add your Sanity to the roll when searching the Furnace Room.",
+      "pdf_page": 55,
+      "zh": "14号：“你须将手伸入火中……”搜索熔炉房时，将你的理智值加到检定结果上。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "15 “Have you ever considered looking outside the house?” +6 Knowledge when searching the Tower, Balcony, or any room with an outside-facing window. If your search roll is less than 13 when using this clue, you die!",
+      "pdf_page": 55,
+      "zh": "15号：“你有没有考虑过到屋外找找？”搜索塔楼、阳台或任何有朝外窗户的房间时，知识检定结果+6。使用本线索时，搜索检定结果若低于13，你立即死亡！"
+    },
+    {
+      "kind": "paragraph",
+      "source": "16 “How good are you at climbing?” Add your Might or Sanity to the roll when searching the Chasm. If your search roll is less than 13 when using this clue, you die!",
+      "pdf_page": 55,
+      "zh": "16号：“你有多擅长攀爬？”搜索深渊时，将你的力量值或理智值加到检定结果上。使用本线索时，搜索检定结果若低于13，你立即死亡！"
+    },
+    {
+      "kind": "paragraph",
+      "source": "17 Trap! A poison dart just struck you! From now on, take 1 point of damage to a trait of your choice at the beginning of each of your turns.",
+      "pdf_page": 55,
+      "zh": "17号：陷阱！一支毒镖击中了你！从现在起，在你的每个回合开始时，选择一项属性，受到1点伤害。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "18 Trap! The ceiling begins to descend! You must attempt a Might or Speed roll of 4+. If you fail, you take 3 dice of physical damage.",
+      "pdf_page": 55,
+      "zh": "18号：陷阱！天花板开始下降！你必须进行力量或速度检定，结果达到4+；失败则掷3颗骰子，受到等于结果的身体伤害。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "19 Trap! The room fi lls with poisonous gas!",
+      "pdf_page": 55,
+      "zh": "19号：陷阱！房间里充满毒气！"
+    },
+    {
+      "kind": "paragraph",
+      "source": "Everyone on your fl oor (including you) must attempt a Might roll of 3+. Each explorer who fails the roll takes 3 dice of damage to any trait or combination of traits.",
+      "pdf_page": 55,
+      "zh": "与你同一楼层的所有人（包括你）都必须进行力量检定，结果达到3+。每名失败的探索者各掷3颗骰子，受到等于结果的伤害，可将伤害分配给任意一项或多项属性。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "20 You fi nd a puzzle box with sliding sides and two compartments. One side holds a piece of paper; the other holds a black widow spider. You may leave the Clue token here or try to solve the puzzle. If you try, make a Knowledge roll.",
+      "pdf_page": 55,
+      "zh": "20号：你发现一个带有滑动侧板、分成两个隔间的机关盒。一边装着一张纸，另一边装着一只黑寡妇蜘蛛。你可以将线索标记留在这里，也可以尝试解开机关。若尝试，进行一次知识检定。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "5+: Take two undiscovered Clue tokens from anywhere in the house.",
+      "pdf_page": 55,
+      "zh": "5+：从房屋中任意位置拿取两个尚未发现的线索标记。"
+    },
+    {
+      "kind": "paragraph",
+      "source": "0–4: Take 4 dice of damage to any trait or combination of traits.",
+      "pdf_page": 55,
+      "zh": "0–4：掷4颗骰子，受到等于结果的伤害，可将伤害分配给任意一项或多项属性。"
     },
     {
       "kind": "heading",
@@ -194,67 +254,7 @@
       "kind": "paragraph",
       "source": "Explorers can attack each another and can steal Clue tokens. (See “Special Attacks” on page 13 of the rulebook.) Damage taken in combat can never reduce any trait to the skull symbol. (However, damage from other sources, such as traps, can still kill you.)",
       "pdf_page": 55,
-      "zh": "探索者可以互相攻击并可以窃取线索标记。 （参见规则手册第 13 页的“特殊攻击”。）战斗中受到的伤害永远不会减少骷髅符号的任何特性。 （但是，来自其他来源的伤害，例如陷阱，仍然会杀死你。）"
-    },
-    {
-      "kind": "paragraph",
-      "source": "fi re. . .” Add your Sanity to the roll when searching the Furnace Room.",
-      "pdf_page": 55,
-      "zh": "火河。 ”。搜索 熔炉房 时，将您的 理智 添加到卷中。"
-    },
-    {
-      "kind": "paragraph",
-      "source": "outside the house?” +6 Knowledge when searching the Tower, Balcony, or any room with an outside-facing window. If your search roll is less than 13 when using this clue, you die!",
-      "pdf_page": 55,
-      "zh": "屋外？” +6 知识 搜索塔楼、阳台或任何有朝外窗户的房间时。如果使用这条线索时你的搜索卷少于 13，你就死定了！"
-    },
-    {
-      "kind": "paragraph",
-      "source": "Add your Might or Sanity to the roll when searching the Chasm. If your search roll is less than 13 when using this clue, you die!",
-      "pdf_page": 55,
-      "zh": "当搜索深渊时，将你的力量或理智添加到卷中。如果使用这条线索时你的搜索卷少于 13，你就死定了！"
-    },
-    {
-      "kind": "paragraph",
-      "source": "17 Trap! A poison dart just struck you! From now on, take 1 point of damage to a trait of your choice at the beginning of each of your turns.",
-      "pdf_page": 55,
-      "zh": "17 陷阱！毒镖刚刚击中了你！从现在开始，在你的每个回合开始时，你选择的特性会受到 1 点伤害。"
-    },
-    {
-      "kind": "paragraph",
-      "source": "18 Trap! The ceiling begins to descend! You must attempt a Might or Speed roll of 4+. If you fail, you take 3 dice of physical damage.",
-      "pdf_page": 55,
-      "zh": "18 陷阱！天花板开始下降！您必须尝试力量或速度检测达到 4+。如果失败，您将获得 3 个身体伤害骰子。"
-    },
-    {
-      "kind": "paragraph",
-      "source": "19 Trap! The room fi lls with poisonous gas!",
-      "pdf_page": 55,
-      "zh": "19 陷阱！房间里充满了毒气！"
-    },
-    {
-      "kind": "paragraph",
-      "source": "Everyone on your fl oor (including you) must attempt a Might roll of 3+. Each explorer who fails the roll takes 3 dice of damage to any trait or combination of traits.",
-      "pdf_page": 55,
-      "zh": "您所在楼层的每个人（包括您）都必须尝试 力量检定 3+。每个未通过掷骰的探索者都会对任意特质或特质组合造成 3 骰子的伤害。"
-    },
-    {
-      "kind": "paragraph",
-      "source": "20 You fi nd a puzzle box with sliding sides and two compartments. One side holds a piece of paper; the other holds a black widow spider. You may leave the Clue token here or try to solve the puzzle. If you try, make a Knowledge roll.",
-      "pdf_page": 55,
-      "zh": "20 您会发现一个带有滑动侧面和两个隔层的拼图盒。一侧放一张纸；另一个拿着一只黑寡妇蜘蛛。您可以将线索标记留在这里或尝试解决谜题。如果您尝试，请制作一个知识检定。"
-    },
-    {
-      "kind": "paragraph",
-      "source": "5+: Take two undiscovered Clue tokens from anywhere in the house.",
-      "pdf_page": 55,
-      "zh": "5+：从房子里的任何地方拿走两条未被发现的线索标记。"
-    },
-    {
-      "kind": "paragraph",
-      "source": "0–4: Take 4 dice of damage to any trait or combination of traits.",
-      "pdf_page": 55,
-      "zh": "0–4：对任何特性或特性组合造成 4 骰子伤害。"
+      "zh": "探索者可以相互攻击，也可以偷取线索标记（见规则书第13页“特殊攻击”）。战斗造成的伤害不能将任何属性降至骷髅符号。但其他来源的伤害，例如陷阱，仍可致你死亡。"
     },
     {
       "kind": "heading",
@@ -266,13 +266,241 @@
       "kind": "paragraph",
       "source": "Lounging in the Bahamas, sipping your daiquiri, you sometimes feel a bit bad about some of the things you did to get here. But not very often.",
       "pdf_page": 55,
-      "zh": "在巴哈马闲逛，喝着代基里酒，有时你会对自己来到这里所做的一些事情感到有点难过。但不是很频繁。"
+      "zh": "你在巴哈马悠闲度日，啜饮着代基里鸡尾酒，偶尔会为自己走到这一步所做的某些事有点内疚。不过，这样的时候并不多。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 42,
+    "source_content_sha256": "61c69c175d37cca03dc9ce858c6dc6eca0fc0f15b3e51cf44a5ab7cefd6a0251",
+    "translation_content_sha256": "eb30f2c8ae701e849a43072e560dab7fbeede4d6e60ca70d4828b4383eaa295b",
+    "reviewed_at": "2026-12-03T08:37:48.477541+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、检定与例外；规范名以组件目录为准。",
+      "目视核对原PDF第54、55页；修复第55页双栏串行提取，完整还原14–16号线索及特殊攻击规则位置。原错拼保存在source_repairs。"
+    ]
+  },
+  "source_repairs": [
+    {
+      "kind": "restored_two_column_clue_table",
+      "pdf_page": 55,
+      "originals": [
+        "ClueResult ClueResult 14 “You shall place your hand in the 1 A map: +7 Knowledge when searching the Catacombs.",
+        "2 A wine label: +7 Knowledge when 15 “Have you ever considered looking searching the Wine Cellar.",
+        "3 A bookmark: +7 Knowledge when searching the Library.",
+        "4 A note: +7 Knowledge when searching the Dining Room.",
+        "16 “How good are you at climbing?” 5 A water-stained map: +6 Knowledge when searching the Conservatory or Underground Lake.",
+        "6 A biblical quotation: +6 Knowledge when searching the Crypt or Chapel.",
+        "7 A picture of a secret drawer: +5 Knowledge when searching the Attic, Kitchen, Storeroom, or Larder.",
+        "8 A cryptic passage: +4 Knowledge when searching any basement room.",
+        "9 A plan of the house, with an X in every room: +3 Knowledge on any search.",
+        "10 A scientifi c formula: Add your Knowledge to the roll when searching either Laboratory.",
+        "11 A musical score: Add your Knowledge to the roll when searching the Organ Room.",
+        "12 A series of chess moves: Add your Knowledge to the roll when searching the Game Room.",
+        "13 “Some of the statues are hollow, if you can move them.” Add your Might to the roll when searching the Statuary Corridor.",
+        "Special Attack Rules",
+        "Explorers can attack each another and can steal Clue tokens. (See “Special Attacks” on page 13 of the rulebook.) Damage taken in combat can never reduce any trait to the skull symbol. (However, damage from other sources, such as traps, can still kill you.)",
+        "fi re. . .” Add your Sanity to the roll when searching the Furnace Room.",
+        "outside the house?” +6 Knowledge when searching the Tower, Balcony, or any room with an outside-facing window. If your search roll is less than 13 when using this clue, you die!",
+        "Add your Might or Sanity to the roll when searching the Chasm. If your search roll is less than 13 when using this clue, you die!",
+        "17 Trap! A poison dart just struck you! From now on, take 1 point of damage to a trait of your choice at the beginning of each of your turns.",
+        "18 Trap! The ceiling begins to descend! You must attempt a Might or Speed roll of 4+. If you fail, you take 3 dice of physical damage.",
+        "19 Trap! The room fi lls with poisonous gas!",
+        "Everyone on your fl oor (including you) must attempt a Might roll of 3+. Each explorer who fails the roll takes 3 dice of damage to any trait or combination of traits.",
+        "20 You fi nd a puzzle box with sliding sides and two compartments. One side holds a piece of paper; the other holds a black widow spider. You may leave the Clue token here or try to solve the puzzle. If you try, make a Knowledge roll.",
+        "5+: Take two undiscovered Clue tokens from anywhere in the house.",
+        "0–4: Take 4 dice of damage to any trait or combination of traits."
+      ],
+      "original_paragraphs": [
+        {
+          "kind": "paragraph",
+          "source": "ClueResult ClueResult 14 “You shall place your hand in the 1 A map: +7 Knowledge when searching the Catacombs.",
+          "pdf_page": 55,
+          "zh": "线索／效果。14号线索（开头）：“你须将手伸入……”；1号：一张地图。搜索地下墓穴时，知识检定结果+7。"
+        },
+        {
+          "kind": "paragraph",
+          "source": "2 A wine label: +7 Knowledge when 15 “Have you ever considered looking searching the Wine Cellar.",
+          "pdf_page": 55,
+          "zh": "2号：一张酒标。搜索酒窖时，知识检定结果+7。15号线索（开头）：“你有没有考虑过到……”"
+        },
+        {
+          "kind": "paragraph",
+          "source": "3 A bookmark: +7 Knowledge when searching the Library.",
+          "pdf_page": 55,
+          "zh": "3号：一张书签。搜索图书馆时，知识检定结果+7。"
+        },
+        {
+          "kind": "paragraph",
+          "source": "4 A note: +7 Knowledge when searching the Dining Room.",
+          "pdf_page": 55,
+          "zh": "4号：一张便条。搜索餐厅时，知识检定结果+7。"
+        },
+        {
+          "kind": "paragraph",
+          "source": "16 “How good are you at climbing?” 5 A water-stained map: +6 Knowledge when searching the Conservatory or Underground Lake.",
+          "pdf_page": 55,
+          "zh": "16号：“你有多擅长攀爬？”5号：一张有水渍的地图。搜索温室或地下湖时，知识检定结果+6。"
+        },
+        {
+          "kind": "paragraph",
+          "source": "6 A biblical quotation: +6 Knowledge when searching the Crypt or Chapel.",
+          "pdf_page": 55,
+          "zh": "6号：一段圣经引文。搜索地穴或礼拜堂时，知识检定结果+6。"
+        },
+        {
+          "kind": "paragraph",
+          "source": "7 A picture of a secret drawer: +5 Knowledge when searching the Attic, Kitchen, Storeroom, or Larder.",
+          "pdf_page": 55,
+          "zh": "7号：一幅暗格图。搜索阁楼、厨房、储物室或食品储藏室时，知识检定结果+5。"
+        },
+        {
+          "kind": "paragraph",
+          "source": "8 A cryptic passage: +4 Knowledge when searching any basement room.",
+          "pdf_page": 55,
+          "zh": "8号：一段晦涩的文字。搜索地下层任意房间时，知识检定结果+4。"
+        },
+        {
+          "kind": "paragraph",
+          "source": "9 A plan of the house, with an X in every room: +3 Knowledge on any search.",
+          "pdf_page": 55,
+          "zh": "9号：一张房屋平面图，每个房间都标着X。进行任何搜索时，知识检定结果+3。"
+        },
+        {
+          "kind": "paragraph",
+          "source": "10 A scientifi c formula: Add your Knowledge to the roll when searching either Laboratory.",
+          "pdf_page": 55,
+          "zh": "10号：一个科学公式。搜索研究实验室或手术实验室时，将你的知识值加到检定结果上。"
+        },
+        {
+          "kind": "paragraph",
+          "source": "11 A musical score: Add your Knowledge to the roll when searching the Organ Room.",
+          "pdf_page": 55,
+          "zh": "11号：一份乐谱。搜索管风琴室时，将你的知识值加到检定结果上。"
+        },
+        {
+          "kind": "paragraph",
+          "source": "12 A series of chess moves: Add your Knowledge to the roll when searching the Game Room.",
+          "pdf_page": 55,
+          "zh": "12号：一连串国际象棋走法。搜索游戏室时，将你的知识值加到检定结果上。"
+        },
+        {
+          "kind": "paragraph",
+          "source": "13 “Some of the statues are hollow, if you can move them.” Add your Might to the roll when searching the Statuary Corridor.",
+          "pdf_page": 55,
+          "zh": "13号：“有些雕像是空心的，只要你搬得动它们。”搜索雕像走廊时，将你的力量值加到检定结果上。"
+        },
+        {
+          "kind": "heading",
+          "source": "Special Attack Rules",
+          "pdf_page": 55,
+          "zh": "特殊攻击规则"
+        },
+        {
+          "kind": "paragraph",
+          "source": "Explorers can attack each another and can steal Clue tokens. (See “Special Attacks” on page 13 of the rulebook.) Damage taken in combat can never reduce any trait to the skull symbol. (However, damage from other sources, such as traps, can still kill you.)",
+          "pdf_page": 55,
+          "zh": "探索者可以相互攻击，也可以偷取线索标记（见规则书第13页“特殊攻击”）。战斗造成的伤害不能将任何属性降至骷髅符号。但其他来源的伤害，例如陷阱，仍可致你死亡。"
+        },
+        {
+          "kind": "paragraph",
+          "source": "fi re. . .” Add your Sanity to the roll when searching the Furnace Room.",
+          "pdf_page": 55,
+          "zh": "14号线索（续）：“……火中。”搜索熔炉房时，将你的理智值加到检定结果上。"
+        },
+        {
+          "kind": "paragraph",
+          "source": "outside the house?” +6 Knowledge when searching the Tower, Balcony, or any room with an outside-facing window. If your search roll is less than 13 when using this clue, you die!",
+          "pdf_page": 55,
+          "zh": "15号线索（续）：“……屋外找找？”搜索塔楼、阳台或任何有朝外窗户的房间时，知识检定结果+6。使用本线索时，搜索检定结果若低于13，你立即死亡！"
+        },
+        {
+          "kind": "paragraph",
+          "source": "Add your Might or Sanity to the roll when searching the Chasm. If your search roll is less than 13 when using this clue, you die!",
+          "pdf_page": 55,
+          "zh": "16号线索（续）：搜索深渊时，将你的力量值或理智值加到检定结果上。使用本线索时，搜索检定结果若低于13，你立即死亡！"
+        },
+        {
+          "kind": "paragraph",
+          "source": "17 Trap! A poison dart just struck you! From now on, take 1 point of damage to a trait of your choice at the beginning of each of your turns.",
+          "pdf_page": 55,
+          "zh": "17号：陷阱！一支毒镖击中了你！从现在起，在你的每个回合开始时，选择一项属性，受到1点伤害。"
+        },
+        {
+          "kind": "paragraph",
+          "source": "18 Trap! The ceiling begins to descend! You must attempt a Might or Speed roll of 4+. If you fail, you take 3 dice of physical damage.",
+          "pdf_page": 55,
+          "zh": "18号：陷阱！天花板开始下降！你必须进行力量或速度检定，结果达到4+；失败则掷3颗骰子，受到等于结果的身体伤害。"
+        },
+        {
+          "kind": "paragraph",
+          "source": "19 Trap! The room fi lls with poisonous gas!",
+          "pdf_page": 55,
+          "zh": "19号：陷阱！房间里充满毒气！"
+        },
+        {
+          "kind": "paragraph",
+          "source": "Everyone on your fl oor (including you) must attempt a Might roll of 3+. Each explorer who fails the roll takes 3 dice of damage to any trait or combination of traits.",
+          "pdf_page": 55,
+          "zh": "与你同一楼层的所有人（包括你）都必须进行力量检定，结果达到3+。每名失败的探索者各掷3颗骰子，受到等于结果的伤害，可将伤害分配给任意一项或多项属性。"
+        },
+        {
+          "kind": "paragraph",
+          "source": "20 You fi nd a puzzle box with sliding sides and two compartments. One side holds a piece of paper; the other holds a black widow spider. You may leave the Clue token here or try to solve the puzzle. If you try, make a Knowledge roll.",
+          "pdf_page": 55,
+          "zh": "20号：你发现一个带有滑动侧板、分成两个隔间的机关盒。一边装着一张纸，另一边装着一只黑寡妇蜘蛛。你可以将线索标记留在这里，也可以尝试解开机关。若尝试，进行一次知识检定。"
+        },
+        {
+          "kind": "paragraph",
+          "source": "5+: Take two undiscovered Clue tokens from anywhere in the house.",
+          "pdf_page": 55,
+          "zh": "5+：从房屋中任意位置拿取两个尚未发现的线索标记。"
+        },
+        {
+          "kind": "paragraph",
+          "source": "0–4: Take 4 dice of damage to any trait or combination of traits.",
+          "pdf_page": 55,
+          "zh": "0–4：掷4颗骰子，受到等于结果的伤害，可将伤害分配给任意一项或多项属性。"
+        }
+      ],
+      "sources": [
+        "Clue Result 1 A map: +7 Knowledge when searching the Catacombs.",
+        "2 A wine label: +7 Knowledge when searching the Wine Cellar.",
+        "3 A bookmark: +7 Knowledge when searching the Library.",
+        "4 A note: +7 Knowledge when searching the Dining Room.",
+        "5 A water-stained map: +6 Knowledge when searching the Conservatory or Underground Lake.",
+        "6 A biblical quotation: +6 Knowledge when searching the Crypt or Chapel.",
+        "7 A picture of a secret drawer: +5 Knowledge when searching the Attic, Kitchen, Storeroom, or Larder.",
+        "8 A cryptic passage: +4 Knowledge when searching any basement room.",
+        "9 A plan of the house, with an X in every room: +3 Knowledge on any search.",
+        "10 A scientifi c formula: Add your Knowledge to the roll when searching either Laboratory.",
+        "11 A musical score: Add your Knowledge to the roll when searching the Organ Room.",
+        "12 A series of chess moves: Add your Knowledge to the roll when searching the Game Room.",
+        "13 “Some of the statues are hollow, if you can move them.” Add your Might to the roll when searching the Statuary Corridor.",
+        "14 “You shall place your hand in the fire. . .” Add your Sanity to the roll when searching the Furnace Room.",
+        "15 “Have you ever considered looking outside the house?” +6 Knowledge when searching the Tower, Balcony, or any room with an outside-facing window. If your search roll is less than 13 when using this clue, you die!",
+        "16 “How good are you at climbing?” Add your Might or Sanity to the roll when searching the Chasm. If your search roll is less than 13 when using this clue, you die!",
+        "17 Trap! A poison dart just struck you! From now on, take 1 point of damage to a trait of your choice at the beginning of each of your turns.",
+        "18 Trap! The ceiling begins to descend! You must attempt a Might or Speed roll of 4+. If you fail, you take 3 dice of physical damage.",
+        "19 Trap! The room fi lls with poisonous gas!",
+        "Everyone on your fl oor (including you) must attempt a Might roll of 3+. Each explorer who fails the roll takes 3 dice of damage to any trait or combination of traits.",
+        "20 You fi nd a puzzle box with sliding sides and two compartments. One side holds a piece of paper; the other holds a black widow spider. You may leave the Clue token here or try to solve the puzzle. If you try, make a Knowledge roll.",
+        "5+: Take two undiscovered Clue tokens from anywhere in the house.",
+        "0–4: Take 4 dice of damage to any trait or combination of traits.",
+        "Special Attack Rules",
+        "Explorers can attack each another and can steal Clue tokens. (See “Special Attacks” on page 13 of the rulebook.) Damage taken in combat can never reduce any trait to the skull symbol. (However, damage from other sources, such as traps, can still kill you.)"
+      ],
+      "verification": "目视核对rules/好人规则书.pdf第55页：还原1–20号线索双栏顺序，合并14–16号错拼续文，将特殊攻击规则归位。未改变PDF、页码或玩法。"
+    }
   ]
 }

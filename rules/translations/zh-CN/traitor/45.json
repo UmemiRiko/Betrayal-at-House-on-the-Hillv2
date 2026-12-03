@@ -4,14 +4,14 @@
   "number": 45,
   "side": "traitor",
   "title_en": "Tick, Tick, Tick",
-  "title_zh": "勾选，勾选，勾选",
+  "title_zh": "滴答，滴答，滴答",
   "source_path": "rules/奸徒规则书.pdf",
   "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
   "source_content_sha256": "c1d70f160761470067174131c6fda9e2aa8dd5b5538ff28e41e2e9ae1b2a1a19",
   "pdf_pages": [
     48
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:31:08.239537+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "You giggle uncontrollably as you consider your handiwork. You have strapped a bomb to each of the explorers. Now they can’t help but respect and serve you.",
       "pdf_page": 48,
-      "zh": "当你想到自己的杰作时，你情不自禁地咯咯笑起来。你已经在每个探索者上绑了一枚炸弹。现在他们情不自禁地尊重你并为你服务。"
+      "zh": "一想到自己的杰作，你就忍不住咯咯发笑。你已经给每名探索者绑上炸弹，如今他们只能乖乖敬畏你、为你效劳。"
     },
     {
       "kind": "heading",
@@ -31,19 +31,19 @@
       "kind": "paragraph",
       "source": "Your explorer is still in the game but has turned traitor.",
       "pdf_page": 48,
-      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+      "zh": "你的探索者仍留在游戏中，但已成为奸徒。"
     },
     {
       "kind": "paragraph",
       "source": "If you don’t have the Dynamite card, either take it from the explorer who has it or search through the item stack, take that card, and shuffl e that stack.",
       "pdf_page": 48,
-      "zh": "如果你没有 炸药 卡，可以从拥有它的 探索者 处拿走它，或者搜索物品堆栈，拿走那张卡，然后洗牌该堆栈。"
+      "zh": "如果你没有炸药牌，从持有它的探索者手中取走；如果无人持有，则从物品牌堆中找出并拿取它，再洗混该牌堆。"
     },
     {
       "kind": "paragraph",
       "source": "Set up the Turn/Damage track with a plastic clip at 0. You’ll use it to keep track of time.",
       "pdf_page": 48,
-      "zh": "使用塑料夹将转动/损坏轨迹设置为 0。您将用它来记录时间。"
+      "zh": "设置回合／伤害轨道，将塑料夹夹在0处，用它记录时间。"
     },
     {
       "kind": "heading",
@@ -67,31 +67,31 @@
       "kind": "paragraph",
       "source": ". . . either all the heroes are dead or you complete the Big Bomb.",
       "pdf_page": 48,
-      "zh": "。 。 。要么所有的英雄都死了，要么你完成了大炸弹。"
+      "zh": "……所有英雄死亡，或你完成大型炸弹。"
     },
     {
       "kind": "heading",
       "source": "The Big Bomb",
       "pdf_page": 48,
-      "zh": "大炸弹"
+      "zh": "大型炸弹"
     },
     {
       "kind": "paragraph",
       "source": "You complete the Big Bomb on Turn 12. Then the Big Bomb explodes, and everyone dies.",
       "pdf_page": 48,
-      "zh": "你在第 12 回合完成了大炸弹。然后大炸弹爆炸，所有人都死了。"
+      "zh": "第12回合，你完成大型炸弹。随后大型炸弹爆炸，所有人死亡。"
     },
     {
       "kind": "heading",
       "source": "You Must Do This . . .",
       "pdf_page": 48,
-      "zh": "你必须这样做。 。 。"
+      "zh": "你必须这样做……"
     },
     {
       "kind": "paragraph",
       "source": ". . . at the end of your turn. Advance the Turn/ Damage track to the next number, beginning with 1. Then add that number to the total number of heroes still alive. Roll that many dice (maximum of 8). If the result is 8+, the closest living hero to your left with an active time bomb explodes. That hero is killed, along with every other hero in the same room. Any items and omens carried by those heroes are destroyed (those cards are discarded).",
       "pdf_page": 48,
-      "zh": "。 。 。在你的回合结束时。将回合/伤害轨道前进到下一个数字，从 1 开始。然后将该数字添加到仍存活的英雄 总数中。掷那么多骰子（最多 8 个）。如果结果是 8+，则距离您左边最近的活体 英雄 会爆炸，并带有活跃的定时炸弹。那个英雄和同一个房间里的所有其他英雄一起被杀了。那些英雄携带的所有物品和预兆都会被销毁（这些卡牌会被丢弃）。"
+      "zh": "……在你的回合结束时，将回合／伤害轨道推进至下一个数字，从1开始。将该数字加上仍存活的英雄人数，掷相应数量的骰子，最多8颗。如果结果达到8+，从你左手边起按座位顺序，第一位仍存活且身上的定时炸弹尚未解除的英雄爆炸。该英雄及同处一室的所有其他英雄死亡。他们携带的所有物品和预兆均被摧毁，弃掉这些牌。"
     },
     {
       "kind": "heading",
@@ -103,25 +103,25 @@
       "kind": "paragraph",
       "source": "You cannot move; you must stay in whatever room you are in at the beginning of the haunt. (You’re working contentedly on your Big Bomb.) If you are in the Mystic Elevator, it will no longer move.",
       "pdf_page": 48,
-      "zh": "你不能动；你必须呆在作祟开始时所在的房间里。 （你正在心满意足地制作你的大炸弹。）如果你在神秘电梯中，它就不会再移动。"
+      "zh": "你不能移动，必须留在作祟开始时所在的房间（你正心满意足地制造大型炸弹）。如果你在神秘电梯中，电梯将不再移动。"
     },
     {
       "kind": "paragraph",
       "source": "You have a proximity trigger to activate the time bombs. After the end of your fi rst turn, any explorer wearing a time bomb who enters your room or a room adjacent to you immediately explodes, along with all of that character’s items and omens. The rooms don’t need to have connecting doors. All heroes in the same room with them (and their items and omens) also explode. You are not affected by these explosions.",
       "pdf_page": 48,
-      "zh": "你有一个接近触发器来激活定时炸弹。在你的第一回合结束后，任何戴着定时炸弹的探索者进入你的房间或与你相邻的房间都会立即爆炸，连同该角色的所有物品和预兆。房间不需要有连通门。与他们同处一个房间的所有英雄（以及他们的物品和预兆）也会爆炸。你不会受到这些爆炸的影响。"
+      "zh": "你持有能触发定时炸弹的近距离引爆装置。从你的第一个回合结束后起，任何身上仍有定时炸弹的探索者，只要进入你所在的房间或与你相邻的房间，便立即爆炸；该角色携带的所有物品和预兆也一并炸毁。房间无须有门相通。与该探索者同处一室的所有英雄及其物品和预兆也会被炸毁。你不受这些爆炸影响。"
     },
     {
       "kind": "paragraph",
       "source": "Once a hero’s bomb is deactivated, he or she cannot explode from your die roll or from moving adjacent to you. You will need to either wait until the Big Bomb goes off or attack that hero if he or she enters your room.",
       "pdf_page": 48,
-      "zh": "一旦英雄的炸弹被停用，他或她就无法从你的掷骰子或靠近你的移动中爆炸。你需要等待大炸弹爆炸，或者在“英雄”进入你的房间时攻击他或她。"
+      "zh": "英雄身上的炸弹解除后，就不会因你的掷骰结果或移动到你附近而被引爆。你只能等待大型炸弹爆炸，或在该英雄进入你的房间时攻击对方。"
     },
     {
       "kind": "paragraph",
       "source": "You can use the Dynamite in the room you’re in (instead of using it to attack an adjacent room with a connecting door), but you aren’t affected by it.",
       "pdf_page": 48,
-      "zh": "你可以在你所在的房间中使用炸药（而不是用它来攻击有连通门的相邻房间），但你不会受到它的影响。"
+      "zh": "你可以在自己所在的房间使用炸药，而非攻击有门相通的相邻房间。你不受这次炸药爆炸影响。"
     },
     {
       "kind": "heading",
@@ -133,13 +133,27 @@
       "kind": "paragraph",
       "source": "The bomb is beautiful. A true work of art. The culmination of all your skill and mad desire. It is time to show the world its glory!",
       "pdf_page": 48,
-      "zh": "炸弹很漂亮。一件真正的艺术品。你所有技能和疯狂欲望的顶峰。是时候向世界展示它的辉煌了！"
+      "zh": "这枚炸弹真美。是一件真正的艺术品，是你所有技艺与疯狂欲望的结晶。该让世界见识它的光辉了！"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 20,
+    "source_content_sha256": "c1d70f160761470067174131c6fda9e2aa8dd5b5538ff28e41e2e9ae1b2a1a19",
+    "translation_content_sha256": "ee5d45b45cd7d9fbef2b73582ebda8e75219d729003a6dd1ef9a002334d50392",
+    "reviewed_at": "2026-12-03T08:37:48.595589+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、检定与例外；规范名以组件目录为准。"
+    ]
+  }
 }

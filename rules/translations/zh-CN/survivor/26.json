@@ -4,14 +4,14 @@
   "number": 26,
   "side": "survivor",
   "title_en": "Pay the Piper",
-  "title_zh": "付钱给风笛手",
+  "title_zh": "付钱给吹笛人",
   "source_path": "rules/好人规则书.pdf",
   "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
   "source_content_sha256": "22c97339b6906f9aff927ab51d512cc9770b2684eb589bdfdb37ba17216e7e62",
   "pdf_pages": [
     28
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:29:00.184659+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "Those damned noises! You pound your hand against the wall, and the skitter, scritch, scratch instantly ceases. “You see?” you tell your friends. “Vermin infest the walls. Insects, maybe, or rats.” Seconds later the skitter, scritch, scratch begins anew, louder than before. That must be some infestation! One of your fellow explorers listens to the sounds with an expression of joy so extreme it almost seems like pain. Your friend’s gaze fi nds yours. You never noticed before how ratlike your friend looks. Your traitorous companion says one word in a horribly high voice, one you’ve never heard used before: “Feed!” Small bodies fl ood from under the baseboards! Rats! Swarms and swarms of rats! It’s you or them.",
       "pdf_page": 28,
-      "zh": "这些该死的声音！你用手猛击墙壁，摩擦声、刮擦声立即停止。 “你看？”你告诉你的朋友。 “墙壁上到处都是害虫。也许是昆虫，或者是老鼠。”几秒钟后，噼啪声、刮擦声、刮擦声又开始了，比以前更响亮。这肯定是有什么感染吧！你的一位同伴探索者听着这些声音，脸上露出一种极度喜悦的表情，几乎看起来就像是痛苦。你朋友的目光找到了你。你以前从未注意到你的朋友看起来多么像老鼠。你的叛徒同伴用一种可怕的高音说出了一个你以前从未听过的词：“喂！”小小的尸体从踢脚板下面涌了出来！老鼠！成群结队的老鼠！是你还是他们。"
+      "zh": "这些该死的声音！你用手猛捶墙壁，窸窸窣窣、沙沙刮擦的声音立刻停了。“看吧？”你对朋友们说，“墙里闹虫鼠了。也许是虫子，也许是老鼠。”几秒后，那阵窸窣刮擦声又响了起来，比先前更响。这里的虫鼠一定泛滥成灾了！一名探索者同伴听着这些声音，欣喜若狂，表情几乎像在承受痛苦。他与你四目相对。你从未留意过，这位朋友竟如此像老鼠。背叛你的同伴用你从未听过的、可怕的尖嗓子吐出一个字：“吃！”小小的身躯从踢脚板下涌出！老鼠！一群又一群老鼠！你和它们，只能有一方活下来。"
     },
     {
       "kind": "heading",
@@ -31,7 +31,7 @@
       "kind": "paragraph",
       "source": "Before the traitor places Rat tokens in the house, put any explorer who is in the Pentagram Chamber in a room adjacent to it instead. That room doesn’t need to have a connecting door.",
       "pdf_page": 28,
-      "zh": "在奸徒将老鼠标记放入房子之前，将五芒星密室中的任何探索者放入与其相邻的房间中。那个房间不需要有连通门。"
+      "zh": "在奸徒将老鼠标记放进房屋之前，将五芒星密室中的所有探索者移到与其相邻的房间。两间房不必有门相通。"
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
       "kind": "paragraph",
       "source": "The traitor is performing a wicked rat-thing ritual in the Pentagram Chamber. You can stop the ritual only by quickly killing every Rat in the house. Watch out for swarms of Rats attacking together.",
       "pdf_page": 28,
-      "zh": "奸徒正在五芒星密室进行邪恶的老鼠仪式。你只能通过快速杀死房子里的每只老鼠来停止仪式。小心成群的老鼠一起攻击。"
+      "zh": "奸徒正在五芒星密室举行邪恶的鼠怪仪式。只有迅速杀死屋内所有老鼠，才能阻止仪式。当心成群老鼠联合攻击。"
     },
     {
       "kind": "heading",
@@ -55,7 +55,7 @@
       "kind": "paragraph",
       "source": ". . . you destroy all the Rats or you kill the traitor before he or she gets to the Pentagram Chamber.",
       "pdf_page": 28,
-      "zh": "。 。 。你消灭了所有的老鼠，或者在他或她到达五芒星密室之前杀死了奸徒。"
+      "zh": "消灭所有老鼠，或在奸徒抵达五芒星密室之前杀死奸徒。"
     },
     {
       "kind": "heading",
@@ -67,7 +67,7 @@
       "kind": "paragraph",
       "source": "If you infl ict damage against a single Rat, you kill it. The heroes can’t affect the traitor in any way while he or she is in the Pentagram Chamber. Neither the Rats nor the heroes can enter the Pentagram Chamber.",
       "pdf_page": 28,
-      "zh": "如果你对一只老鼠造成伤害，你就会杀死它。当他或她在五芒星密室中时，英雄不能以任何方式影响奸徒。老鼠和英雄都不能进入五芒星密室。"
+      "zh": "只要对一只老鼠造成伤害，就能杀死它。奸徒身处五芒星密室时，英雄无法以任何方式影响奸徒。老鼠和英雄都不能进入五芒星密室。"
     },
     {
       "kind": "heading",
@@ -79,13 +79,27 @@
       "kind": "paragraph",
       "source": "Rat bites bleed on your arms, legs, and scalp. The vermin nearly overwhelmed you. You can still feel their tiny, warm, furry, jostling bodies, all straining to scratch, bite, and swarm. But the swarms are dead at last. You hope you’re fi nally safe. . . . skitter, scritch, scratch . . .",
       "pdf_page": 28,
-      "zh": "老鼠咬伤你的手臂、腿和头皮，流血。害虫几乎淹没了你。你仍然可以感觉到它们微小、温暖、毛茸茸的、推挤的身体，都在努力地抓、咬和聚集。但蜂群最终还是死了。你希望自己终于安全了。 。 。 。掠过，划过，划过。 。 。"
+      "zh": "你的手臂、双腿和头皮上，被老鼠咬出的伤口还在流血。这些害兽几乎将你淹没。你仍能感觉到它们那些温热、毛茸茸的小身躯互相推挤，拼命抓挠、撕咬、蜂拥而上。但鼠群终于全死了。你希望自己终于安全了……窸窸窣窣，沙沙刮擦……"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 11,
+    "source_content_sha256": "22c97339b6906f9aff927ab51d512cc9770b2684eb589bdfdb37ba17216e7e62",
+    "translation_content_sha256": "4f391d737b857884e770a4fbb699053e7c772ca476d52435d565b59f669f2219",
+    "reviewed_at": "2026-12-03T08:37:48.414582+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、时序及组件规范名。"
+    ]
+  }
 }

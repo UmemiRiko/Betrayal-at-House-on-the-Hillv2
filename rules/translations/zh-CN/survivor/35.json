@@ -4,14 +4,14 @@
   "number": 35,
   "side": "survivor",
   "title_en": "Small Change",
-  "title_zh": "零钱",
+  "title_zh": "微小的变化",
   "source_path": "rules/好人规则书.pdf",
   "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
   "source_content_sha256": "b7c8ac86d72073934a726f40768e4b7f18a8f785c91f9cd81715f862e8137334",
   "pdf_pages": [
     38
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:30:46.837298+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "Acouple of tabby cats have been prowling about the house. They look peeved but have left you alone. If cats are the scariest creatures here, you don’t have much to worry about! A sound of breaking glass jerks you away from your musings. You turn to see a broken vial on the fl oor. Silver liquid oozes out and turns into a sparkling cloud that surrounds you. You grow queasy and dizzy for a few moments . . . When your head clears, you are staring up at the chair, its seat seemingly miles above you. That makes you roughly the size of a mouse. Then you hear a sound outside your room: “. . . meow . . .”",
       "pdf_page": 38,
-      "zh": "几只虎斑猫一直在房子里徘徊。他们看起来很生气，但并没有打扰你。如果猫是这里最可怕的生物，那你就不用太担心了！玻璃破碎的声音将你从沉思中拉回。你转身看到地板上有一个破损的小瓶。银色液体渗出，化为一团闪闪发光的云，围绕着你。有那么一会儿你会感到恶心和头晕。 。 。当你的头脑清醒时，你会抬头看着椅子，它的座位似乎比你高出数英里。这使得你的大小与鼠标差不多。然后你听到房间外面有声音：“……喵……”"
+      "zh": "两只虎斑猫一直在屋里徘徊。它们看起来不太高兴，却没来招惹你。若这里最可怕的东西不过是猫，倒也没什么可担心的！玻璃碎裂声打断了你的思绪。你转身看见地板上有个破碎的小瓶，银色液体流出来，化为闪烁的雾团，将你包围。你一阵恶心、眩晕……清醒过来时，你正仰望一把椅子，椅面仿佛在数英里高的地方。如此看来，你现在大约只有老鼠大小。随后，房间外响起一声：“……喵……”"
     },
     {
       "kind": "heading",
@@ -31,7 +31,7 @@
       "kind": "paragraph",
       "source": "Set aside a pentagonal item token to represent the Toy Airplane.",
       "pdf_page": 38,
-      "zh": "留出一个五边形物品标记来代表玩具飞机。"
+      "zh": "取出1个五边形物品标记，代表玩具飞机。"
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
       "kind": "paragraph",
       "source": "The traitor has shrunk you and let the Cats into the house. They will try to eat you.",
       "pdf_page": 38,
-      "zh": "奸徒缩小了你并让猫进入了房子。他们会试图吃掉你。"
+      "zh": "奸徒将你们缩小，并把猫放进了屋内。它们会设法吃掉你们。"
     },
     {
       "kind": "heading",
@@ -55,19 +55,19 @@
       "kind": "paragraph",
       "source": ". . . at least half the heroes (rounding up) use the Toy Airplane to escape through the Balcony, Gardens, Graveyard, Patio, Tower, or any room with an outside-facing window.",
       "pdf_page": 38,
-      "zh": "。 。 。至少有一半的英雄（向上取整）使用玩具飞机从阳台、花园、墓园、露台、塔楼或任何有朝外窗户的房间逃脱。"
+      "zh": "至少半数英雄（向上取整）乘玩具飞机，从阳台、花园、墓园、露台、塔楼，或任何有朝外窗户的房间逃脱。"
     },
     {
       "kind": "heading",
       "source": "Being Small",
       "pdf_page": 38,
-      "zh": "渺小"
+      "zh": "缩小后的规则"
     },
     {
       "kind": "paragraph",
       "source": "All items and omens you are carrying have shrunk with you and function normally. You can’t draw any cards. Discovering a new room with any symbol ends your turn. Each doorway counts as a space, so moving through a doorway to the next room counts as 2 spaces. You can stop in a doorway space. You must make a Might roll of 3+ to go up or down any stairs. If you fail, you end your turn but can try again next turn. You can’t use the Collapsed Room or the Mystic Elevator. You are not affected by the Gallery, Gymnasium, or Vault. You need the Toy Airplane to leave the house.",
       "pdf_page": 38,
-      "zh": "您携带的所有物品和预兆都随您一起缩小并正常工作。你不能抽任何牌。发现带有任何符号的新房间就会结束你的回合。每个门口算作一个空间，因此通过门口移动到下一个房间算作 2 个空间。您可以停在门口空间。您必须使力量检定达到 3+ 才能上下任何楼梯。如果失败，您将结束本回合，但可以在下回合重试。您不能使用坍塌房间或神秘电梯。您不受画廊、健身房或金库的影响。您需要玩具飞机才能离开家。"
+      "zh": "你携带的所有物品和预兆也一同缩小，仍可正常使用。你不能抽取任何卡牌。发现带有任意符号的新房间时，你的回合结束。每个门口都算1格，因此穿过门口进入下一房间需要移动2格；你可以停在门口。上下任何楼梯都必须通过结果为3+的力量检定，失败则回合结束，可在下回合再试。你不能使用坍塌房间或神秘电梯，也不受画廊、健身房或金库的影响。必须使用玩具飞机才能离开房屋。"
     },
     {
       "kind": "heading",
@@ -79,31 +79,31 @@
       "kind": "paragraph",
       "source": "The Toy Airplane is in the Bedroom, Master Bedroom, Storeroom, Attic, or Game Room. Once during your turn, you can attempt a Knowledge roll of 3+ to search one of these rooms. If you succeed, put the Toy Airplane token in that room. Once during your turn, you can attempt a",
       "pdf_page": 38,
-      "zh": "玩具飞机位于卧室、主卧室、储物室、阁楼或游戏室。一旦轮到你，你可以尝试 3+ 的知识检定 来搜索这些房间之一。如果成功，请将玩具飞机标记放入那个房间。一旦在你的回合中，你可以尝试"
+      "zh": "玩具飞机位于卧室、主卧室、储物室、阁楼或游戏室。每个自己的回合限一次，你可以在其中一间房间尝试进行结果为3+的知识检定来搜索。成功则将玩具飞机标记放在该房间。每个自己的回合限一次，你也可尝试进行"
     },
     {
       "kind": "paragraph",
       "source": "Knowledge roll of 4+ to start the Toy Airplane. If you succeed, it will stay on the ground until your next turn. During this time other heroes can board the Toy Airplane, but any heroes in it can be attacked by Cats. The Toy Airplane has a Speed of 5 when it is fl ying. The hero who started the Airplane moves it on his or her subsequent turns at the Airplane’s speed instead of using regular movement. Like shrunken explorers, it counts doorways as separate spaces when moving. Picking up a hero on the ground with the Toy Airplane counts as 1 space of movement. When you do this, the hero in the plane with the highest Speed attempts a Speed roll:",
       "pdf_page": 38,
-      "zh": "检测知识定 4+ 来启动玩具飞机。如果你成功了，它会留在地面上直到你的下一个回合。在此期间，其他英雄可以登上玩具飞机，但其中的任何英雄都可能受到猫的攻击。玩具飞机飞行时的速度为 5。启动飞机的英雄在随后的回合中以飞机的速度移动飞机，而不是使用常规移动。就像缩小的探索者一样，它在移动时将门口视为单独的空间。用玩具飞机捡起地面上的英雄算作 1 个移动空间。当你这样做时，速度最高的飞机上的英雄会尝试进行速度检测定："
+      "zh": "结果为4+的知识检定来启动玩具飞机。成功后，飞机仍留在地面，直到你的下个回合。这段时间其他英雄可以登机，但机内英雄仍可被猫攻击。玩具飞机飞行时速度为5。启动飞机的英雄在之后自己的回合中，以飞机的速度移动它，代替常规移动。与缩小的探索者一样，飞机移动时也将门口视为独立的一格。用飞机接起地面上的一名英雄需要花费1点移动力。此时，机内速度最高的英雄进行速度检定："
     },
     {
       "kind": "paragraph",
       "source": "Die Roll Result 4+ You pick up the explorer. 2–3 You fail, but you can try again (counts as another space of movement). 0–1 You crash. The Toy Airplane is on the ground, and you must restart it. You can’t leave the house until all living heroes have been picked up. Spend 1 space of movement to exit a room's outside-facing edge. Flying heroes can attack or be attacked only with the Revolver, Ring, or Dynamite. Flying heroes do not need to make Might rolls to use stairs. They can go up or down through the Collapsed Room and Gallery, and they pass across the Chasm without rolling or taking damage. The traitor can’t fl y the Toy Airplane.",
       "pdf_page": 38,
-      "zh": "骰子结果 4+ 您拿起探索者。 2-3 你失败了，但你可以再试一次（算作另一个移动空间）。 0–1 你崩溃了。玩具飞机在地面上，您必须重新启动它。在所有活物英雄都被接走之前，你不能离开房子。花费 1 个移动距离离开房间的朝外边缘。飞行中的英雄只能用左轮手枪、戒指或炸药攻击或被攻击。飞行英雄不需要滚动力量才能使用楼梯。它们可以向上或向下穿过坍塌房间和画廊，并且它们可以穿过深渊而不会滚动或受到伤害。 奸徒无法驾驶玩具飞机。"
+      "zh": "检定结果／效果：4+，成功接起该探索者；2–3，失败，但可再试一次，额外花费1点移动力；0–1，坠机，玩具飞机落在地面，必须重新启动。所有存活英雄都已登机后，才能离开房屋；从房间朝外的一边飞出需花费1点移动力。飞行中的英雄只能使用左轮手枪、戒指或炸药进行攻击或受到攻击。飞行中的英雄使用楼梯无需力量检定，可以经由坍塌房间和画廊上下移动，横越深渊也无需检定或承受伤害。奸徒不能驾驶玩具飞机。"
     },
     {
       "kind": "heading",
       "source": "If a Cat Catches You",
       "pdf_page": 38,
-      "zh": "如果猫抓住你"
+      "zh": "若你被猫抓住"
     },
     {
       "kind": "paragraph",
       "source": "If you are captured by a Cat, you have a chance to get away. At the start of your next turn, choose any trait. You and the Cat each attempt a roll using that trait; this is called a contest. If you roll higher than the Cat, you escape and take your turn normally. Otherwise, you are still captured and your turn is over. If another hero attacks and defeats the Cat, the Cat drops you and is stunned. Heroes currently captured by cats cannot be picked up by the Toy Airplane.",
       "pdf_page": 38,
-      "zh": "如果你被猫抓住，你还有机会逃脱。在下一个回合开始时，选择任何特征。你和猫都尝试使用该特性进行掷骰；这称为竞赛。如果你滚得比猫高，你就会逃脱并正常轮到你。否则，你仍然被俘虏，你的回合就结束了。如果另一个英雄攻击并击败了猫，猫就会掉落你并成为眩晕。 英雄 当前被猫捕获的物体无法被玩具飞机拾取。"
+      "zh": "被猫抓住后，你仍有机会脱身。下个自己的回合开始时，任选一项属性，你和猫分别用该属性进行检定，称为较量。若你的结果高于猫，便成功逃脱，照常进行回合；否则仍被抓着，回合结束。若另一名英雄攻击并击败猫，猫会放开你，并陷入眩晕。仍被猫抓住的英雄不能被玩具飞机接起。"
     },
     {
       "kind": "heading",
@@ -115,13 +115,27 @@
       "kind": "paragraph",
       "source": "The little plane sputters and shakes before gliding smoothly out the window. You hear a yowl of frustration as you soar away from the vicious felines. You’ve escaped! Now all you have to do is fi nd a way to get back to your old size before some hawk decides to make a meal out of you . . .",
       "pdf_page": 38,
-      "zh": "小飞机发出噼啪声和摇晃声，然后平稳地滑出窗外。当你飞离这些恶毒的猫科动物时，你会听到一声沮丧的嚎叫。你逃脱了！现在你所要做的就是在老鹰决定把你当作一顿美餐之前找到一种方法恢复到原来的体型。 。 。"
+      "zh": "小飞机噼啪作响，摇摇晃晃，随即平稳地滑翔出窗。你们远离凶恶的猫，听见它们挫败的嚎叫。逃出来了！现在只需赶在某只鹰决定将你们当作美餐之前，找到恢复原来体型的方法……"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 17,
+    "source_content_sha256": "b7c8ac86d72073934a726f40768e4b7f18a8f785c91f9cd81715f862e8137334",
+    "translation_content_sha256": "9eee3137cdcbc18a164ec84b500918ac89c22eab60a322f893714ad69539ebcb",
+    "reviewed_at": "2026-12-03T08:37:48.436758+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、时序及组件规范名。"
+    ]
+  }
 }

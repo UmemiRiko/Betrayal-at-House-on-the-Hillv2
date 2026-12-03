@@ -11,7 +11,7 @@
   "pdf_pages": [
     53
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:33:30.250872+00:00",
   "paragraphs": [
@@ -19,13 +19,27 @@
       "kind": "paragraph",
       "source": "This haunt has no traitor—just heroes. All the heroes are competing to fi nd the hidden treasure. The rest of the rules for this haunt are in Secrets of Survival.",
       "pdf_page": 53,
-      "zh": "这个作祟没有奸徒——只有英雄。所有的英雄都在竞相寻找隐藏的宝藏。 作祟的其余规则在好人规则书中。"
+      "zh": "本作祟没有奸徒，只有英雄。所有英雄相互竞争，寻找隐藏的宝藏。本作祟的其余规则见《好人规则书》。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 1,
+    "source_content_sha256": "25ed1766eb0ebbd61801b3bc2f7de0476eacf61241c897e3ff53816782c7c637",
+    "translation_content_sha256": "501993ad579eb57288feb61af2f6c8ad388ae22a5e7dc84975eca80276ef4613",
+    "reviewed_at": "2026-12-03T08:37:48.609968+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、检定与例外；规范名以组件目录为准。"
+    ]
+  }
 }

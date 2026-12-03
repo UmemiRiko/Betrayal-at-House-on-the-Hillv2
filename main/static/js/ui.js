@@ -143,8 +143,7 @@ function renderRejoin(){
 }
 function renderCharacters(){
   replaceIfChanged($('character-grid'),JSON.stringify([state.players,myId(),state.settings]),node=>{
-    const seated=Object.values(state.players).filter(p=>!p.spectator).length;
-    const pairLocked=seated<=6;
+    const pairLocked=!state.settings?.expanded_players;
     for(const char of Object.values(catalog.characters)){
       const owner=Object.values(state.players).find(p=>p.character_id===char.id);
       const pair=catalog.characters[char.paired_character_id];
@@ -158,7 +157,7 @@ function renderCharacters(){
       const values=el('div','traits');for(const[t,label]of Object.entries(traits)){const v=el('span','',label);v.append(el('b','',String(char.traits[t].start_value)));values.append(v);}card.append(values);
       card.append(el('div','hint',`同色另一面：${pair.name_zh}`));
       if(owner)card.append(el('div','chosen',`${owner.nickname} 已选择`));
-      if(blockedByPair)card.append(el('div','pair-lock',`${pairOwner.nickname} 已选择同面板另一面；6 人及以下互斥`));
+      if(blockedByPair)card.append(el('div','pair-lock',`${pairOwner.nickname} 已选择同面板另一面；未开启扩展人数时互斥`));
       else if(pairLocked&&pairOwner?.id===myId())card.append(el('div','pair-open','点击可换到这一面'));
       if(owner)card.classList.add('special-pair');
       node.append(card);
@@ -310,7 +309,7 @@ function renderHaunt(){
       node.append(permit(button(h.my_identity==='traitor'?'你已属于敌方':`确认转变为${h.conversion.label}`,()=>confirmAction('确认公开转变',h.conversion.condition+' 确认后将广播给所有玩家，并开放本号奸徒章节；不会自动结算数值、卡牌或棋子效果。',()=>act('convert_identity',{confirm:true}),'convert_identity')),'convert_identity'));
     }
     if(h.number===34&&state.phase==='haunt'&&isPlayer())node.append(permit(button('公开我的隐藏身份',()=>confirmAction('公开身份','仅公开自己的身份。公开后所有玩家都会知道，无法收回；好人生前不能主动公开。',()=>act('reveal_identity',{confirm:true}),'reveal_identity')),'reveal_identity'));
-    if(h.number===43&&state.phase==='haunt'&&isPlayer())node.append(permit(button('确认非血清致死并宣告转化',()=>confirmAction('宣告第三阶段转化','仅在你已是奸徒、已标记死亡，且本次死亡并非血清造成时确认。将公开你的身份；跳过下一回合、之后成为异形等效果仍按本章手动执行。血清致死不能使用此入口。',()=>act('reveal_identity',{confirm:true,reason:'non_serum_death'}),'reveal_identity')),'reveal_identity'));
+    if(h.number===43&&state.phase==='haunt'&&isPlayer())node.append(permit(button('确认非血清致死并宣告转化',()=>confirmAction('宣告第三阶段转化','仅在你已是奸徒、已标记死亡，且本次死亡并非血清造成时确认。将公开你的身份；跳过下一回合、之后成为外星人等效果仍按本章手动执行。血清致死不能使用此入口。',()=>act('reveal_identity',{confirm:true,reason:'non_serum_death'}),'reveal_identity')),'reveal_identity'));
     if([12,43].includes(h.number)&&state.phase==='haunt'&&isPlayer())node.append(permit(button('本章身份操作',specialForm),'haunt_special'));
     for(const c of h.counters)node.append(el('div','counter',`${c.visibility==='private'?'仅你可见 · ':''}${c.name}：${c.value}`));
     if(h.window_notes?.length)node.append(el('p','hint','本章特定效果允许计入假窗，请以当前章节为准。'));
@@ -653,7 +652,7 @@ function benefitForm(roomId){form('记录每人每局一次的房间收益',f=>{
 function monsterForm(){form('按当前章节创建剧本棋子',f=>{
   f.append(el('p','hint','请从本章设置部分填写数值。留空表示没有该属性。特殊行动由控制者按章节结算。'));
   const number=state.haunt.number,options=[];
-  if(state.haunt.my_identity==='traitor')options.push(['traitor_monster','奸徒控制的怪物']);if(number===12)options.push(['twin','对应玩家的邪恶双胞胎']);if(number===42&&state.haunt.my_identity==='survivor')options.push(['statue','英雄激活的雕像']);if(number===43&&state.haunt.my_identity==='traitor')options.push(['alien','按章节变成异形（公开转变）']);
+  if(state.haunt.my_identity==='traitor')options.push(['traitor_monster','奸徒控制的怪物']);if(number===12)options.push(['twin','对应玩家的邪恶双胞胎']);if(number===42&&state.haunt.my_identity==='survivor')options.push(['statue','英雄激活的雕像']);if(number===43&&state.haunt.my_identity==='traitor')options.push(['alien','按章节变成外星人（公开转变）']);
   field(f,'来源','source',{options});field(f,'名称','name',{maxLength:60});field(f,'数量','count',{type:'number',min:1,max:20,value:1});
   if(number===12)field(f,'双胞胎对应玩家','counterpart',{options:playerOptions()});
   for(const[t,label]of Object.entries(traits))field(f,label+'（直接数值）',t,{type:'number',min:0,max:100,required:false});

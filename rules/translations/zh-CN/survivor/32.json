@@ -4,14 +4,14 @@
   "number": 32,
   "side": "survivor",
   "title_en": "Lost",
-  "title_zh": "丢失的",
+  "title_zh": "迷失异界",
   "source_path": "rules/好人规则书.pdf",
   "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
   "source_content_sha256": "a857fbb4ec9770ea4e125444d852454c623cf910583fc7e45078c0b4be6bdd38",
   "pdf_pages": [
     34
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:30:37.303707+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "The crystal ball fl ashes, and a thundering chord bursts out of the pipe organ. The house shakes and shifts, changing its contents and even its layout. The air thickens into a cloying, green, corrosive mist. Outside, the sky is mauve, the trees are pulsing tubular nightmares, and the pedestrians have rather more teeth than they should. It would be a good idea to return the house to your home dimension before too many more layers of your skin scald and peel away.",
       "pdf_page": 34,
-      "zh": "水晶球闪烁，管风琴中爆发出雷鸣般的和弦。房子摇晃、移动，改变了它的内容，甚至它的布局。空气变得浓稠，变成一种令人厌恶的、绿色的、具有腐蚀性的雾气。外面，天空是淡紫色的，树木是脉动的管状噩梦，行人的牙齿比应有的多。在你的更多层皮肤被烫伤和剥落之前，将房子恢复到你家的尺寸是个好主意。"
+      "zh": "水晶球闪出光芒，管风琴奏出雷鸣般的和弦。房屋摇晃、挪移，内部陈设乃至布局都发生改变。空气浓稠起来，化作甜腻难耐、带有腐蚀性的绿色雾气。窗外天空呈淡紫色，树木是噩梦般搏动的管状物，行人的牙齿多得不合常理。最好赶在皮肤被灼伤、层层剥落之前，将房屋送回你们原来的维度。"
     },
     {
       "kind": "heading",
@@ -31,7 +31,7 @@
       "kind": "paragraph",
       "source": "The traitor is an alien who has transported the house to its home dimension. The corrosive atmosphere will slowly kill you.",
       "pdf_page": 34,
-      "zh": "奸徒是一个外星人，他把房子搬到了原来的维度。腐蚀性气氛会慢慢杀死你。"
+      "zh": "奸徒是外星人，已将房屋传送到它的故乡维度。这里腐蚀性的大气会慢慢杀死你们。"
     },
     {
       "kind": "heading",
@@ -43,49 +43,49 @@
       "kind": "paragraph",
       "source": ". . . you return the house to your own dimension.",
       "pdf_page": 34,
-      "zh": "。 。 。你把房子恢复到你自己的维度。"
+      "zh": "将房屋送回你们自己的维度。"
     },
     {
       "kind": "heading",
       "source": "You Must Do This . . .",
       "pdf_page": 34,
-      "zh": "你必须这样做。 。 。"
+      "zh": "你必须执行的行动"
     },
     {
       "kind": "paragraph",
       "source": ". . . at the beginning of each hero’s turn. Roll 2 dice; that hero subtracts the result from any trait or combination of traits.",
       "pdf_page": 34,
-      "zh": "。 。 。在每个英雄的回合开始时。掷2个骰子； 英雄 从任何特征或特征组合中减去结果。"
+      "zh": "每名英雄的回合开始时，掷2颗骰子，该英雄从任意一项属性或多项属性中合计扣除等于结果的数值。"
     },
     {
       "kind": "heading",
       "source": "How to Return the House",
       "pdf_page": 34,
-      "zh": "如何归还房屋"
+      "zh": "如何将房屋送回"
     },
     {
       "kind": "paragraph",
       "source": "The pipe organ in the Organ Room is not just a musical instrument. It’s also a dimensional transporter. You’ll need to play the right song on the organ, resonating the proper frequencies for dimensional travel.",
       "pdf_page": 34,
-      "zh": "管风琴室中的管风琴不仅仅是一种乐器。它也是一个维度传送器。您需要在风琴上演奏正确的歌曲，使维度旅行的正确频率产生共鸣。"
+      "zh": "管风琴室的管风琴不仅是乐器，还是维度传送装置。必须弹奏正确的曲子，使其共振出维度旅行所需的频率。"
     },
     {
       "kind": "paragraph",
       "source": "While in the Organ Room, you can attempt a Knowledge roll to play the right song. A hero can try to play the organ once during his or her turn. The following result will send the house back home.",
       "pdf_page": 34,
-      "zh": "在管风琴室中，您可以尝试知识检定来播放正确的歌曲。 英雄可以在他或她的回合中尝试演奏一次风琴。以下结果将把房子送回家。"
+      "zh": "身处管风琴室时，可尝试进行知识检定来弹奏正确的曲子。每名英雄每个自己的回合可以尝试弹奏一次。达到下列结果，便可将房屋送回家："
     },
     {
       "kind": "paragraph",
       "source": "Total Players Result Needed 3 15+ 4 16+ 5 18+ 6 20+",
       "pdf_page": 34,
-      "zh": "所需玩家总数 3 15+ 4 16+ 5 18+ 6 20+"
+      "zh": "玩家总数／所需结果：3人／15+；4人／16+；5人／18+；6人／20+。"
     },
     {
       "kind": "paragraph",
       "source": "You can explore the house to fi nd clues to the proper song. Found clues benefi t everyone trying to play the organ. ’The same clue cannot be found more than once. Add 1 to the result for each room with an omen symbol in the house. Add 2 to the result if you’re playing the organ and have the Music hobby. Add 2 to the result if you successfully fi nd the music books in the Library. Once during your turn in that room, you can attempt a Knowledge roll of 5+ to fi nd the books. Add 2 to the result if you go to the Game Room and succeed at a Sanity roll of 5+ to view the exotic trophy animals and fi gure out which dimension you’re in. Add 2 to the result if you go to the Tower and succeed at a Knowledge roll of 5+ to locate your new planet by looking at the stars. Add 2 to the result as long as the Madman is in the Organ Room. (He has made the journey between dimensions several times.) Add 2 to the result as long as the Book is in the Organ Room. (It’s an extradimensional atlas.)",
       "pdf_page": 34,
-      "zh": "您可以探索房子以找到正确歌曲的线索。找到了对每个尝试演奏管风琴的人都有好处的线索。 '同一条线索不可能出现多次。对于房屋中带有 预兆 符号的每个房间，将结果加 1。如果您正在演奏风琴并且有音乐爱好，则在结果中加 2。如果您成功找到图书馆中的音乐书，则结果加 2。一旦轮到你进入那个房间，你就可以尝试 5+ 的 知识检定 来找到书。如果您前往游戏室并成功获得 5+ 的 理智检定，以查看奇异的战利品并确定您所在的维度，则将结果加 2。如果您前往塔楼并成功获得 5+ 的 知识检定，通过观察星星来定位您的新行星，则将结果添加 2。只要疯汉在管风琴室中，结果就加2。 （他已经多次往返于维度之间。）只要书在管风琴室中，就将结果加2。 （这是一本超维度地图集。）"
+      "zh": "你们可探索房屋，寻找正确曲子的线索。发现的线索会帮助所有尝试弹奏管风琴的人；同一条线索不能重复发现。房屋内每有1间带预兆符号的房间，弹奏检定结果加1。若弹奏者有“音乐”爱好，结果加2。若成功找到图书馆里的乐谱，结果加2；每个自己的回合在图书馆时可尝试一次结果为5+的知识检定来寻找乐谱。若前往游戏室，成功进行结果为5+的理智检定，观察那些异域动物标本并辨认出所处维度，结果加2。若前往塔楼，成功进行结果为5+的知识检定，通过观星确认新星球的位置，结果加2。只要疯汉位于管风琴室，结果加2（他曾多次往返于维度之间）。只要书位于管风琴室，结果加2（它是一本异维度地图集）。"
     },
     {
       "kind": "heading",
@@ -97,13 +97,27 @@
       "kind": "paragraph",
       "source": "The organ produces yet another wheezing, anemic gasp. Again, nothing. Your nose bleeds continually now, your skin is falling away in great patches, and your vision is tunneled to a speck. One more chance . . . You pound out the last chord on the pipe organ. This time, the sound thunders and resonates through the house. Again, the house shakes, shifts, and begins to change. The air clears, becomes transparent. It’s dark outside. The pain grows less. The bleeding slows. You’ve escaped! You have returned to your own dimension. But are you on your home planet? That remains to be seen.",
       "pdf_page": 34,
-      "zh": "该器官又发出喘息、贫血的喘息声。再说一次，什么也没有。你的鼻子现在不断流血，你的皮肤大片脱落，你的视力也变成了一个斑点。再来一次机会。 。 。你敲击管风琴上的最后一个和弦。这一次，声音震耳欲聋，在屋子里回响。房子再次摇晃、移动，并开始发生变化。空气变得清澈，变得透明。外面天黑了。疼痛减轻了。出血速度减慢。你逃脱了！你已经回到了你自己的维度。但你在你的家乡星球上吗？这还有待观察。"
+      "zh": "管风琴再次发出喘息般虚弱的声音，依旧毫无反应。你的鼻血流个不停，皮肤大片脱落，视野收缩成一小点。再试最后一次……你重重奏出最后一个和弦。这次，雷鸣般的声音响彻房屋。房屋再次摇晃、挪移，开始改变。雾气散尽，空气变得透明，外面一片漆黑。疼痛减轻，流血放缓。你逃出来了！你已回到自己的维度。不过，这里是否也是你的母星？那就有待确认了。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 14,
+    "source_content_sha256": "a857fbb4ec9770ea4e125444d852454c623cf910583fc7e45078c0b4be6bdd38",
+    "translation_content_sha256": "d85e0fd96660270a4ae3bc08c9e3490ef4b9ac12ed989dcdde24baa067508643",
+    "reviewed_at": "2026-12-03T08:37:48.429037+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、时序及组件规范名。"
+    ]
+  }
 }

@@ -4,14 +4,14 @@
   "number": 24,
   "side": "survivor",
   "title_en": "Fly Away Home",
-  "title_zh": "飞走回家",
+  "title_zh": "飞回家去",
   "source_path": "rules/好人规则书.pdf",
   "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
   "source_content_sha256": "fcda75d0b39ead77313ced9dd3b164a8f12cca7d9a7ab231b1f87ce9ac3c2206",
   "pdf_pages": [
     26
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:28:50.819637+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "You hear a shushing, sandpapery sound growing louder outside the house. Looking out a window, you see a great swarm of bats with glowing red eyes. You pull the curtains and back away from the terrible sight. But then you hear it. A thump . . . then another . . . then a horrid, choking laugh. Shush, shush, shush. They’re here.",
       "pdf_page": 26,
-      "zh": "你听到屋外传来沙纸般的嘘声，声音越来越大。向窗外望去，你会看到一大群蝙蝠，眼睛发着红光。你拉开窗帘，远离这可怕的景象。但随后你就会听到。扑通一声。 。 。然后是另一个。 。 。然后是一阵可怕的、令人窒息的笑声。嘘，嘘，嘘。他们在这里。"
+      "zh": "你听到屋外传来沙纸摩擦般的沙沙声，越来越响。望向窗外，一大群蝙蝠双眼泛着红光。你拉上窗帘，从这可怕的景象前退开。可随后你听见一声闷响……又一声……接着是骇人的、仿佛被扼住喉咙的笑声。沙沙，沙沙，沙沙。它们来了。"
     },
     {
       "kind": "heading",
@@ -31,7 +31,7 @@
       "kind": "paragraph",
       "source": "If the Organ Room isn’t in the house, search the room stack for it and put it in the house. Then shuffl e the stack.",
       "pdf_page": 26,
-      "zh": "如果管风琴室不在房子里，请在房间堆栈中搜索它并将其放入房子中。然后对堆栈进行洗牌。"
+      "zh": "如果管风琴室尚未在场，从房间板块堆中找出它并放入房屋，再将板块堆洗混。"
     },
     {
       "kind": "heading",
@@ -55,7 +55,7 @@
       "kind": "paragraph",
       "source": ". . . you drive away the Bats by making appropriate noises with the pipe organ (in the Organ Room), and then kill any Bats that are attached to explorers.",
       "pdf_page": 26,
-      "zh": "。 。 。你用管风琴（在管风琴室中）发出适当的声音来赶走蝙蝠，然后杀死任何附着在探索者上的蝙蝠。"
+      "zh": "用管风琴室的管风琴发出恰当的声音赶走蝙蝠，然后杀死所有仍附着在探索者身上的蝙蝠。"
     },
     {
       "kind": "heading",
@@ -79,7 +79,7 @@
       "kind": "paragraph",
       "source": "2. Once any hero has started the pipe organ, you can attempt a Knowledge roll of 6+ in the Organ Room to make the appropriate noises that will drive away all the unattached Bats. Doing this also prevents any more Bats from entering the house. (A hero whose hobby is Music can attempt a Knowledge roll of 5+ instead to create those noises with the pipe organ.)",
       "pdf_page": 26,
-      "zh": "2. 一旦任何英雄启动了管风琴，您可以尝试在管风琴室中发出6+的知识检定，以发出适当的声音来赶走所有未附着的蝙蝠。这样做还可以防止更多的蝙蝠进入房屋。 （爱好是音乐的英雄可以尝试5+的知识检定，而不是用管风琴发出这些噪音。）"
+      "zh": "2. 任一英雄启动管风琴后，你可以在管风琴室进行知识检定，结果须达6+，以演奏出恰当的声音，驱走所有未附着的蝙蝠，并阻止更多蝙蝠进入房屋。（爱好包含音乐的英雄只需知识检定达到5+，便能用管风琴奏出这些声音。）"
     },
     {
       "kind": "paragraph",
@@ -91,13 +91,13 @@
       "kind": "heading",
       "source": "You Must Do This . . .",
       "pdf_page": 26,
-      "zh": "你必须这样做。 。 。"
+      "zh": "你必须执行的事项"
     },
     {
       "kind": "paragraph",
       "source": ". . . at the beginning of your turn. Take 1 point of physical damage for each Bat that is attached to you. If you are wearing the Armor, you take 1 less damage from the total.",
       "pdf_page": 26,
-      "zh": "。 。 。在你的回合开始时。每佩戴一只蝙蝠，即可获得 1 分身体伤害。如果你穿着护甲，你受到的总伤害会减少 1 点。"
+      "zh": "在你的回合开始时，每有一只蝙蝠附着在你身上，你就受到1点身体伤害。如果你穿着护甲，受到的总伤害减少1点。"
     },
     {
       "kind": "heading",
@@ -109,7 +109,7 @@
       "kind": "paragraph",
       "source": "You can attack a Bat that is attached to you or another hero, using Might. If you defeat the Bat, it’s killed instead of being stunned. Unattached Bats don’t affect hero movement. However, you move 1 fewer space during your turn for each Bat that is attached to you. (You can always move a minimum of 1 space.)",
       "pdf_page": 26,
-      "zh": "你可以使用力量攻击附着在你或另一个英雄身上的蝙蝠。如果你打败了蝙蝠，它就会被杀死而不是眩晕。未附着的蝙蝠不会影响英雄的移动。然而，每附在你身上的每一个蝙蝠，你在你的回合中移动的空间就会减少 1 个。 （您始终可以至少移动 1 个空格。）"
+      "zh": "你可以用力量攻击附着在自己或其他英雄身上的蝙蝠。击败蝙蝠会将其杀死，而非使其眩晕。未附着的蝙蝠不会减缓英雄移动。但每有一只蝙蝠附着在你身上，你在自己的回合可移动的距离就减少1格。（你始终至少可以移动1格。）"
     },
     {
       "kind": "heading",
@@ -121,13 +121,27 @@
       "kind": "paragraph",
       "source": "The last of the bloated bats crumples to the ground, and the room seems to grow brighter. Looking up, you see the faint light of dawn gleaming in the east. The shushing outside fades to silence. You shake in relief, knowing you won’t have to spend another night here.",
       "pdf_page": 26,
-      "zh": "最后一只臃肿的蝙蝠倒在地上，房间似乎变得明亮起来。抬头一看，晨曦微弱地在东方闪烁。外面的喧闹声逐渐归于寂静。你如释重负地颤抖着，知道你不必再在这里过夜了。"
+      "zh": "最后一只吸饱血的蝙蝠瘫倒在地，房间仿佛明亮起来。抬头望去，东方闪烁着微弱的晨光。屋外的沙沙声渐渐归于寂静。你如释重负地颤抖着，知道自己不必再在这里度过一夜。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 18,
+    "source_content_sha256": "fcda75d0b39ead77313ced9dd3b164a8f12cca7d9a7ab231b1f87ce9ac3c2206",
+    "translation_content_sha256": "10181d6a475b04c9892e76777b8612c31d761234e74b5d6d3788b502eb46674e",
+    "reviewed_at": "2026-12-03T08:37:48.410325+00:00",
+    "notes": [
+      "逐段对照英文复核叙事、检定、数量、时序、例外和胜负条件；组件名称按Catalog规范。"
+    ]
+  }
 }

@@ -4,14 +4,14 @@
   "number": 25,
   "side": "traitor",
   "title_en": "Voodoo",
-  "title_zh": "巫毒教",
+  "title_zh": "巫毒",
   "source_path": "rules/奸徒规则书.pdf",
   "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
   "source_content_sha256": "738b568866a82c07c28f884343b6e2d92310246c9a475e2406da4f33d0082d0a",
   "pdf_pages": [
     28
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:28:59.365333+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "Time for all masks to come off. You’ve prepared for this night. You’ve collected the essence of each of your newest friends, oh so secretly. You’ve sewn the likenesses, oh so meticulously. You’ve placed each likeness in the house earlier, oh so perfectly. And now, your friends are all here! All your friends, and all their dolls. A thrill of exhilaration threatens to send you into a peal of laughter from which you won’t be able to stop. First things fi rst. There’s voodoo to do.",
       "pdf_page": 28,
-      "zh": "是时候摘下所有的面具了。你已经为今晚做好了准备。你已经秘密地收集了每个新朋友的精华。你已经缝制了相似之处，哦，非常细致。你之前已经把每一个相似物都放在房子里了，哦，太完美了。现在，你的朋友都在这里了！你所有的朋友，还有他们所有的玩偶。一种兴奋的感觉可能会让你发出一阵笑声，让你无法停止。首先要做的事情。有巫术可做。"
+      "zh": "是时候揭下所有面具了。你早已为今晚做好准备。你收集了每位新朋友的精华，做得那么隐秘；你缝制了肖似他们的娃娃，做得那么细致；你事先将每只娃娃布置在屋内，安排得那么完美。现在，朋友们全来了！所有的朋友，和他们所有的娃娃。兴奋得意之情涌上心头，你几乎要狂笑起来，再也停不下来。先办正事。该施展巫毒了。"
     },
     {
       "kind": "heading",
@@ -31,19 +31,19 @@
       "kind": "paragraph",
       "source": "Your explorer is still in the game but has turned traitor.",
       "pdf_page": 28,
-      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+      "zh": "你的探索者仍在游戏中，但已成为奸徒。"
     },
     {
       "kind": "paragraph",
       "source": "Set up the Turn/Damage track with a plastic clip at 0. You’ll use it to keep track of time.",
       "pdf_page": 28,
-      "zh": "使用塑料夹将转动/损坏轨迹设置为 0。您将用它来记录时间。"
+      "zh": "取出回合／伤害轨道，用一个塑料夹标在0处，以记录时间。"
     },
     {
       "kind": "paragraph",
       "source": "Look at “Voodoo Doll Descriptions” for a list of dolls and possible locations. Select a doll for each hero. Then, on a piece of paper, write down which doll corresponds to which hero and which of the two listed rooms the doll is in. Don’t tell the players where the dolls are located.",
       "pdf_page": 28,
-      "zh": "请参阅“巫毒娃娃描述”以获取娃娃列表和可能的位置。为每个英雄选择一个娃娃。然后，在一张纸上写下哪个娃娃对应于哪个英雄，以及娃娃位于列出的两个房间中的哪一个。不要告诉玩家娃娃所在的位置。"
+      "zh": "查看“巫毒娃娃描述”，了解娃娃及其可能的位置。为每名英雄选择一只娃娃，在纸上记下娃娃对应的英雄，以及娃娃位于列出的两个房间中的哪一个。不要告诉玩家娃娃的位置。"
     },
     {
       "kind": "paragraph",
@@ -55,7 +55,7 @@
       "kind": "paragraph",
       "source": "After you have chosen a doll for each hero, read aloud to each hero the quote for his or her doll in “Voodoo Doll Descriptions.”",
       "pdf_page": 28,
-      "zh": "为每个英雄选择了一个娃娃后，向每个英雄大声朗读“巫毒娃娃描述”中对其娃娃的引用。"
+      "zh": "为每名英雄选好娃娃后，向该英雄朗读“巫毒娃娃描述”中对应娃娃的引语。"
     },
     {
       "kind": "heading",
@@ -79,19 +79,19 @@
       "kind": "paragraph",
       "source": ". . . more than half of the heroes who began the haunt are dead.",
       "pdf_page": 28,
-      "zh": "。 。 。开始作祟的英雄中有一半以上已经死了。"
+      "zh": "作祟开始时的英雄中，超过一半已经死亡。"
     },
     {
       "kind": "heading",
       "source": "You Must Do This . . .",
       "pdf_page": 28,
-      "zh": "你必须这样做。 。 。"
+      "zh": "你必须执行的事项"
     },
     {
       "kind": "paragraph",
       "source": ". . . at the end of each of your turns. Advance the Turn/Damage track to the next number, beginning with 1. Any doll that hasn’t been destroyed affects its hero at that time. Read the quote for each doll in “Voodoo Doll Effects” aloud as it occurs.",
       "pdf_page": 28,
-      "zh": "。 。 。在你的每个回合结束时。将转动/伤害轨道前进到下一个数字，从 1 开始。任何尚未被摧毁的玩偶都会影响其当时的英雄。大声朗读“巫毒娃娃效果”中每个娃娃的引言。"
+      "zh": "在你的每个回合结束时，将回合／伤害轨道前进至下一个数字，从1开始。此时，所有尚未被摧毁的娃娃都会对相应英雄产生效果。每种效果发生时，大声读出“巫毒娃娃效果”中对应的引语。"
     },
     {
       "kind": "heading",
@@ -103,31 +103,31 @@
       "kind": "paragraph",
       "source": "A Wax Doll is melting in the Furnace Room or in the ovens of the Kitchen. “You’re burning up!”",
       "pdf_page": 28,
-      "zh": "蜡娃娃正在熔炉房或厨房的烤箱中融化。 “你快烧起来了！”"
+      "zh": "蜡娃娃正在熔炉房中，或厨房的烤炉里熔化。“你正被烈火灼烧！”"
     },
     {
       "kind": "paragraph",
       "source": "A China Doll is balanced precariously in the winds on the Balcony or the Tower. “The ground, far below, is waiting.”",
       "pdf_page": 28,
-      "zh": "一个中国娃娃在阳台或塔楼的风中摇摇欲坠。 “远在下方的地面正在等待着。”"
+      "zh": "瓷娃娃在阳台或塔楼的风中摇摇欲坠。“遥远下方的地面，正等着你。”"
     },
     {
       "kind": "paragraph",
       "source": "A Stone Doll is sinking into the mud beside the Underground Lake or in the Graveyard. “Muck in your mouth. You’re choking.”",
       "pdf_page": 28,
-      "zh": "地下湖旁边或墓园里有一个石娃娃正在陷入泥里。 “你嘴里有脏东西。你窒息了。”"
+      "zh": "石娃娃正沉入地下湖边或墓园里的淤泥。“污泥灌进嘴里。你快窒息了。”"
     },
     {
       "kind": "paragraph",
       "source": "A Glass Doll is resting between the unholy fl ickering candles of the Pentagram Chamber or in the Chapel. “Evil, evil everywhere. Unholy evil.”",
       "pdf_page": 28,
-      "zh": "一个玻璃娃娃正躺在五芒星密室或礼拜堂邪恶闪烁的蜡烛之间。 “邪恶，邪恶无处不在。邪恶的邪恶。”"
+      "zh": "玻璃娃娃躺在五芒星密室或礼拜堂中不洁的烛火之间。“邪恶，到处都是邪恶。亵渎的邪恶。”"
     },
     {
       "kind": "paragraph",
       "source": "A Rag Doll is entwined in the thorns of a rose bush in the Gardens or the Conservatory. “Stabbing punctures. Dirt and blood.”",
       "pdf_page": 28,
-      "zh": "布娃娃缠绕在花园或温室的玫瑰丛的刺中。 “刺伤。泥土和血。”"
+      "zh": "布娃娃被花园或温室中玫瑰丛的荆棘缠住。“尖刺贯穿。泥土与鲜血。”"
     },
     {
       "kind": "heading",
@@ -139,31 +139,31 @@
       "kind": "paragraph",
       "source": "Wax Doll: The hero takes 1 point of physical damage. “Fire burns good and evil.”",
       "pdf_page": 28,
-      "zh": "蜡像娃娃：英雄获得身体伤害1分。 “火燃烧善恶。”"
+      "zh": "蜡娃娃：该英雄受到1点身体伤害。“烈火焚尽善恶。”"
     },
     {
       "kind": "paragraph",
       "source": "China Doll: Roll 4 dice. If the result is less than the turn number, the doll falls and shatters, killing the hero. “A strong wind pushes you.”",
       "pdf_page": 28,
-      "zh": "中国娃娃：掷4个骰子。如果结果小于轮数，娃娃就会掉落并破碎，杀死英雄。 “一阵强风推着你。”"
+      "zh": "瓷娃娃：掷4颗骰子。如果结果小于轨道上的回合数，娃娃坠落破碎，该英雄死亡。“一阵强风将你推下。”"
     },
     {
       "kind": "paragraph",
       "source": "Stone Doll: The hero is slowly suffocating and must attempt a Might roll. If the result is less than the turn number, the hero loses 1 point in each trait. “You are sinking into grime. So dark. So dirty.”",
       "pdf_page": 28,
-      "zh": "石头娃娃：英雄正在慢慢窒息，必须尝试力量检定。如果结果小于回合数，则英雄在每个特质上都会失去 1 分。 “你陷入了污垢之中。那么黑。那么脏。”"
+      "zh": "石娃娃：该英雄正逐渐窒息，必须进行力量检定。如果结果小于轨道上的回合数，该英雄的每项属性各降低1。“你正沉入污泥。好黑，好脏。”"
     },
     {
       "kind": "paragraph",
       "source": "Glass Doll: The hero takes 1 point of mental damage. “Unholy presence, where once there was goodness.”",
       "pdf_page": 28,
-      "zh": "玻璃人偶：英雄获得精神伤害1分。 “曾经有善良的地方却出现了邪恶的存在。”"
+      "zh": "玻璃娃娃：该英雄受到1点精神伤害。“曾经的良善之地，如今邪祟盘踞。”"
     },
     {
       "kind": "paragraph",
       "source": "Rag Doll: The hero must attempt a Knowledge roll. If the result is less than the turn number, the hero takes 2 points of physical damage. “Blood red, rose death.”",
       "pdf_page": 28,
-      "zh": "布娃娃：英雄必须尝试知识检定。如果结果小于回合数，则英雄取身体伤害的2分。 “血红色，玫瑰死亡。”"
+      "zh": "布娃娃：该英雄必须进行知识检定。如果结果小于轨道上的回合数，受到2点身体伤害。“殷红鲜血，玫瑰之死。”"
     },
     {
       "kind": "heading",
@@ -175,7 +175,7 @@
       "kind": "paragraph",
       "source": "You pick up your big red marker and uncap it. Opening your photo journal, you fl ip past all the earlier dolls to the last few pages. Scritch, scritch, scritch. You draw a bright red slash through each of the pictures you taped into the book before your arrival at the manor. The feeling of accomplishment sets you to grinning. But it never lasts.",
       "pdf_page": 28,
-      "zh": "你拿起你的大红色记号笔并打开它的盖子。打开你的照片日记，你将所有早期的娃娃翻到最后几页。刮擦，刮擦，刮擦。在到达庄园之前，你在贴在书中的每张图片上画一条鲜红色的斜线。成就感让你会心一笑。但它永远不会持续。"
+      "zh": "你拿起粗大的红色记号笔，拔下笔帽。打开照片日志，翻过之前那些娃娃，来到最后几页。沙，沙，沙。你在每张来到庄园前贴入书中的照片上，划下一道鲜红的斜杠。成就感让你咧嘴笑了，但它从来不会持久。"
     },
     {
       "kind": "paragraph",
@@ -185,9 +185,23 @@
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 28,
+    "source_content_sha256": "738b568866a82c07c28f884343b6e2d92310246c9a475e2406da4f33d0082d0a",
+    "translation_content_sha256": "efcfe03dcba23b23cdcd7cb5110c6d7fd62fd271a2b42dc5739d8bc7e069d9f6",
+    "reviewed_at": "2026-12-03T08:37:48.544789+00:00",
+    "notes": [
+      "逐段对照英文复核叙事、检定、数量、时序、例外和胜负条件；组件名称按Catalog规范。"
+    ]
+  }
 }

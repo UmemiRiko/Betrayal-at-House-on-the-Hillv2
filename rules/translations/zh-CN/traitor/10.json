@@ -7,11 +7,11 @@
   "title_zh": "家庭聚会",
   "source_path": "rules/奸徒规则书.pdf",
   "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
-  "source_content_sha256": "4948e5f6f96bf8bc27d87710cd3bf538efdb53cf29b82e36e3b54ae8b8ae5daa",
+  "source_content_sha256": "1dde6b354ec235fe0c00d3f177becc9a60f8b4f5ad128fc154da4b27c6b355eb",
   "pdf_pages": [
     13
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:27:39.215359+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "The madman cocks his head, listening. “Do you hear it?” he asks. “Under the fl oor, where I put them. My family.” The fl oor buckles and cracks, and two corpses heave into the light. One fi xes you with a maggoty smile. The madman grabs you from behind, holding you in place, whispering, “Mama and Papa . . . they’re looking to adopt.”",
       "pdf_page": 13,
-      "zh": "疯子歪着头，听着。 “你听到了吗？”他问道。 “在地板下面，我把它们放在那里。我的家人。”地板弯曲、开裂，两具尸体升入光亮之中。其中一个用蛆虫般的微笑来固定你。疯子从后面抓住你，将你固定在适当的位置，低声说道：“妈妈和爸爸……他们想要收养。”"
+      "zh": "疯汉歪着头倾听。‘你听见了吗？’他问，‘地板下面，我把他们放在那儿。我的家人。’地板拱起、开裂，两具尸体挣扎着钻到光亮中。其中一具露出爬满蛆虫的笑容，盯住了你。疯汉从背后抓住你，不让你动，低声说：‘妈妈和爸爸……他们想领养个孩子。’"
     },
     {
       "kind": "heading",
@@ -31,19 +31,19 @@
       "kind": "paragraph",
       "source": "The Madman has killed your explorer. Remove his or her fi gure from the house and put a yellow monster token (representing the Madman) in its place. Drop all your items.",
       "pdf_page": 13,
-      "zh": "疯汉杀死了你的探索者。将他或她的人物从房子中移走，并在其位置放置一个黄色的怪物标记（代表疯汉）。放下你的所有物品。"
+      "zh": "疯汉已经杀死你的探索者。将你的棋子移出屋子，原处改放一个黄色怪物标记，表示疯汉。掉落所有物品。"
     },
     {
       "kind": "paragraph",
       "source": "Get a number of blue monster tokens (representing Zombies) equal to the number of players. Put each token in a room with an omen symbol , but no more than one per room. If there aren’t enough omen rooms, put each leftover Zombie token into any room that does not have an event symbol .",
       "pdf_page": 13,
-      "zh": "获得数量等于玩家数量的蓝色怪物标记（代表僵尸）。将每个标记放在带有预兆符号的房间中，但每个房间不得超过一个。如果没有足够的预兆房间，请将剩余的僵尸标记放入任何没有事件符号的房间中。"
+      "zh": "取出与玩家人数相等的蓝色怪物标记，表示僵尸。将它们分别放在带有预兆符号的房间，每个房间最多一个。如果预兆房间不够，将剩余僵尸标记放在任意没有事件符号的房间。"
     },
     {
       "kind": "paragraph",
       "source": "Set up the Turn/Damage track with a plastic clip at 0. You’ll use it to keep track of damage.",
       "pdf_page": 13,
-      "zh": "使用塑料夹将转动/损坏轨迹设置为 0。您将使用它来跟踪损坏情况。"
+      "zh": "将回合／伤害轨道上的塑料夹设在 0，用它记录伤害。"
     },
     {
       "kind": "heading",
@@ -55,7 +55,7 @@
       "kind": "paragraph",
       "source": "They’re trying to trap all the Zombies in special rooms throughout the house.",
       "pdf_page": 13,
-      "zh": "他们试图将所有僵尸困在整个房子的特殊房间里。"
+      "zh": "他们试图利用屋内的特殊房间，困住所有僵尸。"
     },
     {
       "kind": "heading",
@@ -67,7 +67,7 @@
       "kind": "paragraph",
       "source": ". . . all the heroes are dead.",
       "pdf_page": 13,
-      "zh": "。 。 。所有的英雄都死了。"
+      "zh": "所有英雄死亡。"
     },
     {
       "kind": "heading",
@@ -79,37 +79,37 @@
       "kind": "stats",
       "source": "Speed 2 Might 6 Sanity 2",
       "pdf_page": 13,
-      "zh": "速度 2 力量 6 理智 2"
+      "zh": "速度 2；力量 6；理智 2。"
     },
     {
-      "kind": "heading",
+      "kind": "stats",
       "source": "Knowledge 3",
       "pdf_page": 13,
-      "zh": "知识3"
+      "zh": "知识 3。"
     },
     {
       "kind": "paragraph",
       "source": "You can move each Zombie as you choose, until it has line of sight to a hero. At that time, it must immediately move toward the closest hero it can see. If it sees two heroes the same distance away, you choose which one it moves toward. Once a Zombie starts moving toward a hero, it continues moving toward that hero for the rest of its turn. Once a Zombie cannot see any heroes, you may move it as you choose again.",
       "pdf_page": 13,
-      "zh": "您可以根据需要移动每个僵尸，直到它看到英雄。那时，它必须立即向它能看到的最近的英雄移动。如果它看到两个距离相同的英雄，你就选择它朝哪一个移动。一旦僵尸开始向英雄移动，它就会在剩下的回合中继续向英雄移动。一旦僵尸看不到任何英雄，你可以再次选择移动它。"
+      "zh": "在僵尸看见英雄之前，可以由你决定它如何移动。一旦有英雄进入其视线，它就必须立即朝看得见的最近英雄移动。如果两名英雄距离相同，由你选择追谁。僵尸开始追逐一名英雄后，本回合余下时间都继续朝该英雄移动。看不见任何英雄时，你可以再次自行决定它的移动。"
     },
     {
       "kind": "paragraph",
       "source": "At the start of a Zombie’s turn, if another hero is in line of sight who’s closer than the hero it pursued last turn, it moves toward the closer hero.",
       "pdf_page": 13,
-      "zh": "在僵尸回合开始时，如果有另一个英雄在视线范围内，并且比它上一回合追赶的英雄更近，那么它会向距离较近的英雄移动。"
+      "zh": "在僵尸的回合开始时，如果视线范围内另有一名英雄，比它上回合追逐的英雄更近，它便改为朝较近的英雄移动。"
     },
     {
       "kind": "paragraph",
       "source": "A Zombie attacks as soon as it’s in a room with a hero.",
       "pdf_page": 13,
-      "zh": "僵尸一进入带有英雄的房间就会发起攻击。"
+      "zh": "僵尸一旦与英雄同处一室，就立即攻击。"
     },
     {
       "kind": "paragraph",
       "source": "If a Zombie enters a room where the heroes can trap it, they’ll tell you what happens.",
       "pdf_page": 13,
-      "zh": "如果僵尸进入英雄可以困住它的房间，他们会告诉你会发生什么。"
+      "zh": "如果僵尸进入英雄能够困住它的房间，英雄会告诉你如何结算。"
     },
     {
       "kind": "heading",
@@ -121,13 +121,13 @@
       "kind": "stats",
       "source": "Speed 3 Might 5 Sanity 5",
       "pdf_page": 13,
-      "zh": "速度 3 力量 5 理智 5"
+      "zh": "速度 3；力量 5；理智 5。"
     },
     {
       "kind": "paragraph",
       "source": "The Madman can take 5 points of physical damage before he is killed. Use the plastic clip on the Turn/Damage track to keep track of this. Whatever damage he takes has no effect on his traits.",
       "pdf_page": 13,
-      "zh": "疯汉在被杀死之前可以拿走5点身体伤害。使用转动/损坏轨道上的塑料夹来跟踪这一点。无论他受到什么伤害，都不会影响他的特性。"
+      "zh": "疯汉累计受到 5 点身体伤害时死亡。用回合／伤害轨道上的塑料夹记录累计伤害。受到的伤害不会改变他的属性。"
     },
     {
       "kind": "heading",
@@ -139,13 +139,27 @@
       "kind": "paragraph",
       "source": "The family is cross with you. The new children you promised Mama and Papa, the new siblings you pledged to Brother and Sister—they’re all broken. They lie where the family fi nally caught and embraced each one, spilling fl uids, organs, and shards of white bone across the fl oor. You don’t want the family cross with you. You hear Mama crying beneath the fl oorboards. As you step out of the house, you call over your shoulder, “Don’t cry, Mama! I know where to fi nd more.”",
       "pdf_page": 13,
-      "zh": "家人对你很生气。你向爸爸妈妈许诺的新孩子，你向兄弟姐妹许诺的新兄弟姐妹——他们都破碎了。他们躺在家人最终抓住并拥抱的地方，液体、器官和白骨碎片洒落在地板上。你不希望家人和你在一起。你听到妈妈在地板下哭泣。当你走出家门时，你回头喊道：“妈妈，别哭！我知道在哪里可以找到更多。”"
+      "zh": "家人们对你很生气。你答应给妈妈和爸爸的新孩子、给哥哥和姐姐的新弟妹——全都弄坏了。他们倒在家人终于追上并拥抱他们的地方，体液、脏器和白骨碎片撒了一地。你可不想惹家人生气。地板下传来妈妈的哭声。你走出屋子，回头喊道：‘别哭，妈妈！我知道去哪儿找更多。’"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 21,
+    "source_content_sha256": "1dde6b354ec235fe0c00d3f177becc9a60f8b4f5ad128fc154da4b27c6b355eb",
+    "translation_content_sha256": "8d2f3a2c2feed139a009200ff5065a0cc0774f8ec858600f69c7930850bc5448",
+    "reviewed_at": "2026-12-03T08:37:48.503173+00:00",
+    "notes": [
+      "修正伤害轨道、疯汉累计伤害与叙事中的 cross 等误译；核对僵尸追踪目标规则。"
+    ]
+  }
 }

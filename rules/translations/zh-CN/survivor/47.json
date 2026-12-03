@@ -4,14 +4,14 @@
   "number": 47,
   "side": "survivor",
   "title_en": "Worm Ouroboros",
-  "title_zh": "蠕虫衔尾蛇",
+  "title_zh": "衔尾巨蛇",
   "source_path": "rules/好人规则书.pdf",
   "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
   "source_content_sha256": "42c54d7020eba9a9ec827d394e0f750f58df9e352868b419990a2dc4c19db1a8",
   "pdf_pages": [
     51
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:31:15.305844+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "Your friend shudders and drops to the fl oor. Blood and foam spill from your friend’s open mouth. Then your friend’s body splits in two, as if a giant zipper opened it from head to toe. The Worm Ouroboros, the great snake that circles the world, has forced its way into your reality though the body of your . . . dead . . . friend.",
       "pdf_page": 51,
-      "zh": "你的朋友颤抖着倒在地上。血和泡沫从你朋友张开的嘴里溢出。然后你朋友的身体一分为二，就像一条巨大的拉链从头到脚打开了它。衔尾蛇蠕虫，环绕世界的大蛇，已经通过你的身体强行进入你的现实。 。 。死的 。 。 。朋友。"
+      "zh": "朋友浑身颤抖，倒在地板上。鲜血与泡沫从张开的嘴里涌出。随后，她的身体裂成两半，仿佛一条巨大的拉链将她从头到脚拉开。衔尾巨蛇，那条环绕世界的大蛇，竟穿过你这位……已死的……朋友的身体，强行闯入现实。"
     },
     {
       "kind": "heading",
@@ -31,7 +31,7 @@
       "kind": "paragraph",
       "source": "The traitor has transformed into the Worm Ouroboros: a giant, two-headed snake with a very long, large body. If it grows fully, there will be no stopping it. You need to kill it quickly.",
       "pdf_page": 51,
-      "zh": "奸徒已转变为蠕虫衔尾蛇：一条巨大的双头蛇，身体又长又大。如果它完全生长，就没有办法阻止它。你需要快速杀死它。"
+      "zh": "奸徒变成了衔尾巨蛇：一条躯体极其庞大的双头巨蛇。一旦它完全长成，就再也无法阻止。必须尽快杀死它。"
     },
     {
       "kind": "heading",
@@ -43,37 +43,37 @@
       "kind": "paragraph",
       "source": ". . . the Worm Ouroboros is dead.",
       "pdf_page": 51,
-      "zh": "。 。 。衔尾蛇蠕虫死了。"
+      "zh": "……衔尾巨蛇死亡。"
     },
     {
       "kind": "heading",
       "source": "How to Kill Ouroboros",
       "pdf_page": 51,
-      "zh": "如何杀死衔尾蛇"
+      "zh": "如何杀死衔尾巨蛇"
     },
     {
       "kind": "paragraph",
       "source": "You need to destroy both Ouroboros Heads to kill the Worm Ouroboros. To destroy a head, follow these steps in order.",
       "pdf_page": 51,
-      "zh": "您需要摧毁两个衔尾蛇头才能杀死衔尾蛇蠕虫。要销毁头部，请按顺序执行以下步骤。"
+      "zh": "必须摧毁两个衔尾蛇头，才能杀死衔尾巨蛇。摧毁每个蛇头都要依次完成以下步骤。"
     },
     {
       "kind": "paragraph",
       "source": "1. Pick up the Skull in the room where the traitor dropped it.",
       "pdf_page": 51,
-      "zh": "1. 在奸徒掉落的房间里捡起头骨。"
+      "zh": "1. 到奸徒掉落头骨的房间，捡起头骨。"
     },
     {
       "kind": "paragraph",
       "source": "2. Carry the Skull into a room with an Ouroboros Head token. While carrying the Skull, you can attempt a Sanity roll of 5+ once during your turn to cast a weakening spell on the Head. If you succeed, you lower its Might to 5, making that Head vulnerable to attacks for the remainder of the game. You cannot attack a Head until you have cast this spell.",
       "pdf_page": 51,
-      "zh": "2. 将头骨带到有衔尾蛇头标记的房间。携带头骨时，你可以在回合中尝试一次5+的理智检定，对头部施放削弱法术。如果你成功了，你就会将它的力量降低到5，使该头在游戏的剩余时间内容易受到攻击。在施展此法术之前，你无法攻击头部。"
+      "zh": "2. 将头骨带入有衔尾蛇头标记的房间。持有头骨时，你每个回合可以尝试一次理智检定，结果达到5+即可对该蛇头施放削弱法术。成功后，该蛇头的力量降至5，并在本局余下时间里都能被攻击。在对某个蛇头成功施放该法术之前，不能攻击该蛇头。"
     },
     {
       "kind": "paragraph",
       "source": "3. After you successfully cast the spell on an Ouroboros Head, it takes 1 hit each time you defeat it. Each Ouroboros Head must be hit a number of times equal to half the number of players (rounded up). When this happens, it’s destroyed. (The traitor keeps track of the number of hits.)",
       "pdf_page": 51,
-      "zh": "3.成功对衔尾蛇头施展法术后，每次击败它需要1次攻击。每个衔尾蛇头必须被击中的次数等于玩家人数的一半（向上取整）。当这种情况发生时，它就被摧毁了。 （奸徒记录点击次数。）"
+      "zh": "3. 对一个衔尾蛇头成功施法后，每次击败它，都对其造成1次命中。每个蛇头在承受等于玩家人数一半（向上取整）的命中次数后被摧毁。由奸徒记录命中次数。"
     },
     {
       "kind": "heading",
@@ -85,7 +85,7 @@
       "kind": "paragraph",
       "source": "Ouroboros Head and Body tokens slow heroes’ movement. Ouroboros Heads aren’t affected by Speed attacks (such as those using the Revolver or Dynamite).",
       "pdf_page": 51,
-      "zh": "衔尾蛇头部和身体标记缓慢的英雄’运动。衔尾蛇头不受速度攻击的影响（例如使用左轮手枪或炸药的攻击）。"
+      "zh": "衔尾蛇头标记和衔尾蛇躯体标记都会减缓英雄的移动。衔尾蛇头不受速度攻击影响，例如左轮手枪或炸药的攻击。"
     },
     {
       "kind": "heading",
@@ -97,13 +97,27 @@
       "kind": "paragraph",
       "source": "The great serpent writhes and thrashes in its death agonies. You wipe the blood from your face and sink to the ground. You have killed it. It is dead. Wait! Did it twitch again? Is it coming back to life? Can a world-killer ever truly die? Just to be sure, you should leave the house now.",
       "pdf_page": 51,
-      "zh": "巨蛇在死亡的痛苦中翻滚挣扎。你擦掉脸上的血迹，倒在地上。你已经杀了它。它死了。等待！是不是又抽搐了？它又复活了吗？世界杀手真的会死吗？为了确定起见，你现在就应该离开家。"
+      "zh": "巨蛇在临死的痛苦中翻滚挣扎。你抹去脸上的鲜血，瘫坐在地。你们杀死了它。它死了。等等！它是不是又抽搐了一下？它要复活了吗？一个能毁灭世界的存在，真能死去吗？为保险起见，还是赶快离开这座房屋吧。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 14,
+    "source_content_sha256": "42c54d7020eba9a9ec827d394e0f750f58df9e352868b419990a2dc4c19db1a8",
+    "translation_content_sha256": "a9cf37f1034b1365b3c1027735613fefd35e1e46fbd60cf1a339fa44f32a8d40",
+    "reviewed_at": "2026-12-03T08:37:48.470700+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、检定与例外；规范名以组件目录为准。"
+    ]
+  }
 }

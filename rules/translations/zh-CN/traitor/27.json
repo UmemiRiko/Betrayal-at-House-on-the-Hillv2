@@ -4,14 +4,14 @@
   "number": 27,
   "side": "traitor",
   "title_en": "Amok Flesh",
-  "title_zh": "阿莫克肉身",
+  "title_zh": "失控血肉",
   "source_path": "rules/奸徒规则书.pdf",
   "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
-  "source_content_sha256": "61cb5fd26e901e56a75c9ccd3ef991ed6ee7ecc306ae1e5860a3e0d635ddc0e2",
+  "source_content_sha256": "ecef39314eb49bc26322f0b596adf86864743dd8b8cfad4e0d39e95528645b62",
   "pdf_pages": [
     30
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:30:25.823261+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "You hear the tinkling impact of breaking crystal. So. Your cloned tissue is free from its containment. Even now, you can hear the sound of its expansion. You wish for the thousandth time you hadn’t used such unstable protoplasm in your experiments. But you did. You sigh. Time to round up all your friends. You’d hate for any of them to hurt themselves running from your misplaced, growing, all-consuming fl esh.",
       "pdf_page": 30,
-      "zh": "你会听到水晶破碎时发出的丁当声。所以。你的克隆组织脱离了它的收容。即使现在，你也能听到它扩张的声音。你第一千次希望自己在实验中没有使用如此不稳定的原生质。但你做到了。你叹息。是时候召集所有朋友了。你会讨厌它们中的任何一个在逃离你错位的、不断生长的、吞噬一切的肉体时伤害自己。"
+      "zh": "你听见水晶碎裂的清脆响声。看来，你的克隆组织脱离容器了。此刻你甚至能听见它膨胀的声音。你第一千次后悔，实验时不该使用如此不稳定的原生质。可你确实用了。你叹了口气。该把朋友们都找来了。你可不希望他们为了逃离你那失控、不断生长、吞噬一切的血肉而伤到自己。"
     },
     {
       "kind": "heading",
@@ -31,19 +31,19 @@
       "kind": "paragraph",
       "source": "Your explorer is still in the game but has turned traitor.",
       "pdf_page": 30,
-      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+      "zh": "你的探索者仍留在游戏中，但已成为奸徒。"
     },
     {
       "kind": "paragraph",
       "source": "Set aside at least 20 small orange monster tokens. You’ll use them to represent a single, growing, enormous Blob that is taking over the house.",
       "pdf_page": 30,
-      "zh": "预留至少20个小橙子怪物标记。你将用它们来代表一个正在接管房子的单一的、不断增长的、巨大的斑点。"
+      "zh": "取出至少20个橙色小型怪物标记备用，用它们代表正在吞占房屋、不断生长的同一个巨大黏液怪。"
     },
     {
       "kind": "paragraph",
       "source": "The player whose explorer is carrying the Crystal Ball card discards that card.",
       "pdf_page": 30,
-      "zh": "探索者持有水晶球牌的玩家丢弃该牌。"
+      "zh": "携带水晶球牌的探索者弃掉该牌。"
     },
     {
       "kind": "heading",
@@ -55,7 +55,7 @@
       "kind": "paragraph",
       "source": "They’re trying to destroy your precious Blob by fi nding objects that will hurt it and tossing them into its growing fl esh. You can try to kill them or try to steal these objects.",
       "pdf_page": 30,
-      "zh": "他们试图通过寻找会伤害它的物体并将它们扔进它正在生长的肉中来摧毁你珍贵的斑点。你可以尝试杀死他们或尝试偷走这些物品。"
+      "zh": "他们会寻找能伤害你那宝贝黏液怪的物品，并扔进它不断生长的血肉中，试图将它消灭。你可以设法杀死他们，或偷走这些物品。"
     },
     {
       "kind": "heading",
@@ -67,73 +67,73 @@
       "kind": "paragraph",
       "source": ". . . all the heroes are either dead or turned into Blob-people.",
       "pdf_page": 30,
-      "zh": "。 。 。所有的英雄要么死了，要么变成了Blob人。"
+      "zh": "所有英雄都已死亡或变成黏液人。"
     },
     {
       "kind": "heading",
       "source": "The Blob",
       "pdf_page": 30,
-      "zh": "斑点"
+      "zh": "黏液怪"
     },
     {
       "kind": "paragraph",
       "source": "On the fi rst monster turn, the Blob engulfs the room where the Crystal Ball was and each room with a connecting door adjacent to that room. Put Blob tokens in those rooms.",
       "pdf_page": 30,
-      "zh": "在第一个怪物回合中，斑点吞没了水晶球所在的房间，以及每个房间与该房间相邻的连接门。将 Blob 标记 放入那些房间中。"
+      "zh": "第一个怪物回合，黏液怪吞没水晶球原先所在的房间，以及与该房间相邻且有门相通的所有房间。在这些房间各放1个黏液怪标记。"
     },
     {
       "kind": "paragraph",
       "source": "Each monster turn thereafter, the Blob expands into each adjacent room through a connecting door. Put Blob tokens in those rooms. The expanding Blob can use all movement options, including doors, stairs, and special effects such as the Coal Chute, Collapsed Room, Secret Stairs, Secret Passage, and so on. However, it cannot use the Mystic Slide. The Blob can also expand up to or down from the Coal Chute, Gallery, and Collapsed Room. If the Blob enters the Mystic Elevator, the Elevator will no longer move.",
       "pdf_page": 30,
-      "zh": "此后每转怪物，斑点就会通过连接门扩展到每个相邻的房间。将 Blob 标记 放入那些房间中。扩展的 Blob 可以使用所有移动选项，包括门、楼梯和特殊效果，例如煤槽、坍塌房间、秘密楼梯、秘密通道 等。但是，无法使用神秘滑道。 Blob 还可以从 煤槽、画廊 和 坍塌房间 向上或向下扩展。如果斑点进入神秘电梯，电梯将不再移动。"
+      "zh": "此后每个怪物回合，黏液怪都会经由相通的门蔓延到每间相邻房间。在这些房间各放1个黏液怪标记。蔓延时可使用所有移动途径，包括门、楼梯，以及煤槽、坍塌房间、秘密楼梯、秘密通道等特殊效果；但不能使用神秘滑道。黏液怪也能经由煤槽、画廊和坍塌房间向上或向下蔓延。若蔓延进入神秘电梯，电梯此后不再移动。"
     },
     {
       "kind": "paragraph",
       "source": "After expanding the Blob into all adjacent rooms, roll 1 die. If you roll a 2, expand the Blob a second time. (If you run out of Blob tokens, take tokens from inner rooms that explorers can’t reach.)",
       "pdf_page": 30,
-      "zh": "将 Blob 扩展到所有相邻房间后，掷 1 个骰子。如果掷出 2，则再次展开 Blob。 （如果你用完了斑点标记，请从探索者无法到达的内部房间中取出标记。）"
+      "zh": "黏液怪蔓延到所有相邻房间后，掷1颗骰子。若掷出2，再蔓延一次。（若黏液怪标记用完，可取用探索者无法到达的内部房间中的标记。）"
     },
     {
       "kind": "paragraph",
       "source": "Blob tokens don’t count as individual monsters. They don’t attack and can’t be affected by things that affect monsters.",
       "pdf_page": 30,
-      "zh": "斑点标记不算作个体怪物。它们不会攻击，也不会受到影响怪物的事物的影响。"
+      "zh": "黏液怪标记不各自算作独立怪物。它们不会攻击，也不受作用于怪物的效果影响。"
     },
     {
       "kind": "paragraph",
       "source": "Anyone in a room with a Blob token (including you) immediately becomes a Blob-person and discards all items and omens. Put a Blob token on that explorer’s character card to show that he or she is a Blob-person. The explorer’s player now controls that Blob-person. That player’s new goal is to help you win. (He or she reads the haunt in this book.)",
       "pdf_page": 30,
-      "zh": "房间里有 Blob 标记 的任何人（包括你）都会立即成为 Blob 人并丢弃所有物品和 预兆。在探索者的角色卡上放置一个Blob标记，以表明他或她是一个Blob人。 探索者的玩家现在控制着那个斑点人。该玩家的新目标是帮助您获胜。 （他或她阅读了本书中的作祟。）"
+      "zh": "任何人与黏液怪标记同处一室时（包括你），都会立即变成黏液人，并弃掉所有物品和预兆。在该探索者的角色卡上放1个黏液怪标记表示其身份。黏液人由原玩家控制，该玩家的新目标是帮助你获胜。（让该玩家阅读本书中的这个作祟。）"
     },
     {
       "kind": "paragraph",
       "source": "The Blob isn’t affected by the Bell or Spirit Board.",
       "pdf_page": 30,
-      "zh": "Blob 不受 铃铛 或 通灵板 的影响。"
+      "zh": "黏液怪不受铃铛或通灵板影响。"
     },
     {
       "kind": "heading",
       "source": "BlobPeople",
       "pdf_page": 30,
-      "zh": "斑点人"
+      "zh": "黏液人"
     },
     {
-      "kind": "heading",
+      "kind": "stats",
       "source": "Speed 2",
       "pdf_page": 30,
-      "zh": "速度2"
+      "zh": "速度2。"
     },
     {
       "kind": "paragraph",
       "source": "A Blob-person cannot attack, be attacked, draw cards, use the Mystic Elevator, or discover rooms. It cannot carry or use items. It moves during its player’s turn and can pass freely through rooms with Blob tokens.",
       "pdf_page": 30,
-      "zh": "斑点人无法攻击、被攻击、抽牌、使用神秘电梯或发现房间。它不能携带或使用物品。它在玩家的回合中移动，并且可以自由地穿过带有 Blob 标记 的房间。"
+      "zh": "黏液人不能攻击、被攻击、抽牌、使用神秘电梯或发现房间，也不能携带或使用物品。它在其玩家的回合中移动，可以自由通过有黏液怪标记的房间。"
     },
     {
       "kind": "paragraph",
       "source": "At the beginning of the monster turn, put a Blob token in any room a Blob-person occupies. The Blob doesn’t expand from that room until it’s connected to the greater Blob.",
       "pdf_page": 30,
-      "zh": "在怪物回合开始时，将一个Blob标记放入Blob人占据的任何房间中。在连接到更大的 Blob 之前，Blob 不会从该房间扩展。"
+      "zh": "怪物回合开始时，在每间有黏液人的房间放1个黏液怪标记。该房间与黏液怪主体连通之前，黏液怪不会从该房间向外蔓延。"
     },
     {
       "kind": "heading",
@@ -145,13 +145,27 @@
       "kind": "paragraph",
       "source": "Your cloned tissue fi lls most of the house now. Your friends, the vermin in the walls, the moths fl uttering around the light fi xtures—they’re all fused, fl esh and soul, with the blob. Only one thing left to do now. You fall back, arms spread wide, into the waiting embrace of bubbling fl esh.",
       "pdf_page": 30,
-      "zh": "你的克隆组织现在占据了房子的大部分空间。你的朋友、墙上的害虫、在灯具周围飞舞的飞蛾——它们的肉体和灵魂都与这个斑点融为一体。现在只剩下一件事要做了。你向后倒去，张开双臂，投入等待着的冒泡的肉体的拥抱中。"
+      "zh": "你的克隆组织如今已填满房屋的大部分。朋友、墙里的害虫、灯具旁扑腾的飞蛾，血肉与灵魂都与黏液怪融为一体。现在只剩最后一件事。你张开双臂向后倒下，投入那团冒泡血肉早已敞开的怀抱。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 22,
+    "source_content_sha256": "ecef39314eb49bc26322f0b596adf86864743dd8b8cfad4e0d39e95528645b62",
+    "translation_content_sha256": "51f255dbcc96ded5f5c24d270fce764668a73bc32f66e899dc1b6341bb9e3069",
+    "reviewed_at": "2026-12-03T08:37:48.549792+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、时序及组件规范名。"
+    ]
+  }
 }

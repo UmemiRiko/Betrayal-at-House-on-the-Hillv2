@@ -4,14 +4,14 @@
   "number": 35,
   "side": "traitor",
   "title_en": "Small Change",
-  "title_zh": "零钱",
+  "title_zh": "微小的变化",
   "source_path": "rules/奸徒规则书.pdf",
   "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
-  "source_content_sha256": "6eb4ef050dcfda3c7a2fbd51dd63b9d9066436ce8c53fa4fdd7b20af53b84c07",
+  "source_content_sha256": "63a98eba25a3f49c00d0436e69c0d8e803faa100f48160bcedfd458ce63aa40e",
   "pdf_pages": [
     38
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:30:45.036808+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "Now that your experimental subjects are all safely in the house with your cats, it’s time for the real fun to begin! Dropping the beaker of Shrinkital, you watch as the silver liquid turns to gas. Miraculously, it shrinks you and your subjects down to the size of mice. Already you hear your cats padding towards the frightened subjects. It looks as if you and your cats will really enjoy this little experiment, one you like to call “The Digestive Response of Domestic Felines to the Introduction of Homo Sapiens Minutus.”",
       "pdf_page": 38,
-      "zh": "现在你的实验对象和你的猫都安全地呆在家里了，是时候开始真正的乐趣了！放下 Shrinkital 烧杯，您会看到银色液体变成气体。奇迹般地，它会将你和你的拍摄对象缩小到老鼠的大小。你已经听到你的猫走向受惊的对象了。看来你和你的猫真的很喜欢这个小实验，你喜欢称之为“家养猫科动物对小智人引入的消化反应”。"
+      "zh": "实验对象都已安稳地待在屋内，与你的猫在一起，真正的乐趣该开始了！你摔落盛着“缩小灵”的烧杯，看着银色液体化为气体。它奇迹般将你和实验对象都缩到老鼠大小。你已听见猫正悄悄走向惊恐的对象们。看来，你和猫都会很享受这个小实验；你喜欢称它为“家养猫科动物摄入微型智人后的消化反应”。"
     },
     {
       "kind": "heading",
@@ -31,13 +31,13 @@
       "kind": "paragraph",
       "source": "Your explorer is still in the game but has turned traitor.",
       "pdf_page": 38,
-      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+      "zh": "你的探索者仍留在游戏中，但已成为奸徒。"
     },
     {
       "kind": "paragraph",
       "source": "If there are three or four players, put one small red monster token (representing a Cat) in the Entrance Hall. If there are fi ve or six players, put one Cat token in the Entrance Hall and another in the room where the haunt was revealed.",
       "pdf_page": 38,
-      "zh": "如果有三到四名玩家，请将一个小红色怪物标记（代表一只猫）放在入口大厅中。如果有五到六名玩家，请将一只猫标记放入入口大厅，将另一只猫放入作祟被揭示的房间。"
+      "zh": "3–4人游戏时，在入口大厅放1个红色小型怪物标记，代表猫。5–6人时，在入口大厅和作祟揭示的房间各放1个猫标记。"
     },
     {
       "kind": "heading",
@@ -49,7 +49,7 @@
       "kind": "paragraph",
       "source": "They’re trying to escape the house in a Toy Airplane.",
       "pdf_page": 38,
-      "zh": "他们试图驾驶玩具飞机逃离房子。"
+      "zh": "他们正试图乘玩具飞机逃离房屋。"
     },
     {
       "kind": "heading",
@@ -61,43 +61,43 @@
       "kind": "paragraph",
       "source": ". . . more than half of the heroes who began the haunt have been killed by Cats.",
       "pdf_page": 38,
-      "zh": "。 。 。开始作祟的英雄中有一半以上都被猫杀死了。"
+      "zh": "作祟开始时的英雄中，超过半数已被猫杀死。"
     },
     {
       "kind": "heading",
       "source": "Being Small",
       "pdf_page": 38,
-      "zh": "渺小"
+      "zh": "缩小后的规则"
     },
     {
       "kind": "paragraph",
       "source": "All items and omens you are carrying have shrunk with you and function normally.",
       "pdf_page": 38,
-      "zh": "您携带的所有物品和预兆都随您一起缩小并正常工作。"
+      "zh": "你携带的所有物品和预兆也一同缩小，仍可正常使用。"
     },
     {
       "kind": "paragraph",
       "source": "You can’t draw any cards. Discovering a new room with any symbol ends your turn.",
       "pdf_page": 38,
-      "zh": "你不能抽任何牌。发现带有任何符号的新房间就会结束你的回合。"
+      "zh": "你不能抽取任何卡牌。发现带有任意符号的新房间时，你的回合结束。"
     },
     {
       "kind": "paragraph",
       "source": "Each doorway counts as a space, so moving through a doorway to the next room counts as 2 spaces. You can stop in a doorway space.",
       "pdf_page": 38,
-      "zh": "每个门口算作一个空间，因此通过门口移动到下一个房间算作 2 个空间。您可以停在门口空间。"
+      "zh": "每个门口都算1格，因此穿过门口进入下一房间需要移动2格；你可以停在门口。"
     },
     {
       "kind": "paragraph",
       "source": "You must make a Might roll of 3+ to go up or down any stairs. If you fail, you end your turn but can try again next turn.",
       "pdf_page": 38,
-      "zh": "您必须使力量检定达到 3+ 才能上下任何楼梯。如果失败，您将结束本回合，但可以在下回合重试。"
+      "zh": "上下任何楼梯都必须通过结果为3+的力量检定。失败则回合结束，可在下回合再试。"
     },
     {
       "kind": "paragraph",
       "source": "You can’t use the Collapsed Room or the Mystic Elevator. You are not affected by the Gallery, Gymnasium, or Vault.",
       "pdf_page": 38,
-      "zh": "您不能使用坍塌房间或神秘电梯。您不受画廊、健身房或金库的影响。"
+      "zh": "你不能使用坍塌房间或神秘电梯，也不受画廊、健身房或金库的影响。"
     },
     {
       "kind": "heading",
@@ -109,19 +109,19 @@
       "kind": "stats",
       "source": "Speed 6 Might 7 Sanity 5",
       "pdf_page": 38,
-      "zh": "速度 6 力量 7 理智 5"
+      "zh": "速度6，力量7，理智5。"
     },
     {
-      "kind": "heading",
+      "kind": "stats",
       "source": "Knowledge 5",
       "pdf_page": 38,
-      "zh": "知识5"
+      "zh": "知识5。"
     },
     {
       "kind": "paragraph",
       "source": "Cats count each doorway as a space, the same as explorers do. A Cat can catch only one hero at a time.",
       "pdf_page": 38,
-      "zh": "猫把每个门口都算作一个空间，就像探索者一样。猫一次只能捕获一个英雄。"
+      "zh": "猫与探索者一样，也将每个门口算作1格。一只猫同时只能抓住一名英雄。"
     },
     {
       "kind": "heading",
@@ -133,19 +133,19 @@
       "kind": "paragraph",
       "source": "You can’t attack explorers. (You want your Cats to eat them instead.)",
       "pdf_page": 38,
-      "zh": "你无法攻击探索者。 （你希望你的猫吃掉它们。）"
+      "zh": "你不能攻击探索者。（你想让猫把他们吃掉。）"
     },
     {
       "kind": "paragraph",
       "source": "When a Cat defeats a hero, it plays “cat-andmouse” with that hero for a turn instead of infl icting damage. On that hero’s next turn, he or she has an opportunity to escape (the heroes will tell you how). If anyone defeats the Cat before the Cat’s next turn, the Cat drops the captured hero and is stunned. Otherwise, it swallows and kills the hero at the start of the next monster turn. Captured heroes are not affected by the Bell.",
       "pdf_page": 38,
-      "zh": "当猫击败英雄时，它会与英雄玩“猫捉老鼠”回合，而不是造成伤害。在英雄的下一个回合，他或她有机会逃脱（英雄会告诉你如何逃脱）。如果有人在猫的下一个回合之前击败了猫，则猫会掉落捕获的英雄并成为眩晕。否则，它会在下一个怪物回合开始时吞噬并杀死英雄。捕获的英雄不受铃铛的影响。"
+      "zh": "猫击败英雄时，不造成伤害，而是与其玩一回合“猫捉老鼠”。该英雄的下个回合有机会逃脱，具体方法由英雄告诉你。若在猫的下个回合之前，有人击败猫，猫会放开被抓住的英雄，并陷入眩晕。否则，下个怪物回合开始时，猫会吞下并杀死该英雄。被抓住的英雄不受铃铛影响。"
     },
     {
       "kind": "paragraph",
       "source": "A Cat in the same room as the Toy Airplane can attempt a Speed roll of 7+ to bat it down. A Cat can then immediately attack a hero in the Toy Airplane. You can also attempt to knock down the Plane, needing a Speed roll of 5+. (The heroes can attempt to restart the plane on their turns.)",
       "pdf_page": 38,
-      "zh": "与玩具飞机在同一房间的猫可以尝试使用 7+ 的速度检定来击落它。然后猫可以立即攻击玩具飞机中的英雄。您还可以尝试击落飞机，需要 速度检定 5+。 （英雄可以尝试轮流重新启动飞机。）"
+      "zh": "与玩具飞机同处一室的猫，可尝试进行结果为7+的速度检定将其拍落，随后可立即攻击机内的一名英雄。你也可以尝试击落飞机，需要结果为5+的速度检定。（英雄可在各自回合尝试重新启动飞机。）"
     },
     {
       "kind": "heading",
@@ -157,13 +157,27 @@
       "kind": "paragraph",
       "source": "It will take months to analyze all of the data, but one thing is clear—your cats consider this experiment a great success!",
       "pdf_page": 38,
-      "zh": "分析所有数据需要几个月的时间，但有一点很清楚 - 您的猫认为这个实验非常成功！"
+      "zh": "分析所有数据需要几个月，但有一点已经确定：你的猫认为，这个实验大获成功！"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 24,
+    "source_content_sha256": "63a98eba25a3f49c00d0436e69c0d8e803faa100f48160bcedfd458ce63aa40e",
+    "translation_content_sha256": "be279911dfcd4d1c45430ab1faf0a16563371b2a568fd32a5c438d2edc33a750",
+    "reviewed_at": "2026-12-03T08:37:48.571060+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、时序及组件规范名。"
+    ]
+  }
 }

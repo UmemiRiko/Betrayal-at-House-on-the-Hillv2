@@ -11,7 +11,7 @@
   "pdf_pages": [
     33
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:30:34.235205+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "The girl seems helpless and alone. She comes toward you hesitantly. You reach out your hand to reassure her, but when she takes it, you shudder. No living hand could be as pale, as cold as hers. Then she opens her mouth, and you see the fangs. A short while later you awaken. You feel terrifi c—better than terrifi c. But so very, very thirsty.",
       "pdf_page": 33,
-      "zh": "这个女孩看起来无助又孤独。她犹豫地向你走来。你伸出手来安抚她，但当她握住你的手时，你浑身发抖。没有一只活着的手能像她的手一样苍白、冰冷。然后她张开嘴，你就可以看到尖牙。过了一会儿你就醒了。你感觉棒极了——比棒极了还要好。但非常非常口渴。"
+      "zh": "女孩看起来孤独无助，迟疑地走向你。你伸手安抚她，可当她握住你的手时，你不禁打了个寒战。活人的手不可能如此苍白冰冷。她随即张口，露出獠牙。不久后，你醒了过来。你感觉好极了，简直妙不可言。只是，非常、非常口渴。"
     },
     {
       "kind": "heading",
@@ -31,31 +31,31 @@
       "kind": "paragraph",
       "source": "Your explorer is still in the game but has turned traitor.",
       "pdf_page": 33,
-      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+      "zh": "你的探索者仍留在游戏中，但已成为奸徒。"
     },
     {
       "kind": "paragraph",
       "source": "You are now a Vampire. Add 1 to each of your traits.",
       "pdf_page": 33,
-      "zh": "你现在是一个吸血鬼。为你的每个特质加 1。"
+      "zh": "你现在是吸血鬼。所有属性各加1。"
     },
     {
       "kind": "paragraph",
       "source": "Put the large circular Dracula token in the Crypt or the Graveyard. If neither room is in the house, put the Dracula token in an unoccupied room at least 4 rooms from the closest explorer. (If there isn’t one that far away, place it as far away as possible.)",
       "pdf_page": 33,
-      "zh": "将大圆形德古拉标记放入地穴或墓园中。如果房子里没有房间，请将德古拉标记放在距离最近的探索者至少4个房间的无人房间中。 （如果没有那么远，就尽量放远一些。）"
+      "zh": "将德古拉的大型圆形标记放在地穴或墓园。若房屋内两者都没有，则将标记放在一间无人、距最近探索者至少4个房间的房间。（若没有这么远的房间，就尽可能放远。）"
     },
     {
       "kind": "paragraph",
       "source": "Discard the Girl card and put a small magenta monster token in your room to represent the Bride.",
       "pdf_page": 33,
-      "zh": "丢弃女孩卡片，并在你的房间里放一小块洋红色怪物标记代表新娘。"
+      "zh": "弃掉女孩牌，在你所在房间放1个品红色小型怪物标记，代表新娘。"
     },
     {
       "kind": "paragraph",
       "source": "Set up the Turn/Damage track with a plastic clip at 0. You’ll use it to keep track of time.",
       "pdf_page": 33,
-      "zh": "使用塑料夹将转动/损坏轨迹设置为 0。您将用它来记录时间。"
+      "zh": "将回合／伤害轨道的塑料夹置于0，用来记录时间。"
     },
     {
       "kind": "heading",
@@ -67,7 +67,7 @@
       "kind": "paragraph",
       "source": "The sun is coming up soon. You need to kill the heroes quickly, because the Vampires will weaken as the sun moves higher. When this happens, the heroes will tell you how the sunlight affects the Vampires.",
       "pdf_page": 33,
-      "zh": "太阳很快就要升起来了。你需要快速杀死英雄，因为随着太阳升得更高，吸血鬼会减弱。当这种情况发生时，英雄会告诉你阳光如何影响吸血鬼。"
+      "zh": "太阳很快就要升起。你必须尽快杀死英雄，因为太阳越升越高，吸血鬼就会越来越衰弱。届时英雄会告诉你阳光如何影响吸血鬼。"
     },
     {
       "kind": "heading",
@@ -79,19 +79,19 @@
       "kind": "paragraph",
       "source": ". . . all the heroes are dead or turned into Vampires. If you win and another player controlling a Vampire has killed a hero, that player also wins.",
       "pdf_page": 33,
-      "zh": "。 。 。所有的英雄都死了或者变成了吸血鬼。如果您获胜并且另一名控制吸血鬼的玩家杀死了英雄，则该玩家也获胜。"
+      "zh": "所有英雄均已死亡或变成吸血鬼。若你获胜，其他控制吸血鬼的玩家只要曾杀死过一名英雄，也一同获胜。"
     },
     {
       "kind": "heading",
       "source": "You Must Do This . . .",
       "pdf_page": 33,
-      "zh": "你必须这样做。 。 。"
+      "zh": "你必须执行的行动"
     },
     {
       "kind": "paragraph",
       "source": ". . . at the start of your turn. Advance the Turn/ Damage track to the next number, beginning with 1.",
       "pdf_page": 33,
-      "zh": "。 。 。在你的回合开始时。将转弯/伤害轨道前进到下一个数字，从 1 开始。"
+      "zh": "每个自己的回合开始时，将回合／伤害轨道推进至下一个数字，从1开始。"
     },
     {
       "kind": "heading",
@@ -103,7 +103,7 @@
       "kind": "stats",
       "source": "Speed 5 Might 8 Sanity 6",
       "pdf_page": 33,
-      "zh": "速度 5 力量 8 理智 6"
+      "zh": "速度5，力量8，理智6。"
     },
     {
       "kind": "heading",
@@ -115,7 +115,7 @@
       "kind": "stats",
       "source": "Speed 4 Might 4 Sanity 4",
       "pdf_page": 33,
-      "zh": "速度 4 力量 4 理智 4"
+      "zh": "速度4，力量4，理智4。"
     },
     {
       "kind": "heading",
@@ -127,13 +127,13 @@
       "kind": "paragraph",
       "source": "Dracula needs time to awaken. He doesn’t move or attack normally until Turn 2 (he can still defend against attacks.)",
       "pdf_page": 33,
-      "zh": "德古拉需要时间苏醒。在第 2 回合之前，它不能正常移动或主动攻击，但仍可防御受到的攻击。"
+      "zh": "德古拉需要时间苏醒。直到第2回合，他才能正常移动或攻击；在此之前仍可防御攻击。"
     },
     {
       "kind": "paragraph",
       "source": "Each time Dracula, the Bride, or any other Vampire (including you) tries to enter the Chapel or any room with an hero carrying the Holy Symbol, it must attempt a Sanity roll of 6+. If it fails that roll, it can’t enter that room. (If the Holy Symbol is in the Chapel, the Vampire rolls only once.)",
       "pdf_page": 33,
-      "zh": "每次德古拉、新娘或任何其他吸血鬼（包括你）尝试进入 礼拜堂 或任何带有 英雄 携带 圣徽 的房间时，它必须尝试 6+ 的 理智检定。如果掷骰失败，它就无法进入那个房间。 （如果圣徽位于礼拜堂中，则吸血鬼仅滚动一次。）"
+      "zh": "每当德古拉、新娘或其他吸血鬼（包括你）试图进入礼拜堂，或有携带圣徽的英雄所在的房间时，都必须进行结果为6+的理智检定。失败则不能进入该房间。（若圣徽也在礼拜堂内，吸血鬼只需检定一次。）"
     },
     {
       "kind": "heading",
@@ -145,19 +145,19 @@
       "kind": "paragraph",
       "source": "Domination: When any Vampire (including Dracula, the Bride, and you) attacks a hero of the opposite sex, it can attempt a Sanity attack to dominate the hero. If it defeats that hero, that hero takes Speed damage instead of mental damage. If the hero defeats the Vampire, the Vampire takes no damage. A Domination attack can also be made from an adjacent room with a connecting door. If the attack succeeds, you can also move the defeated hero into the Vampire’s room.",
       "pdf_page": 33,
-      "zh": "统治：当任何吸血鬼（包括德古拉、新娘和你）攻击异性的英雄时，它可以尝试进行理智攻击来统治英雄。如果它打败了那个英雄，那么那个英雄会受到速度伤害，而不是精神伤害。如果英雄击败了吸血鬼，吸血鬼就不会受到任何伤害。也可以从带有连通门的相邻房间进行统治攻击。如果攻击成功，还可以将战败的英雄移动到吸血鬼的房间里。"
+      "zh": "支配：任何吸血鬼（包括德古拉、新娘和你）攻击异性英雄时，可以尝试进行理智攻击来支配该英雄。若吸血鬼获胜，英雄损失速度，而非承受精神伤害；若英雄获胜，吸血鬼不会受到伤害。也可从相邻且有门相通的房间发动支配攻击；若成功，还可将被击败的英雄移到吸血鬼所在房间。"
     },
     {
       "kind": "paragraph",
       "source": "Once a hero’s Speed has dropped to the skull symbol due to Domination, that explorer becomes a Vampire and is no longer a hero. (Have the player read this haunt in the Traitor’s Tome.) Raise that character’s Speed to its starting value. The newly created Vampire then adds 1 to each trait and is controlled by its player. It acts on its player’s turns.",
       "pdf_page": 33,
-      "zh": "一旦英雄的速度由于统治而掉落到骷髅符号，那么探索者就会成为吸血鬼并且不再是英雄。 （让玩家阅读奸徒规则书中的作祟。）将该角色的速度提高到其起始值。然后，新创建的吸血鬼的每个特征都会增加 1，并由其玩家控制。它按照玩家的回合行事。"
+      "zh": "英雄的速度一旦因支配降至骷髅符号，该探索者便变成吸血鬼，不再是英雄。（让该玩家阅读奸徒规则书中的这个作祟。）先将该角色的速度恢复至初始值，然后所有属性各加1。新吸血鬼由原玩家控制，在该玩家的回合中行动。"
     },
     {
       "kind": "paragraph",
       "source": "Vampires can also attack and kill heroes normally. A hero killed by a Vampire does not become a Vampire.",
       "pdf_page": 33,
-      "zh": "吸血鬼也可以正常攻击并杀死英雄。被吸血鬼杀死的英雄不会成为吸血鬼。"
+      "zh": "吸血鬼也可按通常规则攻击并杀死英雄。被吸血鬼杀死的英雄不会变成吸血鬼。"
     },
     {
       "kind": "heading",
@@ -169,13 +169,27 @@
       "kind": "paragraph",
       "source": "More succulent than any fruit, the elixir of life throbs through your body like the dying heartbeat of your protesting meal. But as always, the well runs dry. Dracula will know where to fi nd more.",
       "pdf_page": 33,
-      "zh": "生命的灵丹妙药比任何水果都更加多汁，它在你的身体里搏动，就像你抗议的饭菜濒临死亡的心跳一样。但一如既往，井已经干涸了。德古拉会知道在哪里可以找到更多。"
+      "zh": "生命的琼浆比任何水果都更甘美，在你体内搏动，犹如你那不甘反抗的餐点临死前的心跳。然而，一如既往，甘泉终究会枯竭。德古拉知道该去哪里寻找更多。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 26,
+    "source_content_sha256": "ab0d245e5693d1c124f422d878474db2f2b0b02925bf729cbb1ddc2d5c9b6509",
+    "translation_content_sha256": "0c3a5c00ffb01e9c572b8edb1919ff117757bbeca52be355ba0e76ba46bfe418",
+    "reviewed_at": "2026-12-03T08:37:48.557395+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、时序及组件规范名。"
+    ]
+  }
 }

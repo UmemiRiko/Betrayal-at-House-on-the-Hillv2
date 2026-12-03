@@ -12,7 +12,7 @@
     36,
     37
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:30:43.261390+00:00",
   "paragraphs": [
@@ -20,19 +20,19 @@
       "kind": "paragraph",
       "source": "Your head starts spinning. Gradually, you lose consciousness. You awaken. How long has it been? As you struggle to your feet, you hear a recorded voice. “Hello. You don’t know me, but I know you. I want to play a game. The door to this mansion will open in an hour, but none of you will be alive by then unless you’re good at fi nding things. “You will note that you each have a steel collar attached to your neck. This collar contains a blade held in place by a powerful spring. Whenever a timer attached to one of these devices goes off, the wearer will end up considerably shorter. “Keys have been hidden throughout the house. It takes two keys to unlock each collar. Once you’ve unlocked them, you’ll be free to go. Of course, some keys may be in rather inaccessible locations. “Let the game begin.”",
       "pdf_page": 36,
-      "zh": "你的头开始旋转。渐渐地，你失去了知觉。你醒来。已经多久了？当你挣扎着站起来时，你会听到一段录音。 “你好，你不认识我，但我认识你。我想玩一个游戏。一个小时后，这座宅邸的大门就会打开，但到那时，除非你善于发现东西，否则你们都不会活着。“你会注意到，你们每个人的脖子上都戴着一个钢项圈。该项圈包含一个由强力弹簧固定到位的刀片。每当连接到这些设备之一的计时器响起时，佩戴者就会变得更矮。 “钥匙已经藏在整个房子里了。每个项圈都需要两把钥匙才能打开。一旦你解锁了它们，你就可以自由走动了。当然，有些钥匙可能在相当难以接近的地方。“让游戏开始吧。"
+      "zh": "你开始头晕目眩，渐渐失去知觉。醒来时，已过去多久？你挣扎起身，听见一段录音：“你好。你们不认识我，但我认识你们。我想玩个游戏。这座宅邸的门将在一小时后打开，但除非你们很擅长找东西，否则没人能活到那时。你们应当注意到了，每个人的脖子上都戴着钢制项圈。里面有一片刀刃，由强力弹簧蓄势待发。任何一个装置上的计时器一到时，佩戴者就会矮上一大截。钥匙藏在房屋各处。每个项圈需要两把钥匙才能打开。解开后，你们便可自由离开。当然，有些钥匙也许藏在不太容易拿到的地方。游戏开始。”"
     },
     {
       "kind": "heading",
       "source": "What the Traitor Hears",
       "pdf_page": 36,
-      "zh": "奸徒听到了什么"
+      "zh": "奸徒听到的内容"
     },
     {
       "kind": "paragraph",
       "source": "“All the other people in this house were witnesses to your mother’s traffi c accident. Her car caught fi re, but they were too afraid to drag out her unconscious body before the fuel tank exploded. Now you have a chance for revenge. Your collar doesn’t work, but the others don’t know that. Will they have courage to help you the way they didn’t help her?”",
       "pdf_page": 36,
-      "zh": "“这个房子里的所有其他人都是你母亲交通事故的目击者。她的车着火了，但他们不敢在油箱爆炸之前把她昏迷不醒的尸体拖出来。现在你有机会报仇了。你的项圈不起作用，但其他人不知道。他们会有勇气像没有帮助她那样帮助你吗？”"
+      "zh": "“屋里其他所有人，都是你母亲那场车祸的目击者。她的车着火了，但他们太害怕，没敢在油箱爆炸之前，将昏迷的她拖出来。现在，你有机会复仇了。你的项圈并不会生效，但其他人不知道。他们当初没敢救她，这次会有勇气帮你吗？”"
     },
     {
       "kind": "heading",
@@ -44,7 +44,7 @@
       "kind": "paragraph",
       "source": "Place pentagonal item tokens (representing Keys) in the following rooms, now or when they are discovered: Attic, Catacombs, Chasm, Collapsed Room, Crypt, Furnace Room, Gallery, Junk Room, Operating Laboratory, Pentagram Chamber, Tower, and Vault. Take red monster tokens, numbered from 1 up to the number of players. Mix the tokens up and deal one face down to each player (with the number hidden). The explorer with the red token numbered 1 is the traitor. Take pentagonal item tokens, numbered from 1 up to the number of players. Players keep these tokens face up (with the number showing). Set up the Turn/Damage track with a plastic clip at 0 if there are four or fewer players, or at 1 if there are fi ve or six players. You’ll use this to keep track of time.",
       "pdf_page": 36,
-      "zh": "现在或被发现时，将五角形物品标记（代表钥匙）放置在以下房间中：阁楼、地下墓穴、深渊、坍塌房间、地穴、熔炉房、 画廊、杂物房、手术实验室、五芒星密室、塔楼和金库。取红色怪物标记，编号从1到玩家人数。将标记混合起来，然后将一张面朝下发给每个玩家（隐藏数字）。 探索者加上编号为1的红色标记就是奸徒。拿五边形物品标记，编号从1到玩家数量。玩家将这些标记面朝上（显示数字）。如果有四名或更少的玩家，则用塑料夹将转弯/伤害轨迹设置为 0；如果有五或六名玩家，则将其设置为 1。您将用它来记录时间。"
+      "zh": "在以下房间各放1个五边形物品标记，代表钥匙；房间已入场则现在放置，否则待发现时放置：阁楼、地下墓穴、深渊、坍塌房间、地穴、熔炉房、画廊、杂物房、手术实验室、五芒星密室、塔楼、金库。取编号1至玩家人数的红色怪物标记，混洗后每人面朝下发1个，隐藏数字。拿到红色1号标记的探索者就是奸徒。再取编号1至玩家人数的五边形物品标记，玩家将这些标记面朝上保留，露出数字。设置回合／伤害轨道：4人及以下时将塑料夹置于0，5–6人时置于1，用来记录时间。"
     },
     {
       "kind": "heading",
@@ -56,19 +56,19 @@
       "kind": "paragraph",
       "source": "This haunt uses the hidden traitor rules described on page 17 of the rulebook. You all read this booklet, but one of you is a traitor.",
       "pdf_page": 36,
-      "zh": "此作祟使用规则手册第17页中描述的隐藏的奸徒规则。你们都读过这本小册子，但其中有一个是奸徒。"
+      "zh": "本作祟使用基础规则书第17页所述的“隐藏奸徒”规则。所有人都阅读本书，但其中一人是奸徒。"
     },
     {
       "kind": "paragraph",
       "source": "Someone has locked you in a collar with a ticking timer, which is likely to decapitate you soon. As if that’s not bad enough, one of your companions thinks you’d be better off headless.",
       "pdf_page": 36,
-      "zh": "有人把你锁在带有计时器的项圈里，这很可能很快就会让你斩首。好像这还不够糟糕，你的一位同伴认为你最好还是无头。"
+      "zh": "有人给你套上带倒计时器的项圈，很可能很快就会砍下你的脑袋。更糟的是，你的一名同伴认为，你还是没脑袋比较好。"
     },
     {
       "kind": "paragraph",
       "source": "Traitor: The traitor must reveal him- or herself if that explorer would be killed by a collar. Before then, he or she can collect Keys and even trade them to other players to gain their trust.",
       "pdf_page": 36,
-      "zh": "奸徒：如果探索者会被项圈杀死，那么奸徒必须暴露他或她自己。在此之前，他或她可以收集钥匙，甚至将其交易给其他玩家以获得他们的信任。"
+      "zh": "奸徒：若项圈即将杀死你的探索者，你必须公开奸徒身份。在此之前，你可以收集钥匙，甚至将钥匙交给其他玩家来获取信任。"
     },
     {
       "kind": "heading",
@@ -80,115 +80,131 @@
       "kind": "paragraph",
       "source": "The heroes win when all the collars are removed and at least half the heroes (rounded up) are still alive. If more than half of the heroes are killed, the traitor wins.",
       "pdf_page": 36,
-      "zh": "当所有项圈都被移除并且至少有一半的英雄（向上取整）仍然活着时，英雄获胜。如果超过一半的英雄被杀死，则奸徒获胜。"
+      "zh": "所有项圈都已移除，且至少半数英雄（向上取整）仍活着时，英雄获胜。若死亡英雄超过半数，则奸徒获胜。"
     },
     {
       "kind": "paragraph",
       "source": "A collar is removed when it is unlocked or detonates. A collar also counts as removed if its wearer was killed by other means, or if it is on a revealed or dead traitor.",
       "pdf_page": 36,
-      "zh": "当项圈解锁或引爆时，项圈就会被移除。如果项圈的佩戴者被其他方式杀死，或者项圈显示为暴露或死亡奸徒，则项圈也被视为已移除。"
+      "zh": "项圈解锁或引爆后视为已移除。若佩戴者因其他原因死亡，或佩戴者是已公开身份或已死亡的奸徒，该项圈同样视为已移除。"
     },
     {
       "kind": "heading",
       "source": "How to Unlock a Collar",
       "pdf_page": 37,
-      "zh": "如何解锁项圈"
+      "zh": "如何解开项圈"
     },
     {
       "kind": "paragraph",
       "source": "You can take a Key token from a room after you have drawn and acted on any cards required by the room; taking a Key is not mandatory. The sidebar below clarifi es the timing of the room’s effects. You can’t move after fi nding a Key, but you can attempt to use it or give it to another explorer. Each Key can be used only once to unlock a collar; discard that token afterward If you are carrying at least two Key tokens, you can announce at any time during your turn that you are unlocking your own collar or the collar of anyone else in the same room. (Remember, though, that an explorer can’t be traded a Key and use it to unlock his or her collar in the same turn.) Keys can’t be used to unlock the collar of a decapitated explorer.",
       "pdf_page": 37,
-      "zh": "抽完房间所需的牌并进行操作后，您可以从房间中拿走钥匙标记；携带钥匙不是强制性的。下面的侧边栏阐明了房间效果的时间。找到钥匙后你无法移动，但你可以尝试使用它或将其交给另一个探索者。每把钥匙只能使用一次来解锁项圈； 弃掉之后的标记如果您携带至少两把钥匙标记，您可以在轮到您时随时宣布您正在解锁自己的项圈或同一房间中其他任何人的项圈。 （但请记住，探索者不能用钥匙交易并在同一回合中用它来解锁他或她的项圈。）钥匙不能用来解锁被斩首的探索者的项圈。"
+      "zh": "抽取并结算房间要求的所有卡牌后，你可以拿取该房间的钥匙标记，也可以不拿。下列说明列出了房间效果的具体结算顺序。找到钥匙后不能再移动，但可尝试使用钥匙或交给另一名探索者。每把钥匙只能用于解锁一次，使用后弃掉该标记。若你携带至少2个钥匙标记，可在自己的回合中随时宣布，解开自己的项圈或同一房间内另一人的项圈。（但请记住，探索者不能在同一回合中接收他人交易给自己的钥匙，随即用它解开项圈。）不能用钥匙解开已被斩首的探索者的项圈。"
     },
     {
       "kind": "paragraph",
       "source": "Crypt, Furnace Room: Take the Key after taking damage from the room’s effect.",
       "pdf_page": 37,
-      "zh": "地穴、熔炉房：受到房间效果伤害后拿走钥匙。"
+      "zh": "地穴、熔炉房：先承受房间效果造成的伤害，再拿取钥匙。"
     },
     {
       "kind": "paragraph",
       "source": "Gallery: You must jump down into the Ballroom (which must be in the house) to get the Key.",
       "pdf_page": 37,
-      "zh": "画廊：你必须跳进舞厅（必须在房子里）才能拿到钥匙。"
+      "zh": "画廊：必须向下跳进舞厅才能得到钥匙；舞厅必须已经位于房屋内。"
     },
     {
       "kind": "paragraph",
       "source": "Collapsed Room: You must fi rst make the roll to avoid falling. If you succeed, you get the Key; if you fail, you fall to the basement without it.",
       "pdf_page": 37,
-      "zh": "坍塌房间：你必须先进行滚动以避免跌倒。如果你成功了，你就得到了钥匙；如果你失败了，你就会掉到地下室而没有它。"
+      "zh": "坍塌房间：先进行避免坠落的检定。成功则获得钥匙；失败则不带钥匙地坠入地下室。"
     },
     {
       "kind": "paragraph",
       "source": "Vault: The fi rst explorer to end a turn in this room after the Vault is open gets the Key.",
       "pdf_page": 37,
-      "zh": "金库：在金库打开后，第一个在该房间结束回合的探索者获得钥匙。"
+      "zh": "金库：金库打开后，第一名在该房间结束回合的探索者获得钥匙。"
     },
     {
       "kind": "paragraph",
       "source": "Catacombs, Chasm, Tower: You must successfully make the roll to cross the room before you can pick up the Key. If you fail, you can try again next turn. If you succeed, you end up on the far side of the room and will need to roll again if you want to go back the way you came.",
       "pdf_page": 37,
-      "zh": "地下墓穴、深渊、塔楼：你必须成功掷骰子穿过房间才能拿起钥匙。如果失败了，你可以在下个回合再试一次。如果你成功了，你最终会到达房间的另一边，如果你想回到来时的路，就需要再次滚动。"
+      "zh": "地下墓穴、深渊、塔楼：必须先成功通过穿越房间的检定，才能拾取钥匙。失败可在下回合再试。成功后，你位于房间另一侧；若想原路返回，必须再次进行检定。"
     },
     {
       "kind": "paragraph",
       "source": "Attic, Junk Room, Pentagram Chamber: To collect the Key, you must attempt the roll required by the tile as though leaving the room. If you fail this roll, you take the stated damage and do not fi nd the Key. Whether or not you succeed, you must still roll again if you try to leave the room.",
       "pdf_page": 37,
-      "zh": "阁楼、杂物房、五芒星密室：要收集钥匙，您必须像离开房间一样尝试该图块所需的掷骰。如果你在这次检定中失败，你就会受到规定的伤害并且找不到钥匙。无论你是否成功，如果你试图离开房间，你仍然必须再次滚动。"
+      "zh": "阁楼、杂物房、五芒星密室：收集钥匙时，必须如同离开房间一样进行板块要求的检定。失败则承受规定伤害，且拿不到钥匙。无论成功与否，之后尝试离开房间时仍须再次检定。"
     },
     {
       "kind": "paragraph",
       "source": "Operating Laboratory: An X-ray shows that the Key is inside you! You must roll 3+ with each of your traits and also take 2 dice of physical damage to get the Key. If any of the rolls fail, you don’t get the Key but still take the damage.",
       "pdf_page": 37,
-      "zh": "手术实验室：X射线显示钥匙在你体内！您必须对每个特征投掷 3+ 并拿取 2 个身体伤害 骰子才能获得钥匙。如果任何一次掷骰失败，您将无法获得钥匙，但仍会受到伤害。"
+      "zh": "手术实验室：X光显示，钥匙竟在你体内！你必须分别用每项属性检定，所有结果都达到3+，并承受2颗骰子的身体伤害，才能拿到钥匙。任何一项检定失败都拿不到钥匙，但仍须承受伤害。"
     },
     {
       "kind": "heading",
       "source": "You Must Do This . . .",
       "pdf_page": 37,
-      "zh": "你必须这样做。 。 。"
+      "zh": "你必须执行的行动"
     },
     {
       "kind": "paragraph",
       "source": ". . . at the end of each of the haunt revealer’s turns. Advance the Turn/Damage track by 1. Then every explorer with an item token whose number is equal to or less than the current turn must roll 3 dice. If the result is less than the current turn number, that explorer is immediately killed.",
       "pdf_page": 37,
-      "zh": "。 。 。在每个作祟揭示者回合结束时。将回合/伤害轨道前进 1。然后，每个 探索者 以及编号等于或小于当前回合的 物品标记 必须掷 3 个骰子。如果结果小于当前回合数，则探索者立即被杀死。"
+      "zh": "每个作祟揭示者的回合结束时，将回合／伤害轨道推进1格。然后，每名物品标记编号不大于当前回合数的探索者都掷3颗骰子。若结果低于当前回合数，该探索者立即死亡。"
     },
     {
       "kind": "paragraph",
       "source": "Example: In a four-player game, if Professor Longfellow and Zoe Ingstrom have the item tokens numbered 1 and 2, then after two turns, both their players have to roll 3 dice. On a result of 0 or 1, that explorer dies.",
       "pdf_page": 37,
-      "zh": "示例：在四人游戏中，如果朗费罗教授和佐伊·英格斯特罗姆的项目标记编号为1和2，那么经过两轮后，他们的玩家都必须掷3个骰子。当结果为 0 或 1 时，探索者 就会死亡。"
+      "zh": "示例：四人游戏中，若朗费罗教授和佐伊·英格斯特罗姆分别拿着1号与2号物品标记，那么两回合后，两名玩家都须掷3颗骰子。掷出0或1，相应探索者便死亡。"
     },
     {
       "kind": "heading",
       "source": "If the Heroes Win . . .",
       "pdf_page": 37,
-      "zh": "如果英雄获胜。 。 。"
+      "zh": "英雄胜利结局"
     },
     {
       "kind": "paragraph",
       "source": "As the last collar is released, the doors to the mansion open and you feel a cool breeze blowing through the hall. But who did this, and why? If enough people enjoy grisly torture, perhaps there’ll be a sequel or fi ve . . .",
       "pdf_page": 37,
-      "zh": "当最后一个项圈松开时，宅邸的门打开了，你感觉到一股凉风吹过大厅。但这是谁干的，为什么？如果有足够多的人享受可怕的酷刑，也许会有续集或五部。 。 。"
+      "zh": "最后一个项圈解开时，宅邸大门敞开，凉风吹过大厅。可这是谁干的，又是为什么？如果有足够多人喜欢这种血腥折磨，也许还会有一部续集，甚至五部……"
     },
     {
       "kind": "heading",
       "source": "If the Traitor Wins . . .",
       "pdf_page": 37,
-      "zh": "如果奸徒获胜。 。 。"
+      "zh": "奸徒胜利结局"
     },
     {
       "kind": "paragraph",
       "source": "As you look at the headless bodies of the people who left your mother to die, you feel as if you’ve learned a valuable lesson about life. Whoever did this must be some kind of profound moral teacher, and you feel the urge to follow in his or her footsteps. Either that, or you’re both just nuts. Who can say?",
       "pdf_page": 37,
-      "zh": "当你看着那些让你母亲死去的人的无头尸体时，你会觉得自己好像学到了关于生命的宝贵一课。做这件事的人一定是某种深刻的道德导师，你会感到有追随他或她的脚步的冲动。要么就是这样，要么你们俩都疯了。谁能说一下？"
+      "zh": "看着那些对你母亲见死不救的人的无头尸体，你觉得自己仿佛学到了关于生命的宝贵一课。策划这一切的人，一定是位深刻的道德导师，你甚至想追随他的脚步。又或者，你们俩都只是疯子。谁说得清呢？"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 28,
+    "source_content_sha256": "c9d3723385447ca9f01e75526e1101b375af3213fa47b34a57e8de1ea5cc15bf",
+    "translation_content_sha256": "986422b1c14d08ffbd6563c9419ca69327879dbd654d32a8c56370837f1a1c3a",
+    "reviewed_at": "2026-12-03T08:46:15.739657+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、时序及组件规范名。",
+      "跨章节术语及显式数量复核。",
+      "跨章节术语及显式数量复核。"
+    ]
+  }
 }

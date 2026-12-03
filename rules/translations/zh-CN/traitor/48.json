@@ -4,14 +4,14 @@
   "number": 48,
   "side": "traitor",
   "title_en": "Stacked Like Cordwood",
-  "title_zh": "像桑木一样堆叠",
+  "title_zh": "尸积如柴",
   "source_path": "rules/奸徒规则书.pdf",
   "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
   "source_content_sha256": "100d348cb331174f00983999e080168c32d8a4f0e3767ec06920ff0de3cb4119",
   "pdf_pages": [
     51
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:31:23.167938+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "While you were driving to this mansion, you told your companions about a series of grisly deaths that took place here fi ve years ago. A group of teenagers sneaked away from the safety of their summer camp to explore the House on the Hill. They hoped for an amorous interlude . . . until a madman slaughtered them one by one. You told them that the murderer couldn’t be killed and that his mangled body always returned to kill again. There’s a good reason why you know so much. That madman was a distant relative of yours. He’s coming back to the house again, and he’s going to need victims . . .",
       "pdf_page": 51,
-      "zh": "当你开车前往这座宅邸时，你向你的同伴讲述了五年前这里发生的一系列可怕的死亡事件。一群青少年偷偷离开安全的夏令营，去探索山上的房子。他们希望能有一段浪漫的插曲。 。 。直到一个疯子将他们一一屠杀。你告诉他们，凶手是杀不掉的，他残破的尸体总是会再次杀人。你知道这么多是有充分理由的。那个疯子是你的远房亲戚。他又要回到家了，他需要受害者。 。 。"
+      "zh": "开车前往宅邸的路上，你向同伴讲起五年前发生在这里的一连串惨死事件。一群少年偷偷溜出安全的夏令营，来探索山丘上的房屋。他们本想找个地方谈情说爱……却被一个疯子逐一屠杀。你告诉他们，那个凶手杀不死，残破的身躯总会再次回来杀人。你之所以知道得这么清楚，是有原因的：那个疯子是你的远房亲戚。他又要回到房屋了，而他需要一些受害者……"
     },
     {
       "kind": "heading",
@@ -31,13 +31,13 @@
       "kind": "paragraph",
       "source": "Your explorer is still in the game but has turned traitor.",
       "pdf_page": 51,
-      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+      "zh": "你的探索者仍留在游戏中，但已成为奸徒。"
     },
     {
       "kind": "paragraph",
       "source": "Put the large circular Crimson Jack token in the Entrance Hall, right next to the front door.",
       "pdf_page": 51,
-      "zh": "将大圆形深红色杰克标记放入前门旁边的入口大厅中。"
+      "zh": "将大型圆形猩红杰克标记放在入口大厅的前门旁边。"
     },
     {
       "kind": "heading",
@@ -61,13 +61,13 @@
       "kind": "paragraph",
       "source": ". . . all the heroes are dead.",
       "pdf_page": 51,
-      "zh": "。 。 。所有的英雄都死了。"
+      "zh": "……所有英雄死亡。"
     },
     {
       "kind": "heading",
       "source": "Crimson Jack",
       "pdf_page": 51,
-      "zh": "深红杰克"
+      "zh": "猩红杰克"
     },
     {
       "kind": "stats",
@@ -79,19 +79,19 @@
       "kind": "paragraph",
       "source": "If Crimson Jack is defeated, he is temporarily removed from the house instead of being stunned or taking damage. At the beginning of your next turn, Crimson Jack returns; put his token in the Entrance Hall again.",
       "pdf_page": 51,
-      "zh": "如果猩红杰克被击败，他会暂时被移出房屋，而不是成为眩晕或受到伤害。在你的下一个回合开始时，猩红杰克回来了；再次将他的标记放入入口大厅中。"
+      "zh": "猩红杰克被击败时，暂时移出房屋，不会眩晕或受到伤害。在你的下一个回合开始时，他再次归来，将其标记重新放在入口大厅。"
     },
     {
       "kind": "paragraph",
       "source": "Each time Crimson Jack returns, add 1 to each of his traits (write this down on a piece of paper).",
       "pdf_page": 51,
-      "zh": "每次 Crimson Jack 回来时，为他的每个特质加 1（将其写在一张纸上）。"
+      "zh": "猩红杰克每次归来，所有属性各增加1点，用纸笔记录。"
     },
     {
       "kind": "paragraph",
       "source": "Crimson Jack projects an aura of fear. At the beginning of each hero’s turn, if that hero is in the same room as Crimson Jack, he or she must succeed on a Sanity roll of 3+ or lose 1 point from a mental trait and 1 point from a physical trait.",
       "pdf_page": 51,
-      "zh": "深红杰克散发出恐惧的气息。在每个英雄的回合开始时，如果该英雄与深红杰克在同一个房间，他或她必须在理智检定上取得3+的成功，否则会因精神特质而失去1点，因身体特质而失去1点。"
+      "zh": "猩红杰克散发着恐惧气场。每名英雄在自己的回合开始时，如果与他同处一室，必须进行理智检定，结果达到3+；失败则选择一项精神属性降低 1 点，并选择一项身体属性降低 1 点。"
     },
     {
       "kind": "heading",
@@ -103,13 +103,29 @@
       "kind": "paragraph",
       "source": "Crimson Jack’s hulking form looms over the body of your friend. He turns to you, his pale face distorted by a giant grin that never dies. But already you grow bored. Not to worry. You’re sure you saw a frat house just down the road . . .",
       "pdf_page": 51,
-      "zh": "猩红杰克庞大的身躯笼罩在你朋友的身上。他转向你，苍白的脸因永不停息的巨大笑容而扭曲。但你已经感到无聊了。不用担心。您确定您在路边看到了兄弟会的房子。 。 。"
+      "zh": "猩红杰克庞大的身躯俯立在你朋友的尸体上方。他转过身，苍白的脸被那永不消失的巨大笑容扭曲。可你已经开始无聊了。别担心，你记得就在沿路不远处，好像有一栋大学兄弟会的房子……"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 15,
+    "source_content_sha256": "100d348cb331174f00983999e080168c32d8a4f0e3767ec06920ff0de3cb4119",
+    "translation_content_sha256": "a8fd2f64af29aa930409439ba9a77536363d4f8d6bb0e0cae888e21298c6656f",
+    "reviewed_at": "2026-12-03T08:46:15.751992+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、检定与例外；规范名以组件目录为准。",
+      "跨章节术语及显式数量复核。",
+      "跨章节术语及显式数量复核。"
+    ]
+  }
 }

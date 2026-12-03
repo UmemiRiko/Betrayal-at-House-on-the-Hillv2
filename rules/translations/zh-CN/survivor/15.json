@@ -4,14 +4,14 @@
   "number": 15,
   "side": "survivor",
   "title_en": "Here There Be Dragons",
-  "title_zh": "这里有龙",
+  "title_zh": "此地有龙",
   "source_path": "rules/好人规则书.pdf",
   "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
   "source_content_sha256": "9f26e36fda95e138708508d65dc1cf3a96b8f293da3cf5344179055c9c8ba6fd",
   "pdf_pages": [
     17
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:28:05.741986+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "One of your fellow explorers stoops, picks up a scrap of paper from the fl oor, then mumbles something you can’t quite hear. Before you can ask your friend what it is, the front doors burst open. An enormous dragon roars in, rampaging and snorting fi re! Your friend frowns, then points, yelling, “Eat ’em, dragon! Eat them all!”",
       "pdf_page": 17,
-      "zh": "你的一个同伴“探索者”弯下腰，从地板上捡起一张纸片，然后咕哝了一些你听不清的话。在你问你的朋友这是什么之前，前门突然打开了。一条巨龙咆哮而来，狂暴喷火！你的朋友皱起眉头，然后指着大喊：“吃掉它们，龙！把它们全部吃掉！”"
+      "zh": "一位探索者同伴弯下腰，从地板上捡起一张纸片，低声念了些什么，你听不真切。还没来得及问他，大门便轰然敞开。一条巨龙咆哮着闯进来，横冲直撞，鼻中喷火！你的朋友皱起眉头，随即伸手一指，大喊：“吃掉他们，巨龙！把他们全吃了！”"
     },
     {
       "kind": "heading",
@@ -31,7 +31,7 @@
       "kind": "paragraph",
       "source": "The Dragon wants to kill you all. It can breathe fi re and bite. You’ll need special weapons and armor to defeat such a ferocious beast.",
       "pdf_page": 17,
-      "zh": "龙想要杀掉你们所有人。它可以喷火并咬人。你需要特殊的武器和盔甲来击败如此凶猛的野兽。"
+      "zh": "巨龙想杀死你们所有人。它会喷火，也会咬人。要击败这头凶兽，你们需要特殊的武器和盔甲。"
     },
     {
       "kind": "heading",
@@ -43,37 +43,37 @@
       "kind": "paragraph",
       "source": ". . . you slay the dragon.",
       "pdf_page": 17,
-      "zh": "。 。 。你杀死了龙。"
+      "zh": "杀死巨龙。"
     },
     {
       "kind": "heading",
       "source": "How to Slay the Dragon",
       "pdf_page": 17,
-      "zh": "如何屠龙"
+      "zh": "如何杀死巨龙"
     },
     {
       "kind": "paragraph",
       "source": "The Dragon is so tough that you’ll need the Antique Armor (a pentagonal item token), the Shield (another pentagonal item token), and the Spear card to have much chance at success. (The Antique Armor and Shield are both somewhere in the basement.)",
       "pdf_page": 17,
-      "zh": "龙是如此强大，你需要古董护甲（五边形物品标记），盾牌（另一个五边形物品标记）和长矛卡才有很大的成功机会。 （古董护甲和盾牌都在地下室的某个地方。）"
+      "zh": "巨龙极其强悍，只有借助古董盔甲（一枚五边形物品标记）、盾牌（另一枚五边形物品标记）以及长矛卡，才有较大的胜算。（古董盔甲和盾牌都在地下室的某处。）"
     },
     {
       "kind": "paragraph",
       "source": "Antique Armor: The Antique Armor is a unique item that’s different from the Armor item card. The Antique Armor can’t be stolen with a special attack. You can’t wear the Antique Armor and the Armor at the same time. You can use a full turn to put on the Antique Armor or take it off and give it to another character. You can’t move or do anything else during that turn. While you wear the Antique Armor, you take 5 less physical damage from attacks. It is heavy, though; you move 1 fewer space during your turn while wearing it. (Remember, you can always move at least 1 space every turn.) The Antique Armor doesn’t protect you against fi re or heat damage.",
       "pdf_page": 17,
-      "zh": "古董护甲：古董护甲是与护甲物品卡不同的独特物品。古董护甲无法通过特殊攻击被盗。古董护甲和护甲不能同时佩戴。您可以使用一整圈来戴上古董护甲，也可以将其脱下并交给另一个角色。在该回合中你不能移动或做任何其他事情。当你佩戴古董护甲时，你从攻击中获得的身体伤害会减少 5 个。但它很重；佩戴它时，您在回合中移动的距离减少了 1 个。 （请记住，每回合您至少可以移动 1 个空格。）古董护甲 不能保护您免受火灾或热损坏。"
+      "zh": "古董盔甲：这是一件独特的物品，与物品卡“护甲”不同，不能被特殊攻击偷走。古董盔甲与护甲不能同时穿戴。你可以花费整个回合穿上古董盔甲，或将其脱下并交给另一个角色；该回合不能移动或做任何其他事情。穿着时，你受到的攻击身体伤害减少5点。但它很沉重，使你在自己回合中可移动的距离减少1格。（记住，每回合你始终至少可以移动1格。）古董盔甲不能抵御火焰或高温造成的伤害。"
     },
     {
       "kind": "paragraph",
       "source": "Shield:When you carry the Shield, you’re immune to fi re and heat damage, but it’s very heavy: you move 1 fewer space each turn while you’re carrying it. If you’re both wearing the Antique Armor and carrying the Shield, you move 2 fewer spaces each turn. (Remember, you can always move at least 1 space.) Every hero in the same room as the hero carrying the Shield is immune to the Dragon’s fi re breathing attack.",
       "pdf_page": 17,
-      "zh": "护盾：当你携带护盾时，你不会受到火焰和热伤害，但它非常重：携带护盾时，每回合你移动的距离会减少 1 个。如果你们都穿着古董护甲并携带盾牌，则每回合您将少移动 2 个空格。 （记住，你总是可以移动至少 1 个空格。） 与携带盾牌的 英雄 位于同一房间的每一个 英雄 都免疫龙的喷火攻击。"
+      "zh": "盾牌：携带盾牌时，你免疫火焰和高温伤害。但它十分沉重，使你每回合可移动的距离减少1格。如果你同时穿着古董盔甲并携带盾牌，每回合可移动的距离减少2格。（记住，你始终至少可以移动1格。）与盾牌携带者处于同一房间的所有英雄，都免疫巨龙的喷火攻击。"
     },
     {
       "kind": "paragraph",
       "source": "Spear:The Spear is particularly good against the Dragon. In addition to the Spear’s Might bonus, when you are attacking or defending against the Dragon with a Might attack, add 4 to the result of your roll.",
       "pdf_page": 17,
-      "zh": "长矛：长矛对抗龙特别好。除了长矛的力量加成之外，当你用力量攻击或防御龙时，你的掷骰结果加4。"
+      "zh": "长矛：长矛对抗巨龙特别有效。除了长矛自身的力量加成，使用力量攻击巨龙，或防御巨龙的力量攻击时，你的检定结果额外加4。"
     },
     {
       "kind": "heading",
@@ -85,7 +85,7 @@
       "kind": "paragraph",
       "source": "If you’re hit by the Dragon’s fi re breathing attack, you can choose to discard an item and take 2 less physical damage. You can do this with multiple items at once, each time reducing the damage taken by 2. The traitor keeps track of the amount of damage you infl ict against the Dragon and announces when it has been slain.",
       "pdf_page": 17,
-      "zh": "如果你被龙的喷火攻击击中，你可以选择弃掉一件物品并少拿2件身体伤害。您可以同时使用多个物品执行此操作，每次将受到的伤害减少 2 点。 奸徒 会记录您对龙造成的伤害量，并宣布它何时被杀死。"
+      "zh": "如果被巨龙的喷火攻击击中，你可以弃掉一件物品，使受到的身体伤害减少2点。可以一次弃掉多件物品，每件都使伤害减少2点。奸徒会记录你们对巨龙造成的伤害，并在巨龙被杀时宣布。"
     },
     {
       "kind": "heading",
@@ -97,13 +97,29 @@
       "kind": "paragraph",
       "source": "The dragon quivers, then lies still as tendrils of smoke rise up from its nostrils. Its carcass is bloodied from combat, but not nearly so bloody as your friends. Now you must deal with the traitor, who stands grinning like an idiot. As you advance, your former friend realizes you mean to make restitution. “But this is a dream!” protests the traitor. Rather poignant, for last words.",
       "pdf_page": 17,
-      "zh": "龙颤抖着，然后一动不动地躺着，一缕缕烟雾从它的鼻孔中升起。它的尸体因战斗而沾满血迹，但不像你的朋友那么血腥。现在你必须对付那个站着傻笑的“奸徒”。随着你的进展，你以前的朋友意识到你打算赔偿。 “但这只是一个梦啊！”抗议“奸徒”。最后一句话，相当令人心酸。"
+      "zh": "巨龙颤抖着倒下，鼻孔中升起缕缕烟雾，随后一动不动。它的尸体因激战沾满鲜血，但比起你的朋友们还差得远。现在该收拾那个还在傻笑的奸徒了。你们步步逼近，昔日的朋友终于明白，你们要让他付出代价。“可这只是个梦啊！”奸徒抗议道。作为遗言，还真有些凄凉。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 14,
+    "source_content_sha256": "9f26e36fda95e138708508d65dc1cf3a96b8f293da3cf5344179055c9c8ba6fd",
+    "translation_content_sha256": "6a1d81566ff7a2d96d3281cd756a2570266409986fef8feccb1589bf7bb8902b",
+    "reviewed_at": "2026-12-03T08:46:15.725141+00:00",
+    "notes": [
+      "逐段对照英文复核叙事、检定、数量、时序、例外和胜负条件；组件名称按Catalog规范。",
+      "跨章节术语及显式数量复核。",
+      "跨章节术语及显式数量复核。"
+    ]
+  }
 }

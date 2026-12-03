@@ -21,14 +21,14 @@
   <div id="toast" role="status" hidden></div>
   <main>
     <section id="lobby" class="lobby">
-      <div class="intro"><span class="eyebrow">THE HOUSE IS WAITING</span><h2>门已打开。<br>谁先走进去？</h2><p>3–8 人共享同一座山屋。选择探索者，推开未知的门。<br>卡牌与剧本效果由你们阅读并结算。</p></div>
+      <div class="intro"><span class="eyebrow">THE HOUSE IS WAITING</span><h2>门已打开。<br>谁先走进去？</h2><p>3–12 人共享同一座山屋。选择探索者，推开未知的门。<br>卡牌与剧本效果由你们阅读并结算。</p></div>
       <div class="lobby-controls panel">
         <h3 id="join-title">坐到桌边</h3>
         <form id="join-form"><label>你的昵称<input id="nickname" name="nickname" maxlength="20" required placeholder="朋友们怎么称呼你"></label><button type="submit" class="primary">加入这局游戏</button></form>
         <div id="my-seat" hidden></div>
         <details id="recovery"><summary>换设备，恢复原座位</summary><form id="recover-form"><label>原座位<select id="restore-player" required></select></label><label>座位恢复码<input id="restore-code" required autocomplete="off" placeholder="加入时保存的恢复码"></label><button type="submit">恢复座位</button></form></details>
         <div id="lobby-players"></div>
-        <label id="expanded-setting" class="check-label room-setting" hidden><input id="expanded-players" type="checkbox"> 允许 7–8 人（同一角色面板的正反面可同时选用）</label>
+        <label id="expanded-setting" class="check-label room-setting" hidden><input id="expanded-players" type="checkbox"> 允许 7–12 人（勾选后同一角色面板的正反面可同时选用）</label>
         <button id="start" class="primary" hidden>开始探索 · 随机固定座次</button>
         <p class="hint">同色角色为同一面板的两面；6 人及以下时两面互斥，超过 6 人后可各选一面。恢复码可找主机从本地座位工具协助重置。</p>
       </div>

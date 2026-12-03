@@ -4,14 +4,14 @@
   "number": 7,
   "side": "traitor",
   "title_en": "Carnivorous Ivy",
-  "title_zh": "肉食性常春藤",
+  "title_zh": "食肉常春藤",
   "source_path": "rules/奸徒规则书.pdf",
   "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
   "source_content_sha256": "904a1742ee41c0dcb1f97db5e0a53c707fcd7ad61cddde13d59b411b87d1526f",
   "pdf_pages": [
     10
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:27:21.992174+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "You’ve always liked plants. Azaleas, asters, and vines—oh, yes, vines. Now you can feel tendrils creeping up the sides of the mansion and slithering through the windows. You know you must help the vines grow and grow. What do plants need to thrive? Light, water . . . and fertilizer. What would make a nice fertilizer? Ah! Of course! Your friends!",
       "pdf_page": 10,
-      "zh": "你一直很喜欢植物。杜鹃花、紫苑和藤蔓——哦，是的，藤蔓。现在你可以感觉到卷须爬上豪宅的侧面并滑入窗户。你知道你必须帮助葡萄藤不断成长。植物需要什么才能茁壮成长？光、水。 。 。和肥料。什么才能成为好的肥料？啊!当然！你的朋友们！"
+      "zh": "你一直喜欢植物：杜鹃、紫苑，还有藤蔓——没错，藤蔓。如今，你能感觉到卷须沿宅邸外墙攀爬，从窗户钻进来。你知道自己必须帮助藤蔓不断生长。植物茁壮成长需要什么？阳光、水……还有肥料。什么才是好肥料？啊，当然！你的朋友们！"
     },
     {
       "kind": "heading",
@@ -31,31 +31,31 @@
       "kind": "paragraph",
       "source": "Your explorer is still in the game but has turned traitor.",
       "pdf_page": 10,
-      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+      "zh": "你的探索者继续参与游戏，但已成为奸徒。"
     },
     {
       "kind": "paragraph",
       "source": "If you are carrying the Book, you must drop it. You cannot pick it up later.",
       "pdf_page": 10,
-      "zh": "如果您携带着书，则必须将其扔掉。您稍后无法再拾取它。"
+      "zh": "如果你持有‘书’，必须将它掉落；此后也不能再次拾取它。"
     },
     {
       "kind": "paragraph",
       "source": "Set aside numbered pairs of small orange monster tokens (Roots) and small green monster tokens (Tips) equal to twice the number of players (up to a maximum of 10 pairs). Each pair of these tokens represents a Creeper.",
       "pdf_page": 10,
-      "zh": "预留编号为小橙色怪物标记（根）和小绿色怪物标记（尖）的编号，数量等于玩家数量的两倍（最多 10 对）。每对标记 都代表一个苦力怕。"
+      "zh": "准备成对且编号相同的橙色小怪物标记（根株）和绿色小怪物标记（藤梢）。标记对数等于玩家人数的两倍，最多 10 对。每对标记表示一株藤蔓。"
     },
     {
       "kind": "paragraph",
       "source": "Put one Root token in each of the following Creeper rooms: Entrance Hall, Balcony, Bedroom, Chapel, Conservatory, Dining Room, Gardens, Grand Staircase, Graveyard, Master Bedroom, Patio, and Tower. You can’t put more than one Root token in a room. If there are more Creeper rooms in play than Root tokens, you choose which rooms have Roots. If you have more Root tokens than Creeper rooms, you can place additional Roots when the appropriate rooms are discovered.",
       "pdf_page": 10,
-      "zh": "将一根根标记放入以下每个爬行者房间：入口大厅、阳台、卧室、礼拜堂、温室、餐厅、花园、 大楼梯、墓园、主卧室、露台和塔楼。你不能在一个房间里放置超过一个根标记。如果爬行者房间在场多于根标记，您可以选择哪些房间有根。如果您的根标记多于爬行者房间，您可以在发现合适的房间时放置额外的根。"
+      "zh": "在以下每个藤蔓房间放置一个根株标记：入口大厅、阳台、卧室、礼拜堂、温室、餐厅、花园、大楼梯、墓园、主卧室、露台和塔楼。每个房间最多放置一个根株标记。如果已发现的藤蔓房间多于根株标记，由你决定放在哪些房间；如果根株标记多于已发现的藤蔓房间，之后发现上述房间时可以继续放置。"
     },
     {
       "kind": "paragraph",
       "source": "Put a Tip token in each room with a Root token.",
       "pdf_page": 10,
-      "zh": "在每个有根标记的房间里放置一个提示标记。"
+      "zh": "在每个根株标记所在房间，放置与之配对的藤梢标记。"
     },
     {
       "kind": "heading",
@@ -67,7 +67,7 @@
       "kind": "paragraph",
       "source": "They’re up to something . . . something that can destroy your beloved vines. The heroes can make a special item using the rules in the Secrets of Survival booklet.",
       "pdf_page": 10,
-      "zh": "他们在搞事。 。 。可以摧毁你心爱的藤蔓的东西。 英雄可以使用好人规则书小册子中的规则制作特殊物品。"
+      "zh": "他们在谋划某种能够摧毁你心爱藤蔓的东西。英雄可以按照‘好人规则书’本章的规则制造一件特殊物品。"
     },
     {
       "kind": "heading",
@@ -79,43 +79,43 @@
       "kind": "paragraph",
       "source": ". . . all the heroes are dead or the special item they’ve made has been destroyed.",
       "pdf_page": 10,
-      "zh": "。 。 。所有英雄都死了或者他们制作的特殊物品已被毁坏。"
+      "zh": "所有英雄死亡，或他们制造的特殊物品被毁。"
     },
     {
       "kind": "paragraph",
       "source": "To destroy the special item, fi rst steal it from whichever hero has it. (See “Special Attacks” on page 13 of the rulebook.) Then end your turn in the Chasm, Furnace Room, or Underground Lake to cast the item to its doom.",
       "pdf_page": 10,
-      "zh": "要销毁特殊物品，首先从英雄拥有它的地方偷走它。 （参见规则手册第13页的“特殊攻击”。）然后在深渊、熔炉房或地下湖结束你的回合，将物品扔向毁灭。"
+      "zh": "要毁掉该特殊物品，先从持有它的英雄手中将其偷走，详见基础规则书第 13 页‘特殊攻击’。随后，在深渊、熔炉房或地下湖结束你的回合，即可将其丢入并彻底销毁。"
     },
     {
       "kind": "heading",
       "source": "Creepers",
       "pdf_page": 10,
-      "zh": "苦力怕"
+      "zh": "藤蔓"
     },
     {
       "kind": "stats",
       "source": "Speed 2 Might 5 Sanity 3",
       "pdf_page": 10,
-      "zh": "速度 2 力量 5 理智 3"
+      "zh": "速度 2；力量 5；理智 3。"
     },
     {
       "kind": "paragraph",
       "source": "A Creeper can grow and expand. To grow a Creeper, you can move its Tip, but the Root never leaves the room where it started.",
       "pdf_page": 10,
-      "zh": "爬行者可以生长和扩张。要种植爬行物，您可以移动其尖端，但根永远不会离开它开始的房间。"
+      "zh": "藤蔓能够生长延伸：移动它的藤梢即可表示生长，但根株始终留在最初放置的房间。"
     },
     {
       "kind": "paragraph",
       "source": "If a Tip enters the Mystic Elevator, the Elevator won’t function until the Tip leaves.",
       "pdf_page": 10,
-      "zh": "如果小费进入神秘电梯，则在小费离开之前电梯将不会运行。"
+      "zh": "如果藤梢进入神秘电梯，电梯在藤梢离开前无法运行。"
     },
     {
       "kind": "paragraph",
       "source": "Roots don’t slow explorer movement, but Tips do.",
       "pdf_page": 10,
-      "zh": "根部不会减慢探索者的运动，但尖端会减慢。"
+      "zh": "根株不会阻碍探索者移动，藤梢会。"
     },
     {
       "kind": "heading",
@@ -127,37 +127,37 @@
       "kind": "paragraph",
       "source": "Roots don’t move and can’t attack or be attacked, but Tips can.",
       "pdf_page": 10,
-      "zh": "根部不能移动，不能攻击或被攻击，但尖端可以。"
+      "zh": "根株不能移动、攻击或被攻击，藤梢则可以。"
     },
     {
       "kind": "paragraph",
       "source": "If a Tip defeats a hero in physical combat, the hero takes no damage. He or she is instead grabbed by the Tip and drops all items, which remain in that room. The Ttip then ends its movement.",
       "pdf_page": 10,
-      "zh": "如果小费在物理战斗中击败了英雄，则英雄不会受到任何伤害。相反，他或她被提示抓住并掉落了留在该房间中的所有物品。然后 Ttip 结束其运动。"
+      "zh": "如果藤梢在身体战斗中击败一名英雄，该英雄不受到伤害，而是被藤梢抓住，并将所有物品掉落在原房间。藤梢随后结束移动。"
     },
     {
       "kind": "paragraph",
       "source": "Other Tips can’t attack a grabbed hero, but you can.",
       "pdf_page": 10,
-      "zh": "其他提示无法攻击已抓住的英雄，但你可以。"
+      "zh": "其他藤梢不能攻击已被抓住的英雄，但你可以。"
     },
     {
       "kind": "paragraph",
       "source": "When a Tip starts its turn grabbing a hero, it moves 2 spaces that turn toward its matching Root instead of taking its normal movement. A Tip can take any path back to the Root. Tips carrying grabbed heroes can’t attack.",
       "pdf_page": 10,
-      "zh": "当尖端开始抓住英雄时，它会移动 2 个空间，转向其匹配的根，而不是采取正常的移动。提示可以通过任何路径返回根。提示携带抓到的英雄无法攻击。"
+      "zh": "如果藤梢在自己的回合开始时正抓着英雄，它本回合改为朝与之配对的根株移动 2 格，不使用普通移动。它可以选择任意路线返回根株。抓着英雄的藤梢不能攻击。"
     },
     {
       "kind": "paragraph",
       "source": "At the beginning of a Creeper’s turn, any grabbed heroes at that Creeper’s Root are killed and mulched. Remove that Creeper (Root and Tip).",
       "pdf_page": 10,
-      "zh": "在爬行者回合开始时，任何抓住该爬行者根部的“英雄”都会被杀死并覆盖。移除爬行物（根部和尖端）。"
+      "zh": "在一株藤蔓的回合开始时，若被它抓住的英雄已位于该藤蔓的根株所在房间，该英雄死亡并化作肥料。随后移除该株藤蔓，包括根株和藤梢。"
     },
     {
       "kind": "paragraph",
       "source": "The Bell has no effect on grabbed heroes. The Spirit Board has no effect on Tips.",
       "pdf_page": 10,
-      "zh": "铃铛对抓取的英雄没有影响。 通灵板 对提示没有影响。"
+      "zh": "‘铃铛’对被抓住的英雄无效；‘通灵板’对藤梢无效。"
     },
     {
       "kind": "heading",
@@ -169,13 +169,27 @@
       "kind": "paragraph",
       "source": "You lie in the master bedroom, watching the vines creep across the ceiling above you and slither across the sheets. The house is so peaceful now. Soon you will have to fi nd more “friends” to feed your precious vines. You always did have a green thumb.",
       "pdf_page": 10,
-      "zh": "你躺在主卧室里，看着藤蔓爬过你头顶的天花板，滑过床单。现在家里太安静了。很快你就必须找到更多的“朋友”来喂养你珍贵的葡萄藤。你一直都是园艺高手。"
+      "zh": "你躺在主卧室里，看着藤蔓爬过头顶的天花板，在床单上蜿蜒游走。屋子如今如此宁静。很快，你就得再找些‘朋友’，喂养你珍爱的藤蔓。你果然一直很有园艺天分。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 26,
+    "source_content_sha256": "904a1742ee41c0dcb1f97db5e0a53c707fcd7ad61cddde13d59b411b87d1526f",
+    "translation_content_sha256": "9f6ac420e5e902072e543832654b4f8d505f485262b0ff4270b9890199113df1",
+    "reviewed_at": "2026-12-03T08:37:48.495455+00:00",
+    "notes": [
+      "核对标记配对、抓捕返回根株的时机、每株献祭后移除，以及特殊物品销毁条件。"
+    ]
+  }
 }

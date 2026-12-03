@@ -4,14 +4,14 @@
   "number": 25,
   "side": "survivor",
   "title_en": "Voodoo",
-  "title_zh": "巫毒教",
+  "title_zh": "巫毒",
   "source_path": "rules/好人规则书.pdf",
   "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
   "source_content_sha256": "809a48332a5ca3d4986299b39988aaa7b9663d9410d892336a534e0a8ed128d1",
   "pdf_pages": [
     27
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:28:57.399211+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "You crack a journal you found, seeing that instead of a diary, each page contains a taped-down photograph of what looks for all the world like a voodoo doll. All of the pictures have been defaced. Each one has a big red mark slashed through the image. Weird. But wait—the last few pictures are not defaced. That one sort of looks like one of your friends! And this one sort of looks like you . . .",
       "pdf_page": 27,
-      "zh": "你打开找到的一本日记，发现每一页都不是日记，而是一张用胶带粘起来的照片，照片上的东西在全世界看来都像巫毒娃娃。所有的照片都被污损了。每一张图像上都有一个巨大的红色标记。诡异的。但是等等——最后几张照片没有被污损。那个人看起来像你的一位朋友！而这个看起来有点像你。 。 。"
+      "zh": "你翻开找到的一本日志，却发现里面不是文字：每页都用胶带贴着一张照片，拍的分明是巫毒娃娃。照片都被涂坏了，每张图像上都划着一道大大的红杠。真怪。等等——最后几张没有被涂坏。那一只似乎有点像你的某位朋友！而这一只，似乎有点像你……"
     },
     {
       "kind": "heading",
@@ -31,7 +31,7 @@
       "kind": "paragraph",
       "source": "The traitor has hidden voodoo dolls throughout the house. Each one is linked to a hero. The dolls are in dangerous places. As the Turn/Damage track advances, the effects of these voodoo dolls will get worse.",
       "pdf_page": 27,
-      "zh": "奸徒在整个房子里隐藏着巫毒娃娃。每一个都链接到一个英雄。娃娃们身处危险的地方。随着回合/伤害赛道的推进，这些巫毒娃娃的效果会变得更糟。"
+      "zh": "奸徒将巫毒娃娃藏在屋内各处，每只都与一名英雄相连。娃娃们被放在危险的地方。随着回合／伤害轨道前进，娃娃的影响会越来越严重。"
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
       "kind": "paragraph",
       "source": ". . . you destroy all of the dolls and at least half (rounding up) of the heroes who began the haunt are still alive.",
       "pdf_page": 27,
-      "zh": "。 。 。你摧毁了所有的娃娃，并且开始了作祟的英雄中至少有一半（向上取整）还活着。"
+      "zh": "摧毁所有娃娃，且作祟开始时的英雄中至少有一半（向上取整）仍然存活。"
     },
     {
       "kind": "heading",
@@ -61,19 +61,19 @@
       "kind": "paragraph",
       "source": "In this haunt, explorers do not have to stop when they enter a previously unexplored room with a symbol",
       "pdf_page": 27,
-      "zh": "在这个作祟、探索者进入之前未探索过的带有符号的房间时不必停下来"
+      "zh": "本次作祟中，探索者进入此前未探索过的、带符号的房间时，不必停下"
     },
     {
       "kind": "paragraph",
       "source": ". You can explore as many new rooms as you wish, drawing a card only if the room where you end your movement has a symbol. You must also draw a card if you search for a doll in a newly discovered room with a symbol. Move to a room where you think any voodoo doll is hidden. (The traitor’s clues will help you fi gure out which rooms have dolls.) Attempt a Knowledge roll of 2+ to search for a doll in the room. If you succeed, ask the traitor if that room contains a doll; he or she must answer truthfully and tell you which doll it is. (You won’t fi nd the doll unless you’re in the right room.) You can search only one room during your turn Once you fi nd a doll, you can automatically destroy it if it corresponds to you. You can fi nd the location of any doll, but you can destroy only your own doll.",
       "pdf_page": 27,
-      "zh": "。你可以探索任意数量的新房间，只有当你结束移动的房间有符号时才抽一张牌。如果您在新发现的带有符号的房间中寻找洋娃娃，您还必须抽一张牌。移至您认为藏有巫毒娃娃的房间。 （奸徒的线索将帮助您找出哪些房间有玩偶。）尝试2+的知识检定在房间里搜索玩偶。如果你成功了，询问奸徒那个房间里是否有娃娃；他或她必须如实回答并告诉您这是哪个娃娃。 （除非你在正确的房间里，否则你不会找到娃娃。） 在你的回合中你只能搜索一个房间一旦你找到一个娃娃，如果它与你对应，你可以自动摧毁它。你可以找到任何娃娃的位置，但你只能摧毁自己的娃娃。"
+      "zh": "。你可以任意探索多个新房间，仅当结束移动的房间带有符号时才抽牌。如果你在新发现的带符号房间搜索娃娃，也必须抽牌。进入你怀疑藏有巫毒娃娃的房间，奸徒给出的线索能帮助判断。进行知识检定，结果须达2+，以搜索房内的娃娃。成功后，询问奸徒房内是否有娃娃；奸徒必须如实回答，并告诉你是哪只娃娃。（只有来到正确的房间才能找到娃娃。）每个自己的回合，你只能搜索一个房间。找到与你对应的娃娃后，可以自动将其摧毁。你可以查明任何娃娃的位置，但只能摧毁自己的娃娃。"
     },
     {
       "kind": "paragraph",
       "source": "If a hero dies, that hero’s doll is also destroyed.",
       "pdf_page": 27,
-      "zh": "如果英雄死亡，那么英雄的人偶也会被破坏。"
+      "zh": "如果一名英雄死亡，与其对应的娃娃也被摧毁。"
     },
     {
       "kind": "heading",
@@ -85,13 +85,27 @@
       "kind": "paragraph",
       "source": "You snatch up the doll, looking into its button eyes. Eyes, for all their lifelessness, still eerily like your own. No! You dash the doll, over and over, upon the fl oor. The button eyes shatter. The stitching bursts. Finally, even the material splits, leaving only rents of fabric and debris. The doll is destroyed. Wait—what have you done? That wasn’t the brightest thing to do with a voodoo doll. You don’t feel well . . . but it could have been much worse.",
       "pdf_page": 27,
-      "zh": "你抓起娃娃，看着它的纽扣眼睛。眼睛，尽管毫无生气，却仍然和你自己的一样。不！你把娃娃一遍又一遍地摔在地板上。按钮的眼睛破碎了。缝线破裂。最后，连材料也裂开，只留下织物和碎片。娃娃被毁了。等等——你做了什么？对于巫毒娃娃来说，这并不是最聪明的事情。你感觉不舒服。 。 。但情况可能会更糟。"
+      "zh": "你抓起娃娃，凝视它的纽扣眼睛。尽管毫无生气，那双眼睛仍诡异地像你自己。不！你将娃娃一遍又一遍地摔向地板。纽扣眼睛碎裂，缝线绷断，最后连布料也撕开，只剩破布和碎片。娃娃被摧毁了。等等——你做了什么？这样对待巫毒娃娃可不怎么明智。你感到不太舒服……但原本可能糟糕得多。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 12,
+    "source_content_sha256": "809a48332a5ca3d4986299b39988aaa7b9663d9410d892336a534e0a8ed128d1",
+    "translation_content_sha256": "661887db1ae3d9ae545df9f4f791bf545deae4cb3d7b6e0fe39c57f1a6ffdcce",
+    "reviewed_at": "2026-12-03T08:37:48.412332+00:00",
+    "notes": [
+      "逐段对照英文复核叙事、检定、数量、时序、例外和胜负条件；组件名称按Catalog规范。"
+    ]
+  }
 }

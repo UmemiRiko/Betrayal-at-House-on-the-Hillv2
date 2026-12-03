@@ -11,7 +11,7 @@
   "pdf_pages": [
     19
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:28:12.585697+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "As you move through the room, some of the debris begins to shake. You stoop to examine it, but it lifts off the fl oor, quickly followed by more. Soon, a cloud of broken objects spins through the air, and you hear a cackle of insane laughter as pieces of junk begin to launch themselves towards you.",
       "pdf_page": 19,
-      "zh": "当你穿过房间时，一些碎片开始摇晃。你弯下身去检查它，但它从地板上升了起来，很快又出现了更多。很快，一团破碎的物体在空中旋转，当垃圾碎片开始向你发射时，你会听到一阵疯狂的笑声。"
+      "zh": "你穿过房间时，一些杂物开始颤动。你俯身查看，它们却离地升起，紧接着更多东西也飞了起来。很快，无数破碎的物件在空中盘旋；伴随着一阵疯狂的尖笑，碎片纷纷朝你射来。"
     },
     {
       "kind": "heading",
@@ -31,7 +31,7 @@
       "kind": "paragraph",
       "source": "Set aside several pentagonal item tokens to represent Candles.",
       "pdf_page": 19,
-      "zh": "留出几个五角形物品标记来代表蜡烛。"
+      "zh": "取出若干五边形物品标记，代表蜡烛，放在一旁备用。"
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
       "kind": "paragraph",
       "source": "They are trying to kill you.",
       "pdf_page": 19,
-      "zh": "他们想杀了你。"
+      "zh": "它们想杀死你们。"
     },
     {
       "kind": "heading",
@@ -55,19 +55,19 @@
       "kind": "paragraph",
       "source": ". . . you exorcise the Poltergeist.",
       "pdf_page": 19,
-      "zh": "。 。 。你驱除恶作剧鬼。"
+      "zh": "成功驱除吵闹鬼。"
     },
     {
       "kind": "heading",
       "source": "How to Perform the Exorcism",
       "pdf_page": 19,
-      "zh": "如何进行驱魔"
+      "zh": "如何进行驱魔仪式"
     },
     {
       "kind": "paragraph",
       "source": "This exorcism ritual requires the burning of Candles. Once each turn, if you are in the Kitchen, Dining Room, Chapel, or Gallery, you can attempt a Speed roll of 3+ to fi nd a Candle. (More than one Candle can be found in the same room.) If successful, place a Candle token on your character card. If you are carrying a Candle, you may discard it in any room on the fl oor where the haunt was revealed and attempt a Knowledge roll of 5+. If successful, place the Candle token in that room; no more Knowledge rolls may be made in that room. If you fail, the Candle is lost; return the token to the set-aside pile. Once a Candle token has been placed in a room, it cannot be picked up by the Poltergeist or the traitor. When you have placed a number of Candle tokens equal to the number of heroes when the haunt was revealed, you exorcise the Poltergeist. A hero with the Candle item card can use (and discard) that item instead of a Candle token when attempting a Knowledge roll. Put a pentagonal item token in that room on a success.",
       "pdf_page": 19,
-      "zh": "这种驱魔仪式需要燃烧蜡烛。每回合一次，如果您位于厨房、餐厅、礼拜堂或画廊，您可以尝试3+的速度检定来找到蜡烛。 （同一个房间里可以找到多个蜡烛。）如果成功，在你的角色卡上放置一个蜡烛标记。如果你携带着蜡烛，你可以在作祟被揭露的楼层的任何房间里弃掉它，并尝试5+的知识检定。如果成功，将蜡烛标记放入该房间；那个房间里不能再制作知识卷。如果失败，蜡烛就会丢失；将标记放回预留堆中。一旦蜡烛标记被放置在房间中，它就不能被恶作剧鬼或奸徒拾取。当你放置的蜡烛标记的数量等于作祟被揭示时的英雄的数量时，你就可以驱除恶作剧鬼。当尝试使用知识检定时，带有蜡烛物品卡的英雄可以使用（和弃掉）该物品来代替蜡烛标记。在那个房间里放一个五边形物品标记就成功了。"
+      "zh": "这个驱魔仪式需要燃烧蜡烛。在自己的回合中，若你位于厨房、餐厅、礼拜堂或画廊，可尝试一次速度检定，以 3+ 的结果寻找蜡烛。同一房间可以找到不止一根蜡烛。成功时，将一枚蜡烛标记放在你的人物卡上。若你携带蜡烛，可以在作祟揭示时所在楼层的任意房间弃掉一枚蜡烛标记，并尝试知识检定，目标为 5+。成功时，将这枚蜡烛标记留在该房间；此后不能再在该房间进行用于这项驱魔仪式的知识检定。失败时，蜡烛消耗掉，将标记放回备用堆。已经留在房间内的蜡烛标记不能被吵闹鬼或奸徒拾取。当房间内放置的蜡烛标记总数达到作祟揭示时的英雄人数，就成功驱除了吵闹鬼。持有“蜡烛”物品牌的英雄在尝试这项知识检定时，也可以使用并弃掉该牌，替代一枚蜡烛标记；成功时在该房间放一枚五边形物品标记。"
     },
     {
       "kind": "heading",
@@ -79,7 +79,7 @@
       "kind": "paragraph",
       "source": "The Poltergeist is immune to Might attacks, and it cannot be harmed by the Revolver. The Dynamite does affect it (the Traitor’s Tome describes what happens). Any hero in the room with the Poltergeist may attack it with Speed. If you defeat it, you infl ict no damage, but you can steal one item it is carrying. If it defeats you, take 1 die of physical damage (instead of normal combat damage). A hero carrying the Ring, the Skull, or the Bell can attack the Poltergeist with Sanity. If you defeat it, decrease the Turn/Damage track by the difference in your rolls. If it defeats you, take 1 die of mental damage (instead of normal combat damage).",
       "pdf_page": 19,
-      "zh": "恶作剧鬼免疫力量攻击，也不会被左轮手枪伤害。 炸药确实会影响它（奸徒规则书描述了发生的情况）。房间里有恶作剧鬼的任何英雄都可以用速度攻击它。如果你击败它，你不会造成任何伤害，但你可以偷走它携带的一件物品。如果它击败了你，则承受 1 个 身体伤害 骰子（而不是正常的战斗伤害）。携带“戒指”、“头骨”或“铃铛”的“英雄”可以用“理智”攻击恶作剧鬼。如果你击败了它，则根据掷骰数的差异来减少回合/伤害轨迹。如果它击败了你，则承受 1 个 精神伤害 骰子（而不是正常的战斗伤害）。"
+      "zh": "吵闹鬼免疫力量攻击，左轮手枪也不能伤害它。炸药可以影响它，具体结果由奸徒规则书说明。与吵闹鬼同房间的任意英雄都可以用速度攻击它。若你获胜，不造成伤害，改为偷取它携带的一件物品；若它获胜，你受到掷 1 枚骰子所示点数的身体伤害，替代通常的战斗伤害。携带戒指、头骨或铃铛的英雄还可以用理智攻击吵闹鬼。若你获胜，将回合／伤害轨道的数值降低双方掷骰结果的差值；若它获胜，你受到掷 1 枚骰子所示点数的精神伤害，替代通常的战斗伤害。"
     },
     {
       "kind": "heading",
@@ -91,13 +91,27 @@
       "kind": "paragraph",
       "source": "The candle sputters and burns your hand as you numbly recite the words for the fi nal time. With a sickening crash, the airborne debris fl ies in all directions, overturning tables and denting the walls. Then, all is still.",
       "pdf_page": 19,
-      "zh": "当你最后一次麻木地背诵这些单词时，蜡烛发出噼啪声，灼伤了你的手。随着一声令人作呕的撞击声，空气中的碎片飞向四面八方，掀翻了桌子，使墙壁凹陷。然后，一切归于平静。"
+      "zh": "你麻木地最后一次念出咒文，蜡烛噼啪作响，烫伤了你的手。随着一声令人心悸的巨响，空中的杂物朝四面八方飞散，掀翻桌子，在墙上砸出凹痕。随后，一切归于寂静。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 13,
+    "source_content_sha256": "78f6ec90264f10f0aa24ed2ade1463f15887444de9bbe86c8de4c83899be45d6",
+    "translation_content_sha256": "22d49f9ca6a3779a37739fd5efd77fa8300bfcfbee0a6f7f1afd9023f4aa54e9",
+    "reviewed_at": "2026-12-03T08:37:48.394303+00:00",
+    "notes": [
+      "统一 Poltergeist 为吵闹鬼；区分蜡烛物品牌与蜡烛标记；澄清仪式检定、战斗差值及骰子伤害。"
+    ]
+  }
 }

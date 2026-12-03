@@ -4,14 +4,14 @@
   "number": 48,
   "side": "survivor",
   "title_en": "Stacked Like Cordwood",
-  "title_zh": "像桑木一样堆叠",
+  "title_zh": "尸积如柴",
   "source_path": "rules/好人规则书.pdf",
   "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
   "source_content_sha256": "e190e23f1cbe02df342e3d95a85b5b82dbe70a7691b11ce6588fc3169f87b9a1",
   "pdf_pages": [
     52
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:33:26.206851+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "While you were driving to this mansion, one of your companions spoke of a series of grisly deaths that took place here fi ve years ago. A group of teenagers had sneaked away from the safety of their summer camp to explore the House on the Hill. They hoped for an amorous interlude . . . until a madman slaughtered them one by one. Your companion told you that the murderer couldn’t be killed and that his mangled body always returns to kill again. Now one of you has seen the madman’s picture hanging in the hallway. Judging from the portrait, he looks like he could be a relative of one of your companions—the one who told you the story. Peering through a doorway, you see your traitorous companion standing in a room with bodies stacked like cordwood. And then you hear someone—or something— walk through the front door.",
       "pdf_page": 52,
-      "zh": "当你开车前往这座宅邸时，你的一位同伴谈到了五年前这里发生的一系列可怕的死亡事件。一群青少年偷偷溜出了安全的夏令营，去探索山上的房子。他们希望能有一段浪漫的插曲。 。 。直到一个疯子将他们一一屠杀。你的同伴告诉你，凶手是杀不掉的，他残破的尸体总是会再次杀人。现在你们中的一个人看到了挂在走廊上的疯子的照片。从肖像来看，他看起来可能是你的一位同伴的亲戚，也就是告诉你这个故事的人。从门口往外看，你会看到你的叛徒同伴站在房间里，尸体像柴木一样堆在一起。然后你听到有人——或什么东西——走进前门。"
+      "zh": "开车前往宅邸的路上，一位同伴说起五年前发生在这里的一连串惨死事件。一群少年偷偷溜出安全的夏令营，来探索山丘上的房屋。他们本想找个地方谈情说爱……却被一个疯子逐一屠杀。同伴说，那个凶手杀不死，残破的身躯总会再次回来杀人。如今，你们中有人看到了走廊里悬挂的疯子画像。看画像上的面容，他似乎是某位同伴的亲戚——就是讲故事的那个人。你从门口望进去，看见背叛你们的同伴站在一间尸体堆积如柴的房间里。接着，某个人——或某种东西——从前门走了进来。"
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
       "kind": "paragraph",
       "source": "The traitor is working with Crimson Jack, a supernatural serial killer. Jack can be permanently killed only with a cursed weapon hidden in the house. If you defeat him any other way, he will return stronger than ever.",
       "pdf_page": 52,
-      "zh": "奸徒 正在与超自然连环杀手 Crimson Jack 合作。杰克只能用藏在房子里的被诅咒的武器永久杀死。如果你以其他方式击败他，他会比以往更强大地回归。"
+      "zh": "奸徒正与超自然连环杀手猩红杰克联手。只有藏在屋内的一件诅咒武器才能永久杀死杰克。以任何其他方式击败他，他都会再次归来，而且比以前更强。"
     },
     {
       "kind": "heading",
@@ -55,7 +55,7 @@
       "kind": "paragraph",
       "source": ". . . you fi nd the cursed weapon and use it to kill Crimson Jack.",
       "pdf_page": 52,
-      "zh": "。 。 。你找到了被诅咒的武器并用它杀死了猩红杰克。"
+      "zh": "……找到诅咒武器，并用它杀死猩红杰克。"
     },
     {
       "kind": "heading",
@@ -67,19 +67,19 @@
       "kind": "paragraph",
       "source": "You know there’s a cursed weapon in the house: the Axe, the Spear, the Blood Dagger, or the Sacrifi cial Dagger (your choice). If the heroes don’t have the cursed weapon, they must search for it. It’s located in one of the following rooms: Library, Chapel, Vault, or Attic. Once during your turn, you can attempt a Knowledge roll of 3+ in any of these rooms to fi nd it. (The Vault must be open.) If you succeed, search through the appropriate stack for a cursed weapon of your choice, take it, and shuffl e that stack. The heroes must then fi gure out how to use the cursed weapon against Crimson Jack. If you are in the same room as the cursed weapon, you can attempt a Might roll or a Knowledge roll of 5+ to study it. If you succeed, put a Might Roll or Knowledge Roll token (depending on the trait used) on your character card. When the heroes have collected a number of those tokens equal to the number of players, they understand how the cursed weapon can be used to kill Crimson Jack. Thereafter, if any hero defeats Crimson Jack using the cursed weapon, Crimson Jack is killed permanently.",
       "pdf_page": 52,
-      "zh": "你知道房子里有一件被诅咒的武器：斧头、长矛、鲜血匕首或牺牲匕首（你的选择）。如果英雄没有诅咒武器，他们就必须寻找它。它位于以下房间之一：图书馆、礼拜堂、金库或阁楼。一旦轮到你，你就可以在这些房间中的任何一个中尝试进行 3+ 的知识检测来找到它。 （金库必须打开。）如果成功，请在适当的堆栈中搜索您选择的诅咒武器，拿走它，然后洗牌该堆栈。然后英雄必须弄清楚如何使用被诅咒的武器来对抗猩红杰克。如果你和诅咒武器在同一个房间，你可以尝试5+的力量检定或知识检定来研究它。如果成功，请在角色卡上放置力量卷或知识检定标记（取决于所使用的特质）。当英雄收集到与玩家数量相同的标记时，他们就会明白如何使用诅咒武器杀死猩红杰克。此后，如果任何英雄使用诅咒武器击败猩红杰克，猩红杰克将被永久杀死。"
+      "zh": "你们知道屋内有一件诅咒武器，可自行从斧头、长矛、鲜血匕首或献祭匕首中选择。如果英雄尚未持有选定的诅咒武器，就必须搜索。它位于图书馆、礼拜堂、金库或阁楼之一。你的每个回合可以在其中一个房间尝试一次知识检定，结果达到3+便找到武器（金库必须已经打开）。成功后，从相应牌堆中找出你选择的诅咒武器，拿取它，然后洗混该牌堆。\n接下来，英雄必须弄清如何用诅咒武器对付猩红杰克。只要与诅咒武器同处一室，你就可以尝试力量或知识检定，结果达到5+即可完成研究。成功后，根据所用属性，将一个力量检定标记或知识检定标记放在自己的角色卡上。英雄累计获得数量等于玩家人数的这两类标记后，就掌握了杀死猩红杰克的方法。从此，任何英雄使用诅咒武器击败猩红杰克，都会将他永久杀死。"
     },
     {
       "kind": "heading",
       "source": "You Must Do This . . .",
       "pdf_page": 52,
-      "zh": "你必须这样做。 。 。"
+      "zh": "你必须这样做……"
     },
     {
       "kind": "paragraph",
       "source": ". . . at the beginning of your turn. Crimson Jack exudes an aura of fear. If you’re in the same room as Crimson Jack, you must succeed on a Sanity roll of 3+ or lose 1 point from a mental trait and 1 point from a physical trait.",
       "pdf_page": 52,
-      "zh": "。 。 。在你的回合开始时。赤红杰克散发着恐惧的气息。如果你和 Crimson Jack 在同一个房间，你必须在 理智检定 上取得 3+ 的成功，否则会因精神特征而失去 1 点，因身体特征而失去 1 点。"
+      "zh": "……在你的回合开始时。猩红杰克散发着恐惧气场。如果你与他同处一室，必须进行理智检定，结果达到3+；失败则选择一项精神属性降低 1 点，并选择一项身体属性降低 1 点。"
     },
     {
       "kind": "heading",
@@ -91,13 +91,29 @@
       "kind": "paragraph",
       "source": "Crimson Jack shivers on the end of the weapon, but he keeps pushing his way forward, that terrible smile never wavering. Just as his hands reach for your neck, Jack fades from view, and your weapon falls to the fl oor. As you leave, you look at Crimson Jack’s portrait on the wall. The killer is gone . . . for now.",
       "pdf_page": 52,
-      "zh": "猩红杰克在武器的末端颤抖着，但他继续向前推进，那可怕的微笑从未动摇过。就在他的手伸向你的脖子时，杰克从视野中消失了，你的武器掉到了地板上。当你离开时，你会看到墙上的猩红杰克的肖像。凶手已经消失了。 。 。目前。"
+      "zh": "猩红杰克在武器尖端颤抖，却仍不断向前逼近，那可怕的笑容始终未变。就在双手即将掐住你的脖子时，杰克的身影消散，武器落在地板上。离开时，你看了一眼墙上的猩红杰克画像。杀手消失了……暂时如此。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 13,
+    "source_content_sha256": "e190e23f1cbe02df342e3d95a85b5b82dbe70a7691b11ce6588fc3169f87b9a1",
+    "translation_content_sha256": "26fc53fb9e939f93c09f8ed890905ff1182a988de9b050ddf5c3b5c1c5aee4c6",
+    "reviewed_at": "2026-12-03T08:46:15.749232+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、检定与例外；规范名以组件目录为准。",
+      "跨章节术语及显式数量复核。",
+      "跨章节术语及显式数量复核。"
+    ]
+  }
 }

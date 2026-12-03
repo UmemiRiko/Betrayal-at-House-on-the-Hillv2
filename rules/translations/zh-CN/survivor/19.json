@@ -11,7 +11,7 @@
   "pdf_pages": [
     21
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:28:25.634822+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "You have long heard that this house is the home of an ancient evil force. The gallery is lined with many antique paintings, beautifully framed but now collecting dust. As you gaze at the works of art, your eye falls upon one that looks strangely familiar. You see the face of one of your friends, but marred by age and mortal wounds. Beneath the painting is a dusty placard reading: “To a friend for the ages. May death itself refuse you while this ward endures.”",
       "pdf_page": 21,
-      "zh": "你早就听说这所房子是远古邪恶势力的家园。画廊里摆满了许多古董画，装框精美，但现已落满灰尘。当你凝视艺术作品时，你的目光会落在一件看起来异常熟悉的作品上。你看到了一位朋友的脸，但他的脸因年龄和致命伤而受损。这幅画下面有一张布满灰尘的标语牌，上面写着：“献给一位多年的朋友。愿死亡本身拒绝你，而这个病房依然存在。”"
+      "zh": "你早就听说，这座房子是远古邪恶力量的巢穴。画廊挂满了古老的画作，画框精美，如今却积满灰尘。欣赏这些艺术品时，一幅异常熟悉的肖像吸引了你的目光。那是你一位朋友的脸，却被衰老与致命伤毁坏得不成样子。画下有一块布满灰尘的铭牌，上面写着：“献给千古之友。只要这道庇护长存，愿死亡本身也拒绝接纳你。”"
     },
     {
       "kind": "heading",
@@ -31,7 +31,7 @@
       "kind": "paragraph",
       "source": "Take a number of pentagonal item tokens (representing cans of Paint) equal to the number of heroes + 2. Also set aside a number of triangular Knowledge Roll tokens equal to the number of heroes. Place the Paint tokens in the following rooms: Attic, Abandoned Room, Collapsed Room, Patio, Statuary Corridor, Storeroom, and Wine Cellar. Place one Paint token in each room. If there are more rooms in play than you have Paint tokens, place the tokens in the rooms farthest from any explorer. If you have more Paint tokens than there are suitable rooms in play, set the extra tokens aside. Each time an eligible room is discovered, put a Paint token in it.",
       "pdf_page": 21,
-      "zh": "取一些等于英雄的数量+2的五边形物品标记（代表油漆罐）。同时留出一些等于英雄的数量的三角形知识检定标记。将油漆标记放入以下房间：阁楼、废弃房间、坍塌房间、露台、雕像走廊、储物室和酒窖。在每个房间放置一个油漆标记。如果房间在场多于油漆标记，请将标记放置在距离任何探索者最远的房间中。如果您的油漆标记多于合适的房间在场，请将多余的标记放在一边。每次发现符合条件的房间时，请在其中放置油漆标记。"
+      "zh": "取出“英雄人数+2”枚五边形物品标记，代表颜料罐。另留出与英雄人数相等的三角形知识检定标记。在以下房间中各放一枚颜料标记：阁楼、废弃房间、坍塌房间、露台、雕像走廊、储物室、酒窖。如果在场的这些房间多于颜料标记，将标记放在距离所有探索者最远的房间。如果颜料标记多于在场的这些房间，将多余标记留在一旁；每当一个符合条件的房间被发现，就在其中放入一枚颜料标记。"
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
       "kind": "paragraph",
       "source": "The traitor is protected by a mystical portrait, which absorbs all his or her ills and infi rmities. He or she is trying to protect it at all costs.",
       "pdf_page": 21,
-      "zh": "奸徒受到一幅神秘肖像的保护，吸收了他或她所有的疾病和虚弱。他或她正在不惜一切代价试图保护它。"
+      "zh": "奸徒受到一幅神秘肖像的保护，它吸收了奸徒的一切病痛和衰弱。奸徒正不惜一切代价保护它。"
     },
     {
       "kind": "heading",
@@ -55,19 +55,19 @@
       "kind": "paragraph",
       "source": ". . . you break the portrait’s spell by repainting it, or the traitor is dead.",
       "pdf_page": 21,
-      "zh": "。 。 。你可以通过重新抽取肖像来打破它的魔咒，否则奸徒就死了。"
+      "zh": "通过重绘肖像打破其魔法，或者奸徒死亡。"
     },
     {
       "kind": "heading",
       "source": "How to Repaint the Portrait",
       "pdf_page": 21,
-      "zh": "如何重新抽取肖像"
+      "zh": "如何重绘肖像"
     },
     {
       "kind": "paragraph",
       "source": "Paint tokens can be picked up, dropped, traded, and stolen like regular items, but cannot be carried by the Dog. Each explorer can carry only one Paint token at a time. If you are in the Gallery and carrying a Paint token, you can attempt a Knowledge roll of 4+ on your turn to repaint the portrait. If this roll is successful, discard the Paint token and place 1 Knowledge Roll token in the room. A hero cannot do this more than once per turn. When you have placed a number of Knowledge roll tokens in the Gallery equal to the number of heroes when the haunt began, the spell is broken.",
       "pdf_page": 21,
-      "zh": "油漆标记可以像普通物品一样拾取、掉落、交易和偷窃，但不能由狗携带。每个探索者一次只能携带一个油漆标记。如果你在画廊中并且携带颜料标记，你可以在轮到你的时候尝试使用4+的知识检定来重新抽取肖像。如果成功，弃掉油漆标记并将1个知识检定标记放入房间。 英雄每回合只能执行一次此操作。当你在画廊中放置的知识检定标记的数量等于作祟开始时英雄的数量时，咒语就被打破了。"
+      "zh": "颜料标记可以像普通物品一样被拾取、放下、交易和偷取，但不能由狗携带。每名探索者一次只能携带一枚颜料标记。自己的回合中，如果你位于画廊并携带颜料标记，可以进行知识检定，结果须达4+，以重绘肖像。成功后，弃掉该颜料标记，并在房内放 1 枚知识检定标记。每名英雄每回合至多尝试一次。当画廊内知识检定标记的数量达到作祟开始时的英雄人数，魔法便被打破。"
     },
     {
       "kind": "heading",
@@ -79,13 +79,13 @@
       "kind": "paragraph",
       "source": "The traitor cannot be harmed by normal means. If you defeat the traitor in physical combat by 2 or more, you can steal an item from him or her. (See “Special Attacks” on page 13 of the rulebook.)",
       "pdf_page": 21,
-      "zh": "正常手段无法伤害奸徒。如果你在物理战斗中击败了奸徒 2个或更多，你就可以从他或她那里偷走一件物品。 （参见规则手册第 13 页的“特殊攻击”。）"
+      "zh": "普通手段无法伤害奸徒。如果你在身体战斗中以至少2点的差值击败奸徒，可以偷取奸徒的一件物品。（见规则书第13页的“特殊攻击”。）"
     },
     {
       "kind": "paragraph",
       "source": "Exception: When a hero wearing the Amulet of the Ages defeats the traitor in combat, the traitor’s traits take damage as normal.",
       "pdf_page": 21,
-      "zh": "例外：当穿着远古护符的英雄在战斗中击败奸徒时，奸徒的特性会正常受到伤害。"
+      "zh": "例外：佩戴远古护符的英雄在战斗中击败奸徒时，奸徒的属性照常受到伤害。"
     },
     {
       "kind": "heading",
@@ -97,13 +97,29 @@
       "kind": "paragraph",
       "source": "As you make the last stroke, you feel the painting fi nally yield to your brush and give up the power it contains. Your traitorous companion staggers, hair growing long and white, face wrinkling, until the ancient body simply falls apart. In a moment, nothing remains but a pile of dust. But as you look at the new portrait before you, you wonder . . . where have you seen that face before?",
       "pdf_page": 21,
-      "zh": "当你画出最后一笔时，你会感觉到这幅画最终屈服于你的画笔并放弃了它所蕴含的力量。你的叛徒同伴摇摇晃晃，头发变得又长又白，脸上布满皱纹，直到古老的身体彻底崩溃。转眼之间，只剩下一堆灰尘。但当你看着面前的新肖像时，你会想知道。 。 。你以前在哪里见过那张脸？"
+      "zh": "落下最后一笔时，你感到画作终于屈服于画笔，释放了蕴藏的力量。你那叛变的同伴踉跄着，头发迅速变长、变白，脸上爬满皱纹，直到苍老的身体彻底崩解。转瞬间，只剩一堆尘土。可当你看着面前的新肖像，却不禁疑惑……那张脸，你以前在哪里见过？"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 14,
+    "source_content_sha256": "facd835508f61ec9a75b878e1b459a46906073f990a0b5566827cf66c03b8e2d",
+    "translation_content_sha256": "412020836f0678a7675ff1cfce1f0e5e73a655c239d3e8872eb60244a3132e41",
+    "reviewed_at": "2026-12-03T08:46:15.727733+00:00",
+    "notes": [
+      "逐段对照英文复核叙事、检定、数量、时序、例外和胜负条件；组件名称按Catalog规范。",
+      "跨章节术语及显式数量复核。",
+      "跨章节术语及显式数量复核。"
+    ]
+  }
 }

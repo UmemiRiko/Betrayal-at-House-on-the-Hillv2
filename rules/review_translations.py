@@ -21,6 +21,9 @@ def main():
     docs, work = {}, []
     for path in paths:
         data = json.loads(path.read_text(encoding="utf-8"))
+        # This legacy machine-repair tool must never rewrite source-reviewed text.
+        if data.get("proofreading", {}).get("scope") == "all_paragraphs":
+            continue
         data["paragraphs"] = [p for p in data["paragraphs"]
                               if not re.fullmatch(r"[\d/: AMP]+", p["source"]) or "/" not in p["source"]]
         for index, paragraph in enumerate(data["paragraphs"]):

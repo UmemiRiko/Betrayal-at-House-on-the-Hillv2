@@ -11,7 +11,7 @@
   "pdf_pages": [
     12
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:27:34.892269+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "The madman cocks his head, listening. “Do you hear it?” he asks his companion. “Under the fl oor, where I put them. My family.” The fl oor buckles and cracks, and two corpses heave up into the light. One fi xes the madman’s traitorous companion with a maggoty smile. As the corpse closes on its victim, the house shudders, as if in birthing pain. Then the dull beat of footsteps echoes throughout the house.",
       "pdf_page": 12,
-      "zh": "疯子歪着头，听着。 “你听到了吗？”他问他的同伴。 “在地板下面，我把它们放在那里。我的家人。”地板弯曲、开裂，两具尸体升入光亮之中。其中一个带着蛆虫般的微笑修复了疯子的叛徒同伴。当尸体靠近受害者时，房子就会颤抖，就像分娩时的疼痛一样。然后沉闷的脚步声在整个房子里回响。"
+      "zh": "疯汉歪着头倾听。‘你听见了吗？’他问身边的同伴，‘地板下面，我把他们放在那儿。我的家人。’地板拱起、开裂，两具尸体挣扎着钻到光亮中。其中一具露出爬满蛆虫的笑容，盯住疯汉那位背叛众人的同伴。尸体逼近猎物，屋子像经历分娩阵痛般颤抖起来。随后，沉闷的脚步声在整座屋子里回荡。"
     },
     {
       "kind": "heading",
@@ -31,7 +31,7 @@
       "kind": "paragraph",
       "source": "The Madman and the Zombies want to kill you. You can trap the Zombies by luring them into the rooms that were important to them in life.",
       "pdf_page": 12,
-      "zh": "疯汉和僵尸想要杀了你。您可以将僵尸引诱到对他们生命中重要的房间中，从而将其困住。"
+      "zh": "疯汉和僵尸想杀死你们。可以把僵尸引到它们生前重视的房间，将它们困在那里。"
     },
     {
       "kind": "heading",
@@ -43,19 +43,19 @@
       "kind": "paragraph",
       "source": ". . . you trap all of the Zombies.",
       "pdf_page": 12,
-      "zh": "。 。 。你困住了所有的僵尸。"
+      "zh": "困住所有僵尸。"
     },
     {
       "kind": "heading",
       "source": "How to Trap Zombies",
       "pdf_page": 12,
-      "zh": "如何诱捕僵尸"
+      "zh": "如何困住僵尸"
     },
     {
       "kind": "paragraph",
       "source": "You can lure the Zombies into their favorite rooms by taking advantage of their singlemindedness. Zombies don’t move very fast, and a Zombie always moves toward the closest hero that it can see. You can trap the Zombies in the Master Bedroom, Chapel, Conservatory, Game Room, Library, and Attic. If a Zombie enters or starts a turn in one of those rooms, it must attempt a Knowledge roll of 4+ to avoid being trapped there. If it fails, it makes no attacks this turn and remains peaceably in that room for the rest of the game without making any further rolls. (Turn its token face down to mark that it has been trapped.) Once a Zombie is trapped in a room, that room cannot be used to trap another Zombie.",
       "pdf_page": 12,
-      "zh": "你可以利用僵尸的专一来引诱他们进入他们最喜欢的房间。僵尸移动得不太快，并且僵尸总是向它能看到的最近的英雄移动。您可以将僵尸困在主卧室、礼拜堂、温室、游戏室、图书馆和阁楼中。如果僵尸进入其中一个房间或在其中一个房间开始回合，它必须尝试 4+ 的 知识检定 以避免被困在那里。如果它失败了，它本回合不会进行任何攻击，并在游戏的剩余时间里安静地呆在那个房间里，而不会进行任何进一步的掷骰。 （将其标记面朝下，表示它已被困住。）一旦僵尸被困在一个房间里，该房间就不能用来困住另一个僵尸。"
+      "zh": "利用僵尸一根筋的习性，将它们引入喜欢的房间。僵尸移动缓慢，而且始终朝视线范围内最近的英雄移动。可以困住僵尸的房间是主卧室、礼拜堂、温室、游戏室、图书馆和阁楼。僵尸进入其中一个房间，或在其中开始自己的回合时，必须尝试一次知识检定，结果达到 4+ 才能避免被困。失败时，它本回合不再攻击，并在本局余下时间里安静地留在该房间，无须再次检定。将其标记翻为面朝下，表示它已被困住。一个房间困住一只僵尸后，就不能再用来困住其他僵尸。"
     },
     {
       "kind": "heading",
@@ -67,13 +67,27 @@
       "kind": "paragraph",
       "source": "“Sorry, Mama!” screamed the madman. A sob bubbled from between the rigor-locked gums of one of the shuffl ing corpses. You left Mama behind that night, but sometimes you think you can still hear her sobs trickling up through the fl oorboards.",
       "pdf_page": 12,
-      "zh": "“对不起，妈妈！”疯子尖叫道。一具拖着脚步的尸体，紧闭的牙龈间发出一声抽泣。那天晚上你把妈妈留在了身后，但有时你觉得你仍然可以听到她的抽泣声从地板上传来。"
+      "zh": "‘对不起，妈妈！’疯汉尖叫。一具拖着脚步的尸体，从僵硬紧闭的牙关间挤出抽泣声。那晚，你们把妈妈留在屋里，但有时你仍觉得，能听见她的哭声从地板缝隙间渗上来。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 9,
+    "source_content_sha256": "2a7232af49a003fa773b7a86d977faaad4248859687fad1ae0765a4ace1977c7",
+    "translation_content_sha256": "207bdeeeaeed1755aade923321ef68e2582c6e8e73c2a4e5e166e42ebeb21b1d",
+    "reviewed_at": "2026-12-03T08:37:48.377806+00:00",
+    "notes": [
+      "统一疯汉和僵尸；保留每个房间仅困一只及永久停止检定的限制。"
+    ]
+  }
 }

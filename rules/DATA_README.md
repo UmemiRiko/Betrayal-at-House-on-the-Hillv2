@@ -16,7 +16,10 @@
 | `base_data_manifest.json` | 文件路径、数量、SHA-256、来源纠错及资料边界 |
 | `data_sources.json` | 本地官方规则书与公开参考资料的来源登记 |
 | `validate_data.py` | 无第三方依赖的数据完整性校验器 |
-| `translations/zh-CN/` | 100 份双方章节的本地中文自动译文，保留逐段原文；说明见 `translations/README.md` |
+| `translations/zh-CN/` | 100 份双方章节的本地 AI 精校译文，保留逐段原文与审校摘要；说明见 `translations/README.md` |
+| `translations/components.zh-CN.json` | 80 张卡牌、47 个房间的精校记录和中文字段修订，由 Catalog 加载，不改变组件机械数据或存档标识 |
+| `translation_glossary.json` | 与组件名称对应的共同术语和剧本专名 |
+| `ChineseRules.md` | 基础规则中文识别稿的校订版，保留 23 个页面分节；来源及校订说明见文首 |
 | `translations/common_references.json` | 基础规则隐藏奸徒、奸徒能力、怪物及特殊攻击的引用摘录、整理译文与页码 |
 | `READING_POLICY.md` | 隐藏身份、双方章节、引用通则及后续公开转变的授权策略 |
 | `validate_translations.py` | 译文来源摘要、章节页码、残留标记与阿拉伯数字检查 |

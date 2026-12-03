@@ -11,7 +11,7 @@
   "pdf_pages": [
     40
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:30:46.846558+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "You’ve fi nally fi gured out what the cramped handwriting in that old journal stated: “I, Ebenezer Slocum, have found the means to force Death itself to appear before me. I have prepared to challenge Death, and I will defeat it! Through study, I have enhanced my mind to its keenest. Oh, Death will not be proud this night!” Looking around, you notice a body slumped at a chessboard. As you touch the body, it crumbles to dust. Seems Ebenezer wasn’t quite as prepared as he thought. Across the table, you see a dark, shadowy fi gure appear. The fi gure beckons toward one of you and points to the table. An ebony and ivory chess set sits between the two of you. You hope you’re better than Ebenezer was.",
       "pdf_page": 40,
-      "zh": "你终于明白了那本旧日记中潦草的字迹是怎么写的：“我，埃比尼泽·斯洛库姆，已经找到了迫使死亡本身出现在我面前的方法。我已经准备好挑战死亡，我会打败它！通过学习，我已经将我的头脑增强到了最敏锐的程度。噢，死亡今晚不会骄傲！”环顾四周，你发现一个人倒在棋盘上。当你触摸身体时，它就会碎成灰尘。埃比尼泽似乎并没有他想象的那么准备好。桌子对面，你看到一个黑暗的影子出现。这个人影向你们中的一个人招手，并指着桌子。一套乌木和象牙国际象棋放在你们两人之间。你希望自己比埃比尼泽更好。"
+      "zh": "你终于读懂旧日记里密密麻麻的笔迹：“我，埃比尼泽·斯洛库姆，找到了迫使死神亲自现身的方法。我已准备好向死神挑战，并将战胜它！通过钻研，我已将头脑磨砺到最敏锐的状态。啊，今夜死神休想得意！”环顾四周，你发现一具躯体倒在棋盘旁。手一触碰，它便化作尘埃。看来埃比尼泽的准备并不像他想的那么充分。桌子对面，一道漆黑身影浮现，向你们中的一人招手，指向桌面。一副乌木与象牙制成的国际象棋摆在你们之间。希望你比埃比尼泽强一些。"
     },
     {
       "kind": "heading",
@@ -31,7 +31,7 @@
       "kind": "paragraph",
       "source": "Death has challenged you to a chess game. If there is no one in the room to play against Death at the beginning of the monster turn, the heroes forfeit the chess game and lose.",
       "pdf_page": 40,
-      "zh": "死亡向你挑战了一场国际象棋比赛。如果在怪物回合开始时房间里没有人与死神对弈，则英雄放弃棋局并输掉比赛。"
+      "zh": "死神向你们发起了国际象棋挑战。怪物回合开始时，若房间内无人能与死神对弈，英雄便因弃局而失败。"
     },
     {
       "kind": "heading",
@@ -43,19 +43,19 @@
       "kind": "paragraph",
       "source": ". . . you checkmate Death by getting a higher result than it does on a Knowledge roll. Once during each of Death’s turns, one of the heroes can attempt this roll while in the same room.",
       "pdf_page": 40,
-      "zh": "。 。 。你可以通过获得比知识检定更高的结果来将死。在死亡的每个回合中，其中一个英雄可以在同一个房间内尝试进行此掷骰。"
+      "zh": "与死神进行知识检定对抗，结果高于死神，将其将死。每个死神回合，英雄中可有一人与其同处一室，尝试一次这项检定。"
     },
     {
       "kind": "heading",
       "source": "How to Beat Death",
       "pdf_page": 40,
-      "zh": "如何战胜死亡"
+      "zh": "如何战胜死神"
     },
     {
       "kind": "paragraph",
       "source": "Some items in the house can help you get a higher result on a Knowledge roll than Death can. Heroes can pick up Holy Seal tokens. If you pick up a Holy Seal, you can attempt a Sanity roll of 4+ to break it. You can break only one Holy Seal during your turn. Each time a hero breaks a Holy Seal, Death rolls 1 fewer dice on its subsequent Knowledge rolls. If there are only three or four players, it rolls 2 fewer dice instead. The Book contains chess strategies. If the hero who is playing chess against Death is carrying it, he or she can add 1 die (to a maximum of 8 dice) to the Knowledge rolls.",
       "pdf_page": 40,
-      "zh": "房子里的一些物品可以帮助你在知识检定上获得比死亡更高的结果。 英雄可以拾取圣印标记。如果你拿起圣印，你可以尝试 4+ 的理智检定来打破它。在你的回合中你只能打破一个圣印。每次英雄打破神圣封印，死亡在随后的知识掷骰子上就会少掷1个骰子。如果只有三到四名玩家，则会少掷 2 个骰子。 书包含国际象棋策略。如果与死神下棋的英雄携带着它，他或她可以在知识骰子上添加1个骰子（最多8个骰子）。"
+      "zh": "屋内有些物品能帮助你在知识检定中胜过死神。英雄可以拾取圣印标记。拾取后，可尝试进行结果为4+的理智检定，将圣印破除；每个自己的回合最多破除1个圣印。每当英雄破除1个圣印，死神此后的知识检定就少掷1颗骰子；3–4人游戏时改为少掷2颗。书中记载着国际象棋策略；与死神对弈的英雄若携带书，其知识检定可多掷1颗骰子，最多8颗。"
     },
     {
       "kind": "heading",
@@ -67,7 +67,7 @@
       "kind": "paragraph",
       "source": "Death can’t attack or be affected in any way other than by being beaten at chess. Death does not slow hero movement.",
       "pdf_page": 40,
-      "zh": "除了在国际象棋中被击败之外，死亡不能以任何方式攻击或受到影响。死亡不会减缓英雄的运动。"
+      "zh": "死神不能攻击，也不会受到任何影响，唯一例外是在国际象棋中被击败。死神不会阻碍英雄移动。"
     },
     {
       "kind": "heading",
@@ -79,13 +79,27 @@
       "kind": "paragraph",
       "source": "“Checkmate.” Death stares fi xedly at its King, then starts crumbling into dust. Death smiles, and you feel your hair turn white. “Until next time,” Death responds.",
       "pdf_page": 40,
-      "zh": "“将死。”死亡盯着它的王，然后开始碎成尘埃。死亡微笑，你感觉头发变白了。 “下次见。”死神回答道。"
+      "zh": "“将死。”死神盯着自己的国王，随即开始化作尘埃。它微微一笑，你感觉自己的头发都白了。“下次再见。”死神答道。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 11,
+    "source_content_sha256": "5005ff15b91206d03eaedff6d0d2aa41655a46161eb5cf5671dbc9a2563e12cf",
+    "translation_content_sha256": "9e2a3e7524f250e8e5297bcdf6a17b1ec26973287bd83827f0e100b9a850cb6d",
+    "reviewed_at": "2026-12-03T08:37:48.443906+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、时序及组件规范名。"
+    ]
+  }
 }

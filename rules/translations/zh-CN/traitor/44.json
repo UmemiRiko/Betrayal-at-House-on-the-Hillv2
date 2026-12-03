@@ -4,14 +4,14 @@
   "number": 44,
   "side": "traitor",
   "title_en": "Death Doth Find Us All",
-  "title_zh": "死亡找到了我们所有人",
+  "title_zh": "死亡终将找上我们",
   "source_path": "rules/奸徒规则书.pdf",
   "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
   "source_content_sha256": "491bd2401cb46d7d49e57d9eac7b7c16c43715cd8b5d8b39adfd83384164356c",
   "pdf_pages": [
     47
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:31:08.207566+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "How can the others not realize this house is alive? It is a living, potent creature. Like every living creature, it must eat to survive. Long ago, you struck a bargain with the House on the Hill. Every ten years, you bring a new group of people to the house. Once they arrive, the house sucks the life from them, aging your friends until they are dust. In return, you gain ten more years of youth and vigor. Already you see the lines appearing and the tremors in their limbs. It has begun.",
       "pdf_page": 47,
-      "zh": "其他人怎么可能不知道这座房子还活着呢？它是一种活生生、强大的生物。像所有生物一样，它必须进食才能生存。很久以前，你与山上之家达成了一项协议。每隔十年，你就会把一群新人带到家里。一旦他们到达，房子就会吸走他们的生命，让你的朋友变老直到化为尘土。作为回报，你将获得多十年的青春和活力。你已经看到了线条的出现和四肢的颤抖。它已经开始了。"
+      "zh": "其他人怎么还不明白这座房屋是活的？它是一个强大的活物，和所有生物一样，必须进食才能生存。很久以前，你就与山丘上的房屋订下契约：每隔十年，带来一批新人。他们一抵达，房屋便吸取他们的生命，让你的朋友不断衰老，直至化为尘埃。作为回报，你再得十年青春与活力。你已看见他们脸上浮现的皱纹和颤抖的四肢。开始了。"
     },
     {
       "kind": "heading",
@@ -31,13 +31,13 @@
       "kind": "paragraph",
       "source": "Your explorer is still in the game but has turned traitor.",
       "pdf_page": 47,
-      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+      "zh": "你的探索者仍留在游戏中，但已成为奸徒。"
     },
     {
       "kind": "paragraph",
       "source": "All the heroes immediately age 10 years, including the explorer with the Medallion. Consult the table below and tell each hero how to adjust his or her traits.",
       "pdf_page": 47,
-      "zh": "所有英雄立即年龄为10岁，包括探索者和徽章。查阅下表并告诉每个英雄如何调整他或她的特质。"
+      "zh": "所有英雄立即衰老10岁，包括持有徽章的探索者。查阅下表，告诉每名英雄如何调整属性。"
     },
     {
       "kind": "heading",
@@ -49,7 +49,7 @@
       "kind": "paragraph",
       "source": "They’re aging fast, but they’ve found a Medallion that somehow thwarts the process.",
       "pdf_page": 47,
-      "zh": "他们衰老得很快，但他们发现了一种能够以某种方式阻碍这一过程的徽章。"
+      "zh": "他们正在迅速衰老，但找到的徽章似乎能以某种方式延缓这一过程。"
     },
     {
       "kind": "heading",
@@ -61,7 +61,7 @@
       "kind": "paragraph",
       "source": ". . . all the heroes are dead.",
       "pdf_page": 47,
-      "zh": "。 。 。所有的英雄都死了。"
+      "zh": "……所有英雄死亡。"
     },
     {
       "kind": "heading",
@@ -73,49 +73,49 @@
       "kind": "paragraph",
       "source": "Each hero rolls 1 die and ages that many decades. This happens even if you have been killed. Whenever a hero enters a new decade, consult the following table.",
       "pdf_page": 47,
-      "zh": "每个英雄都会滚动 1 个模具并老化数十年。即使你被杀了，这种情况也会发生。每当英雄进入新的十年时，请查阅下表。"
+      "zh": "每名英雄各掷1颗骰子，衰老等于掷骰结果的十年数（每点代表10岁）。即使你已经死亡，此过程仍会继续。每当英雄跨入一个新的十岁年龄段，便查阅下表。"
     },
     {
       "kind": "paragraph",
       "source": "Decade Effect 20s Gain 1 Might and 1 Speed.",
       "pdf_page": 47,
-      "zh": "十年效果20秒获得1力量和1速度。"
+      "zh": "年龄段／效果：20–29岁，力量增加 1 点，速度增加 1 点。"
     },
     {
       "kind": "paragraph",
       "source": "30s Gain 1 Sanity and 1 Knowledge.",
       "pdf_page": 47,
-      "zh": "30秒获得1理智和1知识。"
+      "zh": "30–39岁：理智增加 1 点，知识增加 1 点。"
     },
     {
       "kind": "paragraph",
       "source": "40s Lose 1 Speed and gain 1 Sanity.",
       "pdf_page": 47,
-      "zh": "40s 失去 1 速度并获得 1 理智。"
+      "zh": "40–49岁：速度降低1点，理智增加1点。"
     },
     {
       "kind": "paragraph",
       "source": "50s Lose 1 point from a physical trait and 1 point from a mental trait.",
       "pdf_page": 47,
-      "zh": "50s 身体特征减1分，精神特征减1分。"
+      "zh": "50–59岁：一项身体属性降低 1 点，一项精神属性降低 1 点。"
     },
     {
       "kind": "paragraph",
       "source": "60s Lose 1 Might and 1 Speed, and lose 1 point from a mental trait.",
       "pdf_page": 47,
-      "zh": "60秒失去1点力量和1点速度，并失去1点精神特质。"
+      "zh": "60–69岁：力量降低 1 点，速度降低 1 点，另有一项精神属性降低1点。"
     },
     {
       "kind": "paragraph",
       "source": "70s+ Lose 1 point from each of your four traits.",
       "pdf_page": 47,
-      "zh": "70s+ 你的四个特质各减 1 分。"
+      "zh": "70岁及以上：每进入一个新的十岁年龄段，四项属性各降低1点。"
     },
     {
       "kind": "paragraph",
       "source": "The effects are cumulative. For example, if a character goes from his 40s to his 60s in one turn, he chooses to lose 1 Might and 1 Knowledge as he enters his 50s and then loses another point of Might, Speed, and Knowledge as he enters his 60s.",
       "pdf_page": 47,
-      "zh": "影响是累积的。例如，角色从40岁到60岁的速度一回合，他选择在进入50岁时失去1点力量和1点知识，然后在进入60岁时再失去1点力量、知识和知识。"
+      "zh": "这些效果累计生效。例如，一个角色在同一回合从40多岁跨入60多岁：进入50多岁时，他选择力量和知识各降低1点；进入60多岁时，再将力量、速度和知识各降低1点。"
     },
     {
       "kind": "heading",
@@ -127,7 +127,7 @@
       "kind": "paragraph",
       "source": "Whenever a hero dies for any reason, you immediately roll 3 dice and add the result to any trait or combination of traits.",
       "pdf_page": 47,
-      "zh": "每当英雄因任何原因死亡时，您立即掷3个骰子并将结果添加到任何特征或特征组合中。"
+      "zh": "每当一名英雄因任何原因死亡，你立即掷3颗骰子，将结果加到任意一项属性上，或自行分配给多项属性。"
     },
     {
       "kind": "heading",
@@ -151,13 +151,29 @@
       "kind": "paragraph",
       "source": "Ashes to ashes, dust to dust. Death doth fi nd us all . . . well, almost all. You feel just fi ne, thank you. Leaving the house, you shut the door again and say adieu—until next decade.",
       "pdf_page": 47,
-      "zh": "尘归尘，尘归尘。死亡确实找到了我们所有人。 。 。嗯，几乎全部。你感觉很好，谢谢。离开家，你再次关上门，告别——直到下一个十年。"
+      "zh": "灰归灰，尘归尘。死亡终将找上我们……好吧，几乎所有人。谢谢关心，你感觉好极了。你离开房屋，再次关上门，轻声道别——下个十年见。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 23,
+    "source_content_sha256": "491bd2401cb46d7d49e57d9eac7b7c16c43715cd8b5d8b39adfd83384164356c",
+    "translation_content_sha256": "60efabad92018b3ea34bc347828ac08a05ef44b0b5ec8ff0103152b9450ab6e2",
+    "reviewed_at": "2026-12-03T08:46:15.745172+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、检定与例外；规范名以组件目录为准。",
+      "跨章节术语及显式数量复核。",
+      "跨章节术语及显式数量复核。"
+    ]
+  }
 }

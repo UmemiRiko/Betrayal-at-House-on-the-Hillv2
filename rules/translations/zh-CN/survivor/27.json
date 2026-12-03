@@ -4,14 +4,14 @@
   "number": 27,
   "side": "survivor",
   "title_en": "Amok Flesh",
-  "title_zh": "阿莫克肉身",
+  "title_zh": "失控血肉",
   "source_path": "rules/好人规则书.pdf",
   "source_sha256": "baf591104e6389315bd168ef95732433f65a533dd1df028431249ce9e644d4ac",
   "source_content_sha256": "751fb2e2d759bf96437d2ac668c8c7fd376df767eea177770286553c6cd2c033",
   "pdf_pages": [
     29
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:30:22.527965+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "Your friend mumbled something about a “contaminated sample” when you showed him the nifty crystal sphere. Did he recognize it? You hold the sphere to your eye, peering into its depths. A clot of something baby-pink is caught in the center. The crystal pulses in your hand. Startled, you drop it. The glass shatters like a dropped egg. A fl eshy blob now lies exposed amid the splinters, like a quivering yolk . . . . . . a yolk that bubbles and expands, doubling its size every few seconds! You almost trip as you back away. The blob surges forward, as if trying to take advantage of your fall. If you hadn’t caught yourself, it would have rolled right over you. Will it never stop growing?",
       "pdf_page": 29,
-      "zh": "当你向你的朋友展示漂亮的水晶球时，他咕哝了一些“受污染的样本”之类的话。他认得吗？你把球体举到眼前，凝视它的深处。中间夹着一团淡粉色的东西。水晶在你的手中脉动。你吓了一跳，把它扔掉了。玻璃像掉落的鸡蛋一样碎裂。现在，碎片中露出了一个肉质的斑点，就像颤抖的蛋黄。 。 。 。 。 。蛋黄会冒泡并膨胀，每隔几秒体积就会翻倍！当你后退时，你差点绊倒。那团东西向前猛冲，好像想趁你跌倒时趁机。如果你没有抓住自己，它就会从你身上滚过来。它永远不会停止生长吗？"
+      "zh": "你向朋友展示那颗精巧的水晶球时，他嘟囔了句“受污染的样本”。难道他认得这东西？你将球举到眼前，凝视深处。正中央裹着一团婴儿般粉嫩的东西。水晶在你手中搏动，你吓得失手掉落。它像坠地的鸡蛋一样碎开。一团肉质黏液暴露在碎片中，仿佛颤抖的蛋黄……那“蛋黄”不断冒泡膨胀，每隔几秒就长大一倍！你后退时险些绊倒。那团东西向前涌来，像要趁你摔倒吞掉你。若不是你及时站稳，它早已碾过你的身体。它难道永远不会停止生长？"
     },
     {
       "kind": "heading",
@@ -31,7 +31,7 @@
       "kind": "paragraph",
       "source": "The player whose explorer is carrying the Crystal Ball card discards that card. Whoever is in that room should move away quickly, because that’s where the Blob will start growing. Set aside a number of triangular Knowledge Roll tokens equal to the number of players. Set aside an equal number of triangular Sanity Roll tokens.",
       "pdf_page": 29,
-      "zh": "探索者持有水晶球牌的玩家丢弃该牌。无论那个房间里的人都应该迅速离开，因为那是斑点将开始生长的地方。留出与玩家人数相等的三角形知识检定标记。留出相同数量的三角形理智检定标记。"
+      "zh": "携带水晶球牌的探索者弃掉该牌。那个房间里的所有人都该赶快离开，因为黏液怪将从那里开始生长。取出与玩家人数相等的三角形知识检定标记，以及相同数量的三角形理智检定标记备用。"
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
       "kind": "paragraph",
       "source": "The Blob is spreading. If you end up in a room with a Blob token, you’ll be turned into a Blob-person. (Your new goal will be to help the traitor win.)",
       "pdf_page": 29,
-      "zh": "斑点正在蔓延。如果你最终进入一个有 Blob 标记 的房间，你就会变成 Blob 人。 （你的新目标将是帮助奸徒获胜。）"
+      "zh": "黏液怪正在蔓延。若你落入有黏液怪标记的房间，就会变成黏液人。（届时你的新目标是帮助奸徒获胜。）"
     },
     {
       "kind": "heading",
@@ -55,25 +55,25 @@
       "kind": "paragraph",
       "source": ". . . you destroy the Blob.",
       "pdf_page": 29,
-      "zh": "。 。 。你摧毁了 Blob。"
+      "zh": "消灭黏液怪。"
     },
     {
       "kind": "heading",
       "source": "How To Destroy the Blob",
       "pdf_page": 29,
-      "zh": "如何摧毁斑点"
+      "zh": "如何消灭黏液怪"
     },
     {
       "kind": "paragraph",
       "source": "Once during your turn, if you are in a room adjacent to a Blob token (with a connecting door), you can attempt a Knowledge roll of 3+ to examine the Blob. Each time this roll succeeds, put a Knowledge Roll token on your character card.",
       "pdf_page": 29,
-      "zh": "一旦在你的回合中，如果你在一个与 Blob 标记 相邻的房间（有一个连接门），你可以尝试 3+ 的 知识检定 来检查 Blob。每次成功掷骰后，在你的角色卡上放置一个知识检定标记。"
+      "zh": "每个自己的回合限一次，若你位于与黏液怪标记所在房间相邻且有门相通的房间，可以尝试进行结果为3+的知识检定，研究黏液怪。每次成功，都在自己的角色卡上放1个知识检定标记。"
     },
     {
       "kind": "paragraph",
       "source": "Finding the Blob’s weakness requires a number of successful Knowledge rolls equal to the number of players. When the last roll succeeds, set aside all those tokens again. Once the Blob’s weakness has been found, you’ll need to fi nd the proper chemical formula to kill it. Creating the formula requires a number of ingredients equal to the number of players. Once during your turn, you can attempt a Knowledge roll of 3+ to search for an ingredient in any of the following rooms: Attic, Conservatory, Furnace Room, Gardens, Library, either Laboratory, Junk Room, Kitchen, Larder, Storeroom, an open Vault, and the Wine Cellar. Put a Knowledge Roll token on your character card after each success to represent the item found. Then put a Sanity Roll token in that room; the Knowledge roll can’t be attempted in that room again. You can use 1 space of movement while in an adjacent room (with a connecting door) to throw an ingredient into the Blob. When you do this, transfer a Knowledge Roll token from your character card to the Blob token’s room. Once a number of ingredients equal to the number of players has been thrown into the Blob, the entire Blob is destroyed.",
       "pdf_page": 29,
-      "zh": "找到斑点的弱点需要成功的知识掷骰次数等于玩家的数量。当最后一卷成功时，再次将所有标记放在一边。一旦发现了斑点的弱点，你就需要找到合适的化学公式来杀死它。创建公式需要的成分数量等于玩家数量。在你的回合中，你可以尝试一次3+的知识检定，在以下任何房间中搜索原料：阁楼、花园、熔炉房、花园、图书馆、实验室、杂物房、厨房、食品储藏室、仓储室、开放的金库和酒窖。每次成功后，在角色卡上放置一个知识检定标记，以代表找到的物品。然后在那个房间里放一个理智检定标记；无法在该房间再次尝试知识检测。在相邻房间（有连通门）中，您可以使用 1 个移动空间将原料扔进 Blob 中。执行此操作时，请将知识检定标记从角色卡传输到 Blob 标记的房间。一旦将等于玩家数量的成分扔进 Blob 中，整个 Blob 就会被摧毁。"
+      "zh": "找到黏液怪的弱点，需要全体累计成功进行等同于玩家人数次数的知识检定。最后一次检定成功后，将这些标记全部重新放回备用区。找到弱点后，还要找出能杀死它的化学配方。配制所需原料数量等于玩家人数。每个自己的回合限一次，你可在下列任一房间尝试进行结果为3+的知识检定寻找原料：阁楼、温室、熔炉房、花园、图书馆、手术实验室或研究实验室、杂物房、厨房、食品储藏室、储物室、已打开的金库、酒窖。每次成功，在自己的角色卡上放1个知识检定标记，代表找到的原料；再在该房间放1个理智检定标记，此后不能再在该房间尝试这项知识检定。身处与黏液怪所在房间相邻且有门相通的房间时，你可花费1点移动力，将一份原料扔进黏液怪。将角色卡上的1个知识检定标记移到该黏液怪标记所在房间。投入的原料数量达到玩家人数时，整个黏液怪便被消灭。"
     },
     {
       "kind": "heading",
@@ -85,13 +85,27 @@
       "kind": "paragraph",
       "source": "You grasp the beaker tightly, its paraffi n wrap preventing the green contents from sloshing out. You hope that your solution is right. You won’t get another chance. The burbling screams of the half-digested blob sound in the next chamber. With a quick prayer, you toss the beaker into the roiling expanse of pulsating fl esh. The blob absorbs the beaker instantly. The house shakes as if caught in an earthquake. The blob is quivering, evaporating, steaming away as it consumes itself in a violent convulsion! All that remains are pools of fetid liquid, cast-off bits of clothing, bits of bone, a few stray teeth, and strands of half-dissolved skin.",
       "pdf_page": 29,
-      "zh": "你紧紧抓住烧杯，它的石蜡包裹着防止绿色内容物溅出。您希望您的解决方案是正确的。你不会再有机会了。隔壁房间里传来半消化的斑点发出的咕噜声。快速祈祷后，你将烧杯扔进了翻腾的脉动肉中。该斑点立即吸收了烧杯。房子像发生地震一样摇晃。那团东西正在颤抖、蒸发、蒸发，同时在剧烈的抽搐中消耗掉自己！剩下的只有一滩滩恶臭的液体、脱落的衣服碎片、骨头碎片、几颗脱落的牙齿和几缕半溶解的皮肤。"
+      "zh": "你紧紧握着烧杯，石蜡封口防止里面的绿色液体泼出。希望配方正确，你不会再有第二次机会。隔壁房间传来那团半消化黏液咕噜作响的惨叫。你匆匆祈祷，将烧杯扔进翻滚搏动的血肉中。黏液怪瞬间吞没烧杯。房屋如同遭遇地震般摇晃。黏液怪颤抖、蒸发，化成阵阵蒸汽，在剧烈抽搐中将自身消耗殆尽！剩下的只有一滩滩恶臭液体、遗落的衣物碎片、碎骨、几颗散落的牙齿，以及半溶解的皮肤丝缕。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 12,
+    "source_content_sha256": "751fb2e2d759bf96437d2ac668c8c7fd376df767eea177770286553c6cd2c033",
+    "translation_content_sha256": "3b99872bb636dcc89f88e32ed415f7cbfc2c8d09cfb040e09372997db428a8e2",
+    "reviewed_at": "2026-12-03T08:37:48.416623+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、时序及组件规范名。"
+    ]
+  }
 }

@@ -4,14 +4,14 @@
   "number": 31,
   "side": "traitor",
   "title_en": "Airborne",
-  "title_zh": "空降兵",
+  "title_zh": "腾空而起",
   "source_path": "rules/奸徒规则书.pdf",
   "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
   "source_content_sha256": "de98912b8e93089869250ac4f235270b37ffbbaa46e6da1b3c3bcf5ca4f048fc",
   "pdf_pages": [
     34
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:30:36.055568+00:00",
   "paragraphs": [
@@ -19,13 +19,27 @@
       "kind": "paragraph",
       "source": "This scenario has no traitor—only heroes. You are all trying to escape the house. Refer to the Secrets of Survival booklet.",
       "pdf_page": 34,
-      "zh": "该场景没有奸徒，只有英雄。你们都想逃离这所房子。请参阅手册好人规则书。"
+      "zh": "这个剧本没有奸徒，只有英雄。所有人都在设法逃离房屋。请参阅好人规则书。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 1,
+    "source_content_sha256": "de98912b8e93089869250ac4f235270b37ffbbaa46e6da1b3c3bcf5ca4f048fc",
+    "translation_content_sha256": "0716302cb36a5bacabcc4d8c7e80780838f82c2c758b71a1d1cc157d4505931b",
+    "reviewed_at": "2026-12-03T08:37:48.559809+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、时序及组件规范名。"
+    ]
+  }
 }

@@ -4,14 +4,14 @@
   "number": 23,
   "side": "traitor",
   "title_en": "Tentacled Horror",
-  "title_zh": "触手恐怖",
+  "title_zh": "触手恐魔",
   "source_path": "rules/奸徒规则书.pdf",
   "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
-  "source_content_sha256": "8d8877c618a1dac9da90d19e46afaa7964b0eac4f87cfa07718305586f999ee7",
+  "source_content_sha256": "247d15d0394388ed37b563795283f129f96d9067d9c8240d223435667f201362",
   "pdf_pages": [
     26
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:28:46.753701+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "Ropy lengths of muscled tissue fl ail into view. Jagged, suckers cover the boneless arm, pulsing and clicking like disembodied teeth. The rubbery length scuttles across your leg, then tightens convulsively. Horn-rimmed suckers saw at your limb, nearly severing it. Blood sprays everywhere. The length constricts, and you are pulled, bumping and sliding through the house, as if being reeled in. You manage one last scream as the tentacles search for more victims.",
       "pdf_page": 26,
-      "zh": "肌肉组织的绳状长度映入眼帘。锯齿状的吸盘覆盖在无骨的手臂上，像没有实体的牙齿一样搏动着、发出咔哒声。橡胶般的长度滑过你的腿，然后突然收紧。角边吸盘锯着你的肢体，几乎把它割断。血溅得到处都是。长度收缩，你被拉扯，在房子里颠簸滑行，就像被卷进去一样。当触手寻找更多受害者时，你发出最后一声尖叫。"
+      "zh": "绳索般的肌肉组织挥舞着闯入视野。柔软无骨的长臂上布满锯齿状的吸盘，像脱离躯体的牙齿般搏动、咔嗒作响。橡胶般的长肢滑过你的腿，随即抽搐着收紧。带角质边缘的吸盘锯割着你的肢体，几乎将其切断。鲜血四溅。长肢紧缩，像收线般拖着你在房子里磕碰、滑行。触手开始寻找更多受害者时，你发出最后一声惨叫。"
     },
     {
       "kind": "heading",
@@ -31,31 +31,31 @@
       "kind": "paragraph",
       "source": "Your explorer is dead. Remove his or her fi gure from the game. Drop all your items.",
       "pdf_page": 26,
-      "zh": "你的探索者死了。从游戏中删除他或她的人物。放下你的所有物品。"
+      "zh": "你的探索者死亡。将其模型移出游戏，放下所有物品。"
     },
     {
       "kind": "paragraph",
       "source": "Set aside numbered pairs of small orange monster tokens (representing Arms) and small green monster tokens (representing Suckers) equal to the number of players. Each pair of these tokens represents a Tentacle.",
       "pdf_page": 26,
-      "zh": "预留与玩家人数相等的编号对的小橙色怪物标记（代表武器）和小绿色怪物标记（代表吸盘）。每对标记代表一根触手。"
+      "zh": "留出与玩家人数相等的编号配对标记，每对由一枚橙色小型怪物标记（手臂）和一枚绿色小型怪物标记（吸盘）组成。每对代表一条触手。"
     },
     {
       "kind": "paragraph",
       "source": "Put one Arm token in any of the following Tentacle rooms: Furnace Room, Conservatory, Organ Room, Underground Lake, Gardens, and Chasm. If the number of Tentacle rooms currently in play is fewer than the number of players, search through the room stack and take appropriate rooms until you have as many as there are players, then connect the new rooms on appropriate fl oors. Shuffl e the room stack. You cannot save any tokens for later.",
       "pdf_page": 26,
-      "zh": "将一只手臂标记放入以下任意触手房间：熔炉房、温室、管风琴室、地下湖、花园和深渊。如果当前触手房间的数量在场少于玩家数量，则搜索房间堆栈并选择适当的房间，直到拥有与玩家一样多的房间，然后将新房间连接到适当的楼层。洗牌房间堆栈。您无法保存任何标记供以后使用。"
+      "zh": "将一枚手臂标记放入以下任意一个触手房间：熔炉房、温室、管风琴室、地下湖、花园、深渊。如果已在场的触手房间数少于玩家人数，从房间板块堆中取出相应房间，直到触手房间数等于玩家人数，将新增房间连接到允许的楼层，再将板块堆洗混。不能留下任何标记供以后使用。"
     },
     {
       "kind": "paragraph",
       "source": "Put a Sucker token in each room with an Arm token.",
       "pdf_page": 26,
-      "zh": "在每个房间里放一个吸盘标记和一个手臂标记。"
+      "zh": "在每个已有手臂标记的房间中，放入与其配对的吸盘标记。"
     },
     {
       "kind": "paragraph",
       "source": "Set up the Turn/Damage track with a plastic clip at 1. You’ll use it to keep track of time.",
       "pdf_page": 26,
-      "zh": "使用塑料夹在 1 处设置转动/损坏轨迹。您将用它来记录时间。"
+      "zh": "取出回合／伤害轨道，用一个塑料夹标在1处，以记录时间。"
     },
     {
       "kind": "heading",
@@ -67,7 +67,7 @@
       "kind": "paragraph",
       "source": "They’re looking for the Head of the creature to kill it. You must stop them.",
       "pdf_page": 26,
-      "zh": "他们正在寻找该生物的头来杀死它。你必须阻止他们。"
+      "zh": "他们正在寻找该生物的头部，以将其杀死。你必须阻止他们。"
     },
     {
       "kind": "heading",
@@ -79,28 +79,28 @@
       "kind": "paragraph",
       "source": ". . . all the heroes are dead.",
       "pdf_page": 26,
-      "zh": "。 。 。所有的英雄都死了。"
+      "zh": "所有英雄死亡。"
     },
     {
       "kind": "heading",
       "source": "You Must Do This . . .",
       "pdf_page": 26,
-      "zh": "你必须这样做。 。 。"
+      "zh": "你必须执行的事项"
     },
     {
       "kind": "paragraph",
       "source": ". . . at the end of each of your turns. Advance the Turn/Damage track to the next number.",
       "pdf_page": 26,
-      "zh": "。 。 。在你的每个回合结束时。将转弯/伤害轨道前进到下一个数字。"
+      "zh": "在你的每个回合结束时，将回合／伤害轨道前进至下一个数字。"
     },
     {
       "kind": "heading",
       "source": "Head",
       "pdf_page": 26,
-      "zh": "头"
+      "zh": "头部"
     },
     {
-      "kind": "heading",
+      "kind": "stats",
       "source": "Might 6",
       "pdf_page": 26,
       "zh": "力量6"
@@ -109,7 +109,7 @@
       "kind": "paragraph",
       "source": "The creature’s Head can attack Heroes. It does not take damage when defeated in combat. The heroes will tell you what happens in that case.",
       "pdf_page": 26,
-      "zh": "该生物的头部可以攻击英雄。在战斗中被击败时不会受到伤害。 英雄 会告诉您在这种情况下会发生什么。"
+      "zh": "头部可以攻击英雄，在战斗中被击败时不受伤害。英雄会告诉你此时会发生什么。"
     },
     {
       "kind": "heading",
@@ -121,7 +121,7 @@
       "kind": "paragraph",
       "source": "Turn 1–2",
       "pdf_page": 26,
-      "zh": "1-2 号弯"
+      "zh": "第1–2回合"
     },
     {
       "kind": "stats",
@@ -133,7 +133,7 @@
       "kind": "paragraph",
       "source": "Turn 3–4",
       "pdf_page": 26,
-      "zh": "3-4 号弯"
+      "zh": "第3–4回合"
     },
     {
       "kind": "stats",
@@ -145,7 +145,7 @@
       "kind": "paragraph",
       "source": "Turn 5–7",
       "pdf_page": 26,
-      "zh": "5-7 号弯"
+      "zh": "第5–7回合"
     },
     {
       "kind": "stats",
@@ -157,7 +157,7 @@
       "kind": "paragraph",
       "source": "Turn 8+",
       "pdf_page": 26,
-      "zh": "8岁以上"
+      "zh": "第8回合起"
     },
     {
       "kind": "stats",
@@ -199,7 +199,7 @@
       "kind": "paragraph",
       "source": "If a Sucker defeats a hero in physical combat, the hero takes no damage. He or she is instead grabbed and drops all items, which remain in that room. The Sucker then ends its movement.",
       "pdf_page": 26,
-      "zh": "如果吸盘在物理战斗中击败了英雄，则英雄不会受到任何伤害。相反，他或她被抓住并扔掉了留在那个房间里的所有物品。然后吸盘结束其运动。"
+      "zh": "如果吸盘在身体战斗中击败英雄，该英雄不受伤害，而是被抓住，放下所有物品，留在该房间；随后吸盘结束移动。"
     },
     {
       "kind": "paragraph",
@@ -211,25 +211,25 @@
       "kind": "paragraph",
       "source": "When a Sucker starts a turn grabbing a hero, it moves 2 spaces that turn toward its matching Arm instead of taking its normal movement. A Sucker can take any path back to the Arm. Suckers carrying heroes can’t attack.",
       "pdf_page": 26,
-      "zh": "当吸盘开始回合抓住英雄时，它会移动 2 个空间，转向其匹配的手臂，而不是采取正常的移动。 Sucker 可以通过任何路径回到 Arm。携带英雄的吸盘无法攻击。"
+      "zh": "如果吸盘在回合开始时抓着英雄，该回合不按通常规则移动，而是朝与其配对的手臂移动2格。吸盘可以沿任何路径返回手臂。携带英雄的吸盘不能攻击。"
     },
     {
       "kind": "paragraph",
       "source": "If a hero grabbed by a Sucker starts a monster turn in the room with its matching Arm, that hero is eaten and killed. Remove that Tentacle (Arm and Sucker) from the game.",
       "pdf_page": 26,
-      "zh": "如果一个被吸盘抓住的英雄用它匹配的手臂在房间里开始一个怪物转弯，那么英雄就会被吃掉并杀死。从游戏中移除触手（手臂和吸盘）。"
+      "zh": "怪物回合开始时，如果被吸盘抓住的英雄位于与该吸盘配对的手臂所在房间，该英雄就被吞食并死亡。将整条触手，即手臂与吸盘两枚标记，移出游戏。"
     },
     {
       "kind": "paragraph",
       "source": "If a Sucker is defeated by any attack during a hero’s turn, it is stunned and retreats. It drops any hero it is grabbing. Then put the Sucker token back in the same room as its matching Arm.",
       "pdf_page": 26,
-      "zh": "如果吸盘在英雄的回合中被任何攻击击败，它就会成为眩晕并撤退。它会掉落它所抓住的任何英雄。然后将吸盘标记放回与其匹配的手臂所在的房间中。"
+      "zh": "英雄回合中，如果吸盘被任何攻击击败，就会眩晕并撤退，松开抓住的英雄，再将吸盘标记放回与其配对的手臂所在房间。"
     },
     {
       "kind": "paragraph",
       "source": "The Bell has no effect on grabbed heroes. The Spirit Board has no effect on Suckers.",
       "pdf_page": 26,
-      "zh": "铃铛对抓取的英雄没有影响。 通灵板对吸盘没有影响。"
+      "zh": "铃铛对被抓住的英雄无效。通灵板对吸盘无效。"
     },
     {
       "kind": "heading",
@@ -241,19 +241,34 @@
       "kind": "paragraph",
       "source": "That which squats at the center of the house sups, sucking the marrow from the bones of its victims. The obscene, mindnumbing entity quivers joyfully.",
       "pdf_page": 26,
-      "zh": "那个蹲在房子中央的东西正在吸食受害者骨头中的骨髓。这个淫秽、令人麻木的实体快乐地颤抖着。"
+      "zh": "盘踞在房屋中央的东西饱餐着，吮吸受害者骨中的骨髓。那亵渎、令人心智麻木的存在欢快地颤动。"
     },
     {
       "kind": "paragraph",
       "source": "Already stronger, it sends its probing tentacles farther than ever before . . . out the front door.",
       "pdf_page": 26,
-      "zh": "它已经变得更强了，它的探测触手比以往任何时候都更远。 。 。从前门出去。"
+      "zh": "如今它更加强大，将探寻的触手伸向前所未及之处……伸出了前门。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 39,
+    "source_content_sha256": "247d15d0394388ed37b563795283f129f96d9067d9c8240d223435667f201362",
+    "translation_content_sha256": "4994ab4611419fad1989a2a2cf81f0f8311b478e7c236283067c868672315e01",
+    "reviewed_at": "2026-12-03T08:46:15.733491+00:00",
+    "notes": [
+      "逐段对照英文复核叙事、检定、数量、时序、例外和胜负条件；组件名称按Catalog规范。",
+      "跨章节术语及显式数量复核。"
+    ]
+  }
 }

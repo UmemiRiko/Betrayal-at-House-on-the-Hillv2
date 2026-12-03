@@ -11,7 +11,7 @@
   "pdf_pages": [
     23
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:28:36.534756+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "What’s all that racket? It sounds like something coming up through the fl oor or the walls. Oh, dear God! Decaying bodies, rot-blackened teeth, grave breath! Yellow and black pus-fi lled corpses snatch at you with death-gaunt arms. They’re everywhere! They’re going to feast on your fl esh, ripping off chunks of it with their blackened teeth. But you won’t die. Eternally hungry, your mutilated corpse will join the undead as another mindless zombie. You must stop them somehow!",
       "pdf_page": 23,
-      "zh": "那些喧嚣是什么？听起来像是有什么东西从地板或墙壁上爬出来。噢，亲爱的上帝！腐烂的尸体，腐黑的牙齿，凝重的气息！黄色和黑色的、充满脓液的尸体用面无表情的手臂向你抓来。他们无处不在！它们会吃掉你的肉，用它们发黑的牙齿撕下大块的肉。但你不会死。永远饥饿，你残缺不全的尸体将加入不死族的行列，成为另一个无意识的僵尸。你必须想办法阻止他们！"
+      "zh": "那是什么动静？听起来像有什么从地板或墙里爬出来。天哪！腐烂的躯体、乌黑的烂牙、坟墓般的口气！黄黑色的尸体满是脓液，伸出枯瘦的手臂抓向你。它们无处不在！它们要吞吃你的血肉，用发黑的牙齿一块块撕下来。可你不会死。你残缺的尸体将带着永恒的饥饿加入亡者，成为又一具没有心智的僵尸。必须想办法阻止它们！"
     },
     {
       "kind": "heading",
@@ -31,7 +31,7 @@
       "kind": "paragraph",
       "source": "They are slow (but tough) Zombies. They want to kill you all. An ancient Zombie Lord controls them.",
       "pdf_page": 23,
-      "zh": "他们是缓慢（但坚韧）的僵尸。他们想杀掉你们所有人。一个古老的僵尸领主控制着他们。"
+      "zh": "它们是行动迟缓但十分顽强的僵尸，想杀死你们所有人。一个古老的僵尸领主控制着它们。"
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
       "kind": "paragraph",
       "source": ". . . you destroy either the Zombie Lord or all the Zombies.",
       "pdf_page": 23,
-      "zh": "。 。 。你要么消灭僵尸领主，要么消灭所有僵尸。"
+      "zh": "消灭僵尸领主，或者消灭所有僵尸。"
     },
     {
       "kind": "heading",
@@ -55,13 +55,13 @@
       "kind": "paragraph",
       "source": "If you’re killed, you become a Zombie on your next turn. The traitor will then tell you your new traits. Read this haunt in the Traitor’s Tome. You can destroy a Zombie by defeating it in combat with any weapon that requires a Might attack. Dynamite can also kill Zombies. Otherwise, you stun a Zombie when you defeat it. If you take damage from a Zombie, it doesn’t matter whether you have one of these weapons or not. Whenever you have the opportunity to draw an item card, you can draw three item cards, choose one, and put the others on the bottom of the stack. If you are carrying the Holy Symbol, all Zombies that make Might attacks against you roll 2 fewer dice. (The Holy Symbol doesn’t affect the Zombie Lord.)",
       "pdf_page": 23,
-      "zh": "如果你被杀了，你就会在下一个回合变成僵尸。然后奸徒会告诉你你的新特征。阅读奸徒规则书中的作祟。您可以通过使用任何需要“力量”攻击的武器在战斗中击败僵尸来摧毁它。 炸药也可以杀死僵尸。否则，当你击败僵尸时，你会击晕它。如果你受到僵尸的伤害，无论你是否拥有其中一种武器都没有关系。每当你有机会抽一张物品卡时，你可以抽三张物品卡，选择一张，然后将其他的放在堆叠的底部。如果您携带圣徽，则所有对您进行力量攻击的僵尸都会减少2个骰子。 （圣徽不会影响僵尸领主。）"
+      "zh": "如果你被杀死，下个回合就会变成僵尸。奸徒会告诉你新的属性；阅读奸徒规则书中的本剧本。使用任何以力量发动攻击的武器在战斗中击败僵尸，便可将其杀死；炸药也能杀死僵尸。其他方式击败僵尸只会使其眩晕。如果是你受到僵尸的伤害，有没有这类武器都不影响受伤。每当你有机会抽取物品卡，可以改为抽三张，选择一张，将其余放到牌堆底部。如果你携带圣徽，所有对你进行力量攻击的僵尸少掷2颗骰子。（圣徽对僵尸领主无效。）"
     },
     {
       "kind": "paragraph",
       "source": "You can damage the Zombie Lord only if you are carrying the Medallion. The Medallion holder does not need to use a weapon to damage the Zombie Lord, but any weapon he or she wields can damage it normally. The traitor keeps track of the damage done to the Zombie Lord and announces when it has been destroyed. The attacks of heroes who are not carrying the Medallion have no effect on the Zombie Lord (they do not even stun it).",
       "pdf_page": 23,
-      "zh": "只有携带徽章才能伤害僵尸领主。 徽章持有者不需要使用武器来伤害僵尸领主，但他或她持有的任何武器都可以正常伤害它。 奸徒 记录对僵尸领主造成的伤害并宣布它何时被摧毁。没有携带徽章的英雄的攻击对僵尸领主没有任何影响（甚至不会击晕它）。"
+      "zh": "只有携带徽章才能伤害僵尸领主。徽章持有者不必使用武器也能伤害它，持有者使用的任何武器也都能正常伤害它。奸徒记录僵尸领主受到的伤害，并在其被消灭时宣布。未携带徽章的英雄对僵尸领主发动的攻击完全无效，连眩晕也无法造成。"
     },
     {
       "kind": "heading",
@@ -73,13 +73,27 @@
       "kind": "paragraph",
       "source": "The noise of fl esh being rent by those corpsegray hands . . . the horrible, horrible chomping sounds that followed . . . you can hear them still. It is a sound that will wake you in the dead of night for years to come. Each time you hear it, you almost imagine something shifting in the walls. Then you roll over and go back to sleep. Checking for the origin of those sounds never leads to anything good.",
       "pdf_page": 23,
-      "zh": "那双死尸之手撕裂肉体的声音。 。 。随之而来的是可怕的、可怕的咀嚼声。 。 。你仍然可以听到他们的声音。这种声音会在未来几年的夜深人静时唤醒您。每次你听到这个声音，你几乎都会想象墙壁里有什么东西在移动。然后你翻个身继续睡觉。检查这些声音的来源永远不会带来任何好处。"
+      "zh": "尸灰色的双手撕裂血肉的声音……随后那可怕至极的咀嚼声……你仿佛仍能听见。在今后的许多年里，那声音都会在夜深人静时将你惊醒。每次听见，你几乎都觉得有什么在墙里移动。然后你翻个身，继续睡觉。追查那些声音的来源，从来不会有什么好结果。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 10,
+    "source_content_sha256": "bdc6be82c077c14f414617b04f44330e9a51407b9b3667af0bbf4a89b4978be8",
+    "translation_content_sha256": "58d8ee4cdbc830064e3fe3e7c5f6a06737a5ec171c92dca9b7d6be843c94125a",
+    "reviewed_at": "2026-12-03T08:37:48.403611+00:00",
+    "notes": [
+      "逐段对照英文复核叙事、检定、数量、时序、例外和胜负条件；组件名称按Catalog规范。"
+    ]
+  }
 }

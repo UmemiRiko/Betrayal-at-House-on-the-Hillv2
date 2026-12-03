@@ -4,14 +4,14 @@
   "number": 15,
   "side": "traitor",
   "title_en": "Here There Be Dragons",
-  "title_zh": "这里有龙",
+  "title_zh": "此地有龙",
   "source_path": "rules/奸徒规则书.pdf",
   "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
   "source_content_sha256": "571f6badad0e43f99b76bb10e2fdd484e8d47964393485e7d69a3d0b7473cdd7",
   "pdf_pages": [
     18
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:28:05.750641+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "You look at a child’s drawing you found lying on the fl oor. Your fi nger taps the image of the fi re-breathing dragon. “I wish I had a dragon,” you muse. Unbelievably, the front doors burst open, and an enormous dragon roars in, rampaging and snorting fi re! You must be dreaming! You smile. These are the sorts of dreams you love. The ones where you get to call the shots. By their reactions, you see that your fellow explorers want to disbelieve what they see. Irritated, you decide that you’d rather keep this dream going for a bit. The best way to do that is to do away with the unbelievers. “Eat ’em, dragon! Eat them all!”",
       "pdf_page": 18,
-      "zh": "你看着地板上发现的一幅儿童画。你的手指点击喷火龙的图像。 “我希望我有一条龙，”你沉思道。令人难以置信的是，前门突然打开，一条巨龙咆哮着冲了进来，狂暴地喷着火！你一定是在做梦吧！你微笑。这些都是您喜欢的梦想。那些你可以发号施令的人。从他们的反应中，你可以看出你的同伴探索者想要难以置信他们所看到的。你很恼火，决定继续这个梦想一段时间。最好的办法就是消灭不信者。 “吃掉它们，龙！把它们全部吃掉！”"
+      "zh": "你看着从地板上捡到的儿童画，手指轻点画中喷火的巨龙。“真希望我也有条龙。”你喃喃自语。难以置信，大门竟轰然敞开，一条巨龙咆哮着闯进来，横冲直撞，鼻中喷火！你一定在做梦！你笑了。这正是你最爱的梦——一切由你说了算。从探索者同伴的反应中，你看出他们不愿相信眼前的一切。你恼火了，决定让这个梦再持续一会儿。最好的办法就是除掉那些不信的人。“吃掉他们，巨龙！把他们全吃了！”"
     },
     {
       "kind": "heading",
@@ -31,25 +31,25 @@
       "kind": "paragraph",
       "source": "Your explorer is still in the game but has turned traitor.",
       "pdf_page": 18,
-      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+      "zh": "你的探索者仍在游戏中，但已成为奸徒。"
     },
     {
       "kind": "paragraph",
       "source": "Put the large circular Dragon token in the Entrance Hall.",
       "pdf_page": 18,
-      "zh": "将大圆龙标记放入入口大厅中。"
+      "zh": "将大型圆形巨龙标记放在入口大厅。"
     },
     {
       "kind": "paragraph",
       "source": "Put a pentagonal item token (representing the Shield) in the Chasm or the Crypt. Put a different-numbered pentagonal item token (representing the Antique Armor) in the Catacombs or the Underground Lake. If neither room for an item has been discovered yet, place the item in whichever room is discovered fi rst.",
       "pdf_page": 18,
-      "zh": "将五边形物品标记（代表盾牌）放入深渊或地穴中。将不同编号的五边形物品标记（代表古董护甲）放入地下墓穴或地下湖中。如果尚未发现某个物品的房间，则将该物品放置在最先发现的房间中。"
+      "zh": "将一枚五边形物品标记（代表盾牌）放在深渊或地穴。将另一枚编号不同的五边形物品标记（代表古董盔甲）放在地下墓穴或地下湖。某件物品对应的两个房间如果都尚未发现，就等其中一个先被发现时，将该物品放入那个房间。"
     },
     {
       "kind": "paragraph",
       "source": "Get out the Turn/Damage track and a plastic clip, but don’t mark a number yet. You’ll use it to keep track of damage.",
       "pdf_page": 18,
-      "zh": "拿出转弯/损坏轨道和塑料夹，但先不要标记数字。您将使用它来跟踪损坏情况。"
+      "zh": "取出回合／伤害轨道和一个塑料夹，暂不标记数字。你将用其记录伤害。"
     },
     {
       "kind": "heading",
@@ -61,7 +61,7 @@
       "kind": "paragraph",
       "source": "They’re trying to slay the Dragon.",
       "pdf_page": 18,
-      "zh": "他们正试图杀死龙。"
+      "zh": "他们试图杀死巨龙。"
     },
     {
       "kind": "heading",
@@ -73,13 +73,13 @@
       "kind": "paragraph",
       "source": ". . . all the heroes are dead.",
       "pdf_page": 18,
-      "zh": "。 。 。所有的英雄都死了。"
+      "zh": "所有英雄死亡。"
     },
     {
       "kind": "heading",
       "source": "The Dragon",
       "pdf_page": 18,
-      "zh": "龙"
+      "zh": "巨龙"
     },
     {
       "kind": "stats",
@@ -91,13 +91,13 @@
       "kind": "paragraph",
       "source": "Use the Turn/Damage track to keep track of how much damage the heroes infl ict against the Dragon. When it has taken damage equal to the number of players, the Dragon is killed. Taking damage does not affect its traits.",
       "pdf_page": 18,
-      "zh": "使用回合/伤害轨迹来记录英雄对龙造成的伤害。当它受到的伤害等于玩家数量时，龙就会被杀死。受到伤害不会影响其特性。"
+      "zh": "用回合／伤害轨道记录英雄对巨龙造成的伤害。累计伤害达到玩家人数时，巨龙被杀死。受到伤害不会影响它的属性。"
     },
     {
       "kind": "paragraph",
       "source": "The Dragon is immune to Speed attacks (such as those using the Revolver and Dynamite). It can be damaged by a Sanity attack from an Explorer using the Ring.",
       "pdf_page": 18,
-      "zh": "龙免疫速度攻击（例如使用左轮手枪和炸药的攻击）。它可能会被使用戒指的探索者的理智攻击损坏。"
+      "zh": "巨龙免疫速度攻击（例如左轮手枪和炸药的攻击）。使用戒指的探索者可以通过理智攻击伤害它。"
     },
     {
       "kind": "heading",
@@ -109,25 +109,25 @@
       "kind": "paragraph",
       "source": "The dragon can attack twice during its turn, once with fi re breathing and once by biting. It doesn’t have to make both attacks at the same time, and it can do them in either order.",
       "pdf_page": 18,
-      "zh": "龙在其回合中可以攻击两次，一次使用喷火，一次使用撕咬。它不必同时进行两种攻击，并且可以按任一顺序进行。"
+      "zh": "巨龙在其回合中可以攻击两次：喷火一次，咬击一次。这两次攻击不必同时进行，顺序不限。"
     },
     {
       "kind": "paragraph",
       "source": "Fire Breathing: Any explorer (including you) in the same room as and rooms adjacent to the Dragon must attempt a Speed roll. (The adjacent room must have a connecting door.) In room with the Dragon:",
       "pdf_page": 18,
-      "zh": "喷火：任何与龙位于同一房间或相邻房间的探索者（包括你）都必须尝试速度检定。 （相邻的房间必须有连通门。） 在有龙的房间中："
+      "zh": "喷火：与巨龙处于同一房间或相邻房间的每名探索者（包括你）都必须进行速度检定。（相邻房间须有门相连。）与巨龙同处一室时："
     },
     {
       "kind": "paragraph",
       "source": "4+ No damage.",
       "pdf_page": 18,
-      "zh": "4+ 无损坏。"
+      "zh": "4+：不受伤害。"
     },
     {
       "kind": "paragraph",
       "source": "0–3 Take 4 dice of physical damage.",
       "pdf_page": 18,
-      "zh": "0–3 拿 4 个身体伤害 骰子。"
+      "zh": "0–3：受到4颗骰子的身体伤害。"
     },
     {
       "kind": "paragraph",
@@ -139,25 +139,25 @@
       "kind": "paragraph",
       "source": "4+ No damage..",
       "pdf_page": 18,
-      "zh": "4+ 无伤害.."
+      "zh": "4+：不受伤害。"
     },
     {
       "kind": "paragraph",
       "source": "0–3 Take 2 dice of physical damage.",
       "pdf_page": 18,
-      "zh": "0–3 拿 2 个身体伤害 的骰子。"
+      "zh": "0–3：受到2颗骰子的身体伤害。"
     },
     {
       "kind": "paragraph",
       "source": "Biting: This is a Might attack.",
       "pdf_page": 18,
-      "zh": "咬：这是一次力量攻击。"
+      "zh": "咬击：这是力量攻击。"
     },
     {
       "kind": "paragraph",
       "source": "Toughness: Whenever the Dragon is defeated, it takes 2 less damage.",
       "pdf_page": 18,
-      "zh": "韧性：每当龙被击败时，它所受到的伤害就会减少 2 点。"
+      "zh": "坚韧：每当巨龙被击败，它受到的伤害减少2点。"
     },
     {
       "kind": "heading",
@@ -169,13 +169,27 @@
       "kind": "paragraph",
       "source": "You felt a little sick at fi rst, especially when the dragon took its fi rst big bite out of one of your friends. All that blood and icky stuff came spilling out. And you didn’t feel too good when the dragon lit up one of your other friends like a huge, human-shaped torch, all screaming and writhing (for a little bit, until the shape collapsed and just burned). Good thing this is all a dream.",
       "pdf_page": 18,
-      "zh": "一开始你感觉有点恶心，尤其是当龙从你的一个朋友身上咬了第一口时。所有的血和恶心的东西都溢出来了。当龙像一把巨大的人形火炬一样照亮了你的其他朋友时，你感觉不太好，所有人都在尖叫和扭动（有一点，直到形状崩溃并被烧毁）。还好这一切都是梦。"
+      "zh": "一开始，你有点恶心，尤其是巨龙从一位朋友身上狠狠咬下第一大口时。鲜血和那些黏糊糊的东西全涌了出来。当巨龙把另一位朋友点成巨大的人形火把时，你也不太舒服。他尖叫着扭动了一小会儿，然后倒下，只剩火焰继续燃烧。幸好这一切都只是梦。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 26,
+    "source_content_sha256": "571f6badad0e43f99b76bb10e2fdd484e8d47964393485e7d69a3d0b7473cdd7",
+    "translation_content_sha256": "743196b69427914e52cc1750c199c6686b28eee26edb534c853b8ac511730c93",
+    "reviewed_at": "2026-12-03T08:37:48.516401+00:00",
+    "notes": [
+      "逐段对照英文复核叙事、检定、数量、时序、例外和胜负条件；组件名称按Catalog规范。"
+    ]
+  }
 }

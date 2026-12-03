@@ -11,7 +11,7 @@
   "pdf_pages": [
     12
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:27:32.302075+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "Every clock in the house strikes midnight—even though you’re sure it isn’t that late. As the clocks quiet, a lone fi ddler begins a haunting melody that fl oats through the air, calling you to dance. The music makes your soul shrivel, but it also makes your lips curl up into a smile. Your mind struggles and screams and then . . . Why did you ever resist the power of the fi ddler’s beautiful music? Joy and wonder fi ll your soul. The dance must go on forever. You cannot bear to let anyone stop it.",
       "pdf_page": 12,
-      "zh": "房子里的每个时钟都会在午夜敲响——尽管你确信现在还没有那么晚。当时钟安静下来时，一个孤独的小提琴手开始演奏一段萦绕在空气中的令人难忘的旋律，召唤你跳舞。音乐让你的灵魂枯萎，但也让你的嘴角扬起微笑。你的思想挣扎、尖叫，然后。 。 。为什么你曾抗拒小提琴手优美音乐的力量？喜悦和惊奇充满你的灵魂。舞蹈必须永远持续下去。你不能忍受让任何人阻止它。"
+      "zh": "屋里的每一座钟都敲响了午夜的钟声——尽管你确定还没这么晚。钟声渐息，一名孤独的提琴手奏起萦绕不散的旋律，在空气中召唤你起舞。这音乐令灵魂枯萎，却又让你嘴角浮起微笑。你的意识挣扎、尖叫，然后……你当初为什么要抗拒这美妙音乐的力量？喜悦和惊奇充满灵魂。这场舞必须永远继续。你绝不容许任何人阻止它。"
     },
     {
       "kind": "heading",
@@ -31,13 +31,13 @@
       "kind": "paragraph",
       "source": "This haunt doesn’t begin with a traitor—only heroes. Each hero has a chance of becoming a traitor during his or her turn. Do not read this haunt unless your explorer has turned traitor.",
       "pdf_page": 12,
-      "zh": "这个作祟不是以奸徒开头，而是以英雄开头。每个英雄都有机会在他或她的回合中成为奸徒。除非您的探索者已变为奸徒，否则请勿阅读本文作祟。"
+      "zh": "本次作祟开始时没有奸徒，所有人都是英雄。每名英雄都有可能在自己的回合成为奸徒。你的探索者尚未成为奸徒时，不得阅读本章。"
     },
     {
       "kind": "paragraph",
       "source": "Raise any of your traits below its starting value to that number.",
       "pdf_page": 12,
-      "zh": "将你的任何特质从其起始值以下提高到该数字。"
+      "zh": "将所有低于初始值的属性恢复至初始值。"
     },
     {
       "kind": "heading",
@@ -49,7 +49,7 @@
       "kind": "paragraph",
       "source": "They’re trying to stop the music.",
       "pdf_page": 12,
-      "zh": "他们试图停止音乐。"
+      "zh": "他们试图让音乐停止。"
     },
     {
       "kind": "heading",
@@ -61,31 +61,31 @@
       "kind": "paragraph",
       "source": ". . . the Holy Symbol has been destroyed. To destroy the Holy Symbol, fi rst steal it from whichever hero has it. (See “Special Attack Rules” below.) Then end your turn in the Chasm, Furnace Room, or Underground Lake to cast the Holy Symbol to its doom.",
       "pdf_page": 12,
-      "zh": "。 。 。 圣徽已被摧毁。要摧毁圣徽，首先从拥有它的英雄那里偷走它。 （参见下面的“特殊攻击规则”。）然后在深渊、熔炉房或地下湖结束你的回合，将圣徽施放至毁灭。"
+      "zh": "‘圣徽’被毁。要毁掉它，先从持有它的英雄手中偷走它，详见下文‘特殊攻击规则’。随后，在深渊、熔炉房或地下湖结束你的回合，即可将‘圣徽’丢入并彻底销毁。"
     },
     {
       "kind": "heading",
       "source": "You Must Do This On Your Turn",
       "pdf_page": 12,
-      "zh": "轮到你时必须这样做"
+      "zh": "你在自己的回合中必须执行的事项"
     },
     {
       "kind": "paragraph",
       "source": "Dance until your feet go numb. Each turn, you must attempt a Might roll.",
       "pdf_page": 12,
-      "zh": "跳舞直到双脚麻木。每回合，您必须尝试力量检定。"
+      "zh": "不停跳舞，直到双脚麻木。每回合，你必须进行一次力量检定。"
     },
     {
       "kind": "paragraph",
       "source": "Die Roll Effect 3+ No effect.",
       "pdf_page": 12,
-      "zh": "骰子效果 3+ 无效果。"
+      "zh": "检定结果｜效果\n3+｜无效果。"
     },
     {
       "kind": "paragraph",
       "source": "0–2 You can’t move this turn. Lose 1 Might. Unlike the heroes, you don’t need to attempt a Sanity roll at the start of each turn if you don’t have the Holy Symbol.",
       "pdf_page": 12,
-      "zh": "0–2 本回合你无法移动。失去 1 个力量。与英雄不同，如果您没有圣徽，则无需在每回合开始时尝试理智检定。"
+      "zh": "0–2｜本回合你不能移动，力量降低 1 点。你与英雄不同：即使没有‘圣徽’，也无须在每回合开始时进行理智检定。"
     },
     {
       "kind": "heading",
@@ -97,13 +97,13 @@
       "kind": "paragraph",
       "source": "All your attacks are whirling torrents of energy. You can’t make Might attacks; you make Speed attacks instead.",
       "pdf_page": 12,
-      "zh": "你所有的攻击都是旋转的能量洪流。你不能进行武力攻击；相反，你会进行速度攻击。"
+      "zh": "你的攻击都是旋转的能量洪流。你不能进行力量攻击，改为进行速度攻击。"
     },
     {
       "kind": "paragraph",
       "source": "If you defeat a hero by 2 or more with a Speed attack, you can steal an item from your opponent instead of infl icting damage.",
       "pdf_page": 12,
-      "zh": "如果你用速度攻击击败了2个或更多的英雄，你可以从对手那里偷走一件物品，而不是造成伤害。"
+      "zh": "如果你在速度攻击中以至少 2 点的差值击败一名英雄，可以改为从对方手中偷取一件物品，而不造成伤害。"
     },
     {
       "kind": "heading",
@@ -115,13 +115,27 @@
       "kind": "paragraph",
       "source": "Hauntingly beautiful, driving, melodic, tragic, and joyous, the music fi lls the rooms of the ancient mansion. Dancers spin through the ballroom as the fi ddler plays on. The dance is so joyous, so enticing, that the dancers would rather die than stop. And so they shall.",
       "pdf_page": 12,
-      "zh": "令人难以忘怀的美丽、强劲、旋律优美、悲壮而欢乐，音乐充满了这座古老宅邸的房间。随着小提琴手的演奏，舞者在舞厅中旋转。舞蹈是如此欢乐，如此诱人，舞者宁死也不愿停下来。他们也将如此。"
+      "zh": "音乐萦绕心头，美丽、激昂、婉转、悲伤又欢愉，充满古老宅邸的每个房间。提琴手不停演奏，舞者在舞厅里旋转。舞蹈如此欢乐、如此诱人，他们宁愿死去也不肯停下。而他们终将如此。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 17,
+    "source_content_sha256": "86d6ad59f64fb9cf6e394d1a15c12d008e9b049ef337f14e70f5b8e93caaf8a6",
+    "translation_content_sha256": "424d2bc367f3cba2cacc23689d1433d0b9876921c968b89ea52478302732d6b8",
+    "reviewed_at": "2026-12-03T08:37:48.500814+00:00",
+    "notes": [
+      "修正以 2 点差值击败一人被误译为击败至少两人的关键错误。"
+    ]
+  }
 }

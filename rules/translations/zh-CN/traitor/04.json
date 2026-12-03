@@ -7,11 +7,11 @@
   "title_zh": "命运之网",
   "source_path": "rules/奸徒规则书.pdf",
   "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
-  "source_content_sha256": "690e9acbc0818250e5f99fd3fdb74f57496cfbccba59115ef5f0df9c8f8e5f02",
+  "source_content_sha256": "79a8d8f47ac4ea06695bce107df165d8899f199e5a993a1a3ec307c16287fc5c",
   "pdf_pages": [
     7
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:27:10.142985+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "Your mind shivers as you feel a dark presence crawl inside it, making itself at home in your skull. You are yourself, yet you are also it—the spider. Already a plump mortal morsel wriggles within the strands of your new web. You can almost taste your human prey. Its struggles send shivers across the strands and up across your spider-belly. You feel your spider-self inject eggs into its body as it screams. Soon its struggles will stop and your babies will spill from its twitching corpse. But your instincts tell you that others will try to stop the birth . . . unless you stop them fi rst.",
       "pdf_page": 7,
-      "zh": "当你感觉到有一个黑暗的存在爬进你的大脑时，你的大脑开始颤抖，在你的头骨中安顿下来。你是你自己，但你也是它——蜘蛛。一个丰满的凡人已经在你的新网中蠕动了。你几乎可以尝到人类猎物的味道。它的挣扎让丝线和你的蜘蛛腹部都颤抖起来。当蜘蛛尖叫时，你会感觉到你的蜘蛛将卵注入它的体内。很快它的挣扎就会停止，你的孩子就会从它抽搐的尸体中掉出来。但你的直觉告诉你，其他人会试图阻止分娩。 。 。除非你先阻止他们。"
+      "zh": "你感到一个黑暗的存在爬进意识，在你的头骨中安了家，心神不禁颤抖。你仍是你自己，却也成了它——蜘蛛。新织的蛛网里，一块肥美的凡人点心正不停扭动。你几乎已经尝到人类猎物的滋味。它的挣扎沿蛛丝传来，震动着你的蜘蛛腹部。猎物尖叫时，你感觉到自己的蜘蛛躯体正把卵注入它体内。它很快就会停止挣扎，你的孩子们将从它抽搐的尸体中涌出。但本能告诉你，其他人会阻止幼蛛诞生……除非你先阻止他们。"
     },
     {
       "kind": "heading",
@@ -31,25 +31,25 @@
       "kind": "paragraph",
       "source": "If there are fi ve or six players, your explorer is still in the game but has turned traitor.",
       "pdf_page": 7,
-      "zh": "如果有五到六名玩家，您的探索者仍在游戏中，但已变成奸徒。"
+      "zh": "如果有五名或六名玩家，你的探索者继续参与游戏，但已成为奸徒。"
     },
     {
       "kind": "paragraph",
       "source": "If there are three or four players, your explorer has been eaten by the Spider. Drop all your items and remove your fi gure from the game.",
       "pdf_page": 7,
-      "zh": "如果有三四个玩家，你的探索者已经被蜘蛛吃掉了。扔掉所有物品并将你的人物从游戏中移除。"
+      "zh": "如果有三名或四名玩家，你的探索者已被蜘蛛吃掉。掉落所有物品，并将你的棋子移出游戏。"
     },
     {
       "kind": "paragraph",
       "source": "Put the large circular Spider token in the same room as the explorer who has the Bite card.",
       "pdf_page": 7,
-      "zh": "将大圆形蜘蛛标记放在与拥有噬咬卡的探索者同一房间中。"
+      "zh": "将大型圆形蜘蛛标记放在持有‘噬咬’的探索者所在房间。"
     },
     {
       "kind": "paragraph",
       "source": "Set up the Turn/Damage track with a plastic clip on 1. You’ll use it to keep track of time.",
       "pdf_page": 7,
-      "zh": "在 1 上使用塑料夹设置转动/损坏轨迹。您将用它来记录时间。"
+      "zh": "将回合／伤害轨道上的塑料夹设在 1，用它记录时间。"
     },
     {
       "kind": "heading",
@@ -61,7 +61,7 @@
       "kind": "paragraph",
       "source": "The haunt revealer is caught in a sticky web and infested with giant spider eggs. That explorer can’t move.",
       "pdf_page": 7,
-      "zh": "作祟揭露者被粘在一张网中，并被巨大的蜘蛛蛋所感染。那个探索者动不了。"
+      "zh": "作祟揭示者被黏稠的蛛网困住，体内被植入了巨大的蜘蛛卵。该探索者不能移动。"
     },
     {
       "kind": "heading",
@@ -73,37 +73,31 @@
       "kind": "paragraph",
       "source": ". . . either the Spider’s eggs hatch (on turn 9) or all the heroes are dead.",
       "pdf_page": 7,
-      "zh": "。 。 。要么蜘蛛的蛋孵化（在第9回合），要么所有英雄都死了。"
+      "zh": "蜘蛛卵在第 9 回合孵化，或所有英雄死亡。"
     },
     {
       "kind": "heading",
       "source": "You Must Do This . . .",
       "pdf_page": 7,
-      "zh": "你必须这样做。 。 。"
+      "zh": "你必须执行的事项"
     },
     {
       "kind": "paragraph",
       "source": ". . . at the end of each of your turns. Advance the Turn/Damage track to the next number.",
       "pdf_page": 7,
-      "zh": "。 。 。在你的每个回合结束时。将转弯/伤害轨道前进到下一个数字。"
+      "zh": "在你的每个回合结束时，将回合／伤害轨道推进至下一个数字。"
     },
     {
       "kind": "heading",
-      "source": "The Spider Must Do This during",
+      "source": "The Spider Must Do This during Its Turn",
       "pdf_page": 7,
-      "zh": "蜘蛛 必须在"
-    },
-    {
-      "kind": "heading",
-      "source": "Its Turn",
-      "pdf_page": 7,
-      "zh": "轮到了"
+      "zh": "蜘蛛在自己的回合中必须执行的事项"
     },
     {
       "kind": "paragraph",
       "source": "The Spider must move toward an explorer who isn’t the haunt revealer and attack if possible. Neither you nor the Spider can attack the haunt revealer unless the eggs have been destroyed.",
       "pdf_page": 7,
-      "zh": "蜘蛛必须向不是作祟揭露者的探索者移动，并在可能的情况下进行攻击。除非蛋已被摧毁，否则你和蜘蛛都无法攻击作祟揭示者。"
+      "zh": "蜘蛛必须朝作祟揭示者以外的探索者移动，并在能够攻击时进行攻击。除非蜘蛛卵已被消灭，否则你和蜘蛛都不能攻击作祟揭示者。"
     },
     {
       "kind": "heading",
@@ -115,7 +109,7 @@
       "kind": "paragraph",
       "source": "Turn Speed Might Sanity 1 0 2 5 2 1 2 5 3 2 4 5 4 4 4 5 5 5 5 5 6 6 7 5 7+ 6 8 5",
       "pdf_page": 7,
-      "zh": "转 速度 力量 理智 1 0 2 5 2 1 2 5 3 2 4 5 4 4 4 5 5 5 5 5 6 6 7 5 7+ 6 8 5"
+      "zh": "回合｜速度｜力量｜理智\n1｜0｜2｜5\n2｜1｜2｜5\n3｜2｜4｜5\n4｜4｜4｜5\n5｜5｜5｜5\n6｜6｜7｜5\n7+｜6｜8｜5"
     },
     {
       "kind": "heading",
@@ -127,7 +121,7 @@
       "kind": "paragraph",
       "source": "Once each time the Spider makes an attack, you can reroll each die that comes up blank. (For example, if you roll 4 dice for the Spider and 2 of them have no dots showing, you can reroll those two dice, but only once.)",
       "pdf_page": 7,
-      "zh": "每次蜘蛛进行攻击时，您都可以重新掷出空白的骰子。 （例如，如果您为蜘蛛掷了 4 个骰子，其中 2 个没有显示点，则您可以重新掷这两个骰子，但只能掷一次。）"
+      "zh": "蜘蛛每次攻击时，你可以将本次掷出空白面的每颗骰子各重掷一次。例如，为蜘蛛掷出 4 颗骰子，其中 2 颗为空白时，可以重掷这两颗骰子，但每颗只能重掷一次。"
     },
     {
       "kind": "heading",
@@ -139,13 +133,38 @@
       "kind": "paragraph",
       "source": ". . . your spawn feasts on the tasty, tasty humans.",
       "pdf_page": 7,
-      "zh": "。 。 。你的重生会享用美味可口的人类。"
+      "zh": "你的幼蛛们尽情享用着美味无比的人类。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "source_repairs": [
+    {
+      "kind": "joined_wrapped_heading",
+      "originals": [
+        "The Spider Must Do This during",
+        "Its Turn"
+      ],
+      "source": "The Spider Must Do This during Its Turn",
+      "pdf_page": 7
+    }
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 20,
+    "source_content_sha256": "79a8d8f47ac4ea06695bce107df165d8899f199e5a993a1a3ec307c16287fc5c",
+    "translation_content_sha256": "59b3743990b11e4be2acd207c070c40d2038ac80b47d016a792a2782ca14668a",
+    "reviewed_at": "2026-12-03T08:37:48.488588+00:00",
+    "notes": [
+      "修复回合／伤害轨道、蜘蛛卵及幼蛛误译；属性表按原文顺序分行保留全部数值。"
+    ]
+  }
 }

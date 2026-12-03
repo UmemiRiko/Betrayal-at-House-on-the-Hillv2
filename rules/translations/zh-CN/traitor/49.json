@@ -4,14 +4,14 @@
   "number": 49,
   "side": "traitor",
   "title_en": "You Wear It Well",
-  "title_zh": "你穿得很好",
+  "title_zh": "这身躯很适合你",
   "source_path": "rules/奸徒规则书.pdf",
   "source_sha256": "5ab38678b907e48d73e26e0c0b3fc349917cb8b51d8acc731a80009718b6e2c5",
-  "source_content_sha256": "65678980673ebd23537da9d7c5ababa03a0cedb07a654110ab3b92af186d073c",
+  "source_content_sha256": "5dda3161df451ffd0345ac7925ddbd49715ca735a82d2a9a6ab2a43aba5ad789",
   "pdf_pages": [
     52
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:33:29.258686+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "When you were only fi ve years old, you found a spirit in your Mommy’s bedroom preparing to steal her soul. You begged the spirit not to do it, and it didn’t—for a price. You’ve brought your friends here today to pay that price with their souls. Now your friends are falling to the fl oor. The powerful spirit has forced their souls from their bodies, casting them out into astral space. Life isn’t fair . . . but little kids need their Mommies.",
       "pdf_page": 52,
-      "zh": "当你只有五岁的时候，你在妈妈的卧室里发现了一个灵魂，准备偷走她的灵魂。你恳求灵魂不要这样做，但它没有这么做——但要付出代价。你今天带着你的朋友来到这里，用他们的灵魂付出代价。现在你的朋友们都倒在地上了。强大的灵魂将他们的灵魂从他们的身体中强行驱逐到星界空间。生活并不公平。 。 。但小孩子需要他们的妈妈。"
+      "zh": "你五岁时，在妈妈的卧室里发现一个灵体正要偷走她的灵魂。你恳求它放过妈妈，它答应了——但要收取代价。今天，你把朋友带到这里，用他们的灵魂偿还债务。如今，朋友们纷纷倒在地板上，强大的灵体将他们的灵魂强行逐出肉身，抛入星界。人生并不公平……可小孩子需要妈妈。"
     },
     {
       "kind": "heading",
@@ -31,13 +31,13 @@
       "kind": "paragraph",
       "source": "Your explorer is still in the game but has turned traitor.",
       "pdf_page": 52,
-      "zh": "您的探索者仍在游戏中，但已变成奸徒。"
+      "zh": "你的探索者仍留在游戏中，但已成为奸徒。"
     },
     {
       "kind": "paragraph",
       "source": "Put a small purple monster token (representing the Astral Spirit) in the same room as you.",
       "pdf_page": 52,
-      "zh": "将一个小紫色怪物标记（代表星界之灵）放在与你同一个房间里。"
+      "zh": "将一个小型紫色怪物标记放在你所在的房间，代表星界灵体。"
     },
     {
       "kind": "paragraph",
@@ -49,7 +49,7 @@
       "kind": "paragraph",
       "source": "The Astral Spirit has forced the Souls of the heroes out of their physical bodies. Their bodies are now unconscious.",
       "pdf_page": 52,
-      "zh": "星界之灵已迫使英雄的灵魂离开他们的肉身。他们的身体现在已经失去知觉。"
+      "zh": "星界灵体已将英雄的灵魂逐出肉身。他们的肉身现在处于昏迷状态。"
     },
     {
       "kind": "heading",
@@ -61,7 +61,7 @@
       "kind": "paragraph",
       "source": "They’re trying to destroy the Astral Spirit. Once they do, they can enter their physical bodies again.",
       "pdf_page": 52,
-      "zh": "他们正试图摧毁星界之灵。一旦他们这样做了，他们就可以再次进入他们的肉身。"
+      "zh": "他们正试图摧毁星界灵体。成功后，就能重新回到各自的肉身。"
     },
     {
       "kind": "heading",
@@ -73,37 +73,37 @@
       "kind": "paragraph",
       "source": ". . . either all the heroes’ Souls are destroyed, or the Astral Spirit inhabits the soulless body of a hero.",
       "pdf_page": 52,
-      "zh": "。 。 。要么所有的英雄灵魂都被摧毁，要么星界之灵居住在英雄无灵魂的身体里。"
+      "zh": "……所有英雄的灵魂均被摧毁，或星界灵体占据一名英雄已无灵魂的身体。"
     },
     {
       "kind": "heading",
       "source": "How the Spirit Inhabits a Body",
       "pdf_page": 52,
-      "zh": "圣灵如何住在身体里"
+      "zh": "星界灵体如何占据身体"
     },
     {
       "kind": "paragraph",
       "source": "Once you destroy a hero’s Soul, the Astral Spirit can attempt a ritual to enter that hero’s soulless body.",
       "pdf_page": 52,
-      "zh": "一旦你摧毁了英雄的灵魂，星界之灵就可以尝试通过仪式进入英雄没有灵魂的身体。"
+      "zh": "一名英雄的灵魂被摧毁后，星界灵体就可以尝试举行仪式，进入该英雄已无灵魂的身体。"
     },
     {
       "kind": "paragraph",
       "source": "Once during each of its turns, the Astral Spirit can attempt a Sanity roll to affect a hero’s body in the same room. To succeed, it must roll a result higher than the starting Sanity of the explorer whose body it’s trying to inhabit. Each time it succeeds, put a Sanity Roll token next to that body.",
       "pdf_page": 52,
-      "zh": "在每个回合中，星界之灵都可以尝试用“理智检定”来影响同一个房间中“英雄”的身体。为了成功，它必须掷出比它试图居住的身体的 探索者 的起始 理智 更高的结果。每次成功时，在该身体旁边放置一个理智滚动标记。"
+      "zh": "星界灵体在自己每个回合可以尝试一次理智检定，对同处一室的英雄身体进行仪式。结果必须严格高于该身体所属探索者的初始理智值，才算成功。每成功一次，就在该身体旁放置一个理智检定标记。"
     },
     {
       "kind": "paragraph",
       "source": "When a hero’s body has a number of Sanity Roll tokens next to it equal to the number of players, the Astral Spirit inhabits that body, and you win.",
       "pdf_page": 52,
-      "zh": "当英雄的身体旁边有理智检定标记的数量等于玩家数量时，星灵居住在该身体中，你就赢了。"
+      "zh": "一具英雄身体旁的理智检定标记达到玩家人数时，星界灵体便占据该身体，你获胜。"
     },
     {
       "kind": "heading",
       "source": "Astral Spirit",
       "pdf_page": 52,
-      "zh": "星界之灵"
+      "zh": "星界灵体"
     },
     {
       "kind": "stats",
@@ -112,7 +112,7 @@
       "zh": "速度 3 理智 6"
     },
     {
-      "kind": "heading",
+      "kind": "stats",
       "source": "Knowledge 6",
       "pdf_page": 52,
       "zh": "知识6"
@@ -121,31 +121,31 @@
       "kind": "paragraph",
       "source": "The Astral Spirit can move through walls as though they were connecting doorways, but not through fl oors and ceilings.",
       "pdf_page": 52,
-      "zh": "星界之灵可以穿过墙壁，就像它们连接着门口一样，但不能穿过地板和天花板。"
+      "zh": "星界灵体可以穿墙，如同墙上有连通的门，但不能穿过地板或天花板。"
     },
     {
       "kind": "paragraph",
       "source": "The Astral Spirit isn’t stunned if defeated.",
       "pdf_page": 52,
-      "zh": "如果星界之灵被击败，它就不再是眩晕。"
+      "zh": "星界灵体被击败时不会眩晕。"
     },
     {
       "kind": "heading",
       "source": "Defeating Explorers’ Souls",
       "pdf_page": 52,
-      "zh": "击败探索者’灵魂"
+      "zh": "击败探索者的灵魂"
     },
     {
       "kind": "paragraph",
       "source": "The Astral Spirit cannot attack an explorer’s physical body. It can attack an explorer’s Soul, but only with Sanity or Knowledge.",
       "pdf_page": 52,
-      "zh": "星界之灵无法攻击探索者的肉身。它可以攻击探索者的灵魂，但仅限于理智或知识。"
+      "zh": "星界灵体不能攻击探索者的肉身。它可以攻击探索者的灵魂，但只能使用理智或知识。"
     },
     {
       "kind": "paragraph",
       "source": "You can attack a hero’s unconscious body. That hero can’t defend against your attacks. Roll 2 dice and infl ict that much mental damage to the hero. If you reduce a hero’s Knowledge or Sanity to the skull symbol in this way, you destroy the hero’s Soul, but the Astral Spirit can’t inhabit that body.",
       "pdf_page": 52,
-      "zh": "你可以攻击英雄失去意识的身体。那个英雄无法防御你的攻击。掷 2 个骰子，对 英雄 造成 精神伤害 的伤害。如果你以这种方式将英雄的知识或理智减少为骷髅符号，你会摧毁英雄的灵魂，但星界之灵无法居住在该身体中。"
+      "zh": "你可以攻击英雄昏迷的肉身，该英雄无法防御。掷2颗骰子，对该英雄造成等于结果的精神伤害。如果以此方式将英雄的知识或理智降至骷髅符号，其灵魂被摧毁，但星界灵体也不能占据这具身体。"
     },
     {
       "kind": "heading",
@@ -157,13 +157,27 @@
       "kind": "paragraph",
       "source": "The body of one of your friends staggers upright, gasping as if just learning to breathe for the fi rst time. There’s nothing really different about your friend . . . yet everything is different. Your friend looks at you and whispers, “Ahhhh . . . it has been so long since I have worn a coat of fl esh.” “You wear it well,” you say. And the spirit does, it really does.",
       "pdf_page": 52,
-      "zh": "你的一个朋友的身体摇摇晃晃地直立起来，喘着粗气，仿佛第一次学习呼吸。你的朋友并没有什么不同。 。 。但一切都不同了。你的朋友看着你，低声说道：“啊啊……我已经很久没有穿肉衣了。” “你穿得很好，”你说。精神确实如此，确实如此。"
+      "zh": "一位朋友的身体摇摇晃晃地站起来，大口喘气，仿佛刚刚学会呼吸。她看起来并没有什么不同……却又完全变了。她望着你，低声说：“啊……我已经好久没有穿上一件血肉外衣了。”“这身躯很适合你。”你说。确实很适合，真的。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 24,
+    "source_content_sha256": "5dda3161df451ffd0345ac7925ddbd49715ca735a82d2a9a6ab2a43aba5ad789",
+    "translation_content_sha256": "c324d26c446067f27df14b0b57232ce94b5cfb961c94eb0370b243149726e314",
+    "reviewed_at": "2026-12-03T08:37:48.607403+00:00",
+    "notes": [
+      "逐段对照英文审校叙事、规则条件、数量、检定与例外；规范名以组件目录为准。"
+    ]
+  }
 }

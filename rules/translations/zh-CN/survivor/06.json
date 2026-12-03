@@ -11,7 +11,7 @@
   "pdf_pages": [
     8
   ],
-  "translation_method": "automatic_translation_with_game_glossary",
+  "translation_method": "ai_proofread_against_source",
   "translation_provider": "Google Translate",
   "generated_at": "2026-12-01T06:27:17.316087+00:00",
   "paragraphs": [
@@ -19,7 +19,7 @@
       "kind": "paragraph",
       "source": "You’re not certain if what you sense is a whine almost too high to hear or a thrumming almost too deep to feel. Maybe it’s both. Cool blue lights pulse once, then again. Someone screams, “The masters have come for us! The great Eyes will consume our brains!”",
       "pdf_page": 8,
-      "zh": "你不确定你感觉到的是一种几乎高得难以听见的呜呜声，还是一种几乎太深而难以感觉到的嗡嗡声。也许两者都是。冷蓝色灯光闪烁一次，然后再次闪烁。有人尖叫道：“主人来抓我们了！巨眼会吞噬我们的大脑！”"
+      "zh": "你不确定自己感受到的，是高得几乎听不见的尖鸣，还是低沉得几乎察觉不到的震动。也许两者都有。冰冷的蓝光闪了一下，又闪了一下。有人尖叫：‘主人来接我们了！伟大的眼睛要吞掉我们的脑子！’"
     },
     {
       "kind": "heading",
@@ -31,7 +31,7 @@
       "kind": "paragraph",
       "source": "Set aside a number of triangular Might Roll tokens equal to the number of players.",
       "pdf_page": 8,
-      "zh": "留出与玩家人数相等的三角形力量检定标记。"
+      "zh": "准备与玩家人数相等的三角形力量检定标记。"
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
       "kind": "paragraph",
       "source": "Aliens can use a mind-control ability to manipulate heroes. They can do this to all the heroes in a room, so stay spread out if you can.",
       "pdf_page": 8,
-      "zh": "外星人可以使用精神控制能力来操纵英雄。他们可以对房间里的所有英雄执行此操作，所以如果可以的话，请保持分散。"
+      "zh": "外星人可以用精神控制能力操纵英雄，而且能同时影响同一房间内的所有英雄。尽可能分散行动。"
     },
     {
       "kind": "heading",
@@ -55,19 +55,19 @@
       "kind": "paragraph",
       "source": ". . . you disable the Spaceship so it can’t take off with your friends.",
       "pdf_page": 8,
-      "zh": "。 。 。您禁用宇宙飞船，使其无法与您的朋友一起起飞。"
+      "zh": "使宇宙飞船失去运作能力，阻止它载着你的朋友起飞。"
     },
     {
       "kind": "heading",
       "source": "You Must Do This on Your Turn . . .",
       "pdf_page": 8,
-      "zh": "轮到你时必须这样做。 。 。"
+      "zh": "你在自己的回合中必须执行的事项"
     },
     {
       "kind": "paragraph",
       "source": ". . . if you are under an Alien’s control. The traitor will move you toward the room with the Spaceship. At the beginning of your next turn after you enter that room, you board the Spaceship and are out of the game. You cannot attack or take other actions while an Alien is controlling you.",
       "pdf_page": 8,
-      "zh": "。 。 。如果您处于外星人的控制之下。 奸徒 会将您移向有宇宙飞船的房间。在进入该房间后的下一个回合开始时，您登上宇宙飞船并退出游戏。当外星人控制你时，你不能攻击或采取其他行动。"
+      "zh": "如果你受到外星人控制，奸徒会将你朝宇宙飞船所在房间移动。在你进入该房间之后的下一个自己的回合开始时，你登上宇宙飞船并退出游戏。受外星人控制期间，你不能攻击，也不能进行其他行动。"
     },
     {
       "kind": "heading",
@@ -79,7 +79,7 @@
       "kind": "paragraph",
       "source": "You can free a hero from an Alien’s mind control by attacking and defeating that hero (with normal combat or Sanity combat using the Ring). If you defeat that hero, he or she takes only half damage (rounded down). You take damage normally when that hero defeats you. Once freed, a hero can’t be controlled again. You can attempt a Might roll of 5+ to damage the Spaceship. Each time you succeed, put a Might Roll token next to the Spaceship token. When the Spaceship has a number of Might Roll tokens next to it equal to the number of players, the Spaceship is disabled and the heroes win. Aliens are immune to Speed attacks (such as those using the Revolver or Dynamite).",
       "pdf_page": 8,
-      "zh": "您可以通过攻击并击败英雄（通过正常战斗或使用戒指进行理智战斗）来将英雄从外星人的精神控制中解放出来。如果你击败了那个英雄，他或她只会受到一半的伤害（向下取整）。当该英雄击败你时，你通常会受到伤害。一旦获得自由，英雄就无法再被控制。您可以尝试使用 5+ 的力量检定来损坏飞船。每次成功时，在宇宙飞船标记旁边放置一个力量检定标记。当飞船旁边的力量检定标记数量等于玩家数量时，飞船被禁用，英雄获胜。外星人对速度攻击免疫（例如使用左轮手枪或炸药的攻击）。"
+      "zh": "你可以通过攻击并击败一名受控英雄，解除他受到的外星人精神控制；可以使用普通战斗，也可以使用‘戒指’进行理智战斗。你获胜时，该英雄受到的伤害减半，向下取整；他获胜时，你正常受到伤害。一旦获救，该英雄就不会再次受到控制。你可以尝试一次力量检定，结果达到 5+ 即可损坏宇宙飞船。每成功一次，就在宇宙飞船标记旁放置一个力量检定标记。当旁边的力量检定标记数量等于玩家人数时，宇宙飞船失去运作能力，英雄获胜。外星人免疫速度攻击，例如‘左轮手枪’或‘炸药’的攻击。"
     },
     {
       "kind": "heading",
@@ -91,13 +91,27 @@
       "kind": "paragraph",
       "source": "With the help of your so-called friend, those alien things almost captured you. Even now, as you crouch in the bushes, you can see the eyes searching, ever searching. You can feel them calling to you. For a second, your body edges back toward the house. Then you turn and run, stumbling for the road and safety.",
       "pdf_page": 8,
-      "zh": "在你所谓的朋友的帮助下，那些外星事物几乎俘获了你。即使是现在，当你蹲在灌木丛中时，你仍然可以看到人们的眼睛在寻找，永远在寻找。你可以感觉到他们在呼唤你。有那么一瞬间，你的身体向后退向房子。然后你转身逃跑，跌跌撞撞地寻找道路和安全。"
+      "zh": "在你那位所谓朋友的帮助下，那些外星怪物差点抓住你。此刻你蹲在灌木丛里，仍能看见那些眼睛不停地搜寻。你能感觉到它们在召唤你。有那么一瞬间，你的身体又朝屋子挪去。随后你转身奔逃，跌跌撞撞地冲向通往安全之处的道路。"
     }
   ],
   "quality_checks": [
+    "arabic_number_review",
+    "canonical_names",
+    "conditions_and_quantities",
     "page_mapping",
+    "paragraph_semantic_review",
     "term_tokens_restored",
-    "untranslated_spans_reviewed",
-    "arabic_number_review"
-  ]
+    "untranslated_spans_reviewed"
+  ],
+  "proofreading": {
+    "revision": "zh-CN-proofread-2026-12-03-v1",
+    "scope": "all_paragraphs",
+    "paragraph_count": 13,
+    "source_content_sha256": "a77fd522698ad7fca4b8ab36869bf7e34803c2d3ee209625a43b9aa4f4cba713",
+    "translation_content_sha256": "b3aa3c778f5e37bdd376e477f92af30a6429111ea0371d45775e880bfd1013f6",
+    "reviewed_at": "2026-12-03T08:37:48.368318+00:00",
+    "notes": [
+      "核对受控行动与登船时机、解除控制后的免疫，以及受伤减半向下取整。"
+    ]
+  }
 }
