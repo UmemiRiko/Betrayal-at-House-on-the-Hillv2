@@ -31,6 +31,7 @@ LABELS = {
     "manual_place_tile": "特殊摆放板块", "remove_tile": "移除探索板块",
     "set_phase": "修正游戏阶段", "card_effect": "使用卡牌效果", "set_settings": "调整房间设置",
     "close_room": "关闭房间并清除存档", "confirm_save": "房主确认存档",
+    "return_card": "将卡牌放回牌堆",
 }
 
 
@@ -172,6 +173,11 @@ def draw(state, catalog, kind, player_id, rng, room_id=None, specified=None):
     require(card_id in deck, "指定卡不在牌堆中")
     target = "pending:" + player_id if kind == "event" else "player:" + player_id
     move_card(state, catalog, card_id, target)
+    settlements = state.setdefault("card_settlements", {})
+    if kind == "event":
+        settlements.pop(card_id, None)
+    else:
+        settlements[card_id] = state["version"] + 1
     if kind == "omen":
         state["haunt"]["omen_count"] += 1
         if state["phase"] == "exploration":
@@ -181,6 +187,23 @@ def draw(state, catalog, kind, player_id, rng, room_id=None, specified=None):
                                                   room_definition_id=room["definition_id"],
                                                   revealer_player_id=player_id)
     return card_id
+
+
+def return_card(state, catalog, actor, card_id, rng):
+    require(card_id in catalog.cards, "卡牌不存在")
+    source = card_zone(state, card_id)
+    require(source is not None and not source.startswith("deck:"), "该牌已经在牌堆中", 409)
+    require(not source.startswith("pending:") or source == "pending:" + actor,
+            "只能放回自己等待结算的牌", 403)
+    kind = catalog.cards[card_id]["type"]
+    move_card(state, catalog, card_id, "deck:" + kind)
+    rng.shuffle(state["card_zones"]["deck:" + kind])
+    state.setdefault("card_settlements", {}).pop(card_id, None)
+    if kind == "omen":
+        state["haunt"]["omen_count"] = max(0, state["haunt"]["omen_count"] - 1)
+        pending = state["pending"].get("omen_check")
+        if pending and pending["omen_card_id"] == card_id:
+            state["pending"]["omen_check"] = None
 
 
 def roll(state, actor, count, purpose, rng, modifier=0):
@@ -462,12 +485,20 @@ def apply(state, actor, kind, p, catalog, rng):
         source = card_zone(state, cid)
         require(source is not None and not source.startswith("pending:"), "等待结算的牌只能由抽牌者本人处理", 403)
         require(not str(p.get("target_zone", "")).startswith("pending:"), "不能把牌直接放进等待结算区")
-        move_card(state, catalog, cid, p.get("target_zone"))
+        target = p.get("target_zone")
+        if isinstance(target, str) and target.startswith("deck:"):
+            require(target == "deck:" + catalog.cards[cid]["type"], "牌种与牌堆不符")
+            return_card(state, catalog, actor, cid, rng)
+        else:
+            move_card(state, catalog, cid, target)
+    elif kind == "return_card":
+        return_card(state, catalog, actor, p.get("card_id"), rng)
     elif kind == "resolve_event":
         cid = p.get("card_id")
         require(cid in catalog.cards and catalog.cards[cid]["type"] == "event", "请选择事件")
         require(card_zone(state, cid) == "pending:" + actor, "只能结算自己抽到的事件牌", 409)
         move_card(state, catalog, cid, "active:" + actor if p.get("keep") else "discard:event")
+        state.setdefault("card_settlements", {})[cid] = state["version"] + 1
     elif kind == "deck_tool":
         deck_type = p.get("deck")
         require(deck_type in ("item", "omen", "event", "tile"), "未知牌种")
@@ -518,8 +549,7 @@ def apply(state, actor, kind, p, catalog, rng):
             require(deck_type != "tile", "房间板块请使用移除工具归还")
             cid = p.get("card_id")
             require(cid in catalog.cards and catalog.cards[cid]["type"] == deck_type, "牌种不符")
-            move_card(state, catalog, cid, "deck:" + deck_type)
-            rng.shuffle(deck)
+            return_card(state, catalog, actor, cid, rng)
         else:
             require(False, "未知牌堆操作")
     elif kind == "card_effect":

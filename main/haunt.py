@@ -161,7 +161,7 @@ def enter_haunt(state, catalog, number, revealer, rng):
             entity["visibility"] = "controller"
     anchor = traitor if definition["initial_turn_anchor"] == "left_of_traitor" and traitor else revealer
     state["turn"].update(player_id=left_of(state, anchor), stage="explorer",
-                         monster_anchor_player_id=None, number=1)
+                         monster_anchor_player_id=None, number=1, round_number=1, round_completed=[])
     haunt["turn_note"] = ("本剧本无公开奸徒锚点，默认从揭示者左侧开始，请按章节确认。"
                           if number in (9, 31, 50) else "请按当前章节完成设置后准备。")
 

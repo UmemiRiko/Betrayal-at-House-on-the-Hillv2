@@ -4,7 +4,7 @@ import {$,el,button,field,option,traits,floors,decks,colors,replaceIfChanged} fr
 import {rulesNode,cardNode,zoneLabel} from './cards.js';
 
 const api=new GameAPI();
-let board,state,catalog,selected=null,mode=null,lastGame=null,identityHidden=false;
+let board,state,catalog,selected=null,mode=null,lastGame=null,lastViewer=null,identityHidden=false;
 const dismissedEvents=new Set();
 const modal=$('modal');let toastTimer;
 const OWN_EFFECT_CARD='it_is_meant_to_be';
@@ -94,8 +94,8 @@ $('toggle-right').onclick=()=>{localSet('house-layout-right',localGet('house-lay
 $('detail-collapse').onclick=()=>{localSet('house-layout-right','1');applyLayout();};
 
 function render(){
-  if(lastGame!==state.game_id){
-    lastGame=state.game_id;selected=null;setMode(null);if(modal.open)close();
+  if(lastGame!==state.game_id||lastViewer!==myId()){
+    lastGame=state.game_id;lastViewer=myId();selected=null;setMode(null);if(modal.open)close();
     dismissedEvents.clear();
     identityHidden=localGet('house-identity-hidden:'+state.game_id+':'+myId())==='1';
   }
@@ -122,7 +122,7 @@ function render(){
   if(!lobby&&joined){
     if((mode?.type==='move'&&!state.entities[mode.entityId]?.can_move)||(mode?.type==='connection'&&!canPerform('turn_action')))setMode(null);
     board.selection=selected?.id;board.update(state);
-    renderTurnCounter();renderPlayers();renderHaunt();renderDeckBoard();renderPending();renderActivity();renderDetail();
+    renderTurnCounter();renderPlayers();renderHaunt();renderDrawCounts();renderPending();renderActivity();renderDetail();
     if(!selected)$('detail').replaceChildren(defaultDetail());
     $('version').textContent=`已保存 · v${state.version}`;
   }
@@ -202,26 +202,34 @@ function renderEventPopup(){
   if(!state||!catalog||!isPlayer()||state.phase==='lobby'||state.phase==='finished'){
     node.hidden=true;node.replaceChildren();delete node.dataset.signature;return;
   }
+  const storageKey='house-draw-popups:'+state.game_id+':'+myId();
+  let saved=[];try{saved=JSON.parse(localGet(storageKey)||'[]');}catch{}
+  for(const key of Array.isArray(saved)?saved:[]) dismissedEvents.add(key);
   const pending=state.card_zones['pending:'+myId()]||[];
-  const events=pending.filter(id=>catalog.cards[id]?.type==='event');
-  const cid=events[events.length-1];
-  if(!cid||dismissedEvents.has(cid)){node.hidden=true;node.replaceChildren();delete node.dataset.signature;return;}
-  const signature=JSON.stringify([cid,state.card_states[cid]||{},pending.length]);
+  const draws=state.log.filter(entry=>entry.game_id===state.game_id).flatMap(entry=>(entry.card_draws||[])
+    .filter(draw=>draw.player_id===myId()).map(draw=>({id:draw.card_id,key:entry.version+':'+draw.card_id})));
+  // Preserve the ability to open already pending events from an older save.
+  for(const id of pending)if(!draws.some(draw=>draw.id===id))draws.push({id,key:'legacy:'+id});
+  const current=draws.find(draw=>!dismissedEvents.has(draw.key));
+  if(!current){node.hidden=true;node.replaceChildren();delete node.dataset.signature;return;}
+  const cid=current.id;
+  const cardZone=Object.keys(state.card_zones).find(zone=>state.card_zones[zone].includes(cid));
+  const signature=JSON.stringify([current.key,cardZone,state.card_states[cid]||{},pending.length,draws.length]);
   if(node.dataset.signature===signature&&!node.hidden)return;
   node.dataset.signature=signature;
   const card=catalog.cards[cid];
-  const hide=()=>{dismissedEvents.add(cid);node.hidden=true;node.replaceChildren();delete node.dataset.signature;};
+  const hide=()=>{dismissedEvents.add(current.key);localSet(storageKey,JSON.stringify([...dismissedEvents].slice(-400)));node.hidden=true;node.replaceChildren();delete node.dataset.signature;renderEventPopup();};
   const box=el('div');
   const head=el('div','event-popup-head');
-  head.append(el('span','eyebrow','事件牌 · 等待结算'),button('×',hide,'event-popup-close'));
+  head.append(el('span','eyebrow','抽到'+decks[card.type]+(card.type==='event'?' · 等待结算':'')),button('×',hide,'event-popup-close'));
   box.append(head,el('h3','',card.name_zh),el('div','event-popup-en',card.name_en),rulesNode(card.rules));
   if(card.notes_zh)box.append(el('p','hint',card.notes_zh));
-  box.append(el('p','event-popup-note','这张牌已记录在「卡牌与持续效果 → 事件记录」，关闭后仍可随时查看。'));
+  box.append(el('p','event-popup-note','完整效果已向全桌广播。关闭后可在「卡牌与持续效果」查看。'));
   if(pending.length>1)box.append(el('p','hint',`你还有 ${pending.length-1} 张等待结算的牌。`));
   const actions=el('div','event-popup-actions');
   actions.append(
-    button(`打开等待结算（${pending.length}）`,()=>{hide();showCards('pending:'+myId());},'primary'),
-    button('查看事件记录',()=>{hide();showCards('events');}),
+    button(card.type==='event'?`打开等待结算（${pending.length}）`:'查看我的卡牌',()=>{hide();showCards(card.type==='event'?'pending:'+myId():'player:'+myId());},'primary'),
+    permit(button('放回牌堆',()=>returnCardForm(cid)),'return_card',Boolean(cardZone)),
     button('关闭',hide));
   box.append(actions);
   node.replaceChildren(box);node.hidden=false;
@@ -232,7 +240,7 @@ function renderTurnCounter(){
   const order=state.seat_order;
   replaceIfChanged(node,JSON.stringify([state.turn,state.phase,order,state.entities]),n=>{
     n.append(el('span','turn-kicker',haunt?'作祟回合 · HAUNT':'探索回合 · EXPLORATION'));
-    n.append(el('div','turn-number',String(state.turn.number)));
+    n.append(el('div','turn-number',String(state.turn.round_number||1)));
     const dots=el('div','turn-order');
     for(const pid of order){
       const player=state.players[pid],entity=state.entities[player.entity_id];
@@ -309,21 +317,11 @@ function renderHaunt(){
     if(state.phase==='finished')node.append(el('p','',`本局已结束：${state.winner_note}`));
   });
 }
-function renderDeckBoard(){
-  const node=$('deck-board');
-  replaceIfChanged(node,JSON.stringify([state.deck_counts,state.floor_counts,state.phase]),n=>{
-    const counts=state.deck_counts||{},fc=state.floor_counts||{};
-    const row=el('div','deck-row');row.append(el('span','deck-title','牌库剩余'),el('span','',`物品 `),el('b','',String(counts.item??0)),el('span','',` · 预兆 `),el('b','',String(counts.omen??0)),el('span','',` · 事件 `),el('b','',String(counts.event??0)));
-    const floorRow=el('div','deck-row');
-    for(const floor of ['upper','ground','basement']){
-      const info=fc[floor]||{exclusive:0,total:0};
-      const span=el('span',info.total?'':'exhausted');
-      span.append(el('span','floor-exclusive',`${floors[floor]}房间剩余 ${info.exclusive}`),el('span','floor-total',`（${info.total}）`));
-      floorRow.append(span);
-    }
-    n.append(row,floorRow);
-    n.append(el('div','hint','括号内为计入通用房间后的可放置数量；括号外为只属于该层的房间。'));
-  });
+function renderDrawCounts(){
+  for(const kind of ['item','omen','event']){
+    const node=document.querySelector(`[data-action="draw-${kind}"]`);
+    node.textContent=`抽${decks[kind]}（${state.deck_counts[kind]??0}）`;
+  }
 }
 function setMode(value){mode=value;$('cancel-mode').hidden=!mode;$('mode-text').textContent=mode?.prompt||(state&&!canPerform('turn_action')?`等待 ${ownerName(state.turn.player_id)} 的行动回合；掷骰、检定和属性调整仍可进行`:'选择房间查看详情，或选择棋子后移动');$('mode-bar').classList.toggle('working',Boolean(mode));}
 $('cancel-mode').onclick=()=>setMode(null);
@@ -334,7 +332,7 @@ function selectRoom(id){
   if(mode?.type==='connection'){const a=mode.first;setMode(null);connectionForm(a,id);return;}
   selected={kind:'room',id};board.selection=id;board.draw();renderDetail();
 }
-function selectEntity(id){selected={kind:'entity',id};board.selection=id;board.draw();renderDetail();}
+function selectEntity(id,focus=true){selected={kind:'entity',id};board.selection=id;if(focus)board.focusEntity(id);else board.draw();renderDetail();}
 function explore(roomId,edge){
   if(!isPlayer()){toast('旁观者不能探索',true);return;}
   if(!canPerform('draw_tile')||myEntity()?.position.room_instance_id!==roomId){toast('请在自己的探索者回合，从自己所在房间探索',true);return;}
@@ -388,6 +386,9 @@ function roomDetail(node,room){
     const entity=myEntity();
     actions.append(permit(button('移动至此',()=>{if(!entity)return;moveToRoom(entity.instance_id,room.instance_id);},'primary'),'move_entity',Boolean(entity&&entity.status!=='dead'&&entity.can_move&&entity.position.room_instance_id!==room.instance_id)));
     actions.append(button('添加标记',()=>tokenForm(room.instance_id)),button('建立连接',()=>setMode({type:'connection',first:room.instance_id,prompt:'选择连接的另一个房间'})),button('移动 / 旋转板块',()=>tileForm(room.tile_instance_id)),button('修改房间',()=>roomForm(room.instance_id)),button('记录一次性收益',()=>benefitForm(room.instance_id)));
+    const returnButton=permit(button('放回牌堆',()=>confirmAction('房间放回牌堆','请先移走此板块上的棋子、卡牌和标记，并删除相关连接。确认后整块房间回到探索牌堆底。',()=>act('remove_tile',{tile_id:room.tile_instance_id}),'remove_tile')),'remove_tile',catalog.tiles[state.board.tiles[room.tile_instance_id].definition_id].in_exploration_deck);
+    if(!catalog.tiles[state.board.tiles[room.tile_instance_id].definition_id].in_exploration_deck)returnButton.title='起始房间不属于探索牌堆';
+    actions.append(returnButton);
     if(def.id==='vault')actions.append(permit(button('确认开库成功',()=>confirmAction('领取开库奖励','请先按规则完成知识检定。确认后抽两张物品，并把金库标记为已空。',()=>act('open_vault',{room_instance_id:room.instance_id,confirm_success:true}))),'open_vault',myEntity()?.position.room_instance_id===room.instance_id));
   }
   node.append(actions);
@@ -458,12 +459,14 @@ function damageForm(entity){if(entity.kind!=='explorer'){toast('怪物伤害请�
 
 /* ------------------------------------------------------------------ cards */
 function showCards(zoneFilter){
-  zoneFilter=zoneFilter||('pending:'+myId());
-  const box=el('div');const select=el('select');select.append(option('pending:'+myId(),`我的等待结算（${(state.card_zones['pending:'+myId()]||[]).length}）`),option('events','事件记录（含已结算）'),option('all','所有已揭示卡牌'));for(const[zone,ids]of Object.entries(state.card_zones))if(zone!=='pending:'+myId()&&zone!=='pending:resolution'&&ids.length)select.append(option(zone,zoneLabel(zone,state,catalog)));select.value=zoneFilter;box.append(select);const grid=el('div','cards-grid');box.append(grid);
-  const handlers={transfer:transferForm,discard:id=>attempt(async()=>{await act('transfer_card',{card_id:id,target_zone:'discard:'+catalog.cards[id].type});showCards(select.value);}),returnDeck:id=>attempt(async()=>{await act('deck_tool',{deck:catalog.cards[id].type,operation:'return_shuffle',card_id:id});showCards(select.value);}),state:cardStateForm,effect:cardEffectForm,resolve:(id,keep)=>attempt(async()=>{await act('resolve_event',{card_id:id,keep});showCards('pending:'+myId());})};
+  zoneFilter=zoneFilter||'settled';
+  const box=el('div');const select=el('select');select.append(option('settled','已结算卡牌（最新在前）'),option('pending:'+myId(),`我的等待结算（${(state.card_zones['pending:'+myId()]||[]).length}）`),option('events','事件记录（含已结算）'),option('all','所有已揭示卡牌'));for(const[zone,ids]of Object.entries(state.card_zones))if(zone!=='pending:'+myId()&&zone!=='pending:resolution'&&ids.length)select.append(option(zone,zoneLabel(zone,state,catalog)));select.value=zoneFilter;box.append(select);const grid=el('div','cards-grid');box.append(grid);
+  const handlers={transfer:transferForm,discard:id=>attempt(async()=>{await act('transfer_card',{card_id:id,target_zone:'discard:'+catalog.cards[id].type});showCards(select.value);}),returnDeck:id=>returnCardForm(id,()=>showCards(select.value)),state:cardStateForm,effect:cardEffectForm,resolve:(id,keep)=>attempt(async()=>{await act('resolve_event',{card_id:id,keep});showCards('settled');})};
   const draw=()=>{
     grid.replaceChildren();
-    if(select.value==='events'){
+    if(select.value==='settled'){
+      for(const id of state.settled_card_ids||[]){const zone=Object.keys(state.card_zones).find(z=>state.card_zones[z].includes(id));grid.append(cardNode(catalog.cards[id],zone,state,catalog,handlers));}
+    }else if(select.value==='events'){
       for(const[zone,ids]of Object.entries(state.card_zones)){
         if(zone.startsWith('deck:'))continue;
         for(const id of ids)if(catalog.cards[id]?.type==='event')grid.append(cardNode(catalog.cards[id],zone,state,catalog,handlers));
@@ -471,9 +474,18 @@ function showCards(zoneFilter){
     }else{
       for(const[zone,ids]of Object.entries(state.card_zones)){if(select.value!=='all'&&select.value!==zone)continue;for(const id of ids)grid.append(cardNode(catalog.cards[id],zone,state,catalog,handlers));}
     }
-    if(!grid.children.length)grid.append(el('p','empty',select.value==='events'?'还没有已揭示的事件牌。':select.value==='all'?'这里还没有已揭示的卡牌。':'暂无等待结算的卡牌。'));
+    if(!grid.children.length)grid.append(el('p','empty',select.value==='settled'?'暂无已结算的卡牌。':select.value==='events'?'还没有已揭示的事件牌。':select.value==='all'?'这里还没有已揭示的卡牌。':'暂无等待结算的卡牌。'));
   };
   select.onchange=draw;draw();open('卡牌与持续效果',box);
+}
+function returnCardForm(id,after=close){
+  confirmAction('放回牌堆 · '+catalog.cards[id].name_zh,'确认将此牌洗回对应牌堆？'+(catalog.cards[id].type==='omen'?'已揭示预兆数会减 1，本牌尚未进行的作祟检定会取消。':''),async()=>{
+    await act('return_card',{card_id:id});
+    for(const entry of state.log)if(entry.game_id===state.game_id&&(entry.card_draws||[]).some(draw=>draw.card_id===id&&draw.player_id===myId()))dismissedEvents.add(entry.version+':'+id);
+    dismissedEvents.add('legacy:'+id);
+    localSet('house-draw-popups:'+state.game_id+':'+myId(),JSON.stringify([...dismissedEvents].slice(-400)));
+    renderEventPopup();
+  },'return_card',after);
 }
 function transferForm(cardId){form(`转移 · ${catalog.cards[cardId].name_zh}`,f=>{
   const options=[...playerOptions().map(([id,name])=>['player:'+id,name+'持有']),...playerOptions().map(([id,name])=>['active:'+id,name+'的持续效果']),...roomOptions().map(([id,name])=>['room:'+id,name+'地面'])];field(f,'目标区域','target',{options});f.append(el('p','hint','物品获得、失去及转交条件按卡面结算；属性不会自动改变。'));f.append(el('p','hint','卡牌效果强制交换时，可在他人回合直接把牌转给任意玩家或房间。'));
@@ -562,18 +574,29 @@ function retrieveForm(){
 
 /* --------------------------------------------------------------- activity */
 function renderActivity(){
-  replaceIfChanged($('dice-history'),JSON.stringify(state.dice_history),node=>{
-    const rolls=[...state.dice_history].reverse().slice(0,50);
-    if(!rolls.length){node.append(el('p','hint','还没有掷骰结果。'));return;}
-    for(const roll of rolls){const line=el('div','dice-line');line.append(el('span','muted',`${ownerName(roll.player_id)} · ${roll.purpose}`));for(const value of roll.values)line.append(el('span','die',String(value)));line.append(el('b','dice-total',String(roll.total)));if(roll.modifier)line.append(el('span','hint',`含修正 ${roll.modifier}`));const time=new Date(roll.time);if(!Number.isNaN(time.getTime()))line.append(el('span','dice-time',time.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'})));node.append(line);}
-  });
-  replaceIfChanged($('log'),JSON.stringify(state.log),node=>{
+  replaceIfChanged($('log'),JSON.stringify([state.log,state.dice_history]),node=>{
     node.replaceChildren();
-    const entries=[...state.log].reverse().slice(0,30);
-    const visibleCards=item=>(item.card_ids||[]).filter(id=>catalog.cards[id]&&catalog.cards[id].type!=='event');
+    const entries=state.log.map(entry=>({...entry,dice_results:[...(entry.dice_results||[])]}));
+    const linked=new Set(entries.flatMap(entry=>entry.dice_results.map(roll=>roll.id)));
+    for(const roll of state.dice_history){
+      if(linked.has(roll.id))continue;
+      const rollTime=Date.parse(roll.time);
+      const matching=entries.filter(entry=>['掷骰','作祟检定'].includes(entry.message)&&(!entry.actor||entry.actor===roll.player_id)&&Date.parse(entry.time)>=rollTime&&Date.parse(entry.time)-rollTime<3000).sort((a,b)=>Date.parse(a.time)-Date.parse(b.time))[0];
+      if(matching)matching.dice_results.push(roll);
+      else entries.push({actor:roll.player_id,message:roll.purpose,time:roll.time,dice_results:[roll]});
+    }
+    entries.sort((a,b)=>Date.parse(b.time)-Date.parse(a.time)||(b.version||0)-(a.version||0));
+    const visibleCards=item=>(item.card_ids||[]).filter(id=>catalog.cards[id]);
     node.classList.toggle('has-card-effects',entries.some(item=>visibleCards(item).length));
     for(const item of entries){
-      const li=el('li');li.append(el('span','',item.actor?ownerName(item.actor):'你'),document.createTextNode(` · ${item.message} · v${item.version}`));
+      const li=el('li');li.dataset.version=String(item.version||'');li.append(el('span','',item.actor?ownerName(item.actor):'桌边玩家'),document.createTextNode(` · ${item.message}${item.version?' · v'+item.version:''}`));
+      for(const roll of item.dice_results){
+        const line=el('div','dice-line');line.dataset.diceId=roll.id;line.append(el('span','muted',roll.purpose));
+        for(const value of roll.values)line.append(el('span','die',String(value)));
+        line.append(el('b','dice-total',String(roll.total)));
+        if(roll.modifier)line.append(el('span','hint',`含修正 ${roll.modifier}`));
+        li.append(line);
+      }
       if(item.identity_dealt_notice)li.append(el('p','identity-dealt',item.identity_dealt_notice));
       if(item.identity_change)li.append(el('p','identity-change',`公开转变：${item.identity_change.player_name} → ${item.identity_change.label}（敌方）。`));
       if(item.haunt_announcement){
@@ -660,7 +683,7 @@ function forceHauntForm(){form('纠错：指定作祟',f=>{f.append(el('p','hint
 function turnForm(){form('修正当前回合',f=>{field(f,'当前玩家','player',{options:playerOptions(),value:state.turn.player_id});field(f,'行动阶段','stage',{options:[['explorer','探索者'],['monster','其控制的怪物']],value:state.turn.stage});},data=>act('set_turn',{player_id:data.get('player'),stage:data.get('stage')}),'set_turn');}
 function phaseForm(){form('修正游戏阶段',f=>{f.append(el('p','hint','已进入作祟后不能用阶段修正抹除或重分身份。需要重新分发时请新建游戏。'));field(f,'阶段','phase',{options:state.haunt.number?[['haunt','作祟'],['finished','结束']]:[['exploration','探索'],['finished','结束']],value:state.phase});if(state.haunt.number)field(f,'作祟子阶段','subphase',{options:[['haunt_setup','准备'],['active','行动']],value:state.haunt.subphase});},data=>act('set_phase',{phase:data.get('phase'),subphase:data.get('subphase'),confirm:true}),'set_phase');}
 function finishForm(){form('按章节宣布胜者',f=>{field(f,'胜方','side',{options:[['survivor','英雄阵营'],['traitor','奸徒阵营'],['individual','个人或多位玩家'],['none','无胜者']]});for(const[pid,label]of playerOptions()){const wrap=el('label','check-label'),check=el('input');check.type='checkbox';check.name='winner';check.value=pid;wrap.append(check,document.createTextNode(label));f.append(wrap);}field(f,'胜负说明','note',{value:'已按当前剧本确认胜负',maxLength:300});},data=>act('finish_game',{confirm:true,winners:data.get('side')==='individual'?data.getAll('winner'):data.get('side')==='none'?[]:[data.get('side')],note:data.get('note')}),'finish_game');}
-function confirmAction(title,note,action,permission='turn_action'){const box=el('div');box.append(el('p','',note));const row=el('div','modal-footer');row.append(button('取消',close),permit(button('确认',()=>attempt(async()=>{await action();close();}),'danger'),permission));box.append(row);open(title,box);}
+function confirmAction(title,note,action,permission='turn_action',after){const box=el('div');box.append(el('p','',note));const row=el('div','modal-footer');row.append(button('取消',close),permit(button('确认',()=>attempt(async()=>{await action();close();after?.();}),'danger'),permission));box.append(row);open(title,box);}
 function tools(){
   const grid=el('div','tool-grid');const list=[['添加标记',()=>tokenForm(),'add_token'],['添加连接',()=>connectionForm(),'add_connection'],['特殊摆放板块',specialTileForm,'manual_place_tile'],['移除板块',removeTileForm,'remove_tile'],['牌堆工具',deckForm,'deck_tool'],['秘密查看并重排',()=>reorderForm(),'deck_tool'],['目标 / 计数器',counterForm,'set_counter']];
   if(state.haunt.can_add_monster)list.push(['创建剧本棋子',monsterForm,'add_monster']);
@@ -677,7 +700,7 @@ document.querySelectorAll('[data-action]').forEach(b=>b.onclick=()=>{
   const type=b.dataset.action;
   if(type==='cards'){showCards();return;}
   if(!isPlayer()){toast('旁观者只能查看公共桌面',true);return;}
-  if(type.startsWith('draw-'))attempt(()=>act('draw_card',{deck:type.slice(5)}));
+  if(type.startsWith('draw-')){const deck=type.slice(5);confirmAction('确认抽取'+decks[deck],`将为你抽取一张${decks[deck]}牌，当前剩余 ${state.deck_counts[deck]} 张。`,()=>act('draw_card',{deck}),'draw_card');}
   else if(type==='move')startMove();
   else if(type==='dice')diceForm();
   else if(type==='haunt-check')attempt(()=>act('haunt_check'));

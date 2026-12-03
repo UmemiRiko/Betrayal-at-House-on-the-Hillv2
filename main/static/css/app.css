@@ -142,3 +142,30 @@ body.hide-left #toggle-left,body.hide-right #toggle-right{color:var(--accent);bo
 .event-popup-actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
 .event-popup-actions button{font-size:12px}
 @media(max-width:700px){.event-popup{left:10px;right:10px;bottom:10px;width:auto;max-height:62vh;padding:14px}}
+
+/* Feedback: independent side panels and one continuous tabletop record. */
+.left-column{max-height:none;overflow:visible;align-self:start}
+.left-column .players-panel{max-height:none;overflow:visible;min-height:1080px}
+.right-column{max-height:none;overflow:visible;align-self:start}
+.right-column #action-panel{order:0;flex:none;position:static;min-height:350px}
+.right-column .details-panel{order:1;flex:none;height:740px;min-height:520px;max-height:85vh;overflow:auto}
+#map-wrap{height:66vh;min-height:510px;display:flex;flex-direction:column}
+#map-wrap .map-toolbar{flex:none;margin:0;padding:12px 12px 5px;flex-wrap:wrap;background:#1a211f}
+#map-wrap .map-caption{flex:none;margin:0;padding:6px 12px 9px;letter-spacing:1px;background:#1a211f;border-bottom:1px solid var(--line)}
+#board{flex:1;min-height:0;height:0}
+.activity #log,.activity #log.has-card-effects{height:490px;max-height:490px;overflow:auto;padding-right:8px}
+.activity #log>li{padding:11px 0;border-bottom:1px solid var(--line)}
+.activity #log .dice-line{margin:8px 0;flex-wrap:wrap}
+@media(max-width:1120px){
+  .right-column{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:start}
+  .right-column .details-panel{width:100%;min-width:0}
+}
+@media(max-width:700px){
+  .right-column{display:flex;flex-direction:column;width:100%}
+  .right-column #action-panel{order:0;width:100%;min-height:0}
+  .right-column .details-panel{order:1;min-height:360px;height:560px;max-height:75vh}
+  .left-column .players-panel{min-height:0}
+  #map-wrap{height:65vh;min-height:410px}
+  #map-wrap .map-toolbar{padding:9px 8px 4px;gap:5px}
+  .activity #log,.activity #log.has-card-effects{height:430px;max-height:430px}
+}

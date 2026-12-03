@@ -12,7 +12,7 @@ HOST_ACTIONS = frozenset({"new_game", "force_haunt", "set_turn", "set_phase", "f
                           "set_settings", "close_room", "confirm_save"})
 LOBBY_ACTIONS = frozenset({"join", "choose_character", "start_game"})
 OFF_TURN_ACTIONS = frozenset({"roll_dice", "adjust_trait", "damage", "edit_entity", "card_effect",
-                              "resolve_event", "move_entity", "draw_card", "transfer_card"})
+                              "resolve_event", "move_entity", "draw_card", "transfer_card", "return_card"})
 
 
 def can_take_turn(state, actor):

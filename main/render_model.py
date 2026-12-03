@@ -92,13 +92,16 @@ def build_view(state, viewer_player_id, catalog):
                 deck_counts={kind: len(state["card_zones"]["deck:" + kind]) for kind in ("item", "omen", "event")},
                 floor_counts=floor_tile_counts(state, catalog),
                 pending_count=len(zones.get(own_pending, [])),
+                settled_card_ids=sorted((cid for zone, ids in zones.items() if not zone.startswith("pending:")
+                                         for cid in ids), key=lambda cid: state.get("card_settlements", {}).get(cid, 0), reverse=True),
                 tile_count=len(state["tile_deck"]), tokens=deepcopy(state["tokens"]),
                 deck_inspection=deepcopy(state["deck_inspections"].get(viewer_player_id)),
                 connections=deepcopy(state["connections"]), pending=pending, turn=deepcopy(state["turn"]),
                 haunt=h_view,
                 dice_history=[{k: deepcopy(v) for k, v in d.items() if k != "viewer_ids"}
                               for d in state["dice_history"] if not d.get("viewer_ids") or viewer_player_id in d["viewer_ids"]],
-                log=[{k: deepcopy(v) for k, v in entry.items() if k != "viewer_ids"}
+                log=[{**{k: deepcopy(v) for k, v in entry.items() if k not in ("viewer_ids", "card_draws")},
+                      "card_draws": [deepcopy(d) for d in entry.get("card_draws", []) if d["player_id"] == viewer_player_id]}
                      for entry in state["log"] if not entry.get("viewer_ids") or viewer_player_id in entry["viewer_ids"]],
                 can_undo=can_perform(state, viewer_player_id, "undo"),
                 winners=deepcopy(state["winners"]), winner_note=state.get("winner_note", ""))

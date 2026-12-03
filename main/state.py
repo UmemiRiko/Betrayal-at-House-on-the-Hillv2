@@ -2,6 +2,7 @@ import uuid
 from copy import deepcopy
 from .errors import require
 from .geometry import FLOORS, EDGES, tile_cells
+from .seats import ensure_round_tracking
 
 SCHEMA = 2
 
@@ -21,10 +22,10 @@ def new_state(catalog, rng, version=0, players=None, host=None):
                  board={"tiles": {}, "rooms": {}},
                  entities={}, card_zones={}, card_states={}, tokens={}, connections={},
                  pending={"tile": None, "omen_check": None}, tile_deck=[],
-                 turn={"player_id": None, "number": 1, "stage": "explorer", "monster_anchor_player_id": None},
+                 turn={"player_id": None, "number": 1, "round_number": 1, "round_completed": [], "stage": "explorer", "monster_anchor_player_id": None},
                  haunt={"omen_count": 0, "number": None, "identities": {}, "secret_tokens": {},
                         "revealed": [], "ready": [], "subphase": None, "counters": {}, "goals": {}},
-                 dice_history=[], deck_inspections={}, recent_actions=[], log=[], undo_state=None, winners=[])
+                 dice_history=[], deck_inspections={}, card_settlements={}, recent_actions=[], log=[], undo_state=None, winners=[])
     for pid, player in state["players"].items():
         player.update(seat_no=None, entity_id=None, spectator=False)
         state["card_zones"]["player:" + pid] = []
@@ -45,7 +46,7 @@ def migrate_state(state, catalog):
     """Upgrade a saved schema-1 game in memory; never rewrites component data."""
     version = state.get("schema_version")
     if version == SCHEMA:
-        return state
+        return migrate_feedback_state(state)
     require(version == 1, "存档格式不兼容，需要人工迁移")
     state["schema_version"] = SCHEMA
     state.setdefault("settings", {"expanded_players": False})
@@ -73,6 +74,19 @@ def migrate_state(state, catalog):
     undo = state.get("undo_state")
     if isinstance(undo, dict) and undo.get("schema_version") != SCHEMA:
         migrate_state(undo, catalog)
+    return migrate_feedback_state(state)
+
+
+def migrate_feedback_state(state):
+    ensure_round_tracking(state)
+    if "card_settlements" not in state:
+        # Legacy saves have no cross-zone settlement timestamps. Preserve each
+        # zone's append order; all future settlements receive exact versions.
+        state["card_settlements"] = {cid: index for zone, ids in state["card_zones"].items()
+                                     if not zone.startswith(("deck:", "pending:"))
+                                     for index, cid in enumerate(ids)}
+    if isinstance(state.get("undo_state"), dict):
+        migrate_feedback_state(state["undo_state"])
     return state
 
 
@@ -123,6 +137,9 @@ def validate_state(state, catalog):
         require(3 <= len(seats) <= max_players(state), "需保留 3–8 个固定座位")
         require(state["turn"]["player_id"] in seats, "回合引用无效")
         require(type(state["turn"].get("number")) is int and state["turn"]["number"] >= 1, "回合数无效")
+        require(type(state["turn"].get("round_number", 1)) is int and state["turn"].get("round_number", 1) >= 1, "整轮数无效")
+        completed = state["turn"].get("round_completed", [])
+        require(isinstance(completed, list) and len(completed) == len(set(completed)) and set(completed) <= set(seats), "本轮行动记录无效")
     board = state["board"]
     occupied, placed_definitions, definitions = set(), [], []
     for tid, tile in board["tiles"].items():

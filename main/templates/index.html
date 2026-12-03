@@ -61,10 +61,9 @@
         </aside>
       </div>
       <section class="map-panel">
-        <nav class="map-toolbar"><div class="floors" aria-label="楼层"><button data-floor="upper">楼上</button><button data-floor="ground" class="active">一层</button><button data-floor="basement">地下室</button></div><div class="map-tools"><button id="zoom-out" aria-label="缩小">−</button><button id="center-map">居中</button><button id="zoom-in" aria-label="放大">＋</button></div></nav>
-        <div class="map-caption"><span id="map-floor">一层</span><span id="map-count"></span></div>
-        <div id="deck-board" class="deck-board" aria-live="polite"></div>
         <div id="map-wrap">
+          <nav class="map-toolbar"><div class="floors" aria-label="楼层"><button data-floor="upper">楼上</button><button data-floor="ground" class="active">一层</button><button data-floor="basement">地下室</button></div><div class="map-tools"><button id="zoom-out" aria-label="缩小">−</button><button id="center-map">居中</button><button id="zoom-in" aria-label="放大">＋</button></div></nav>
+          <div class="map-caption"><span id="map-floor">一层</span><span id="map-count"></span></div>
           <svg id="board" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="山屋地图"></svg>
           <div id="map-empty" hidden>这一层还没有房间</div>
           <div id="placement-overlay" class="placement-overlay" hidden></div>
@@ -72,12 +71,10 @@
         <div id="mode-bar" class="mode-bar"><span id="mode-text">选择房间查看详情，或选择棋子后移动</span><button id="cancel-mode" hidden>取消选择</button></div>
         <section class="activity panel">
           <div class="section-title"><h3>桌面记录</h3><span id="version"></span></div>
-          <div id="dice-history" class="dice-history"></div>
           <ol id="log"></ol>
         </section>
       </section>
       <div class="right-column">
-        <aside class="details-panel panel"><button id="detail-collapse" class="quiet detail-collapse" title="折叠右侧详情栏">收起右栏 ⟩</button><div id="detail"><span class="eyebrow">HOUSE NOTES</span><h2>探索山屋</h2><p class="muted">点击房间查看门窗、发现牌、地面物品与特殊规则。点击空门开始探索。</p><p class="hint">移动距离、路径、检定结果与复杂效果由玩家按规则结算。</p></div></aside>
         <section id="action-panel" class="action-panel panel" aria-label="行动">
           <div class="section-title"><h3>行动</h3><span id="action-hint">选中对象后使用</span></div>
           <div class="action-grid">
@@ -95,10 +92,11 @@
           </div>
           <p class="hint">任何玩家在任何时候都可以移动、抽牌和交易，抽到的牌由自己处理；掷骰、属性调整和伤害也可在回合外进行。结束回合仍由当前角色操作。</p>
         </section>
+        <aside class="details-panel panel"><button id="detail-collapse" class="quiet detail-collapse" title="折叠右侧详情栏">收起右栏 ⟩</button><div id="detail"><span class="eyebrow">HOUSE NOTES</span><h2>探索山屋</h2><p class="muted">点击房间查看门窗、发现牌、地面物品与特殊规则。点击空门开始探索。</p><p class="hint">移动距离、路径、检定结果与复杂效果由玩家按规则结算。</p></div></aside>
       </div>
     </section>
   </main>
-  <div id="event-popup" class="event-popup" role="dialog" aria-label="抽到事件牌" hidden></div>
+  <div id="event-popup" class="event-popup" role="dialog" aria-label="抽到卡牌，仅接收者可见" hidden></div>
   <dialog id="modal"><div class="modal-header"><h2 id="modal-title"></h2><button id="modal-close" aria-label="关闭">×</button></div><div id="modal-body"></div></dialog>
   <footer class="page-footer">
     <span>一座山屋 · 一个共享桌面</span><a href="{{ url_for('game_guide') }}" target="_blank" rel="noopener">游戏须知 ↗</a><a href="/api/rules/common" target="_blank" rel="noopener">阅读基础通则 ↗</a>

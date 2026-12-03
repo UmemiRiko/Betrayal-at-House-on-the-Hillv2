@@ -53,6 +53,13 @@ export class Board {
     window.addEventListener('resize',()=>this.draw());
   }
   setZoom(value){this.zoom=Math.max(.3,Math.min(4,value));this.save();this.draw();}
+  focusEntity(entityId){
+    const entity=this.state?.entities[entityId];
+    const room=entity&&this.state.board.rooms[entity.position.room_instance_id];
+    if(!room)return false;
+    this.floor=room.floor;this.center=[room.x*SIZE+105,room.y*SIZE+105];
+    this.zoom=Math.max(1.5,this.zoom);this.save();this.draw();return true;
+  }
   save(){try{if(this.savedKey)localStorage.setItem(this.savedKey,JSON.stringify({floor:this.floor,zoom:this.zoom,center:this.center}));}catch{}}
   update(state){
     const key=`house-view:${state.game_id}:${state.viewer_player_id}`;

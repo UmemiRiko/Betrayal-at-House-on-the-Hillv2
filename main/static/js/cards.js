@@ -42,6 +42,7 @@ export function zoneLabel(zone,state,catalog){
 
 export function cardNode(card,zone,state,catalog,handlers,options={}){
   const node=el('article','card');node.style.setProperty('--card-color',({item:'#abbb96',omen:'#b9a1c8',event:'#b29470'})[card.type]);
+  node.dataset.cardId=card.id;
   node.append(el('span','eyebrow',decks[card.type]),el('h3','',card.name_zh),el('div','card-en',card.name_en));
   if(zone)node.append(el('div','card-location',zoneLabel(zone,state,catalog)));
   const tags={weapon:'武器',companion:'同伴',room_marker:'房间标记',ongoing:'持续效果',armor:'护甲'};
@@ -55,13 +56,14 @@ export function cardNode(card,zone,state,catalog,handlers,options={}){
     const allowed=state.permissions?.allowed_actions||[];
     const actions=el('div','detail-actions');
     actions.append(button('转交 / 丢下',()=>handlers.transfer(card.id)),button('弃牌',()=>handlers.discard(card.id)),button('状态',()=>handlers.state(card.id)));
-    if(card.type==='item')actions.append(button('放回牌堆',()=>handlers.returnDeck(card.id)));
+    actions.append(button('放回牌堆',()=>handlers.returnDeck(card.id)));
     const owned=['pending','player','active'].includes((zone||'').split(':')[0])&&zone?.endsWith(':'+state.viewer_player_id);
     if(card.id==='it_is_meant_to_be'&&owned)actions.append(button('卡牌效果',()=>handlers.effect(card.id)));
     if(zone==='pending:'+state.viewer_player_id)actions.append(button('结算并弃牌',()=>handlers.resolve(card.id,false)),button('保留持续效果',()=>handlers.resolve(card.id,true)));
     for(const action of actions.querySelectorAll('button')){
       const label=action.textContent;
       const need=label==='卡牌效果'?'card_effect'
+        :label==='放回牌堆'?'return_card'
         :(label.startsWith('结算')||label.startsWith('保留'))?'resolve_event'
         :(label==='转交 / 丢下'||label==='弃牌')?'transfer_card':'turn_action';
       action.dataset.gameAction=need;

@@ -182,13 +182,22 @@ class GameStore:
             entry = dict(version=candidate["version"], actor=None if private else actor,
                          message=LABELS[kind], time=datetime.now(timezone.utc).isoformat(),
                          viewer_ids=readers if private else None)
-            # Pending event cards belong to their drawer. Only held items/omens and
-            # resolved events are public, so the shared log never reveals another
-            # player's unresolved card.
-            public_drawn = [cid for cid in drawn_card_ids
-                            if self.catalog.cards[cid]["type"] in ("item", "omen")]
-            if public_drawn:
-                entry["card_ids"] = public_drawn
+            entry["game_id"] = candidate["game_id"]
+            if drawn_card_ids:
+                # All drawn effects are public. Recipient-only metadata drives popups.
+                entry["card_ids"] = drawn_card_ids
+                entry["card_draws"] = []
+                for cid in drawn_card_ids:
+                    zone = next(z for z, ids in candidate["card_zones"].items() if cid in ids)
+                    entry["card_draws"].append(dict(card_id=cid, player_id=zone.partition(":")[2]))
+                entry["viewer_ids"] = None
+            previous_dice = {r["id"] for r in self.state["dice_history"]}
+            new_dice = [{k: deepcopy(v) for k, v in r.items() if k != "viewer_ids"}
+                        for r in candidate["dice_history"] if r["id"] not in previous_dice]
+            if new_dice:
+                entry["dice_results"] = new_dice
+            if kind == "resolve_event":
+                entry["settled_card_id"] = payload["card_id"]
             if candidate["haunt"]["number"] == 34 and self.state["haunt"]["number"] != 34:
                 entry["identity_dealt_notice"] = "已发放奸徒身份，请各自确认自己的身份。"
             if candidate["haunt"]["number"] in CONVERSIONS and self.state["haunt"]["identities"].get(actor) == "survivor" and candidate["haunt"]["identities"].get(actor) == "traitor":
