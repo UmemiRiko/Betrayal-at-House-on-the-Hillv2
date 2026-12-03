@@ -1,6 +1,7 @@
 from datetime import timedelta
 from io import BytesIO
 import secrets
+from urllib.parse import urlsplit
 
 from flask import Flask, Response, jsonify, render_template, request, session, send_file
 from werkzeug.exceptions import BadRequest, RequestEntityTooLarge, HTTPException
@@ -62,7 +63,8 @@ def create_app(runtime_dir=None, test_config=None):
                 verified = None
             require(verified == session["player_id"], "页面会话已变化，请刷新后重试", 403)
             origin = request.headers.get("Origin")
-            require(not origin or origin.rstrip("/") == request.host_url.rstrip("/"), "请求来源不允许", 403)
+            if origin:
+                require(urlsplit(origin).netloc == request.host, "请求来源不允许", 403)
 
     def csrf():
         from itsdangerous import URLSafeSerializer
