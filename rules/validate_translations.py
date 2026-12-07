@@ -41,7 +41,7 @@ def validate_references(catalog=None):
     from pypdf import PdfReader
     catalog = catalog or Catalog()
     references = RuleReferences(catalog)
-    reader = PdfReader(catalog.root / "rules/规则书.pdf")
+    reader = PdfReader(catalog.source_path("rules/规则书.pdf"))
     source = {i + 1: re.sub(r"\s+", " ", page.extract_text()).strip() for i, page in enumerate(reader.pages)}
     for key in REFERENCE_PAGES:
         reference = references.get(key)

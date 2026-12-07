@@ -4,6 +4,10 @@ from .errors import require, integer
 EDGES = ("north", "east", "south", "west")
 STEPS = {"north": (0, -1), "east": (1, 0), "south": (0, 1), "west": (-1, 0)}
 FLOORS = ("basement", "ground", "upper")
+SAFE_HOUSE_DEFINITION = dict(id="safe_house", name_zh="安全屋", name_en="Safe House",
+                             doors=[], external_door_edges=[], window_edges=[], zones=[],
+                             rules=[], symbols=[], tags=[], allowed_floors=["ground"],
+                             discovery_draw=None, initial_state={})
 
 
 def rotate_edge(edge, angle):
@@ -39,6 +43,10 @@ def world_rooms(state, catalog):
         if windows is None:
             windows = definition.get("window_edges", [])
         item["windows"] = [rotate_edge(e, tile["rotation"]) for e in windows]
+        result[rid] = item
+    for rid, room in state["board"].get("virtual_rooms", {}).items():
+        item = deepcopy(room)
+        item.update(tile_instance_id=None, doors=[], external_doors=[], windows=[])
         result[rid] = item
     occupied = {(r["floor"], r["x"], r["y"]): r for r in result.values()}
     for room in result.values():

@@ -57,6 +57,7 @@
           <div class="section-title"><h3>桌边的人</h3><span title="座号顺时针递增；左邻 +1，右邻 −1；回合向左推进">顺时针 · 左邻 +1 ↻</span></div>
           <div id="players"></div>
           <div id="seat-ring" class="seat-ring" aria-label="圆桌座次示意"></div>
+          <section id="shared-monsters" class="shared-monsters" aria-label="共享怪物席位" hidden></section>
           <div id="haunt-panel"></div>
         </aside>
       </div>
@@ -87,6 +88,8 @@
             <button data-action="retrieve">定向检索</button>
             <button data-action="card-effect">卡牌效果</button>
             <button data-action="cards">卡牌与持续效果 <span id="pending-count" class="badge" aria-hidden="true">0</span></button>
+            <button data-action="private-markers" hidden>持有标记</button>
+            <button data-action="safe-house" hidden>安全屋</button>
             <button data-action="next-turn">结束回合</button>
             <button data-action="tools">桌面工具</button>
           </div>

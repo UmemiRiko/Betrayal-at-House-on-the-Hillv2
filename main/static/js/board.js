@@ -53,6 +53,10 @@ export class Board {
     window.addEventListener('resize',()=>this.draw());
   }
   setZoom(value){this.zoom=Math.max(.3,Math.min(4,value));this.save();this.draw();}
+  focusRoom(roomId){
+    const room=this.state?.board.rooms[roomId];if(!room)return false;
+    this.floor=room.floor;this.center=[room.x*SIZE+105,room.y*SIZE+105];this.zoom=Math.max(1.5,this.zoom);this.save();this.draw();return true;
+  }
   focusEntity(entityId){
     const entity=this.state?.entities[entityId];
     const room=entity&&this.state.board.rooms[entity.position.room_instance_id];
@@ -76,7 +80,10 @@ export class Board {
     $('map-floor').textContent=floors[this.floor];$('map-count').textContent=`${rooms.length} 个房间 · 本层剩余可探索 ${this.floorRemaining(this.floor)}`;
     document.querySelectorAll('[data-floor]').forEach(b=>b.classList.toggle('active',b.dataset.floor===this.floor));
     $('map-empty').hidden=Boolean(rooms.length);
-    const xs=rooms.map(r=>r.x*SIZE),ys=rooms.map(r=>r.y*SIZE);
+    // A distant virtual refuge must not shrink the house into an unreadable dot.
+    // Its action-bar shortcut focuses it directly when needed.
+    const boundsRooms=rooms.filter(room=>!room.virtual),fitRooms=boundsRooms.length?boundsRooms:rooms;
+    const xs=fitRooms.map(r=>r.x*SIZE),ys=fitRooms.map(r=>r.y*SIZE);
     let minX=Math.min(0,...xs)-80,maxX=Math.max(SIZE,...xs.map(x=>x+SIZE))+80,minY=Math.min(0,...ys)-80,maxY=Math.max(SIZE,...ys.map(y=>y+SIZE))+80;
     const ratio=Math.max(.7,this.svg.clientWidth/Math.max(this.svg.clientHeight,1));
     let width=maxX-minX,height=maxY-minY;
@@ -89,7 +96,7 @@ export class Board {
     for(const connection of Object.values(this.state.connections)){
       if(!connection.enabled)continue;
       const a=this.state.board.rooms[connection.a.room_instance_id],b=this.state.board.rooms[connection.b.room_instance_id];
-      if(a.floor===this.floor&&b.floor===this.floor){
+      if(a&&b&&a.floor===this.floor&&b.floor===this.floor){
         const x1=a.x*SIZE+105,y1=a.y*SIZE+105,x2=b.x*SIZE+105,y2=b.y*SIZE+105;
         line(this.svg,x1,y1,x2,y2,'map-connection');
       }
@@ -100,7 +107,7 @@ export class Board {
   drawRoom(room){
     const def=this.catalog.rooms[room.definition_id];
     const kinds=settlementKinds(def);
-    const g=svg('g',{transform:`translate(${room.x*SIZE},${room.y*SIZE})`,class:`room ${this.selection===room.instance_id?'selected':''} ${kinds.length?'settlement':''}`,tabindex:'0',role:'button','aria-label':def.name_zh});
+    const g=svg('g',{transform:`translate(${room.x*SIZE},${room.y*SIZE})`,class:`room ${this.selection===room.instance_id?'selected':''} ${kinds.length?'settlement':''} ${room.virtual?'virtual-room':''}`,tabindex:'0',role:'button','aria-label':def.name_zh});
     if(kinds.length)g.dataset.settlement=kinds.join(' ');
     if(kinds.length)g.append(svg('title',{},'特殊效果：'+kinds.map(kind=>SETTLEMENT[kind].label).join(' / ')));
     const body=svg('rect',{x:7,y:7,width:196,height:196,rx:3,class:'room-body'});
@@ -115,9 +122,9 @@ export class Board {
       const height=196/kinds.length;
       kinds.forEach((kind,index)=>g.append(svg('rect',{x:7,y:7+index*height,width:8,height,fill:SETTLEMENT[kind].ribbon,opacity:.92})));
     }
-    for(const edge of room.doors){const [x,y]=points[edge];const horizontal=edge==='north'||edge==='south';line(g,x-(horizontal?17:0),y-(horizontal?0:17),x+(horizontal?17:0),y+(horizontal?0:17),'door');}
-    for(const edge of room.blocked_doors){const [x,y]=points[edge];line(g,x-6,y-6,x+6,y+6,'window-blocked');line(g,x+6,y-6,x-6,y+6,'window-blocked');}
-    for(const edge of room.windows){
+    for(const edge of room.doors||[]){const [x,y]=points[edge];const horizontal=edge==='north'||edge==='south';line(g,x-(horizontal?17:0),y-(horizontal?0:17),x+(horizontal?17:0),y+(horizontal?0:17),'door');}
+    for(const edge of room.blocked_doors||[]){const [x,y]=points[edge];line(g,x-6,y-6,x+6,y+6,'window-blocked');line(g,x+6,y-6,x-6,y+6,'window-blocked');}
+    for(const edge of room.windows||[]){
       const [x,y]=points[edge],h=edge==='north'||edge==='south',active=room.outward_windows.includes(edge);
       for(const offset of [-3,3])line(g,x-(h?16:0)+(h?0:offset),y-(h?0:16)+(h?offset:0),x+(h?16:0)+(h?0:offset),y+(h?0:16)+(h?offset:0),active?'window':'window-blocked');
       if(!active)line(g,x-10,y-10,x+10,y+10,'window-blocked');
@@ -131,7 +138,8 @@ export class Board {
     g.append(svg('text',{x:105,y:86,'text-anchor':'middle',class:'room-subtitle'},def.name_en));
     const reward=def.discovery_draw;
     if(reward){const label={event:'事件',omen:'预兆',item:'物品'}[reward.deck];g.append(svg('text',{x:105,y:110,'text-anchor':'middle',class:'room-symbol'},room.discovery_claimed?'发现牌已处理':`${label}待抽 ${room.discovery_remaining}`));}
-    else if(def.rules.length)g.append(svg('text',{x:105,y:110,'text-anchor':'middle',class:'room-symbol'},'特殊房间 · 查看规则'));
+    else if(room.virtual)g.append(svg('text',{x:105,y:110,'text-anchor':'middle',class:'room-symbol'},'安全区域 · 不在探索牌堆'));
+    else if(def.rules?.length)g.append(svg('text',{x:105,y:110,'text-anchor':'middle',class:'room-symbol'},'特殊房间 · 查看规则'));
     const ground=(this.state.card_zones['room:'+room.instance_id]||[]).length;
     if(ground)g.append(svg('text',{x:105,y:130,'text-anchor':'middle',class:'room-label'},`地上物品 ${ground}`));
     const tokens=Object.values(this.state.tokens).filter(t=>t.position.room_instance_id===room.instance_id);
@@ -139,6 +147,7 @@ export class Board {
       const x=36+tokenIndex*24,y=146,fill=colors[token.color]||colors.yellow;
       if(token.shape==='square')g.append(svg('rect',{x:x-5,y:y-5,width:10,height:10,fill}));
       else if(token.shape==='triangle')g.append(svg('polygon',{points:`${x},${y-6} ${x-6},${y+4} ${x+6},${y+4}`,fill}));
+      else if(token.shape==='pentagon')g.append(svg('polygon',{points:`${x},${y-7} ${x+7},${y-2} ${x+4},${y+6} ${x-4},${y+6} ${x-7},${y-2}`,fill}));
       else g.append(svg('circle',{cx:x,cy:y,r:6,fill}));
       g.append(svg('text',{x,y:y+3,'text-anchor':'middle',fill:'#172019','font-size':8},String(token.value)));
     }
@@ -159,10 +168,13 @@ export class Board {
         [x,y]=anchors[edge];x+=(indexInZone%3-1)*22;y+=Math.floor(indexInZone/3)*20;
       }
       const pawn=svg('g',{transform:`translate(${x},${y})`,class:`pawn ${this.selection===entity.instance_id?'selected':''}`,tabindex:'0',role:'button','aria-label':entity.name});
+      const attached=this.state.attachments?.[entity.instance_id]||[];
+      if(attached.length)pawn.append(svg('title',{},entity.name+' · '+attached.map(item=>item.label).join('、')));
       pawn.append(svg('circle',{r:radius,fill:colors[entity.color]||colors.gray,opacity:entity.status==='dead'?.35:1}));
       let label=entity.kind==='explorer'?String(this.state.players[Object.keys(this.state.players).find(pid=>this.state.players[pid].entity_id===entity.instance_id)]?.seat_no||'人'):entity.name.slice(0,1);
       if(entity.status==='stunned')label='晕';if(entity.status==='dead')label='†';
       pawn.append(svg('text',{x:0,y:3,'text-anchor':'middle'},label));
+      if(attached.length)pawn.append(svg('text',{x:11,y:-9,'text-anchor':'middle',class:'attachment-indicator'},'△'));
       pawn.onclick=event=>{event.stopPropagation();this.handlers.entity(entity.instance_id);};
       pawn.onkeydown=event=>{if(event.key==='Enter'){event.stopPropagation();this.handlers.entity(entity.instance_id);}};
       g.append(pawn);
@@ -171,15 +183,18 @@ export class Board {
       const a=connection.a.room_instance_id,b=connection.b.room_instance_id;
       if(connection.enabled&&(a===room.instance_id||b===room.instance_id)){
         const other=this.state.board.rooms[a===room.instance_id?b:a];
-        if(other.floor!==this.floor)g.append(svg('text',{x:105,y:30,'text-anchor':'middle',class:'connection-label'},`${connection.directed?'→':'↔'} ${floors[other.floor]}`));
+        if(other&&other.floor!==this.floor)g.append(svg('text',{x:105,y:30,'text-anchor':'middle',class:'connection-label'},`${connection.directed?'→':'↔'} ${floors[other.floor]}`));
       }
     }
     const floorAvailable=this.floorRemaining(this.floor)>0;
-    for(const edge of room.open_doors){
+    for(const edge of room.open_doors||[]){
       if(!floorAvailable)continue; // P2: no explorable rooms left on this floor, hide every plus.
       const viewer=this.state.players[this.state.viewer_player_id];
       const explorer=this.state.entities[viewer?.entity_id];
-      const canExplore=this.state.permissions?.allowed_actions.includes('draw_tile')&&explorer?.position.room_instance_id===room.instance_id;
+      const selected=this.state.entities[this.selection];
+      const monsterTurn=[11,47].includes(this.state.haunt.number)&&this.state.turn.player_id===this.state.viewer_player_id&&this.state.turn.stage==='monster';
+      const exploring=monsterTurn&&selected?.kind==='monster'&&selected.can_control?selected:explorer;
+      const canExplore=this.state.permissions?.allowed_actions.includes('draw_tile')&&exploring&&exploring.status!=='dead'&&exploring.position.room_instance_id===room.instance_id&&(this.state.turn.stage==='explorer'||exploring.kind==='monster');
       const [x,y]=points[edge]; const [dx,dy]=delta[edge];
       const door=svg('g',{transform:`translate(${x+dx*15},${y+dy*15})`,tabindex:canExplore?'0':'-1',role:'button','aria-disabled':String(!canExplore),opacity:canExplore?1:.35,'aria-label':`从${def.name_zh}向${{north:'北',east:'东',south:'南',west:'西'}[edge]}探索`});
       door.append(svg('rect',{x:-11,y:-11,width:22,height:22,rx:2,class:'door-open'}));

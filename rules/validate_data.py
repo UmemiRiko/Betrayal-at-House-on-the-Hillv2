@@ -207,7 +207,10 @@ def main():
     for haunt in haunts:
         validate_selector(haunt['traitor_selector'])
         for side,document in haunt['documents'].items():
-            check((ROOT/document['path']).is_file(), f'{haunt["id"]}: missing {side} PDF')
+            pdf_path = ROOT / document['path']
+            if not pdf_path.is_file() and document['path'] in {s.get('path') for s in sources.values()}:
+                pdf_path = ROOT / Path(document['path']).name
+            check(pdf_path.is_file(), f'{haunt["id"]}: missing {side} PDF')
             check(bool(document['pdf_pages']) and all(type(p) is int and 3<=p<=55 for p in document['pdf_pages']),
                   f'{haunt["id"]}: bad {side} physical pages')
     for side,expected_pages in [('traitor',set(range(4,54))),('survivor',set(range(3,56)))]:

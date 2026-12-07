@@ -36,6 +36,21 @@ class Catalog:
     def read(self, relative):
         return json.loads((self.root / relative).read_text(encoding="utf-8-sig"))
 
+    def source_path(self, relative):
+        """Accept the supplied rulebooks in rules/ or the project root.
+
+        Only manifest-listed PDFs can use this fallback. Callers still verify
+        their recorded SHA-256 before reading or serving any content.
+        """
+        path = self.root / relative
+        if path.is_file():
+            return path
+        if relative in self.sources and path.suffix.lower() == ".pdf":
+            alternate = self.root / path.name
+            if alternate.is_file():
+                return alternate
+        return path
+
     def index(self, filename, key):
         return {r["id"]: r for r in self.raw[filename][key]}
 
@@ -47,5 +62,7 @@ class Catalog:
             if isinstance(value, list):
                 return [clean(v) for v in value]
             return value
-        return {"characters": clean(self.characters), "rooms": clean(self.rooms),
+        from .geometry import SAFE_HOUSE_DEFINITION
+        rooms = {**self.rooms, "safe_house": SAFE_HOUSE_DEFINITION}
+        return {"characters": clean(self.characters), "rooms": clean(rooms),
                 "tiles": clean(self.tiles), "cards": clean(self.cards)}

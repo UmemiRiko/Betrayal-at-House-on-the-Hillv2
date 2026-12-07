@@ -12,7 +12,8 @@
   <main class="chapter">
     <span class="eyebrow">作祟 {{ chapter.number }} · 仅当前获准身份可读</span>
     <h1>{{ chapter.title_zh }}</h1><p class="chapter-original-title">{{ chapter.title_en }}</p>
-    <div class="chapter-identity"><strong>{{ chapter.player_name }}</strong>，你的身份：<strong>{{ '奸徒' if chapter.my_identity == 'traitor' else '好人' }}</strong>。
+    <div class="chapter-identity"><strong>{{ chapter.player_name }}</strong>，{{ '系统初始身份' if chapter.number == 43 else '你的身份' }}：<strong>{{ '奸徒' if chapter.my_identity == 'traitor' else '好人' }}</strong>。
+      {% if chapter.number == 43 %}程序只保存初始发放的身份；后续标记交易、感染与转变由玩家按本章自行判断，不会自动改判。{% endif %}
       {% if chapter.hidden_identity %}本剧本按原书要求共读好人章节；好人和奸徒拿到相同正文，各自身份仅本人可见，按本章规则公开后除外。
       {% elif chapter.shared_survivor %}本剧本按原书要求共读好人章节。
       {% else %}下方仅包含当前本号的{{ '奸徒' if chapter.side == 'traitor' else '好人' }}章节。{% endif %}
@@ -26,7 +27,7 @@
     {% if chapter.hidden_identity %}
     <aside class="callout"><strong>本章引用的是基础规则页码。</strong>“第 17 页”是《基础规则书》的隐藏奸徒通则，并非第 17 号作祟。完整通则及第 18 页续文已附在下方。
       {% if chapter.number == 43 %}<p><strong>第 43 号例外优先：</strong>持有奸徒标记者不能任意公开标记；收到过 1 号后永久成为奸徒，转交标记不会恢复。非血清致死后的公开与转化、血清致死等情形，按本章处理。</p>
-      {% else %}<p>线上已随机分配并保存身份，页面顶部显示你是好人或奸徒。原书的红色暗身份标记由程序替代，无需领取、创建或转移。公开的倒计时编号标记和钥匙标记仍按本章使用。奸徒可按通则主动公开；好人不能在生前随意公开身份。死亡时公开身份；奸徒的项圈即将致死时，须先按本章公开身份。</p>{% endif %}
+      {% else %}<p>线上已随机分配并保存身份，页面顶部显示你是好人或奸徒。只读暗身份标记已发至“持有标记”，仅本人可见，不可转移，也不会改变身份。公开的倒计时编号标记和钥匙标记仍按本章使用。奸徒可按通则主动公开；好人不能在生前随意公开身份。死亡时公开身份；奸徒的项圈即将致死时，须先按本章公开身份。</p>{% endif %}
     </aside>
     {% endif %}
     {% if chapter.references %}<nav class="chapter-nav" aria-label="本章与引用通则"><a href="#current-haunt">本号完整章节</a>{% for ref in chapter.references %}<a href="#reference-{{ ref.id }}">{{ ref.title_zh }}</a>{% endfor %}</nav>{% endif %}

@@ -7,12 +7,17 @@ to the current actor.
 """
 from .errors import require
 from .haunt import can_confirm_conversion, can_reveal_identity
+from .scenario_actors import is_shared_monster, shared_monster_stage
 
 HOST_ACTIONS = frozenset({"new_game", "force_haunt", "set_turn", "set_phase", "finish_game",
                           "set_settings", "close_room", "confirm_save"})
 LOBBY_ACTIONS = frozenset({"join", "choose_character", "start_game"})
 OFF_TURN_ACTIONS = frozenset({"roll_dice", "adjust_trait", "damage", "edit_entity", "card_effect",
                               "resolve_event", "move_entity", "draw_card", "transfer_card", "return_card"})
+SETUP_ACTIONS = frozenset({"add_monster", "add_token", "edit_token", "remove_token",
+                          "add_connection", "edit_connection", "remove_connection", "edit_room",
+                          "edit_tile", "manual_place_tile", "remove_tile", "deck_tool", "set_counter",
+                          "set_card_state", "permanently_remove_room"})
 
 
 def can_take_turn(state, actor):
@@ -30,6 +35,13 @@ def can_perform(state, actor, kind):
         return state["phase"] == "lobby" and actor in state["players"]
     if actor not in state["seat_order"]:
         return False
+    if kind in ("attachment", "private_marker"):
+        return (state["phase"] == "haunt" and state["haunt"]["subphase"] in ("haunt_setup", "active")
+                and (kind != "private_marker" or state["haunt"].get("number") == 43))
+    if kind == "next_turn" and shared_monster_stage(state):
+        return True
+    if kind in ("add_monster", "set_card_state", "deck_tool") and state["phase"] == "haunt" and state["haunt"].get("shared_monsters"):
+        return True  # Payload checks distinguish shared-monster work from other tools.
     if kind == "convert_identity":
         return can_confirm_conversion(state, actor)
     if kind == "reveal_identity":
@@ -37,8 +49,18 @@ def can_perform(state, actor, kind):
     setup = state["phase"] == "haunt" and state["haunt"]["subphase"] == "haunt_setup"
     if kind == "ready":
         return setup and actor not in state["haunt"]["ready"]
-    if kind == "add_monster" and setup:
+    if kind in SETUP_ACTIONS and setup:
         return True  # The existing chapter/controller checks still apply.
+    if kind == "haunt_random":
+        return (state["phase"] == "haunt" and state["haunt"].get("number") == 50
+                and (setup or state["haunt"]["subphase"] == "active"))
+    if kind == "haunt_special" and state["phase"] == "haunt" and state["haunt"].get("number") in (12, 43):
+        return True  # Each operation validates its own identity and timing.
+    if kind == "set_counter" and state["phase"] == "haunt":
+        return True  # Off-turn edits are restricted to the actor's private notes.
+    if (kind == "add_monster" and state["phase"] == "haunt" and state["haunt"].get("number") in (16, 39)
+            and state["haunt"]["identities"].get(actor) == "traitor"):
+        return True  # The Phantom/Assassin can react during a hero's turn.
     if state["phase"] not in ("exploration", "haunt"):
         return False
     if kind in OFF_TURN_ACTIONS:
@@ -49,6 +71,8 @@ def can_perform(state, actor, kind):
         return bool(state.get("undo_state") and state["log"] and state["log"][-1]["actor"] == actor)
     if state["turn"]["stage"] == "monster" and kind in {
             "draw_tile", "place_tile", "return_tile", "claim_discovery", "open_vault", "room_benefit", "haunt_check"}:
+        if kind in ("draw_tile", "place_tile", "return_tile") and state["haunt"].get("number") in (11, 47):
+            return True
         return False
     return True
 
@@ -67,11 +91,20 @@ def require_perform(state, actor, kind):
 
 def can_control_entity(state, actor, entity):
     """Ownership is enough for off-turn checks and trait work; moving still needs the turn."""
+    if is_shared_monster(state, entity):
+        return actor in state["seat_order"] and state["phase"] == "haunt"
     if actor not in entity["controller_player_ids"]:
         return False
     if state["phase"] not in ("exploration", "haunt"):
         return False
     if entity["kind"] == "monster":
+        haunt = state["haunt"]
+        if state["phase"] == "haunt" and (haunt["subphase"] == "haunt_setup" or haunt.get("number") in (16, 39)):
+            return True
+        if (haunt.get("number") == 12 and entity.get("source") == "twin"
+                and state["turn"]["player_id"] == haunt.get("revealer_player_id")
+                and state["turn"]["stage"] == "monster" and haunt.get("subphase") == "active"):
+            return True
         return state["turn"]["stage"] == "monster" and can_take_turn(state, actor)
     return True
 

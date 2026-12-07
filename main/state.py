@@ -21,7 +21,7 @@ def new_state(catalog, rng, version=0, players=None, host=None):
                  host_player_id=host, seat_order=[], settings={"expanded_players": False},
                  board={"tiles": {}, "rooms": {}},
                  entities={}, card_zones={}, card_states={}, tokens={}, connections={},
-                 pending={"tile": None, "omen_check": None}, tile_deck=[],
+                 pending={"tile": None, "omen_check": None}, tile_deck=[], removed_tiles=[],
                  turn={"player_id": None, "number": 1, "round_number": 1, "round_completed": [], "stage": "explorer", "monster_anchor_player_id": None},
                  haunt={"omen_count": 0, "number": None, "identities": {}, "secret_tokens": {},
                         "revealed": [], "ready": [], "subphase": None, "counters": {}, "goals": {}},
@@ -78,6 +78,7 @@ def migrate_state(state, catalog):
 
 
 def migrate_feedback_state(state):
+    state.setdefault("removed_tiles", [])
     ensure_round_tracking(state)
     if "card_settlements" not in state:
         # Legacy saves have no cross-zone settlement timestamps. Preserve each
@@ -112,6 +113,9 @@ def add_tile(state, catalog, definition_id, floor, x, y, rotation=0):
 def location_valid(state, catalog, position):
     require(isinstance(position, dict), "位置格式无效")
     rid = position.get("room_instance_id")
+    if rid in state["board"].get("virtual_rooms", {}):
+        require(position.get("zone_id") is None, "安全屋没有分区")
+        return
     require(rid in state["board"]["rooms"], "位置引用无效")
     definition = catalog.rooms[state["board"]["rooms"][rid]["definition_id"]]
     zones = [z["id"] for z in definition.get("zones", [])]
@@ -155,6 +159,17 @@ def validate_state(state, catalog):
         room_defs = [r["definition_id"] for r in board["rooms"].values() if r["tile_instance_id"] == tid]
         require(sorted(room_defs) == sorted(definition["room_ids"]), "组合板块房间不完整")
     require(len(set(placed_definitions)) == len(placed_definitions), "板块被重复放置")
+    virtual = board.get("virtual_rooms", {})
+    require(isinstance(virtual, dict), "虚拟房间格式无效")
+    for rid, room in virtual.items():
+        require(rid not in board["rooms"] and room.get("instance_id") == rid
+                and room.get("definition_id") == "safe_house" and room.get("virtual") is True
+                and room.get("floor") == "ground" and room.get("rotation") == 0
+                and all(type(room.get(k)) is int and -100 <= room[k] <= 100 for k in ("x", "y")),
+                "安全屋引用或坐标无效")
+        cell = (room["floor"], room["x"], room["y"])
+        require(cell not in occupied, "安全屋与其他房间重叠")
+        occupied.add(cell)
     for rid, room in board["rooms"].items():
         require(room["instance_id"] == rid and room["tile_instance_id"] in board["tiles"], "房间引用无效")
         require(room["definition_id"] in catalog.rooms, "未知房间")
@@ -183,9 +198,13 @@ def validate_state(state, catalog):
     cards = []
     for zone, ids in state["card_zones"].items():
         prefix, _, owner = zone.partition(":")
-        require(prefix in ("deck", "discard", "room", "player", "active", "pending"), "未知卡牌区域")
+        require(prefix in ("deck", "discard", "room", "player", "active", "pending",
+                           "monster", "pending_monster", "active_monster"), "未知卡牌区域")
         if prefix == "room":
-            require(owner in board["rooms"], "房间牌区引用无效")
+            require(owner in board["rooms"] or owner in virtual, "房间牌区引用无效")
+        if prefix in ("monster", "pending_monster", "active_monster"):
+            require(owner in state["entities"] and state["entities"][owner].get("shared_monster") is True,
+                    "怪物牌区引用无效")
         if prefix in ("player", "active", "pending"):
             require(owner in players, "玩家牌区引用无效")
         if prefix in ("deck", "discard"):
@@ -202,8 +221,15 @@ def validate_state(state, catalog):
     pending = state["pending"]["tile"]
     if pending:
         require(pending["source_room_id"] in board["rooms"] and pending["player_id"] in seats, "待放置引用失效")
+        if "entity_id" in pending:
+            require(pending["entity_id"] in state["entities"], "待放置探索棋子引用失效")
     definitions = state["tile_deck"] + ([pending["definition_id"]] if pending else [])
     definitions += [d for d in placed_definitions if catalog.tiles[d]["in_exploration_deck"]]
+    removed = state.get("removed_tiles", [])
+    require(isinstance(removed, list) and len(removed) == len(set(removed))
+            and all(d in catalog.tiles and d not in placed_definitions and d not in state["tile_deck"]
+                    and (not pending or pending["definition_id"] != d) for d in removed), "永久移除板块记录无效")
+    definitions += [d for d in removed if catalog.tiles[d]["in_exploration_deck"]]
     expected = {t["id"] for t in catalog.tiles.values() if t["in_exploration_deck"]}
     require(len(definitions) == len(expected) and set(definitions) == expected, "探索板块缺失或重复")
     haunt = state["haunt"]
@@ -218,13 +244,28 @@ def validate_state(state, catalog):
         death_turns = haunt.get("death_turns", {})
         require(isinstance(death_turns, dict) and all(pid in seats and type(turn) is int and turn >= 1
                 for pid, turn in death_turns.items()), "死亡回合记录无效")
+        require(haunt.get("initial_traitor_player_id") is None or haunt["initial_traitor_player_id"] in seats,
+                "初始奸徒引用无效")
+        transitions = haunt.get("alien_transitions", {})
+        require(isinstance(transitions, dict), "外星人转化记录无效")
+        for pid, transition in transitions.items():
+            require(haunt["number"] == 43 and pid in seats and haunt["identities"].get(pid) == "traitor"
+                    and isinstance(transition, dict) and type(transition.get("completed")) is bool
+                    and type(transition.get("cancelled")) is bool
+                    and not (transition["completed"] and transition["cancelled"])
+                    and (transition.get("skipped_turn") is None or type(transition["skipped_turn"]) is int
+                         and transition["skipped_turn"] >= 1), "外星人转化记录无效")
         if haunt["number"] == 34:
             require(sum(v == "traitor" for v in haunt["identities"].values()) == 1, "第 34 号必须恰有一名奸徒")
-        # Accept old 34 saves before GameStore strips their redundant identity tokens.
+        # Old 34 saves may contain only their immutable identity; the private
+        # marker view supplies a stable read-only token for those games.
         if haunt["number"] == 43 or haunt["number"] == 34 and haunt["secret_tokens"]:
             count = 2 if haunt["number"] == 43 else 1
             hands = haunt["secret_tokens"]
-            require(set(hands) == set(seats) and all(len(h) == count for h in hands.values()), "秘密标记数量不符")
+            require(set(hands) == set(seats) and all(isinstance(h, list) and
+                    (haunt["number"] == 43 or len(h) == count) for h in hands.values()), "秘密标记数量不符")
             tokens = [t for h in hands.values() for t in h]
             require(sorted(tokens) == list(range(1, len(seats) * count + 1)), "秘密标记重复或缺失")
+    from .haunt_tools import validate_haunt_tools
+    validate_haunt_tools(state)
     return True

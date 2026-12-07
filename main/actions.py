@@ -8,8 +8,13 @@ from .errors import require, integer, text, GameError
 from .geometry import EDGES, STEPS, FLOORS, world_rooms, rotate_edge, check_tile
 from .state import new_state, add_tile, uid, location_valid, max_players
 from .seats import birthday_first, advance
-from .haunt import enter_haunt, convert, lookup_haunt, confirm_conversion, reveal_identity
-from .permissions import can_control_entity, can_move_entity
+from .haunt import (enter_haunt, convert, lookup_haunt, confirm_conversion, reveal_identity,
+                    start_alien_transition, can_create_alien)
+from .permissions import can_control_entity, can_move_entity, can_take_turn
+from .haunt_tools import apply_random_pool
+from .scenario_actors import is_shared_monster, share_monster
+from .scenario_board import remove_room_permanently
+from .scenario_markers import apply_attachment, apply_private_marker
 
 TRAITS = ("might", "speed", "knowledge", "sanity")
 COLORS = ("red", "green", "blue", "yellow", "purple", "white", "orange", "gray")
@@ -32,6 +37,9 @@ LABELS = {
     "set_phase": "修正游戏阶段", "card_effect": "使用卡牌效果", "set_settings": "调整房间设置",
     "close_room": "关闭房间并清除存档", "confirm_save": "房主确认存档",
     "return_card": "将卡牌放回牌堆",
+    "skip_discovery": "按剧本跳过发现牌", "haunt_random": "抽取剧本随机编号",
+    "attachment": "调整附着标记", "private_marker": "交易私密标记",
+    "permanently_remove_room": "永久移除房间（仅本局）",
 }
 
 
@@ -50,6 +58,26 @@ def authorized_entity(state, actor, entity_id, off_turn=False):
     return entity
 
 
+def exploration_entity(state, actor, entity_id=None):
+    """Reuse discovery for the two haunts whose monsters may explore."""
+    own_id = state["players"][actor]["entity_id"]
+    entity = state["entities"].get(entity_id or own_id)
+    require(entity is not None, "探索棋子不存在", 403)
+    if entity["kind"] == "monster":
+        require(state["phase"] == "haunt" and state["haunt"]["number"] in (11, 47)
+                and state["haunt"]["subphase"] == "active", "本章怪物不能探索新房间", 403)
+        require(state["turn"]["player_id"] == actor and state["turn"]["stage"] == "monster"
+                and actor in entity["controller_player_ids"], "只能在自己的怪物阶段探索", 403)
+        require(entity["status"] == "alive", "只有可行动的怪物能够探索", 403)
+    else:
+        require(entity["kind"] == "explorer" and entity["instance_id"] == own_id,
+                "只能用自己的探索者探索", 403)
+        require(state["turn"]["player_id"] == actor and state["turn"]["stage"] == "explorer",
+                "只能在自己的探索者回合探索", 403)
+        require(can_move_entity(state, actor, entity), "该探索者不能探索", 403)
+    return entity
+
+
 def kill_explorer(state, entity):
     """Base-game death bookkeeping: drop carried cards, then skip a finished turn."""
     if entity["status"] == "dead":
@@ -57,6 +85,8 @@ def kill_explorer(state, entity):
     entity["status"] = "dead"
     pid = next((p for p in state["seat_order"] if state["players"][p]["entity_id"] == entity["instance_id"]), None)
     if pid is not None:
+        if state["phase"] == "haunt":
+            state["haunt"].setdefault("death_turns", {})[pid] = state["turn"]["number"]
         room = entity["position"]["room_instance_id"]
         carried = state["card_zones"].get("player:" + pid, [])
         state["card_zones"]["player:" + pid] = []
@@ -153,7 +183,10 @@ def move_card(state, catalog, card_id, target):
     elif prefix == "pending":
         require(owner in state["seat_order"], "接收者必须是本局参与者")
     elif prefix == "room":
-        require(owner in state["board"]["rooms"], "房间不存在")
+        require(owner in world_rooms(state, catalog), "房间不存在")
+    elif prefix in ("monster", "pending_monster", "active_monster"):
+        require(owner in state["entities"] and is_shared_monster(state, state["entities"][owner]),
+                "怪物持牌区不存在")
     elif prefix in ("deck", "discard"):
         require(owner == catalog.cards[card_id]["type"], "牌种与牌堆不符")
     else:
@@ -162,16 +195,22 @@ def move_card(state, catalog, card_id, target):
     state["card_zones"].setdefault(target, []).append(card_id)
 
 
-def draw(state, catalog, kind, player_id, rng, room_id=None, specified=None):
+def draw(state, catalog, kind, player_id, rng, room_id=None, specified=None, entity_id=None):
     require(kind in ("item", "omen", "event"), "未知牌种")
-    require(player_id in state["seat_order"], "接收者无效")
+    monster = state["entities"].get(entity_id) if entity_id else None
+    if entity_id:
+        require(monster and is_shared_monster(state, monster) and monster["status"] != "dead",
+                "请选择本章存活的共享怪物")
+    else:
+        require(player_id in state["seat_order"], "接收者无效")
     if kind == "omen" and state["phase"] == "exploration":
         require(not state["pending"].get("omen_check"), "请先完成上次预兆的作祟检定", 409)
     deck = state["card_zones"]["deck:" + kind]
     require(bool(deck), "该牌堆已空")
     card_id = specified or deck[0]
     require(card_id in deck, "指定卡不在牌堆中")
-    target = "pending:" + player_id if kind == "event" else "player:" + player_id
+    target = (("pending_monster:" if kind == "event" else "monster:") + entity_id) if monster else (
+        "pending:" + player_id if kind == "event" else "player:" + player_id)
     move_card(state, catalog, card_id, target)
     settlements = state.setdefault("card_settlements", {})
     if kind == "event":
@@ -388,8 +427,8 @@ def apply(state, actor, kind, p, catalog, rng):
         require(not state["pending"]["tile"], "已有待放置板块，请先完成摆放", 409)
         source = world_rooms(state, catalog).get(p.get("source_room_id"))
         require(source is not None, "起始房间不存在")
-        explorer = authorized_entity(state, actor, state["players"][actor]["entity_id"])
-        require(explorer["position"]["room_instance_id"] == source["instance_id"], "只能从自己所在房间的外门探索", 403)
+        explorer = exploration_entity(state, actor, p.get("entity_id"))
+        require(explorer["position"]["room_instance_id"] == source["instance_id"], "只能从探索棋子所在房间的外门探索", 403)
         edge = p.get("edge")
         require(edge in source["open_doors"], "请选择尚未连接的外门", 409)
         deck = state["tile_deck"]
@@ -398,11 +437,12 @@ def apply(state, actor, kind, p, catalog, rng):
         definition_id = deck[index]
         state["tile_deck"] = deck[index + 1:] + deck[:index]
         state["pending"]["tile"] = dict(definition_id=definition_id, source_room_id=source["instance_id"],
-                                          edge=edge, player_id=actor)
+                                          edge=edge, player_id=actor, entity_id=explorer["instance_id"])
     elif kind == "place_tile":
         pending = state["pending"]["tile"]
         require(pending is not None, "没有待放板块")
         require(pending["player_id"] == actor, "只能放置自己抽取的探索板块", 403)
+        explorer = exploration_entity(state, actor, pending.get("entity_id"))
         source = world_rooms(state, catalog)[pending["source_room_id"]]
         require(pending["edge"] in source["open_doors"], "原门口已改变，请归还板块重新选择", 409)
         angle = p.get("rotation", 0)
@@ -416,10 +456,11 @@ def apply(state, actor, kind, p, catalog, rng):
         check_tile(state, catalog, tile)
         _, rooms = add_tile(state, catalog, **tile)
         state["pending"]["tile"] = None
-        eid = state["players"][pending["player_id"]]["entity_id"]
-        explorer = state["entities"][eid]
-        # Hidden explorers are moved only by their own controller, including exploration.
-        require(explorer["visibility"] == "public" or actor in explorer["controller_player_ids"], "请由探索者本人完成放置", 403)
+        # Discovery moves the actual selected explorer or monster, never its owner.
+        if explorer["kind"] == "monster":
+            for rid in rooms:
+                state["board"]["rooms"][rid].update(discovery_remaining=0, discovery_claimed=True)
+        require(explorer["visibility"] == "public" or actor in explorer["controller_player_ids"], "请由棋子控制者本人完成放置", 403)
         zones = room_def.get("zones", [])
         base_entry = rotate_edge(rotate_edge(pending["edge"], 180), (360 - angle) % 360)
         zone = next((z["id"] for z in zones if base_entry in z["door_edges"]), None)
@@ -444,8 +485,13 @@ def apply(state, actor, kind, p, catalog, rng):
         require(definition_id in state["tile_deck"], "板块不在探索牌堆中")
         tile = dict(definition_id=definition_id, floor=p.get("floor"), x=p.get("x"),
                     y=p.get("y"), rotation=p.get("rotation", 0))
+        discovery_draw = p.get("discovery_draw", False)
+        require(type(discovery_draw) is bool, "发现牌选项必须为是或否")
         check_tile(state, catalog, tile)
-        add_tile(state, catalog, **tile)
+        _, rooms = add_tile(state, catalog, **tile)
+        if not discovery_draw:
+            for rid in rooms:
+                state["board"]["rooms"][rid].update(discovery_remaining=0, discovery_claimed=True)
         state["tile_deck"].remove(definition_id)
     elif kind == "remove_tile":
         tid = p.get("tile_id")
@@ -466,6 +512,27 @@ def apply(state, actor, kind, p, catalog, rng):
             del state["card_zones"]["room:" + rid]
         del state["board"]["tiles"][tid]
         state["tile_deck"].append(tile["definition_id"])
+    elif kind == "skip_discovery":
+        require(state["phase"] == "haunt" and state["haunt"]["number"] in (16, 25, 35)
+                and state["haunt"]["subphase"] == "active", "本章不能跳过发现牌", 403)
+        require(state["turn"]["player_id"] == actor and state["turn"]["stage"] == "explorer",
+                "只能在自己的探索者回合处理发现牌", 403)
+        require(p.get("confirm") is True, "请先按本章确认可以跳过发现牌")
+        room = state["board"]["rooms"].get(p.get("room_instance_id"))
+        require(room is not None and not room.get("discovery_claimed")
+                and room["discovery_remaining"] > 0, "该房间没有待处理的发现牌", 409)
+        explorer = exploration_entity(state, actor)
+        require(explorer["position"]["room_instance_id"] == room["instance_id"],
+                "只能处理自己所在房间的发现牌", 403)
+        room.update(discovery_remaining=0, discovery_claimed=True)
+    elif kind == "haunt_random":
+        return apply_random_pool(state, actor, p, catalog, rng)
+    elif kind == "attachment":
+        return apply_attachment(state, actor, p, catalog, rng)
+    elif kind == "private_marker":
+        return apply_private_marker(state, actor, p, catalog, rng)
+    elif kind == "permanently_remove_room":
+        return remove_room_permanently(state, actor, p, catalog, rng)
     elif kind in ("draw_card", "claim_discovery"):
         player_id = p.get("player_id", actor)
         if kind == "claim_discovery":
@@ -481,13 +548,13 @@ def apply(state, actor, kind, p, catalog, rng):
             room["discovery_claimed"] = True
         else:
             require(player_id in state["seat_order"], "接收者必须是本局参与者")
-            draw(state, catalog, p.get("deck"), player_id, rng)
+            draw(state, catalog, p.get("deck"), player_id, rng, entity_id=p.get("entity_id"))
     elif kind == "transfer_card":
         cid = p.get("card_id")
         require(cid in catalog.cards and not (card_zone(state, cid) or "").startswith("deck:"), "请使用牌堆工具抽取未揭示卡牌")
         source = card_zone(state, cid)
-        require(source is not None and not source.startswith("pending:"), "等待结算的牌只能由抽牌者本人处理", 403)
-        require(not str(p.get("target_zone", "")).startswith("pending:"), "不能把牌直接放进等待结算区")
+        require(source is not None and not source.startswith(("pending:", "pending_monster:")), "等待结算的牌请先结算", 403)
+        require(not str(p.get("target_zone", "")).startswith(("pending:", "pending_monster:")), "不能把牌直接放进等待结算区")
         target = p.get("target_zone")
         if isinstance(target, str) and target.startswith("deck:"):
             require(target == "deck:" + catalog.cards[cid]["type"], "牌种与牌堆不符")
@@ -499,14 +566,24 @@ def apply(state, actor, kind, p, catalog, rng):
     elif kind == "resolve_event":
         cid = p.get("card_id")
         require(cid in catalog.cards and catalog.cards[cid]["type"] == "event", "请选择事件")
-        require(card_zone(state, cid) == "pending:" + actor, "只能结算自己抽到的事件牌", 409)
-        move_card(state, catalog, cid, "active:" + actor if p.get("keep") else "discard:event")
+        monster = state["entities"].get(p.get("entity_id"))
+        if monster and is_shared_monster(state, monster):
+            require(card_zone(state, cid) == "pending_monster:" + monster["instance_id"], "该怪物没有待结算的此牌", 409)
+            target = "active_monster:" + monster["instance_id"] if p.get("keep") else "discard:event"
+        else:
+            require(card_zone(state, cid) == "pending:" + actor, "只能结算自己抽到的事件牌", 409)
+            target = "active:" + actor if p.get("keep") else "discard:event"
+        move_card(state, catalog, cid, target)
         state.setdefault("card_settlements", {})[cid] = state["version"] + 1
     elif kind == "deck_tool":
         deck_type = p.get("deck")
         require(deck_type in ("item", "omen", "event", "tile"), "未知牌种")
         deck = state["tile_deck"] if deck_type == "tile" else state["card_zones"]["deck:" + deck_type]
         operation = p.get("operation")
+        if not can_take_turn(state, actor) and state["haunt"].get("subphase") != "haunt_setup":
+            require(operation == "search_draw" and p.get("entity_id") in state["entities"]
+                    and is_shared_monster(state, state["entities"][p["entity_id"]]),
+                    "回合外只允许为共享怪物按规则抽取指定卡牌", 403)
         if operation == "inspect_top":
             count = integer(p.get("count", 3), 1, 20, "查看数量")
             state["deck_inspections"][actor] = dict(deck=deck_type, ids=deck[:count], version=state["version"] + 1)
@@ -542,7 +619,7 @@ def apply(state, actor, kind, p, catalog, rng):
             require(deck_type != "tile", "指定房间请使用定向检索或特殊摆放工具")
             player_id = p.get("player_id", actor)
             require(player_id in state["seat_order"], "接收者必须是本局参与者")
-            draw(state, catalog, deck_type, player_id, rng, specified=p.get("card_id"))
+            draw(state, catalog, deck_type, player_id, rng, specified=p.get("card_id"), entity_id=p.get("entity_id"))
         elif operation == "reorder_top":
             ids = p.get("card_ids")
             require(isinstance(ids, list) and 1 <= len(ids) <= 20 and all(isinstance(c, str) for c in ids), "排序列表无效")
@@ -561,6 +638,9 @@ def apply(state, actor, kind, p, catalog, rng):
         cid = p.get("card_id")
         require(cid in catalog.cards, "卡牌不存在")
         require(not (card_zone(state, cid) or "").startswith("deck:"), "未揭示卡牌不能修改")
+        require(can_take_turn(state, actor) or state["haunt"].get("subphase") == "haunt_setup"
+                or (card_zone(state, cid) or "").startswith(("monster:", "pending_monster:", "active_monster:")),
+                "回合外只允许修改共享怪物卡牌状态", 403)
         key = text(p.get("key"), 60, "状态名称")
         value = p.get("value")
         require(value is None or type(value) in (bool, int, str), "状态值只能是文字、整数或开关")
@@ -570,7 +650,7 @@ def apply(state, actor, kind, p, catalog, rng):
     elif kind == "add_token":
         tid = uid("token")
         shape, color = p.get("shape", "circle"), p.get("color", "yellow")
-        require(shape in ("circle", "square", "triangle") and color in COLORS, "标记形状或颜色无效")
+        require(shape in ("circle", "square", "triangle", "pentagon") and color in COLORS, "标记形状或颜色无效")
         state["tokens"][tid] = dict(instance_id=tid, label=text(p.get("label"), 60, "标记名称"),
                                      shape=shape, color=color, value=integer(p.get("value", 1), -9999, 9999),
                                      position=position(state, catalog, p), source=p.get("source", "manual"))
@@ -710,12 +790,20 @@ def apply(state, actor, kind, p, catalog, rng):
         elif source == "statue":
             require(number == 42 and role == "survivor", "只有本剧本英雄可激活雕像", 403)
         elif source == "alien":
-            require(number == 43 and role == "traitor", "尚未满足外星人身份条件", 403)
+            require(can_create_alien(state, actor), "需非血清致死并跳过一次自己的回合，再于下次自己的回合转化", 403)
+            require(not any(e.get("source") == "alien" and actor in e["controller_player_ids"]
+                            for e in state["entities"].values()), "自己的外星人已经存在", 409)
+            state["haunt"]["alien_transitions"][actor]["completed"] = True
             state["haunt"]["revealed"] = list(set(state["haunt"]["revealed"] + [actor]))
         else:
-            require(source == "traitor_monster" and role == "traitor", "只有奸徒可创建自己的怪物", 403)
+            shared = bool(state["haunt"].get("shared_monsters"))
+            require(source == "traitor_monster" and (role == "traitor" or shared) and number != 43,
+                    "只有奸徒可创建自己的怪物；第43号须使用外星人转化入口", 403)
         name = text(p.get("name"), 60, "棋子名称")
         count = integer(p.get("count", 1), 1, 20, "数量")
+        if state["haunt"].get("shared_monsters"):
+            require(count == 1 and not any(is_shared_monster(state, e) for e in state["entities"].values()),
+                    "单怪物剧本只保留一个共享怪物，请编辑现有怪物", 409)
         require(len(state["entities"]) + count <= 200, "棋子数量过多")
         require(count == 1 or source not in ("twin", "statue", "alien"), "此类型每次只创建一个")
         attrs = p.get("traits", {})
@@ -724,6 +812,7 @@ def apply(state, actor, kind, p, catalog, rng):
             require(value is None or type(value) is int and 0 <= value <= 100, "属性需为整数或留空")
         visibility = p.get("visibility", "public")
         require(visibility in ("public", "controller"), "可见性无效")
+        require(source != "alien" or visibility == "public", "转化后的外星人必须公开", 403)
         color = p.get("color", "red")
         require(color in COLORS, "颜色无效")
         for i in range(count):
@@ -733,10 +822,18 @@ def apply(state, actor, kind, p, catalog, rng):
                                           faction=role, status="alive", visibility=visibility, color=color,
                                           controller_player_ids=[controller], haunt_number=number,
                                           source=source, counterpart_player_id=counterpart)
+            if state["haunt"].get("shared_monsters"):
+                share_monster(state, state["entities"][eid])
     elif kind in ("edit_entity", "remove_entity"):
         entity = authorized_entity(state, actor, p.get("entity_id"), off_turn=True)
         if kind == "remove_entity":
             require(entity["kind"] != "explorer", "探索者请改为死亡状态")
+            if is_shared_monster(state, entity):
+                zones = [prefix + ":" + entity["instance_id"] for prefix in ("monster", "pending_monster", "active_monster")]
+                require(not any(state["card_zones"].get(zone) for zone in zones), "请先转移或结算怪物的全部卡牌", 409)
+                for zone in zones:
+                    state["card_zones"].pop(zone, None)
+            state["haunt"].get("attachments", {}).pop(entity["instance_id"], None)
             del state["entities"][entity["instance_id"]]
         else:
             if "status" in p:
@@ -750,6 +847,9 @@ def apply(state, actor, kind, p, catalog, rng):
             if "visibility" in p:
                 require(entity["kind"] != "explorer" and actor in entity["controller_player_ids"], "不能修改此棋子可见性", 403)
                 require(p["visibility"] in ("public", "controller"), "可见性无效")
+                require(entity.get("source") != "alien" or p["visibility"] == "public",
+                        "转化后的外星人必须公开", 403)
+                require(not is_shared_monster(state, entity) or p["visibility"] == "public", "共享怪物必须公开", 403)
                 entity["visibility"] = p["visibility"]
     elif kind == "convert_identity":
         require(p.get("confirm") is True, "请先按本章确认转变条件")
@@ -768,14 +868,24 @@ def apply(state, actor, kind, p, catalog, rng):
             require(p.get("confirm") is True, "请确认达到公开身份条件")
             reveal_identity(state, actor)
         elif number == 43 and operation == "exchange_tokens":
-            other = p.get("other_player_id")
-            require(other in state["seat_order"] and other != actor, "请选择另一位玩家")
-            a, b = state["haunt"]["secret_tokens"][actor], state["haunt"]["secret_tokens"][other]
-            i, j = rng.randrange(2), rng.randrange(2)
-            a[i], b[j] = b[j], a[i]
-            for pid in (actor, other):
-                if 1 in state["haunt"]["secret_tokens"][pid]:
-                    convert(state, pid)
+            require(can_take_turn(state, actor) and state["turn"]["stage"] == "explorer"
+                    and state["entities"][state["players"][actor]["entity_id"]]["status"] != "dead",
+                    "只能在本人存活的探索者回合交换暗标记", 403)
+            apply_private_marker(state, actor, dict(operation="exchange", other_player_id=p.get("other_player_id")), catalog, rng)
+        elif number == 43 and operation == "start_alien_transform":
+            require(p.get("confirm") is True and state["haunt"]["subphase"] == "active",
+                    "请确认非血清致死且已进入作祟行动阶段", 403)
+            start_alien_transition(state, actor)
+            if actor not in state["haunt"]["revealed"]:
+                state["haunt"]["revealed"].append(actor)
+        elif number == 43 and operation == "cancel_alien_transform":
+            require(p.get("confirm") is True, "请确认血清使本人永久死亡")
+            transition = state["haunt"].get("alien_transitions", {}).get(actor)
+            require(transition and not transition["completed"] and not transition["cancelled"],
+                    "没有可取消的待转化状态", 409)
+            transition["cancelled"] = True
+            if state["turn"]["player_id"] == actor:
+                advance(state)
         elif number == 12 and operation == "take_twin":
             explorer = state["entities"][state["players"][actor]["entity_id"]]
             require(explorer["status"] == "dead", "探索者死亡后才能接管双胞胎")
@@ -788,6 +898,8 @@ def apply(state, actor, kind, p, catalog, rng):
         require(state["phase"] == "haunt", "请在作祟阶段设置目标")
         visibility = p.get("visibility", "public")
         require(visibility in ("public", "private"), "计数器可见性无效")
+        require(visibility == "private" or state["haunt"]["subphase"] == "haunt_setup"
+                or can_take_turn(state, actor), "回合外只能修改自己的秘密计数器", 403)
         key = text(p.get("name"), 60, "名称")
         value = p.get("value")
         require(type(value) in (str, int), "目标或计数值无效")

@@ -156,6 +156,17 @@ body.hide-left #toggle-left,body.hide-right #toggle-right{color:var(--accent);bo
 .activity #log,.activity #log.has-card-effects{height:490px;max-height:490px;overflow:auto;padding-right:8px}
 .activity #log>li{padding:11px 0;border-bottom:1px solid var(--line)}
 .activity #log .dice-line{margin:8px 0;flex-wrap:wrap}
+.activity #log .dice-line .die{color:#21271f;background:#d1c7ae}
+.shared-monsters{margin:20px 0;padding:14px 10px;border:1px solid #625676;border-radius:4px;background:#24202c}
+.shared-monsters.active{border-color:var(--accent);box-shadow:inset 3px 0 var(--accent)}
+.shared-monsters h3{margin-bottom:8px}.shared-monster-row{padding:9px 0;border-bottom:1px solid #65547566}
+.shared-monster-row>button{max-width:100%;text-align:left;white-space:normal}.shared-monster-row p{margin:3px 0;font-size:11px}
+.seat-dot.monster-dot{background:#b9a1c8}.turn-dot.monster-dot{border-color:#b9a1c8}.attachment-labels{color:var(--accent);font-size:12px;overflow-wrap:anywhere}
+.pawn text.attachment-indicator{fill:var(--accent);font-size:12px}.virtual-room .room-body{fill:#213c34;stroke:#91b59d;stroke-dasharray:7 4}
+.private-marker-row{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:12px 0}
+.card-story{line-height:1.8;color:var(--text);border-left:2px solid var(--accent);padding-left:10px}
+.result-table .card-story{margin-bottom:6px}
+.result-table td p:last-child{margin-bottom:0}
 @media(max-width:1120px){
   .right-column{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:start}
   .right-column .details-panel{width:100%;min-width:0}

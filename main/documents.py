@@ -16,7 +16,7 @@ class Chapters:
         from pypdf import PdfReader, PdfWriter
         # Paths and page lists come exclusively from the checked server catalog.
         with self.lock:
-            raw = (self.catalog.root / relative_path).read_bytes()
+            raw = self.catalog.source_path(relative_path).read_bytes()
             digest = hashlib.sha256(raw).hexdigest()
             require(digest == self.catalog.sources[relative_path]["sha256"], "规则 PDF 摘要已改变，请核对章节索引", 500)
             key = (digest, tuple(pages))
@@ -50,7 +50,7 @@ class ChineseChapters:
         path = self.directory / side / f"{number:02}.json"
         with self.lock:
             require(path.is_file(), "当前中文章节尚不可用，请核对本地译文文件", 503)
-            source = self.catalog.root / spec["path"]
+            source = self.catalog.source_path(spec["path"])
             source_stat = source.stat()
             signature = (source_stat.st_mtime_ns, source_stat.st_size)
             if self.source_hashes.get(spec["path"], (None,))[0] != signature:

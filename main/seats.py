@@ -40,17 +40,60 @@ def birthday_first(state, catalog, today=None):
     return min(state["seat_order"], key=until)
 
 
+def _pending_alien_transition(state, player_id):
+    haunt = state["haunt"]
+    if state["phase"] != "haunt" or haunt.get("number") != 43:
+        return None
+    transition = haunt.get("alien_transitions", {}).get(player_id)
+    if transition and not transition.get("completed") and not transition.get("cancelled"):
+        return transition
+    return None
+
+
+def retains_explorer_turn(state, player_id):
+    """Whether this seat still needs its explorer/haunt-resolution stage."""
+    explorer = state["entities"][state["players"][player_id]["entity_id"]]
+    if explorer["status"] != "dead":
+        return True
+    if state["phase"] != "haunt":
+        return False
+    haunt = state["haunt"]
+    number, role = haunt.get("number"), haunt["identities"].get(player_id)
+    if number == 21 and role == "survivor":
+        return True
+    if number in (22, 33, 44) and role == "traitor":
+        return True
+    return _pending_alien_transition(state, player_id) is not None
+
+
+def has_monster_turn(state, player_id):
+    """Keep chapter-wide monster stages separate from individual piece ownership."""
+    if state["phase"] != "haunt":
+        return False
+    haunt = state["haunt"]
+    number = haunt.get("number")
+    group = haunt.get("shared_monsters")
+    if group and player_id == group["anchor_player_id"]:
+        return True
+    if number == 12 and player_id == haunt.get("revealer_player_id"):
+        return True
+    if number == 27:
+        original = haunt.get("initial_traitor_player_id")
+        if original is None:
+            revealed = haunt.get("revealed", [])
+            original = revealed[0] if revealed else None
+        if player_id == original:
+            return True
+    return any(e["kind"] == "monster" and e["status"] != "dead"
+               and not e.get("shared_monster")
+               and player_id in e["controller_player_ids"]
+               and not (number == 12 and e.get("source") == "twin")
+               for e in state["entities"].values())
+
+
 def turn_participants(state):
-    result = []
-    for pid in state["seat_order"]:
-        alive = state["entities"][state["players"][pid]["entity_id"]]["status"] != "dead"
-        awaiting = (state["phase"] == "haunt" and state["haunt"]["number"] == 21
-                    and state["haunt"]["identities"].get(pid) == "survivor")
-        monsters = any(e["kind"] == "monster" and e["status"] != "dead" and pid in e["controller_player_ids"]
-                       for e in state["entities"].values())
-        if alive or awaiting or monsters:
-            result.append(pid)
-    return result
+    return [pid for pid in state["seat_order"]
+            if retains_explorer_turn(state, pid) or has_monster_turn(state, pid)]
 
 
 def ensure_round_tracking(state):
@@ -70,25 +113,31 @@ def advance(state):
     turn = state["turn"]
     ensure_round_tracking(state)
     anchor = turn.get("monster_anchor_player_id")
-    controlled = any(e["kind"] == "monster" and e["status"] != "dead"
-                     and current in e["controller_player_ids"] for e in state["entities"].values())
-    if state["phase"] == "haunt" and turn["stage"] != "monster" and controlled:
+    explorer = state["entities"][state["players"][current]["entity_id"]]
+    dead = explorer["status"] == "dead"
+    transition = _pending_alien_transition(state, current) if dead else None
+    skip_monsters = False
+    if turn["stage"] != "monster":
+        if transition is not None and transition.get("skipped_turn") is None:
+            transition["skipped_turn"] = turn["number"]
+            skip_monsters = True
+        haunt = state["haunt"]
+        if (state["phase"] == "haunt" and haunt.get("number") == 33 and dead
+                and haunt["identities"].get(current) == "traitor"
+                and haunt.get("death_turns", {}).get(current) == turn["number"]):
+            skip_monsters = True
+    if turn["stage"] != "monster" and not skip_monsters and has_monster_turn(state, current):
         turn["stage"] = "monster"
         turn["monster_anchor_player_id"] = current
         return
     for pid in clockwise(state, anchor or current):
-        eid = state["players"][pid]["entity_id"]
-        alive = state["entities"][eid]["status"] != "dead"
-        awaiting_zombie = (state["phase"] == "haunt" and state["haunt"]["number"] == 21
-                           and state["haunt"]["identities"].get(pid) == "survivor" and not alive)
-        monsters = any(e["kind"] == "monster" and e["status"] != "dead" and pid in e["controller_player_ids"]
-                       for e in state["entities"].values())
-        if alive or awaiting_zombie or monsters:
+        explorer_turn = retains_explorer_turn(state, pid)
+        if explorer_turn or has_monster_turn(state, pid):
             completed = set(turn["round_completed"]) | {anchor or current}
             if set(turn_participants(state)).issubset(completed):
                 turn["round_number"] += 1
                 completed.clear()
-            turn.update(player_id=pid, stage="explorer" if alive or awaiting_zombie else "monster", monster_anchor_player_id=None if alive or awaiting_zombie else pid,
+            turn.update(player_id=pid, stage="explorer" if explorer_turn else "monster", monster_anchor_player_id=None if explorer_turn else pid,
                         number=turn["number"] + 1, round_completed=[p for p in state["seat_order"] if p in completed])
             return
     require(False, "没有可行动探索者，请手动指定回合或结束游戏")

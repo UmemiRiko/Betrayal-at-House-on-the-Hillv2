@@ -36,4 +36,6 @@ def apply_component_translations(catalog):
                     node[keys[-1]] = value
                 except (KeyError, IndexError, TypeError, ValueError) as exc:
                     raise ValueError(f"组件精校字段路径无效：{identifier}.{field_path}") from exc
+    from rules.event_narratives import apply_event_narratives
+    apply_event_narratives(catalog)
     return data

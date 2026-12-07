@@ -1,9 +1,10 @@
 from .errors import require, integer
 from .seats import left_of, clockwise
+from .haunt_tools import initialise_haunt_tools
 
 CONVERSIONS = {
     5: dict(label="狼人", condition="已被狼人或狗咬伤，并在本回合开始时理智 4+ 检定失败。", timing="own_turn"),
-    9: dict(label="奸徒", condition="已按本章检定或理智条件转变。", timing="own_turn"),
+    9: dict(label="奸徒", condition="已按本章检定或理智条件转变。", timing="immediate"),
     21: dict(label="僵尸", condition="探索者已死亡，且已到死亡后的下一个本人回合。转变后按本章使用僵尸数值和控制规则。", timing="own_turn_after_death"),
     27: dict(label="黏液人", condition="本人已与黏液怪标记处于同一房间，立即成为其同类并帮助敌方获胜；按本章弃掉所有物品与预兆。", timing="immediate"),
     30: dict(label="吸血鬼", condition="本人的速度因支配攻击降到骷髅。被普通攻击杀死不满足条件；恢复速度及属性加成需按章节处理。", timing="immediate"),
@@ -46,6 +47,7 @@ def reveal_identity(state, actor, reason=None):
     require(can_reveal_identity(state, actor), "本章不允许此时公开身份；好人生前不能主动公开，第 43 号不可任意翻开暗标记", 403)
     if state["haunt"]["number"] == 43:
         require(reason == "non_serum_death", "第 43 号仅在本人确认非血清致死、须宣告第三阶段转化时公开", 403)
+        start_alien_transition(state, actor)
     state["haunt"]["revealed"].append(actor)
 
 
@@ -58,12 +60,37 @@ def reveal_dead_identities(state):
 
 
 def record_death_turns(previous, state):
-    if state["phase"] == "haunt" and state["haunt"]["number"] == 21:
+    if state["phase"] == "haunt":
         turns = state["haunt"].setdefault("death_turns", {})
         for pid in state["seat_order"]:
             eid = state["players"][pid]["entity_id"]
             if state["entities"][eid]["status"] == "dead" and previous["entities"][eid]["status"] != "dead":
-                turns[pid] = state["turn"]["number"]
+                turns[pid] = previous["turn"]["number"]
+
+
+def start_alien_transition(state, actor):
+    haunt = state["haunt"]
+    require(state["phase"] == "haunt" and haunt.get("number") == 43
+            and haunt["identities"].get(actor) == "traitor", "仅第43号已感染者可以宣告转化", 403)
+    explorer = state["entities"][state["players"][actor]["entity_id"]]
+    require(explorer["status"] == "dead", "仅非血清致死后开始第三阶段转化", 403)
+    require(actor not in haunt.get("alien_transitions", {})
+            and not any(e.get("source") == "alien" and actor in e["controller_player_ids"]
+                        for e in state["entities"].values()), "已经处理过外星人转化，不能重新开始", 409)
+    haunt.setdefault("alien_transitions", {})[actor] = dict(skipped_turn=None, completed=False, cancelled=False)
+
+
+def can_create_alien(state, actor):
+    haunt = state["haunt"]
+    transition = haunt.get("alien_transitions", {}).get(actor)
+    explorer = state["entities"].get(state["players"].get(actor, {}).get("entity_id"), {})
+    return bool(state["phase"] == "haunt" and haunt.get("number") == 43
+                and haunt.get("subphase") == "active" and haunt["identities"].get(actor) == "traitor"
+                and explorer.get("status") == "dead" and transition
+                and not transition.get("completed") and not transition.get("cancelled")
+                and transition.get("skipped_turn") is not None
+                and state["turn"]["player_id"] == actor and state["turn"]["stage"] == "explorer"
+                and state["turn"]["number"] > transition["skipped_turn"])
 
 
 def lookup_haunt(catalog, room_definition_id, omen_card_id):
@@ -134,13 +161,18 @@ def enter_haunt(state, catalog, number, revealer, rng):
     traitor = select_traitor(state, catalog, definition["traitor_selector"], revealer)
     haunt = state["haunt"]
     haunt.update(number=number, revealer_player_id=revealer, subphase="haunt_setup",
-                 identities={}, secret_tokens={}, ready=[], counters={}, goals={}, revealed=[], conversions={}, death_turns={})
+                 identities={}, secret_tokens={}, ready=[], counters={}, goals={}, revealed=[], conversions={}, death_turns={},
+                 initial_traitor_player_id=traitor, alien_transitions={})
     for pid in state["seat_order"]:
         haunt["identities"][pid] = "traitor" if pid == traitor else "survivor"
     if number == 34:
         # The red token only deals an immutable identity; no token is needed online.
         traitor = rng.choice(state["seat_order"])
         haunt["identities"][traitor] = "traitor"
+        tokens = list(range(2, len(state["seat_order"]) + 1))
+        rng.shuffle(tokens)
+        haunt["secret_tokens"] = {pid: [1] if pid == traitor else [tokens.pop()]
+                                  for pid in state["seat_order"]}
     elif number == 43:
         count = 2
         tokens = list(range(1, len(state["seat_order"]) * count + 1))
@@ -153,6 +185,11 @@ def enter_haunt(state, catalog, number, revealer, rng):
     elif traitor:
         haunt["revealed"].append(traitor)
     state["phase"] = "haunt"
+    initialise_haunt_tools(state, catalog)
+    from .scenario_actors import initialise_shared_monsters
+    from .scenario_board import initialise_scenario_board
+    initialise_shared_monsters(state, catalog)
+    initialise_scenario_board(state, catalog)
     state["pending"]["omen_check"] = None
     for pid in state["seat_order"]:
         entity = state["entities"][state["players"][pid]["entity_id"]]

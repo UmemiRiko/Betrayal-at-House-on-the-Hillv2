@@ -40,7 +40,7 @@ class RuleReferences:
         with self.lock:
             require(self.path.is_file(), "引用通则文件缺失，请核对本地规则资料", 503)
             source_path = "rules/规则书.pdf"
-            source = self.catalog.root / source_path
+            source = self.catalog.source_path(source_path)
             stat, source_stat = self.path.stat(), source.stat()
             signature = (stat.st_mtime_ns, stat.st_size, source_stat.st_mtime_ns, source_stat.st_size)
             if signature != self.signature:

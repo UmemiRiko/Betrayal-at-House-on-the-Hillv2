@@ -35,13 +35,16 @@ class GameStore:
     def _decode(self, data):
         state = json.loads(data.decode("utf-8"))
         state = migrate_state(state, self.catalog)
+        if state["phase"] == "haunt":
+            from .scenario_actors import initialise_shared_monsters
+            from .scenario_board import initialise_scenario_board
+            initialise_shared_monsters(state, self.catalog)
+            initialise_scenario_board(state, self.catalog)
         validate_state(state, self.catalog)
         if state.get("undo_state"):
             prior = deepcopy(state["undo_state"])
             prior.update(recent_actions=[], log=[], undo_state=None)
             validate_state(prior, self.catalog)
-        if state["haunt"]["number"] == 34:
-            state["haunt"]["secret_tokens"] = {}
         return state
 
     def _load(self):
@@ -140,6 +143,7 @@ class GameStore:
                 return {**self.packet(actor),
                         "result": {"message": "房间已关闭，原对局与存档已清除", "duplicate": False}}
             candidate = deepcopy(self.state)
+            action_result = None
             snapshot = {k: deepcopy(v) for k, v in self.state.items() if k not in ("undo_state", "recent_actions", "log")}
             if kind == "undo":
                 require(actor in self.state["seat_order"] and self.state.get("undo_state"), "当前没有可安全撤销的操作", 403)
@@ -148,7 +152,7 @@ class GameStore:
                                  log=deepcopy(self.state["log"]), undo_state=None)
             else:
                 try:
-                    apply(candidate, actor, kind, payload, self.catalog, self.rng)
+                    action_result = apply(candidate, actor, kind, payload, self.catalog, self.rng)
                     record_death_turns(self.state, candidate)
                     reveal_dead_identities(candidate)
                 except (KeyError, TypeError, ValueError, AttributeError) as error:
@@ -162,6 +166,9 @@ class GameStore:
             # Logs deliberately contain no coordinates, entity IDs, token numbers or hidden outcomes.
             entity = (candidate["entities"].get(payload["entity_id"]) or self.state["entities"].get(payload["entity_id"])) if isinstance(payload.get("entity_id"), str) else None
             private = (entity is not None and entity["visibility"] != "public"
+                       or kind == "private_marker"
+                       or kind == "haunt_special" and candidate["haunt"]["number"] == 43
+                       and payload.get("operation") == "exchange_tokens"
                        or kind == "add_monster" and payload.get("visibility") == "controller"
                        or kind == "set_counter" and payload.get("visibility") == "private"
                        or kind == "deck_tool" and payload.get("operation") in ("inspect_top", "reorder_top")
@@ -170,6 +177,9 @@ class GameStore:
             private = private or any(e["kind"] == "explorer" and e["visibility"] != "public"
                                      and actor in e["controller_player_ids"] for e in candidate["entities"].values())
             readers = list(entity["controller_player_ids"]) if entity else [actor]
+            if kind == "private_marker" or (kind == "haunt_special" and candidate["haunt"]["number"] == 43
+                                             and payload.get("operation") == "exchange_tokens"):
+                readers = [actor, payload.get("other_player_id")]
             if private and kind == "roll_dice" and candidate["dice_history"]:
                 candidate["dice_history"][-1]["viewer_ids"] = readers
             drawn_card_ids = []
@@ -180,7 +190,8 @@ class GameStore:
                     remaining = set(candidate["card_zones"][zone])
                     drawn_card_ids.extend(cid for cid in self.state["card_zones"][zone] if cid not in remaining)
             entry = dict(version=candidate["version"], actor=None if private else actor,
-                         message=LABELS[kind], time=datetime.now(timezone.utc).isoformat(),
+                         message=action_result["message"] if kind == "haunt_random" and action_result else LABELS[kind],
+                         time=datetime.now(timezone.utc).isoformat(),
                          viewer_ids=readers if private else None)
             entry["game_id"] = candidate["game_id"]
             if drawn_card_ids:
@@ -218,7 +229,9 @@ class GameStore:
             self.state = candidate
             for viewer, queue in self.updates.subscribers.values():
                 self.updates.latest(queue, self.packet(viewer))
-            return {**self.packet(actor), "result": {"message": "已保存", "duplicate": False}}
+            return {**self.packet(actor), "result": {
+                "message": action_result["message"] if kind == "haunt_random" and action_result else "已保存",
+                "duplicate": False}}
 
     def recovery_player(self, player_id, code):
         require(isinstance(player_id, str) and isinstance(code, str), "恢复信息无效", 403)
