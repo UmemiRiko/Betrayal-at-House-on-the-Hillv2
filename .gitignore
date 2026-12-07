@@ -3,6 +3,8 @@ __pycache__/
 .venv/
 data/runtime/
 tmp/
+tests/
+dlc/
 *.log
 .idea/
 反馈文档.txt
